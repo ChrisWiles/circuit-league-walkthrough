@@ -32,6 +32,7 @@ for (const row of review.rows) {
   if (!existsSync(target)) execFileSync('cwebp', ['-quiet', '-q', '88', sourcePath, '-o', target]);
   assets[row.id] = { file, sourceHead: image.sourceHead,
     ...(image.appSourcePatchHash ? { appSourcePatchHash: image.appSourcePatchHash } : {}),
+    ...(image.localWorkingChanges === true ? { localWorkingChanges: true } : {}),
     stage: image.stage, actor: image.actorAlias,
     capturedAt: image.capturedAt, evidenceLevel: image.evidenceLevel, originalSha256: image.sha256,
     sha256: hash(readFileSync(target)), profile: review.profile, review: 'accepted' };

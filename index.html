@@ -165,9 +165,9 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261203a"></script>
+<script src="capture-assets.js?v=20261203b"></script>
 <script>
-const IMAGE_VERSION = '20261203a';
+const IMAGE_VERSION = '20261203b';
 const CHAPTERS = [
   { id: "join", title: "Join the League", person: "Alex", shots: [
     ["nov10-join-landing", "Before you join", "The League tab offers year-round sign-up and a nearby-player lookup."],
@@ -177,7 +177,7 @@ const CHAPTERS = [
     ["nov10-join-map", "Venues on a map", "The map places the selected venue in Austin. Explore map opens a larger view."],
     ["nov10-join-day-sheet", "Choose your hours", "Four selected half-hours cover 7–9 AM."],
     ["nov10-join-times", "Your times", "The usual week shows the saved Thursday window."],
-    ["nov10-join-terms", "Release and terms", "Both agreements are available to read before joining."],
+    ["nov10-join-terms", "Release and terms", "The player can review both agreements and remove Ben as their inviter before joining."],
     ["nov10-join-accepted", "Both accepted", "Both boxes are checked and Alex can join."],
     ["nov10-join-success", "You’re in", "The confirmation lists the format, venue and hours for the first search."],
     ["nov10-join-home", "Your League home", "The League tab shows the search for a first match."],
@@ -281,7 +281,7 @@ const CHAPTERS = [
     ["nov10-explorer-current", "A badge that grows", "The Court explorer badge shows progress across five venues."],
     ["nov10-venue-founder-current", "Venue founder badge", "The venue founder badge identifies the qualifying venue."],
     ["nov10-player-wip-singles-record", "Another player and head to head", "The player profile shows singles results and the head-to-head record."],
-    ["nov10-profile-rank-both-start", "Another player’s season: early weeks", "Weekly history shows the start of the season."],
+    ["nov10-profile-rank-both-start", "Another player’s season: early weeks", "Ben’s weekly history starts at #1. His rotating doubles results show how many games he won."],
     ["nov10-profile-rank-both-recent", "Another player’s season: recent weeks", "The same history can be scrolled to recent weeks."],
   ]},
   { id: "recaps", title: "Weekly recap", person: "Alex", shots: [
@@ -297,10 +297,10 @@ const CHAPTERS = [
     ["nov09-current-next-week-saved", "A one-week change is saved", "The next-week view identifies the saved hours as a one-week change."],
     ["nov10-one-week-suggestion", "Add a time for one week", "The suggested time shows the proposed hours and how long the change would last."],
     ["nov09-883-alex-this-week", "This week’s times", "The current week includes the usual 7–9 AM window."],
-    ["nov09-883-matching-opportunities", "Times that could work", "The app suggests evening starts that could work for rotating doubles."],
-    ["nov09-883-matching-grid", "Suggested match starts", "Each suggested start has its own Add this time action."],
-    ["nov09-casey-popular-times", "Popular times", "The singles view lists popular times at the player’s venues."],
-    ["nov09-casey-popular-grid", "Explore the popular-times grid", "The popularity grid shows when enough players have saved a time."],
+    ["nov09-883-matching-opportunities", "Times that could work", "Each rotating doubles suggestion shows the full time range and how often it repeats."],
+    ["nov09-883-matching-grid", "Suggested match starts", "Choose a button such as Add 6–8 PM every week to save that recurring window."],
+    ["nov09-casey-popular-times", "Popular times", "Five singles players saved each Thursday evening time. Alex can invite someone for his quieter morning slot."],
+    ["nov09-casey-popular-grid", "Explore the popular-times grid", "The Thursday evening cells show where players overlap. Alex’s saved 7:30–9 AM window still needs players."],
     ["nov09-casey-popular-choice", "Choose a popular time", "The editor shows a morning range and an evening range before saving."],
     ["nov09-casey-popular-saved", "See the saved time", "Both ranges appear together on the saved day next week."],
     ["nov09-latest-times-empty", "No suggested times", "The singles view explains when it cannot suggest a compatible time."],
@@ -308,8 +308,8 @@ const CHAPTERS = [
   { id: "teams", title: "Team doubles", person: "Alex, Ben", shots: [
     ["nov09-team-invite-compose", "New team", "A player can create a doubles partnership invitation."],
     ["nov09-team-invite-share", "Share the invitation", "The invitation is ready to share."],
-    ["nov10-team-invite-waiting", "Link saved", "Matchmaking keeps the share link available while the invitation is pending."],
-    ["nov09-team-jade-receives", "Review the invitation", "The recipient can review the invitation before accepting."],
+    ["nov10-team-invite-waiting", "Link saved", "Ben can share the pending link again and see the date and local time by which someone must respond."],
+    ["nov09-team-jade-receives", "Review the invitation", "Alex can check Ben’s invitation and its local deadline before accepting."],
     ["nov09-team-jade-formed", "The team forms", "The confirmation offers to open the new team."],
     ["nov09-883-several-teams", "Several partners", "Multiple partnerships can appear in Matchmaking."],
     ["nov10-team-3c-shared-availability", "Compare shared availability", "Partners can compare their overlapping times and venues."],
@@ -320,10 +320,10 @@ const CHAPTERS = [
   { id: "team-link", title: "Joining from a team link", person: "Alex, Ben, Chris", shots: [
     ["nov09-883-blake-team-invite", "Partner invitation", "A team invitation can open the League joining flow."],
     ["nov10-team-link-how", "How you play", "Team doubles is selected when joining from a partner invitation."],
-    ["nov09-883-blake-team-joined", "In the League", "A new Team-only member can return to the pending invitation."],
+    ["nov09-883-blake-team-joined", "In the League", "Jamie has joined the League. Reopening Ben’s invitation lets Jamie answer it."],
     ["nov09-883-blake-team-accept", "Accept the invitation", "The recipient can accept the team invitation."],
     ["nov09-883-blake-team-waiting", "Waiting for your partner", "The recipient sees that the partnership is waiting for the sender’s confirmation."],
-    ["nov09-883-alex-team-confirm", "Confirm your partner", "The sender can approve the player who accepted the link."],
+    ["nov09-883-alex-team-confirm", "Confirm your partner", "Ben sees who opened his link and when he must confirm Jamie as his partner."],
     ["nov09-883-alex-team-formed", "You’re a team", "The team detail shows the partners, shared time and venue."],
     ["nov09-883-ben-chris-invite", "An existing member", "An existing League member can accept another partnership invitation."],
     ["nov09-883-ben-chris-formed", "You’re a team", "The new partnership has its own Open team action."],
@@ -342,8 +342,8 @@ const CHAPTERS = [
     ["nov10-scan-cancelled-guest-current", "The host cancels a plan", "The guest’s plan shows who cancelled it."],
   ]},
   { id: "challenges", title: "Challenge a friend", person: "Alex, Ben", shots: [
-    ["nov10-direct-challenge-compose", "Choose a player and place", "The named challenge draft includes the opponent, format and venue."],
-    ["nov09-current-challenge-empty", "No challenges yet", "The empty list offers a new challenge."],
+    ["nov10-direct-challenge-compose", "Choose a player and place", "Alex has chosen Ben and Practice Courts. Change venue reopens the court picker."],
+    ["nov09-current-challenge-empty", "No open challenges", "Start a new challenge or open Your matches to find one everyone has accepted."],
     ["nov10-link-challenge-compose", "A link anyone can take", "A link challenge can be taken by anyone who receives it."],
     ["nov10-link-private-place", "A place that is not a League venue", "The venue picker also allows a place outside the League list."],
     ["nov10-link-challenge-ready", "Time, DUPR and a note", "The draft includes timing, DUPR and an optional note."],
@@ -355,7 +355,7 @@ const CHAPTERS = [
     ["nov10-direct-challenge-response", "Your response is needed", "The recipient sees a deadline and a request for their response."],
     ["nov10-direct-challenge-accepted", "Both accepted; agree on a time", "Both players have accepted and still need to agree on a time."],
     ["nov10-direct-challenge-time", "Choose the agreed time", "A player chooses a date and time to propose for the agreed match."],
-    ["nov09-challenges-current-list", "The Challenges list", "The Challenges list includes the closed link challenge."],
+    ["nov09-challenges-current-list", "The Challenges list", "The withdrawn link stays under Closed. Open Your matches leads to accepted bookings."],
     ["nov10-link-withdraw-menu", "Withdraw a challenge", "The challenge options menu includes Withdraw challenge."],
     ["nov10-link-withdraw-confirm", "Confirm withdrawal", "The confirmation explains what withdrawing will do."],
     ["nov10-link-withdrawn-3c", "Withdrawn", "The detail shows the closed challenge and who withdrew it."],
@@ -446,12 +446,12 @@ const CHAPTERS = [
     ["nov10-times-wip-before", "Choose a day", "The week editor shows which days already have saved hours."],
     ["nov10-times-wip-picked", "Select half-hour slots", "Four half-hour blocks cover 7–9 AM. The last block ends at 9."],
     ["nov10-times-wip-saved", "Times saved", "The saved Thursday row shows 7–9 AM."],
-    ["nov10-times-wip-next-week", "Check the following week", "Next week also shows the repeating Thursday hours."],
+    ["nov10-times-wip-next-week", "Check the following week", "Next week shows the recurring Thursday 7–9 AM window and explains why Circuit has no suggestion for that time."],
   ]},
   { id: "disagree-score-current", title: "Disagree with a score", person: "Ben, Alex", shots: [
     ["nov10-dispute-propose", "Send a different score", "Ben can propose different game scores and add a note."],
-    ["nov10-dispute-receipt", "Proposal sent", "The receipt keeps Ben’s proposal separate from the original report."],
-    ["nov10-dispute-review", "Alex reviews the proposal", "Alex compares his report with Ben’s proposal for the same game before choosing which score counts."],
+    ["nov10-dispute-receipt", "Proposal sent", "Ben’s receipt shows his proposed score for game 2 and the scores Alex originally reported."],
+    ["nov10-dispute-review", "Alex reviews the proposal", "Alex can accept Ben’s 11–9 proposal or exclude the disputed games from the result."],
     ["nov10-faa-correction-final", "The agreed result", "The final result includes the agreed second-game score."],
   ]},
   { id: "join-notifications-current", title: "Notifications after joining", person: "Ben", shots: [
@@ -459,7 +459,7 @@ const CHAPTERS = [
     ["nov10-notification-repeat", "After Not now", "The League tab is available after the reminder is dismissed."],
   ]},
   { id: "team-cancel-earlier", title: "A partner cancels a team match", person: "Ben", shots: [
-    ["nov10-partner-cancelled", "A partner cancels", "The partner sees who cancelled and how to restart the team search."],
+    ["nov10-partner-cancelled", "A partner cancels", "Ben can restart the team search. Tap the three dots (⋯) beside a player’s name for Report a problem or Block."],
   ]},
   { id: "venue-popular-empty", title: "When a venue has little recent activity", person: "Alex", shots: [
     ["nov10-venue-3c-empty", "Not enough recent data", "The venue explains when it has too little recent activity to show popular times."],
@@ -496,11 +496,11 @@ CHAPTERS.forEach((c, ci) => {
     const n = String(idx + 1).padStart(2, '0');
     const capture = CAPTURE_ASSETS[file];
     const src = `${capture?.file ?? `img/oct26/${file}.webp`}?v=${IMAGE_VERSION}`;
-    all.push({ n, file, t, d: capture ? `${d} · Local capture · ${capture.sourceHead.slice(0, 9)}${capture.appSourcePatchHash ? ` + patch ${capture.appSourcePatchHash.slice(0, 9)}` : ''} · ${capture.actor}` : d, src, chapter: c.title });
+    all.push({ n, file, t, d: capture ? `${d} · Local capture · ${capture.sourceHead.slice(0, 9)}${capture.appSourcePatchHash ? ` + patch ${capture.appSourcePatchHash.slice(0, 9)}` : capture.localWorkingChanges ? ' + local changes' : ''} · ${capture.actor}` : d, src, chapter: c.title });
     const el = document.createElement('article');
     el.className = 'shot'; el.id = `shot-${file}`;
     el.innerHTML = `<button class="img" type="button" aria-label="Open screen ${n}: ${t}"><img loading="${idx < 4 ? 'eager' : 'lazy'}" decoding="async" width="1206" height="2622" src="${src}" alt=""></button>
-      <span class="num">${n}</span><h3>${t}</h3><p>${capture ? `Captured ${capture.sourceHead.slice(0, 9)}` : 'Earlier reference · refresh pending'}</p>`;
+      <span class="num">${n}</span><h3>${t}</h3><p>${capture ? `Captured ${capture.sourceHead.slice(0, 9)}${capture.localWorkingChanges ? ' + local changes' : ''}` : 'Earlier reference · refresh pending'}</p>`;
     el.querySelector('button.img').addEventListener('click', () => openLb(idx));
     strip.appendChild(el);
   }
