@@ -137,7 +137,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <header class="wrap top">
   <span class="eyebrow">Circuit Pickleball · Circuit League · iPhone</span>
   <h1>Circuit League, screen by screen</h1>
-  <p class="lede">Circuit League on the local iPhone simulator: joining, matchmaking, play, results and returning for another match. All 219 screens were captured on iPhone simulators on December 2, 2026. Tap any screen to view it full size. <a href="current-evidence.md">Capture record</a>.</p>
+  <p class="lede">Circuit League on the local iPhone simulator: joining, matchmaking, play, results and returning for another match. Explore 219 iPhone captures across 42 chapters. Tap any screen to view it full size. <a href="current-evidence.md">Capture record</a>.</p>
   <p><b>Recommended doubles route:</b> <a href="#availability-venue-depth">Courts and times</a> → <a href="#rotating-doubles-match">Find a group</a> → <a href="#scan">Scan at the courts</a> → <a href="#rotating-scores-complete">Report and confirm</a> → <a href="#team-doubles-complete">Regular partners</a> → <a href="#doubles-change-plans">Changed plans</a> → <a href="#team-challenge-replacement">Replacement time</a> → <a href="#doubles-season-results">Season results</a>. These chapters use separate fictional examples.</p>
   <div class="facts" id="facts"></div>
 </header>
@@ -165,9 +165,9 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261202c"></script>
+<script src="capture-assets.js?v=20261203a"></script>
 <script>
-const IMAGE_VERSION = '20261202c';
+const IMAGE_VERSION = '20261203a';
 const CHAPTERS = [
   { id: "join", title: "Join the League", person: "Alex", shots: [
     ["nov10-join-landing", "Before you join", "The League tab offers year-round sign-up and a nearby-player lookup."],
@@ -200,7 +200,7 @@ const CHAPTERS = [
     ["17-offer-accepted", "Accepted · Waiting for the other player", "Alex has accepted and is waiting for the other player."],
   ]},
   { id: "booked", title: "Booking and permissions", person: "Alex, Ben", shots: [
-    ["nov09-current-jade-matcher-home", "A match appears on home", "The booked singles match with Ben appears under Next match."],
+    ["nov09-current-jade-matcher-home", "A match appears on home", "Alex can see his booking with Ben and when matchmaking will look again."],
     ["nov09-current-jade-matcher-detail", "Match booked", "The match detail shows who is playing, where to meet and which scoring rules apply."],
     ["nov09-current-jade-search-restarted", "Look for another match", "The next search can start from Matchmaking."],
     ["nov10-checkin-prompt", "Optional automatic check-in", "A player can allow location for automatic check-in or choose Not now."],
@@ -220,13 +220,13 @@ const CHAPTERS = [
   ]},
   { id: "cancel", title: "Cancelling a match", person: "Alex, Ben", shots: [
     ["nov10-faa-cancel-preview", "Cancel before the free deadline", "The cancellation sheet gives the exact deadline for cancelling without a late mark."],
-    ["nov10-faa-cancel-own", "Your cancelled match", "Alex sees that he cancelled and that his search is off."],
+    ["nov10-faa-cancel-own", "Your cancelled match", "The header shows the full 10:30 PM start time. Alex can see that he cancelled and that his search is off."],
     ["nov09-priya-cancel-home", "Opponent’s League home", "The opponent’s home shows no next match."],
     ["nov09-priya-cancel-history", "Find the cancelled match", "Past matches retains the cancelled singles match."],
     ["nov10-faa-cancel-result", "See who cancelled", "Ben sees who cancelled and his own search status."],
-    ["nov10-cancel-late-sheet", "Inside the late window", "Inside the late window, Alex can ask everyone to call the match off together."],
+    ["nov10-cancel-late-sheet", "Inside the late window", "Alex can keep the booking while asking everyone to agree, or cancel immediately and take a late mark."],
     ["nov10-cancel-together-pending", "Waiting for Ben", "The match stays on while Alex waits for Ben’s answer."],
-    ["nov10-cancel-together-other", "Ben responds", "Ben can agree to the request or keep the match."],
+    ["nov10-cancel-together-other", "Ben responds", "Ben sees what agreement means and chooses whether to keep the booking."],
     ["nov10-faa-calloff-final", "Called off by agreement", "The closed match records that the players called it off together."],
     ["nov10-faa-latecancel-final", "A separate direct cancellation", "A direct late cancellation shows Alex’s separate outcome."],
   ]},
@@ -259,7 +259,7 @@ const CHAPTERS = [
     ["nov10-own-season-current", "Open the season", "The season page shows the local rank, match record and progress."],
     ["nov10-dupr-history", "The DUPR observations", "Two prepared DUPR observations show 4.20 and 4.30."],
     ["nov09-new-season-share", "Share your season", "The season page provides a Share season action."],
-    ["nov09-current-recap-board", "Standings from a weekly recap", "The recap opens standings at the published weekly cutoff."],
+    ["nov09-current-recap-board", "Standings from a weekly recap", "The recap opens that week’s standings. Each row shows recent point margin alongside the season record."],
   ]},
   { id: "leaderboards", title: "Leaderboards", person: "Alex", shots: [
     ["nov10-board-current-season", "Individual Doubles standings", "The live men’s doubles board lists the ranked players in the Austin practice area."],
@@ -293,7 +293,7 @@ const CHAPTERS = [
   { id: "widen-time", title: "A time for one week", person: "Alex", shots: [
     ["nov09-latest-times-choose-format", "Choose a format", "Singles is the selected format for time suggestions."],
     ["nov09-latest-times-format-sheet", "Singles or rotating doubles", "The format picker also offers rotating doubles."],
-    ["nov09-current-next-week-scope", "Choose how long the change lasts", "Alex can save the change for just next week or repeat it every week."],
+    ["nov09-current-next-week-scope", "Choose how long the change lasts", "Before saving, Alex chooses the dated week or changes his usual hours."],
     ["nov09-current-next-week-saved", "A one-week change is saved", "The next-week view identifies the saved hours as a one-week change."],
     ["nov10-one-week-suggestion", "Add a time for one week", "The suggested time shows the proposed hours and how long the change would last."],
     ["nov09-883-alex-this-week", "This week’s times", "The current week includes the usual 7–9 AM window."],
@@ -435,7 +435,7 @@ const CHAPTERS = [
   { id: "team-challenge-replacement", title: "Arrange a team challenge", person: "Alex", shots: [
     ["nov10-challenge-waiting", "Who is still waiting?", "The team challenge shows the four seats and who still needs to answer."],
     ["nov10-home-lower", "Everyone accepts; time is still needed", "All four players have accepted. The next action is to set a time."],
-    ["nov10-challenge-all-accepted", "The challenge becomes a match", "The agreed time opens as a booked match with the two partnerships."],
+    ["nov10-challenge-all-accepted", "The challenge becomes a match", "Both teams are booked. The calendar button sits above the tabs."],
   ]},
   { id: "doubles-season-results", title: "Finish an eight-week doubles season", person: "Alex", shots: [
     ["nov10-team-result-wip", "Expand a Team doubles result", "The expanded team result shows the opponents and game scores."],
@@ -444,14 +444,14 @@ const CHAPTERS = [
   ]},
   { id: "usual-times-current", title: "Edit usual times", person: "Alex", shots: [
     ["nov10-times-wip-before", "Choose a day", "The week editor shows which days already have saved hours."],
-    ["nov10-times-wip-picked", "Select half-hour slots", "The selected half-hours run from 7 AM through 8:30 AM, giving an availability window of 7–9 AM."],
+    ["nov10-times-wip-picked", "Select half-hour slots", "Four half-hour blocks cover 7–9 AM. The last block ends at 9."],
     ["nov10-times-wip-saved", "Times saved", "The saved Thursday row shows 7–9 AM."],
     ["nov10-times-wip-next-week", "Check the following week", "Next week also shows the repeating Thursday hours."],
   ]},
   { id: "disagree-score-current", title: "Disagree with a score", person: "Ben, Alex", shots: [
     ["nov10-dispute-propose", "Send a different score", "Ben can propose different game scores and add a note."],
     ["nov10-dispute-receipt", "Proposal sent", "The receipt keeps Ben’s proposal separate from the original report."],
-    ["nov10-dispute-review", "Alex reviews the proposal", "Alex can accept the proposed score or keep the original."],
+    ["nov10-dispute-review", "Alex reviews the proposal", "Alex compares his report with Ben’s proposal for the same game before choosing which score counts."],
     ["nov10-faa-correction-final", "The agreed result", "The final result includes the agreed second-game score."],
   ]},
   { id: "join-notifications-current", title: "Notifications after joining", person: "Ben", shots: [
