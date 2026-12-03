@@ -1,6 +1,6 @@
 # Circuit League iPhone captures
 
-The live walkthrough contains 219 screenshots across 42 chapters, captured with four iPhone 17 Pro simulators running iOS 26.4 in Dark appearance at Default text size. The players use fictional local accounts. Each chapter can include separate match or season examples.
+The live walkthrough contains 220 screenshots across 42 chapters, captured with four iPhone 17 Pro simulators running iOS 26.4 in Dark appearance at Default text size. The players use fictional local accounts. Each chapter can include separate match or season examples.
 
 - [Choosing hours](https://chriswiles.github.io/circuit-league-walkthrough/#shot-nov10-times-wip-picked) shows Thursday’s 7–9 AM availability as four selected half-hour slots.
 - [Matchmaking](https://chriswiles.github.io/circuit-league-walkthrough/#shot-nov09-current-matchmaking-saved) shows the notification reminder as an inline row. [Notification settings](https://chriswiles.github.io/circuit-league-walkthrough/#shot-nov10-faa-notifications-top) explains which channels are available. [After joining](https://chriswiles.github.io/circuit-league-walkthrough/#shot-nov10-join-notifications), the app can also show a permission reminder sheet.
@@ -8,7 +8,9 @@ The live walkthrough contains 219 screenshots across 42 chapters, captured with 
 
 ## December 3 walkthrough review
 
-In the [cancelled team match](https://chriswiles.github.io/circuit-league-walkthrough/#shot-nov10-partner-cancelled), Ben can open the three dots beside a teammate or opponent to report a problem or block that person. Other refreshed screens show recurring time suggestions, local invitation deadlines, closed challenges, the booked match after a pause and the two responses to a disputed game.
+In the [cancelled team match](https://chriswiles.github.io/circuit-league-walkthrough/#shot-nov10-partner-cancelled), Ben can open the three dots beside a teammate or opponent to report a problem or block that person. [Open Chris’s player menu](https://chriswiles.github.io/circuit-league-walkthrough/#shot-cancelled-roster-player-menu). [Full-size capture](img/captures/827067b67/cancelled-roster-player-menu-9a072b38382a.webp). Ben verified the report form selected Chris and a separate block confirmation named Diego. Both were dismissed. The menu image was captured from app revision `827067b674` with local audit changes. Its published WebP SHA-256 is `c784b792005002c31356083036e57c293cfbf72f423a6fe3b505d9150e344c84`.
+
+Other refreshed screens show recurring time suggestions, local invitation deadlines, closed challenges, the booked match after a pause and the two responses to a disputed game.
 
 ## Image provenance
 

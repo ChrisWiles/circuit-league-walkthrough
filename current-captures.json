@@ -10,7 +10,7 @@
   "systemContentSize": "large (iOS default)"
  },
  "data": "Fictional local fixtures",
- "count": 219,
+ "count": 220,
  "screens": [
   {
    "n": 1,
@@ -559,23 +559,23 @@
    "chapter": "Booking and permissions",
    "person": "Alex",
    "title": "Look for another match",
-   "file": "img/captures/9c25f54f1/nov09-current-jade-search-restarted-06d1214aa01f.webp",
+   "file": "img/captures/36d8402dd/nov09-current-jade-search-restarted-8a8621ae9b55.webp",
    "source": "nov09-current-jade-search-restarted.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/9c25f54f1/nov09-current-jade-search-restarted-06d1214aa01f.webp",
-    "sourceHead": "9c25f54f11e7442403bc819298c473c7ffbd13e2",
-    "appSourcePatchHash": "571a51357cbe0dc9c81a78e5cb589ea004d3eaa740e05d3acd1495829b90b6b9",
+    "file": "img/captures/36d8402dd/nov09-current-jade-search-restarted-8a8621ae9b55.webp",
+    "sourceHead": "36d8402dd6116e8dab34f7b7e82c3f2e1898b9e9",
+    "localWorkingChanges": true,
     "stage": "search-restarted",
     "actor": "Alex",
-    "capturedAt": "2026-12-02T22:05:11.901Z",
-    "evidenceLevel": "ui-read-after-server-transition",
-    "originalSha256": "06d1214aa01fd1ea75dce9f2c6331a96f62b9fbb30221f4982f81fa818939d94",
-    "sha256": "a0767a624c99fab1213a8e92b2350f7a3fa64230ded890be6551b60fa34af409",
+    "capturedAt": "2026-12-03T18:56:45+00:00",
+    "evidenceLevel": "visually-reviewed-native-capture",
+    "originalSha256": "8a8621ae9b552e8c5fe808d962e12883a049fbc6fa87908fc6724a9288c63356",
+    "sha256": "36cb54bb5769dd986366921b4c12895ce1a8f7c895cf75607ed7ff403adb365a",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "a0767a624c99fab1213a8e92b2350f7a3fa64230ded890be6551b60fa34af409"
+   "sha256": "36cb54bb5769dd986366921b4c12895ce1a8f7c895cf75607ed7ff403adb365a"
   },
   {
    "n": 26,
@@ -1666,22 +1666,23 @@
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "Filter to men’s singles",
-   "file": "img/captures/f58fe7ab8/nov10-board-current-filters-209e27d117c1.webp",
+   "file": "img/captures/827067b67/nov10-board-current-filters-ace724255cb4.webp",
    "source": "nov10-board-current-filters.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/f58fe7ab8/nov10-board-current-filters-209e27d117c1.webp",
-    "sourceHead": "f58fe7ab8a0a2ef86b45d07cee69460eebead954",
+    "file": "img/captures/827067b67/nov10-board-current-filters-ace724255cb4.webp",
+    "sourceHead": "827067b674cb4dc02ea8c7cde1890f8eec9e139e",
+    "localWorkingChanges": true,
     "stage": "board-filters",
     "actor": "Alex",
-    "capturedAt": "2026-12-03T05:38:39.431Z",
-    "evidenceLevel": "ui-read-after-server-transition",
-    "originalSha256": "209e27d117c1a603d337f052ca65c30542fcf64e1c81d4911b6351177d5cb855",
-    "sha256": "a928b5e762f83a135703ed5afe995c60b1ff14442bc73e40ab632274be68d26e",
+    "capturedAt": "2026-12-03T18:59:12+00:00",
+    "evidenceLevel": "visually-reviewed-native-capture",
+    "originalSha256": "ace724255cb45f157eef47499ecfa5403466434f0083b099e6e7711bcf153120",
+    "sha256": "1dc329d6e2c413469ff96176f1f89da273c3cb92931e231e2131e6dc737bd3a1",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "a928b5e762f83a135703ed5afe995c60b1ff14442bc73e40ab632274be68d26e"
+   "sha256": "1dc329d6e2c413469ff96176f1f89da273c3cb92931e231e2131e6dc737bd3a1"
   },
   {
    "n": 75,
@@ -3504,24 +3505,24 @@
    "chapter": "Following players",
    "person": "Ben",
    "title": "Following after a match",
-   "file": "img/captures/768c45d04/nov10-following-after-match-b47f4fa87ee4.webp",
+   "file": "img/captures/36d8402dd/nov10-following-after-match-7a08af5a781c.webp",
    "source": "nov10-following-after-match.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/768c45d04/nov10-following-after-match-b47f4fa87ee4.webp",
-    "sourceHead": "768c45d04e635c3fdd84e78a97a4c488ead1e3e6",
-    "appSourcePatchHash": "e2954087a7e17a0edd50b4d375d382870aaf508673e616f92b5aa2984f79484a",
+    "file": "img/captures/36d8402dd/nov10-following-after-match-7a08af5a781c.webp",
+    "sourceHead": "36d8402dd6116e8dab34f7b7e82c3f2e1898b9e9",
+    "appSourcePatchHash": "acf8248e95ec62c03f053f663ec51c9b4aaf66dffc4421e412f567b077a31496",
     "localWorkingChanges": true,
     "stage": "friends-follow",
     "actor": "Ben",
-    "capturedAt": "2026-12-03T18:40:51+00:00",
+    "capturedAt": "2026-12-03T18:53:55+00:00",
     "evidenceLevel": "visually-reviewed-native-capture",
-    "originalSha256": "b47f4fa87ee4294025cf58591d021d669837a87f3019634bd81662b63aeaa9c1",
-    "sha256": "98c8ecae89b8ac6a9a23bf6a77a6627caa6166bdcfc303cb880c02e2a5b8f1c9",
+    "originalSha256": "7a08af5a781cc14c16930c8f4882b4d2f343599dbbd5aa2362f358cc747ddc56",
+    "sha256": "17ad64b8fdeddc7099ec7579fc163a8b0a70b97bdd399fe249d0936cfe032a92",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "98c8ecae89b8ac6a9a23bf6a77a6627caa6166bdcfc303cb880c02e2a5b8f1c9"
+   "sha256": "17ad64b8fdeddc7099ec7579fc163a8b0a70b97bdd399fe249d0936cfe032a92"
   },
   {
    "n": 156,
@@ -4875,6 +4876,29 @@
   },
   {
    "n": 215,
+   "chapter": "A partner cancels a team match",
+   "person": "Ben",
+   "title": "Open a player’s menu",
+   "file": "img/captures/827067b67/cancelled-roster-player-menu-9a072b38382a.webp",
+   "source": "cancelled-roster-player-menu.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/827067b67/cancelled-roster-player-menu-9a072b38382a.webp",
+    "sourceHead": "827067b674cb4dc02ea8c7cde1890f8eec9e139e",
+    "localWorkingChanges": true,
+    "stage": "partner-cancelled",
+    "actor": "Ben",
+    "capturedAt": "2026-12-03T18:58:18.134710+00:00",
+    "evidenceLevel": "visually-reviewed-native-interaction",
+    "originalSha256": "9a072b38382a5b5677357268f901063069c64a9f52a1793cc255919cf7511a3b",
+    "sha256": "c784b792005002c31356083036e57c293cfbf72f423a6fe3b505d9150e344c84",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "c784b792005002c31356083036e57c293cfbf72f423a6fe3b505d9150e344c84"
+  },
+  {
+   "n": 216,
    "chapter": "When a venue has little recent activity",
    "person": "Alex",
    "title": "Not enough recent data",
@@ -4897,7 +4921,7 @@
    "sha256": "330166738861244adde88a5b4ff62d7849839162d3a7c8cf234f5460d3bdea10"
   },
   {
-   "n": 216,
+   "n": 217,
    "chapter": "A booked match on League home",
    "person": "Alex",
    "title": "Current and upcoming matches",
@@ -4919,7 +4943,7 @@
    "sha256": "9f0d76fe50660e2d3a1727d1aeed6af81474063a73cbf90fe19296e030ca5719"
   },
   {
-   "n": 217,
+   "n": 218,
    "chapter": "A booked match on League home",
    "person": "Alex",
    "title": "Unsent message",
@@ -4942,7 +4966,7 @@
    "sha256": "e72836cc5424ae61656e3564ff0c0543e7d84079d5fa9cdc6b53cdaa0753af4c"
   },
   {
-   "n": 218,
+   "n": 219,
    "chapter": "Request a final-score correction",
    "person": "Alex",
    "title": "Describe the correction",
@@ -4965,7 +4989,7 @@
    "sha256": "6c91dc34ab79c5cec68ec1b884e1c554ac9ab78cccd23a1f9bc7a9ae77b41108"
   },
   {
-   "n": 219,
+   "n": 220,
    "chapter": "Request a final-score correction",
    "person": "Alex",
    "title": "A request is with Circuit",
@@ -4988,5 +5012,5 @@
    "sha256": "d90c918bd53d4e33d22a17c2a5a9ab149fda9b9be556651ab3780a782c233891"
   }
  ],
- "freshReplacements": 219
+ "freshReplacements": 220
 }

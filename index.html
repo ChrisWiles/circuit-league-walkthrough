@@ -137,7 +137,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <header class="wrap top">
   <span class="eyebrow">Circuit Pickleball · Circuit League · iPhone</span>
   <h1>Circuit League, screen by screen</h1>
-  <p class="lede">Circuit League on the local iPhone simulator: joining, matchmaking, play, results and returning for another match. Explore 219 iPhone captures across 42 chapters. Tap any screen to view it full size. <a href="current-evidence.md">Capture record</a>.</p>
+  <p class="lede">Circuit League on the local iPhone simulator: joining, matchmaking, play, results and returning for another match. Explore 220 iPhone captures across 42 chapters. Tap any screen to view it full size. <a href="current-evidence.md">Capture record</a>.</p>
   <p><b>Recommended doubles route:</b> <a href="#availability-venue-depth">Courts and times</a> → <a href="#rotating-doubles-match">Find a group</a> → <a href="#scan">Scan at the courts</a> → <a href="#rotating-scores-complete">Report and confirm</a> → <a href="#team-doubles-complete">Regular partners</a> → <a href="#doubles-change-plans">Changed plans</a> → <a href="#team-challenge-replacement">Replacement time</a> → <a href="#doubles-season-results">Season results</a>. These chapters use separate fictional examples.</p>
   <div class="facts" id="facts"></div>
 </header>
@@ -165,9 +165,9 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261203b"></script>
+<script src="capture-assets.js?v=20261203c"></script>
 <script>
-const IMAGE_VERSION = '20261203b';
+const IMAGE_VERSION = '20261203c';
 const CHAPTERS = [
   { id: "join", title: "Join the League", person: "Alex", shots: [
     ["nov10-join-landing", "Before you join", "The League tab offers year-round sign-up and a nearby-player lookup."],
@@ -202,7 +202,7 @@ const CHAPTERS = [
   { id: "booked", title: "Booking and permissions", person: "Alex, Ben", shots: [
     ["nov09-current-jade-matcher-home", "A match appears on home", "Alex can see his booking with Ben and when matchmaking will look again."],
     ["nov09-current-jade-matcher-detail", "Match booked", "The match detail shows who is playing, where to meet and which scoring rules apply."],
-    ["nov09-current-jade-search-restarted", "Look for another match", "The next search can start from Matchmaking."],
+    ["nov09-current-jade-search-restarted", "Look for another match", "After Alex restarts singles, Matchmaking says it is still looking for another match this week."],
     ["nov10-checkin-prompt", "Optional automatic check-in", "A player can allow location for automatic check-in or choose Not now."],
     ["nov10-checkin-off", "Automatic check-in off", "League settings shows automatic check-in switched off."],
     ["nov10-notification-recovery", "Notifications off in Matchmaking", "After returning from iOS Settings, the player sees Notifications are off and a Turn on button."],
@@ -265,7 +265,7 @@ const CHAPTERS = [
     ["nov10-board-current-season", "Individual Doubles standings", "The live men’s doubles board lists the ranked players in the Austin practice area."],
     ["nov10-board-current-dupr-detail", "DUPR rating", "The rating detail explains the displayed DUPR value."],
     ["nov10-board-current-near-results", "Near you", "Near you shows the filtered standings."],
-    ["nov10-board-current-filters", "Filter to men’s singles", "The men’s singles filter shows its minimum-player message and the player’s own row."],
+    ["nov10-board-current-filters", "Filter to men’s singles", "There are too few singles players for a ranking. Alex can still open Details for his own 0–0 record."],
     ["nov10-board-current-about", "About this board", "About this board explains how Circuit ranks players."],
     ["nov10-board-search-alex", "Find a player by name", "Searching Alex returns his row and keeps his rank on the full board."],
     ["nov10-board-current-empty", "No search results", "An unmatched name shows zero results and a Clear search action."],
@@ -460,6 +460,7 @@ const CHAPTERS = [
   ]},
   { id: "team-cancel-earlier", title: "A partner cancels a team match", person: "Ben", shots: [
     ["nov10-partner-cancelled", "A partner cancels", "Ben can restart the team search. Tap the three dots (⋯) beside a player’s name for Report a problem or Block."],
+    ["cancelled-roster-player-menu", "Open a player’s menu", "Ben tapped the three dots beside Chris P. Report a problem opens the form with Chris selected. Block asks Ben to confirm before blocking Chris."],
   ]},
   { id: "venue-popular-empty", title: "When a venue has little recent activity", person: "Alex", shots: [
     ["nov10-venue-3c-empty", "Not enough recent data", "The venue explains when it has too little recent activity to show popular times."],
