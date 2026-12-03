@@ -21,6 +21,7 @@ for (const row of review.rows) {
   if (row.status !== 'accepted') continue;
   const image = row.current;
   if (!image || image.visualReviewStatus !== 'reviewed' || image.sourceHead !== review.sourceHead || !/^[a-zA-Z0-9_-]+$/.test(row.id)) throw new Error(`Invalid accepted image ${row.id}`);
+  if (image.appSourcePatchHash != null && !/^[a-f0-9]{64}$/.test(image.appSourcePatchHash)) throw new Error(`Invalid source patch for ${row.id}`);
   if (image.url !== `images/${row.id}.png`) throw new Error(`Invalid image URL ${row.id}`);
   const sourcePath = join(dirname(values.review), image.url);
   const bytes = readFileSync(sourcePath);
@@ -29,7 +30,9 @@ for (const row of review.rows) {
   const target = join(root, file);
   mkdirSync(dirname(target), { recursive: true });
   if (!existsSync(target)) execFileSync('cwebp', ['-quiet', '-q', '88', sourcePath, '-o', target]);
-  assets[row.id] = { file, sourceHead: image.sourceHead, stage: image.stage, actor: image.actorAlias,
+  assets[row.id] = { file, sourceHead: image.sourceHead,
+    ...(image.appSourcePatchHash ? { appSourcePatchHash: image.appSourcePatchHash } : {}),
+    stage: image.stage, actor: image.actorAlias,
     capturedAt: image.capturedAt, evidenceLevel: image.evidenceLevel, originalSha256: image.sha256,
     sha256: hash(readFileSync(target)), profile: review.profile, review: 'accepted' };
   imported++;
