@@ -165,9 +165,9 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261203c"></script>
+<script src="capture-assets.js?v=20261203d"></script>
 <script>
-const IMAGE_VERSION = '20261203c';
+const IMAGE_VERSION = '20261203d';
 const CHAPTERS = [
   { id: "join", title: "Join the League", person: "Alex", shots: [
     ["nov10-join-landing", "Before you join", "The League tab offers year-round sign-up and a nearby-player lookup."],
@@ -269,7 +269,7 @@ const CHAPTERS = [
     ["nov10-board-current-about", "About this board", "About this board explains how Circuit ranks players."],
     ["nov10-board-search-alex", "Find a player by name", "Searching Alex returns his row and keeps his rank on the full board."],
     ["nov10-board-current-empty", "No search results", "An unmatched name shows zero results and a Clear search action."],
-    ["nov10-board-small-doubles-message", "Not enough players listed", "The doubles board explains why there are too few players to list standings."],
+    ["nov10-board-small-doubles-message", "Not enough players listed", "The doubles board needs five ranked players. Alex can open Details for his 1–0 record while the board is empty."],
     ["nov10-board-place-picker", "Find a leaderboard", "The place picker lets a player search areas and venues."],
     ["nov10-board-favorite-confirmed", "A pinned venue", "Practice Courts appears under Pinned in the place picker."],
     ["nov10-board-venue-current", "One venue’s standings", "Practice Courts has its own live standings."],
@@ -300,7 +300,7 @@ const CHAPTERS = [
     ["nov09-883-matching-opportunities", "Times that could work", "Each rotating doubles suggestion shows the full time range and how often it repeats."],
     ["nov09-883-matching-grid", "Suggested match starts", "Choose a button such as Add 6–8 PM every week to save that recurring window."],
     ["nov09-casey-popular-times", "Popular times", "Five singles players saved each Thursday evening time. Alex can invite someone for his quieter morning slot."],
-    ["nov09-casey-popular-grid", "Explore the popular-times grid", "The Thursday evening cells show where players overlap. Alex’s saved 7:30–9 AM window still needs players."],
+    ["nov09-casey-popular-grid", "Explore the popular-times grid", "Tap Thursday at 8 PM to see that five players saved the hour. Alex can then add it to his own times."],
     ["nov09-casey-popular-choice", "Choose a popular time", "The editor shows a morning range and an evening range before saving."],
     ["nov09-casey-popular-saved", "See the saved time", "Both ranges appear together on the saved day next week."],
     ["nov09-latest-times-empty", "No suggested times", "The singles view explains when it cannot suggest a compatible time."],
@@ -501,7 +501,7 @@ CHAPTERS.forEach((c, ci) => {
     const el = document.createElement('article');
     el.className = 'shot'; el.id = `shot-${file}`;
     el.innerHTML = `<button class="img" type="button" aria-label="Open screen ${n}: ${t}"><img loading="${idx < 4 ? 'eager' : 'lazy'}" decoding="async" width="1206" height="2622" src="${src}" alt=""></button>
-      <span class="num">${n}</span><h3>${t}</h3><p>${capture ? `Captured ${capture.sourceHead.slice(0, 9)}${capture.localWorkingChanges ? ' + local changes' : ''}` : 'Earlier reference · refresh pending'}</p>`;
+      <span class="num">${n}</span><h3>${t}</h3><p>${d}${capture ? '' : ' · Earlier reference · refresh pending'}</p>`;
     el.querySelector('button.img').addEventListener('click', () => openLb(idx));
     strip.appendChild(el);
   }
