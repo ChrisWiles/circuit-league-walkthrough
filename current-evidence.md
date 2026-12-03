@@ -8,7 +8,7 @@ The live walkthrough contains 219 screenshots across 42 chapters, captured on De
 
 ## Image provenance
 
-[The per-image manifest](current-captures.json) lists the chapter, player, capture time, stage, original PNG checksum and published WebP checksum. The base app revision is `9c25f54f11e7442403bc819298c473c7ffbd13e2`. Images captured with a local source patch also record its fingerprint. These patches cover the keyless iOS venue map, the full venue timezone name and the centered compact match roster. The map and timezone fixes are included in app revision `6f17d69f18`.
+[The per-image manifest](current-captures.json) lists the chapter, player, capture time, stage, original PNG checksum and published WebP checksum. The first full set used app revision `9c25f54f11`. Captures with local changes record a patch fingerprint for the venue map, venue timezone or centered match roster. Later iPhone captures used app revision `f304eec63`, which includes all three fixes and the December 2 League illustrations. The manifest records the revision for each screen.
 
 The walkthrough exercises the local app and server. The camera scan uses a local code-input fixture. Permission and provider recovery screens show the displayed state. Live camera recognition, push and email delivery, external DUPR submission, and physical court attendance were outside the capture. Historical standings, awards, and provider records use prepared fixtures.
 
