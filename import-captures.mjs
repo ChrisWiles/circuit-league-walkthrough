@@ -61,6 +61,6 @@ manifest.screens = chapters.flatMap(chapter => chapter.shots.map(([id, title]) =
 manifest.screens.forEach((row, index) => row.n = index + 1);
 manifest.count = manifest.screens.length;
 manifest.capturedOn = new Date().toISOString().slice(0, 10);
-manifest.appBase = 'Per-image sources are recorded below. Earlier references remain labeled; this is a collection of separate local journeys, not one continuous pass.';
+manifest.appBase = 'The screens come from separate local player journeys. Each entry identifies its source and review status.';
 manifest.freshReplacements = manifest.screens.filter(row => row.capture).length;
 writeFileSync(join(root, 'current-captures.json'), JSON.stringify(manifest, null, 1) + '\n');
