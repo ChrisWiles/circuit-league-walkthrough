@@ -12,6 +12,11 @@ The app has five main destinations. Home brings together a player’s current to
 
 ## Image provenance
 
-The manifest identifies the app revision, actor, capture stage, original PNG hash and published WebP hash for each screen. All 222 captures use app commit `79ee8c1199`. The manifest records one local change to the League home screen. It adds a redundant setup condition and produces the same visible result as the commit. [Per-image manifest](current-captures.json)
+The per-image record gives the capture stage, actor and original PNG and published WebP hashes. 11 of 222 screens use the refreshed app revision. The remaining screens retain their original capture provenance. [Per-image manifest](current-captures.json)
+
+- 211 captures use app commit `79ee8c1199` and local source patch `1314939539e5`.
+- 6 captures use app commit `1fc33ae8c0` and local source patch `b98d6f11f082`.
+- 3 captures use app commit `1fc33ae8c0` and local source patch `9eb76545043b`.
+- 2 captures use app commit `1fc33ae8c0` and local source patch `b4f9727da18b`.
 
 [Original gallery](archive-20261110.html) · [Earlier draft](archive-20261110-draft.html) · [Previous progress gallery](archive-20261110-progress.html)
