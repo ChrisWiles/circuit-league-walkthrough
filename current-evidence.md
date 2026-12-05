@@ -12,11 +12,11 @@ The app has five main destinations. Home brings together a player’s current to
 
 ## Image provenance
 
-The per-image record gives the capture stage, actor and original PNG and published WebP hashes. 60 of 222 screens have been captured and reviewed during this update. The remaining screens retain their original capture provenance. [Per-image manifest](current-captures.json)
+The per-image record gives the capture stage, actor and original PNG and published WebP hashes. 94 of 222 screens have been captured and reviewed during this update. The remaining screens retain their original capture provenance. [Per-image manifest](current-captures.json)
 
-- 162 captures use app commit `79ee8c1199` and local source patch `1314939539e5`.
+- 128 captures use app commit `79ee8c1199` and local source patch `1314939539e5`.
+- 47 captures use app commit `b9ce438486` and local source patch `4b2e03d723da`.
 - 40 captures use app commit `1fc33ae8c0` and local source patch `15990806730d`.
-- 13 captures use app commit `b9ce438486` and local source patch `4b2e03d723da`.
 - 5 captures use app commit `1fc33ae8c0` and local source patch `9eb76545043b`.
 - 1 captures use app commit `1fc33ae8c0` and local source patch `7ac89259ad61`.
 - 1 captures use app commit `1fc33ae8c0` and local source patch `b98d6f11f082`.
