@@ -6,19 +6,20 @@ The app has five main destinations. Home brings together a player’s current to
 
 ## What the captures show
 
-- Alex selects four consecutive half-hour slots on Saturday and saves 7–9 AM as a usual playing time. [Choosing hours](./#shot-nov10-times-wip-picked)
-- Alex reports three rotating doubles games. On a separate installation, Ben checks the results from his side and confirms them. [Reviewing a score](./#shot-nov10-faa-rotating-review)
+- The venue map uses Apple MapKit on the locally installed iOS development client. [Choosing a court on the map](./#shot-nov10-join-map)
+
+- Alex saves four consecutive half-hour slots on Sunday, December 6, from 7 to 9 AM in Tokyo. The same hours appear the following Sunday. [Choosing hours](./#shot-nov10-times-wip-picked)
+- Alex reports three rotating doubles games. Ben’s review screen shows the results from his side, followed by the confirmed match. [Reviewing a score](./#shot-nov10-faa-rotating-review)
 - Some examples start from prepared standings, awards or provider records. The local Scan journey uses a fixture to enter the other player’s code. Camera recognition, provider delivery and physical attendance require separate verification.
 
 ## Image provenance
 
-The per-image record gives the capture stage, actor and original PNG and published WebP hashes. 94 of 222 screens have been captured and reviewed during this update. The remaining screens retain their original capture provenance. [Per-image manifest](current-captures.json)
+The per-image record gives the capture stage, actor and original PNG and published WebP hashes. 222 of 222 screens have been captured and reviewed during this update. Each active screenshot was recaptured and reviewed. [Per-image manifest](current-captures.json)
 
-- 128 captures use app commit `79ee8c1199` and local source patch `1314939539e5`.
-- 47 captures use app commit `b9ce438486` and local source patch `4b2e03d723da`.
-- 40 captures use app commit `1fc33ae8c0` and local source patch `15990806730d`.
-- 5 captures use app commit `1fc33ae8c0` and local source patch `9eb76545043b`.
-- 1 captures use app commit `1fc33ae8c0` and local source patch `7ac89259ad61`.
-- 1 captures use app commit `1fc33ae8c0` and local source patch `b98d6f11f082`.
+- 175 captures use app commit `b9ce438486` and local source patch `4b2e03d723da`.
+- 41 captures use app commit `1fc33ae8c0` and local source patch `15990806730d`.
+- 4 captures use app commit `1fc33ae8c0` and local source patch `9eb76545043b`.
+- 1 capture uses app commit `1fc33ae8c0` and local source patch `7ac89259ad61`.
+- 1 capture uses app commit `1fc33ae8c0` and local source patch `b98d6f11f082`.
 
 [Original gallery](archive-20261110.html) · [Earlier draft](archive-20261110-draft.html) · [Previous progress gallery](archive-20261110-progress.html)

@@ -137,7 +137,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <header class="wrap top">
   <span class="eyebrow">Circuit Pickleball · Circuit League · iPhone</span>
   <h1>Circuit League, screen by screen</h1>
-  <p class="lede">Follow players as they join Circuit League, find a match, report scores and return for their next game. Tap a screen to see it full size. 94 of 222 screenshots refreshed. <a href="current-evidence.md">Capture record</a>.</p>
+  <p class="lede">Follow players as they join Circuit League, find a match, report scores and return for their next game. Tap a screen to see it full size. 222 of 222 screenshots refreshed. <a href="current-evidence.md">Capture record</a>.</p>
   <p><b>Recommended doubles route:</b> <a href="#availability-venue-depth">Courts and times</a> → <a href="#rotating-doubles-match">Find a group</a> → <a href="#scan">Scan at the courts</a> → <a href="#rotating-scores-complete">Report and confirm</a> → <a href="#team-doubles-complete">Regular partners</a> → <a href="#doubles-change-plans">Changed plans</a> → <a href="#team-challenge-replacement">Arrange another match</a> → <a href="#doubles-season-results">Season results</a>. These chapters use separate fictional examples.</p>
   <div class="facts" id="facts"></div>
 </header>
@@ -165,9 +165,9 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=d45d7fc5a780"></script>
+<script src="capture-assets.js?v=a5e5c837df8f"></script>
 <script>
-const IMAGE_VERSION = 'd45d7fc5a780';
+const IMAGE_VERSION = 'a5e5c837df8f';
 const CHAPTERS = [
   { id: "join", title: "Join the League", person: "Alex", shots: [
     ["nov10-join-landing", "Before you join", "The League tab offers year-round sign-up and a nearby-player lookup."],
@@ -210,7 +210,7 @@ const CHAPTERS = [
   { id: "matches", title: "Confirmed matches and chat", person: "Alex, Ben", shots: [
     ["nov10-faa-booked-match", "Match details", "A confirmed match lists the venue, time, players, directions and chat."],
     ["nov10-faa-match-menu-probe", "Match actions", "More match options includes calendar, venue, rules and cancellation actions."],
-    ["nov09-current-chat-conversation", "Match chat", "Ben sees Alex’s message about bringing a ball and his own reply."],
+    ["nov09-current-chat-conversation", "Match chat", "In a separate match, Ben sees Alex’s message about bringing a ball and his own reply."],
     ["nov09-current-chat-people", "Muted players", "Ben’s Muted players list shows Alex with an Unmute action."],
     ["nov09-current-chat-options", "Hold a message", "Holding Alex’s message opens reactions and message actions."],
     ["nov09-current-chat-reactions", "All reactions", "The reaction picker shows the available reactions."],
@@ -245,7 +245,7 @@ const CHAPTERS = [
     ["nov09-priya-score-sent-home", "Score sent", "The League tab shows that Alex sent the score."],
     ["nov10-same-phone-review-3c", "Review needs another phone", "The device that sent the score displays the same-phone warning."],
     ["nov10-singles-next-game", "Add a game you played", "Alex opens Add games for a fourth game. It will go to the other side for review after he enters and sends its score."],
-    ["nov10-dupr-reconnect-3c", "Reconnect DUPR for an eligible match", "This separate booking was set up to send games to DUPR. Its simulated provider state asks Ben to reconnect before the games can be sent."],
+    ["nov10-dupr-reconnect-3c", "Reconnect DUPR for an eligible match", "This separate booking was set up to send games to DUPR. Its simulated provider state asks Alex to reconnect before the games can be sent."],
   ]},
   { id: "fix-score", title: "Correct a sent score", person: "Alex, Ben", shots: [
     ["nov10-singles-correction-pending", "Correct from the menu", "More match options includes Correct the score while a report awaits review."],
@@ -297,8 +297,8 @@ const CHAPTERS = [
     ["nov09-current-next-week-saved", "A one-week change is saved", "The next-week view identifies the saved hours as a one-week change."],
     ["nov10-one-week-suggestion", "Add a time for one week", "The suggested time shows the proposed hours and how long the change would last."],
     ["nov09-883-alex-this-week", "This week’s times", "The current week includes the usual 7–9 AM window."],
-    ["nov09-883-matching-opportunities", "Times that could work", "Each rotating doubles suggestion shows the full time range and how often it repeats."],
-    ["nov09-883-matching-grid", "Suggested match starts", "Choose a button such as Add 6–8 PM every week to save that recurring window."],
+    ["nov09-883-matching-opportunities", "Times that could work", "Three rotating doubles options start on Sunday evening. Each button shows the full window and repeats it weekly."],
+    ["nov09-883-matching-grid", "Suggested match starts", "Alex’s saved Sunday morning is separate from the suggested evening windows. He can invite someone who plays in the morning or add a suggested window."],
     ["nov09-casey-popular-times", "Popular times", "Five singles players saved the Saturday evening times at Alex’s venues."],
     ["nov09-casey-popular-grid", "Explore the popular-times grid", "Tap Saturday at 8 PM to see that five players saved the hour. Alex can then add it to his own times."],
     ["nov09-casey-popular-choice", "Choose a popular time", "The editor shows a morning range and an evening range before saving."],
@@ -321,12 +321,12 @@ const CHAPTERS = [
     ["nov09-883-blake-team-invite", "Partner invitation", "A team invitation can open the League joining flow."],
     ["nov10-team-link-how", "How you play", "Team doubles is selected when joining from a partner invitation."],
     ["nov09-883-blake-team-joined", "In the League", "After joining the League, the recipient can reopen the partner invitation to answer it."],
-    ["nov09-883-blake-team-accept", "Accept the invitation", "The recipient can accept the team invitation."],
+    ["nov09-883-blake-team-accept", "Accept the invitation", "In this example, Ben is already in the League and opens Alex’s invitation to play doubles."],
     ["nov09-883-blake-team-waiting", "Waiting for your partner", "The recipient sees that the partnership is waiting for the sender’s confirmation."],
-    ["nov09-883-alex-team-confirm", "Confirm your partner", "The sender sees who accepted the link and how long they have to confirm the partnership."],
+    ["nov09-883-alex-team-confirm", "Confirm your partner", "Alex sees that Ben accepted the link and how long he has to confirm their partnership."],
     ["nov09-883-alex-team-formed", "You’re a team", "The team detail shows the partners, shared time and venue."],
     ["nov09-883-ben-chris-invite", "An existing member", "An existing League member can accept another partnership invitation."],
-    ["nov09-883-ben-chris-formed", "You’re a team", "The new partnership has its own Open team action."],
+    ["nov09-883-ben-chris-formed", "You’re a team", "Chris can open his new doubles team with Alex."],
   ]},
   { id: "scan", title: "Scan to play", person: "Alex, Ben", shots: [
     ["nov10-scan-venue-current", "Find the court", "The host has selected Practice Courts for the Scan match."],
@@ -445,10 +445,10 @@ const CHAPTERS = [
     ["nov10-season-recap-story", "Alex’s season recap", "Alex’s season recap summarizes games and matches across the season."],
   ]},
   { id: "usual-times-current", title: "Edit usual times", person: "Alex", shots: [
-    ["nov10-times-wip-before", "Choose a day", "The week editor shows which days already have saved hours."],
+    ["nov10-times-wip-before", "Choose a day", "Alex starts with an empty week and opens Sunday to add his usual hours."],
     ["nov10-times-wip-picked", "Select half-hour slots", "Four half-hour blocks cover 7–9 AM. The last block ends at 9."],
-    ["nov10-times-wip-saved", "Times saved", "Saturday now shows 7–9 AM, and Alex can turn on matchmaking."],
-    ["nov10-times-wip-next-week", "Check the following week", "Alex can check which usual hours carry into next week and whether Circuit has a suggested time."],
+    ["nov10-times-wip-saved", "Times saved", "Sunday now shows 7–9 AM, and Alex can turn on matchmaking."],
+    ["nov10-times-wip-next-week", "Check the following week", "Alex’s usual Sunday hours carry into the following week, from 7 to 9 AM."],
   ]},
   { id: "disagree-score-current", title: "Disagree with a score", person: "Ben, Alex", shots: [
     ["nov10-dispute-propose", "Send a different score", "Ben can propose different game scores and add a note."],
