@@ -1,6 +1,6 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 237 screens across 28 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 239 screens across 28 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
@@ -14,7 +14,7 @@ The app has five main destinations. Home brings together a player’s current to
 
 ## Image provenance
 
-The per-image record gives the capture stage, actor and original PNG and published WebP hashes. 237 of 237 screens have been captured and reviewed during this update. Each active screenshot was captured and reviewed. [Per-image manifest](current-captures.json)
+The per-image record gives the capture stage, actor and original PNG and published WebP hashes. 239 of 239 screens have been captured and reviewed during this update. Each active screenshot was captured and reviewed. [Per-image manifest](current-captures.json)
 
 - 18 captures added on December 5 use app commit `8498cbace5` with no local patch. They cover the signed-out welcome, venue widening, Now and Let's find a time challenges, confirming a suggested time, waiting on another player, a next-week booking, the lighting notice, suggesting a venue and the group-chat invite.
 - 172 captures use app commit `b9ce438486` and local source patch `4b2e03d723da`.
