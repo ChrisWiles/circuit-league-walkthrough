@@ -1,6 +1,6 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 239 screens across 28 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 245 screens across 29 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
@@ -12,9 +12,11 @@ The app has five main destinations. Home brings together a player’s current to
 - Alex reports three rotating doubles games. Ben’s review screen shows the results from his side, followed by the confirmed match. [Reviewing a score](./#shot-nov10-faa-rotating-review)
 - Some examples start from prepared standings, awards or provider records. The local Scan journey uses a fixture to enter the other player’s code. Camera recognition, provider delivery and physical attendance require separate verification.
 
+The settings and venues examples use a local service failure. After service was restored, Try again reopened each screen. The recap, conduct, chat and match examples use unavailable links opened in the signed-in app. [Errors and unavailable links](./#recovery)
+
 ## Image provenance
 
-The per-image record gives the capture stage, actor and original PNG and published WebP hashes. 239 of 239 screens have been captured and reviewed during this update. Each active screenshot was captured and reviewed. [Per-image manifest](current-captures.json)
+The per-image record gives the capture stage, actor and original PNG and published WebP hashes. Six recovery screens were captured on December 7 using app commit `25a18f959`. The other 239 screenshots retain their earlier capture records. [Per-image manifest](current-captures.json)
 
 - 18 captures added on December 5 use app commit `8498cbace5` with no local patch. They cover the signed-out welcome, venue widening, Now and Let's find a time challenges, confirming a suggested time, waiting on another player, a next-week booking, the lighting notice, suggesting a venue and the group-chat invite.
 - 172 captures use app commit `b9ce438486` and local source patch `4b2e03d723da`.
