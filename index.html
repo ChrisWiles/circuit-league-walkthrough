@@ -137,7 +137,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <header class="wrap top">
   <span class="eyebrow">Circuit Pickleball · Circuit League · iPhone</span>
   <h1>Circuit League, screen by screen</h1>
-  <p class="lede">Follow players as they join Circuit League, find a match, report scores and return for their next game. Tap a screen to see it full size. 239 of 239 screenshots refreshed. <a href="current-evidence.md">Capture record</a>.</p>
+  <p class="lede">Follow players as they join Circuit League, find a match, report scores and return for their next game. Tap a screen to see it full size. 245 reviewed screenshots. <a href="#recovery">Errors and unavailable links</a> · <a href="current-evidence.md">Capture record</a>.</p>
   <p><b>Recommended doubles route:</b> <a href="#times">Courts and times</a> → <a href="#offers">Match offers</a> → <a href="#scan">Scan at the courts</a> → <a href="#scores">Report and confirm</a> → <a href="#teams">Regular partners</a> → <a href="#cancel">Changed plans</a> → <a href="#challenges">Arrange another match</a> → <a href="#season-progress">Season results</a>. These chapters use separate fictional examples.</p>
   <div class="facts" id="facts"></div>
 </header>
@@ -165,7 +165,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=658923253082"></script>
+<script src="capture-assets.js?v=dec07-recovery"></script>
 <script>
 const IMAGE_VERSION = 'a5e5c837df8f';
 const CHAPTERS = [
@@ -463,6 +463,14 @@ const CHAPTERS = [
     ["nov10-faa-conduct-saved", "Challenge saved", "The report records the submitted challenge."],
     ["nov10-faa-conduct-review", "Under review", "Returning to the report shows the review is pending."],
     ["nov10-faa-conduct-ben-case", "A separate no-show report", "The no-show report retains the player’s answer for review."],
+  ]},
+  { id: "recovery", title: "Errors and unavailable links", person: "Pat", shots: [
+    ["dec07-settings-error", "League settings failed to load", "Try again reloads your League settings after the service recovers."],
+    ["dec07-venues-error", "Saved venues failed to load", "Try again reopens the saved venue list once the service is available."],
+    ["dec07-recap-unavailable", "A recap is unavailable", "All recaps opens the archive. Go to League returns to League home."],
+    ["dec07-conduct-unavailable", "A conduct report is unavailable", "The report link cannot open these details. Use the back button to leave the report."],
+    ["dec07-chat-unavailable", "A match chat is unavailable", "Back to League leaves the unavailable conversation."],
+    ["dec07-match-unavailable", "A match is no longer available", "The old match link offers Back to League."],
   ]},
 ];
 

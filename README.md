@@ -2,7 +2,7 @@
 
 [Open the tour](https://chriswiles.github.io/circuit-league-walkthrough/).
 
-The gallery covers joining, courts and times, matchmaking, chat, results, standings, teams, Scan, challenges and recovery. The gallery contains 239 iPhone screenshots across 28 chapters. Each image records its app revision. The manifest identifies local changes on refreshed frames and includes patch fingerprints where available. See [capture evidence](current-evidence.md) and [the per-image manifest](current-captures.json) for current counts and limits.
+The gallery covers joining, courts and times, matchmaking, chat, results, standings, teams, Scan, challenges and recovery. The gallery contains 245 iPhone screenshots across 29 chapters. Each image records its app revision. The manifest identifies local changes on refreshed frames and includes patch fingerprints where available. See [capture evidence](current-evidence.md) and [the per-image manifest](current-captures.json) for current counts and limits.
 
 The images use fictional local data on retained iPhone 17 Pro simulators, iOS 26.4, Dark appearance and Default app text. Chapters combine separate journeys. They do not establish production gameplay or external provider delivery.
 
@@ -19,3 +19,5 @@ node import-captures.mjs --review /absolute/path/to/review/manifest.json
 The importer requires reviewed images, checks their original PNG hashes, writes separate WebP assets and records provenance. It never overwrites archived files. `capture-assets.json` selects refreshed assets; `capture-assets.js` supplies the same map to the browser. Reimport after additional accepted captures.
 
 Preview with `python3 -m http.server 8093 --bind 127.0.0.1`. Check image paths and hashes, named and archived links, the viewer and responsive layouts before publishing. GitHub Pages serves this repository's main branch. Publishing this site does not deploy Circuit.
+
+For an error or unavailable screen, let the launch logo finish and dismiss unrelated prompts before taking the screenshot. Review the full frame and test each recovery action named in its caption.

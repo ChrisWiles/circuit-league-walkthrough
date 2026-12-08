@@ -3332,5 +3332,77 @@
     "sha256": "2b6510b5728f6afc8a3f6e6ff794e748840f7946a7e5b1709bf513e77949287b",
     "profile": "ios-dark-default",
     "review": "accepted"
+  },
+  "dec07-settings-error": {
+    "file": "img/captures/25a18f959/dec07-settings-error-ea01ead7a671.webp",
+    "sourceHead": "25a18f9596d8c16702306e1be98f248554ca6905",
+    "stage": "settings-error",
+    "actor": "Pat",
+    "capturedAt": "2026-12-08T00:26:03.784237+00:00",
+    "evidenceLevel": "Native service failure and Retry",
+    "originalSha256": "ea01ead7a6711bde778dab21d0ecf881191a2f567879e20cae2261c7a9231661",
+    "sha256": "2cfdf90a7430356960deaf11aa956a3fa77ad609ba4de8a1ff106ddc249944c9",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec07-venues-error": {
+    "file": "img/captures/25a18f959/dec07-venues-error-e51c67d0c6a1.webp",
+    "sourceHead": "25a18f9596d8c16702306e1be98f248554ca6905",
+    "stage": "venues-error",
+    "actor": "Pat",
+    "capturedAt": "2026-12-08T00:26:22.444969+00:00",
+    "evidenceLevel": "Native service failure and Retry",
+    "originalSha256": "e51c67d0c6a14b2c7794e33b7d770564c73e25dbb57f529e0072bd53e5522140",
+    "sha256": "02276246414a9e84d2b07f3d10c490fc184e5b5b36f642fb0149cde8e8775d87",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec07-recap-unavailable": {
+    "file": "img/captures/25a18f959/dec07-recap-unavailable-adb1b863626c.webp",
+    "sourceHead": "25a18f9596d8c16702306e1be98f248554ca6905",
+    "stage": "recap-unavailable",
+    "actor": "Pat",
+    "capturedAt": "2026-12-08T00:26:41.219194+00:00",
+    "evidenceLevel": "Native unavailable deep link",
+    "originalSha256": "adb1b863626ce62183126cdd7a73566e2a08eda29dc7849bad7531ae00dacb93",
+    "sha256": "447bc3cbc42fb299bb41e6124be12b3b8e6f71e37b62b0c050f4fb6e928735f2",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec07-conduct-unavailable": {
+    "file": "img/captures/25a18f959/dec07-conduct-unavailable-80e328d840f6.webp",
+    "sourceHead": "25a18f9596d8c16702306e1be98f248554ca6905",
+    "stage": "conduct-unavailable",
+    "actor": "Pat",
+    "capturedAt": "2026-12-08T00:27:02.849526+00:00",
+    "evidenceLevel": "Native unavailable deep link",
+    "originalSha256": "80e328d840f6826e464d00829045462cf8d013626e54b94ae333049d260f235e",
+    "sha256": "7a13d50cfb227acca7210a13b32629ec9d47d97583737536997aa09e35677a1e",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec07-chat-unavailable": {
+    "file": "img/captures/25a18f959/dec07-chat-unavailable-23629733c2fa.webp",
+    "sourceHead": "25a18f9596d8c16702306e1be98f248554ca6905",
+    "stage": "chat-unavailable",
+    "actor": "Pat",
+    "capturedAt": "2026-12-08T00:27:25.070362+00:00",
+    "evidenceLevel": "Native unavailable deep link",
+    "originalSha256": "23629733c2fa5cdcbef4596fd85c21ded202be109ff53808362b6106353ae1eb",
+    "sha256": "b30367df5a061ea85087a3c1ef14be3bcf3d82994c65054c01a422bc3a8d715e",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec07-match-unavailable": {
+    "file": "img/captures/25a18f959/dec07-match-unavailable-1d5a8a125f07.webp",
+    "sourceHead": "25a18f9596d8c16702306e1be98f248554ca6905",
+    "stage": "match-unavailable",
+    "actor": "Pat",
+    "capturedAt": "2026-12-08T00:27:49.281428+00:00",
+    "evidenceLevel": "Native unavailable deep link",
+    "originalSha256": "1d5a8a125f07d5b794302c073b07d1d64e976d5df74ab00ac54b47b173ae2320",
+    "sha256": "59f998ca91635c98e8d18f13d167076fb492af356b892ce96b3e0563ee9f97f9",
+    "profile": "ios-dark-default",
+    "review": "accepted"
   }
 }
