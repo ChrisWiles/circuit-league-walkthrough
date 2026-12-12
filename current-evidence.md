@@ -20,7 +20,7 @@ The first chapter adds 14 reviewed iOS Simulator screens from the December 11 lo
 
 ### Earlier chapters
 
-The per-image record gives the capture stage, actor and original PNG and published WebP hashes. Six recovery screens were captured on December 7 using app commit `25a18f959`. The other 239 screenshots retain their earlier capture records. [Per-image manifest](current-captures.json)
+The per-image record gives the capture stage, actor and original PNG and published WebP hashes. The six recovery screens were captured on December 11 in the local iOS development client based on `04efb610f` with working changes. Pat represents separate local test accounts. The archive option appears for a member who can access recaps. The other 239 screenshots retain their earlier capture records. [Per-image manifest](current-captures.json)
 
 - 18 captures added on December 5 use app commit `8498cbace5` with no local patch. They cover the signed-out welcome, venue widening, Now and Let's find a time challenges, confirming a suggested time, waiting on another player, a next-week booking, the lighting notice, suggesting a venue and the group-chat invite.
 - 172 captures use app commit `b9ce438486` and local source patch `4b2e03d723da`.
