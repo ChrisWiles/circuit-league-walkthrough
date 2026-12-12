@@ -8,7 +8,7 @@ The app has five main destinations. Home brings together a player’s current to
 
 - The venue map uses Apple MapKit on the locally installed iOS development client. [Choosing a court on the map](./#shot-nov10-join-map)
 
-- Alex saves four consecutive half-hour slots on Sunday, December 6, from 7 to 9 AM in Tokyo. The same hours appear the following Sunday. [Choosing hours](./#shot-nov10-times-wip-picked)
+- Alex saves four consecutive half-hour slots on Sunday, December 13, from 7 to 9 AM in Tokyo. The same hours appear the following Sunday. [Choosing hours](./#shot-nov10-times-wip-picked)
 - Alex reports three rotating doubles games. Ben’s review screen shows the results from his side, followed by the confirmed match. [Reviewing a score](./#shot-nov10-faa-rotating-review)
 - Some examples start from prepared standings, awards or provider records. The local Scan journey uses a fixture to enter the other player’s code. Camera recognition, provider delivery and physical attendance require separate verification.
 
@@ -18,15 +18,19 @@ The settings and venues examples use a local service failure. After service was 
 
 The first chapter adds 14 reviewed iOS Simulator screens from the December 11 local build based on `c2bf15804`. The manifest records working changes for these frames. Alex joined on a local stack. Two active searches produced one booking. The fixture moved the match into the reporting window. Alex submitted three games from the simulator and the other account confirmed through an authenticated test client. The images show a development preview. The store build may differ.
 
-### Earlier chapters
+### December 11 refresh
 
-The per-image record gives the capture stage, actor and original PNG and published WebP hashes. The six recovery screens were captured on December 11 in the local iOS development client based on `04efb610f` with working changes. Pat represents separate local test accounts. The archive option appears for a member who can access recaps. The other 239 screenshots retain their earlier capture records. [Per-image manifest](current-captures.json)
+181 screens were recaptured in the iOS development client based on `2eb11ecfa` with local changes. The capture run used the original walkthrough’s fictional scenarios on an isolated local database with current migrations. Test dates were moved forward for time-sensitive examples. Each screen was reviewed against its caption. These examples combine separate sessions in a development build. The App Store version may differ.
 
-- 18 captures added on December 5 use app commit `8498cbace5` with no local patch. They cover the signed-out welcome, venue widening, Now and Let's find a time challenges, confirming a suggested time, waiting on another player, a next-week booking, the lighting notice, suggesting a venue and the group-chat invite.
-- 172 captures use app commit `b9ce438486` and local source patch `4b2e03d723da`.
-- 41 captures use app commit `1fc33ae8c0` and local source patch `15990806730d`.
-- 4 captures use app commit `1fc33ae8c0` and local source patch `9eb76545043b`.
-- 1 capture uses app commit `1fc33ae8c0` and local source patch `7ac89259ad61`.
-- 1 capture uses app commit `1fc33ae8c0` and local source patch `b98d6f11f082`.
+The six recovery screens use the December 11 build based on `04efb610f` with local changes. Pat represents separate fictional accounts.
+
+### Earlier examples
+
+58 screens retain their earlier captures. The [per-image manifest](current-captures.json) records the source revision, actor, stage, and original and published image hashes for each example.
+
+- 18 from `8498cbace`
+- 34 from `b9ce43848`
+- 3 from `1fc33ae8c`
+- 3 from `2d0fd6f76`
 
 [Original gallery](archive-20261110.html) · [Earlier draft](archive-20261110-draft.html) · [Previous progress gallery](archive-20261110-progress.html)
