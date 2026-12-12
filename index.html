@@ -137,8 +137,9 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <header class="wrap top">
   <span class="eyebrow">Circuit Pickleball · Circuit League · iPhone</span>
   <h1>Circuit League, screen by screen</h1>
-  <p class="lede">Follow players as they join Circuit League, find a match, report scores and return for their next game. Tap a screen to see it full size. 245 reviewed screenshots. <a href="#recovery">Errors and unavailable links</a> · <a href="current-evidence.md">Capture record</a>.</p>
-  <p><b>Recommended doubles route:</b> <a href="#times">Courts and times</a> → <a href="#offers">Match offers</a> → <a href="#scan">Scan at the courts</a> → <a href="#scores">Report and confirm</a> → <a href="#teams">Regular partners</a> → <a href="#cancel">Changed plans</a> → <a href="#challenges">Arrange another match</a> → <a href="#season-progress">Season results</a>. These chapters use separate fictional examples.</p>
+  <p class="lede">Follow Alex from a quiet local League to a first singles win. Tap any screen to open the viewer.</p>
+  <p><a href="#first-match">First match</a> · <a href="#teams">Regular partners</a> · <a href="#scan">Play at the court</a> · <a href="#challenges">Challenge a friend</a> · <a href="#recovery">Troubleshooting</a></p>
+  <p>The first chapter previews changes in development. Other chapters show earlier versions, so labels and layouts may differ from your app.</p>
   <div class="facts" id="facts"></div>
 </header>
 
@@ -165,10 +166,26 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=dec07-recovery"></script>
+<script src="capture-assets.js?v=dec11-first"></script>
 <script>
-const IMAGE_VERSION = 'a5e5c837df8f';
+const IMAGE_VERSION = 'c2bf15804b60';
 const CHAPTERS = [
+  { id: "first-match", title: "Alex’s first singles match", person: "Alex", shots: [
+    ["dec11-first-city", "Who plays nearby?", "The goal is 20 local players. In an open area, two compatible singles players can already match."],
+    ["dec11-first-singles", "Choose how to play", "Alex chooses singles. Rotating doubles changes partners between games. Team doubles keeps the same partner."],
+    ["dec11-first-venue", "Find a court", "Alex selects Practice Courts in Honolulu. Players check court access and arrange reservations themselves."],
+    ["dec11-first-week", "Commit to a time", "Alex saves Saturdays from 7 to 9 AM. Circuit can schedule a match automatically. If an offer needs an answer, reply by the deadline shown."],
+    ["dec11-first-alerts", "Choose alerts", "Alex keeps push off. Circuit can email offers and cancellations. The one-hour reminder needs push."],
+    ["dec11-first-waiting", "While Circuit looks", "Alex can close the app while the search runs. Review times to add more availability, invite a friend to join, or challenge someone for one match."],
+    ["dec11-first-match", "A match is set", "Alex and Ben have compatible schedules. Their match appears automatically without a separate offer to accept."],
+    ["dec11-first-plan", "Arrange court access", "The match is set for Saturday at 7 AM. The players still need to arrange a court."],
+    ["dec11-first-chat", "Make a plan together", "Alex opens Match chat to coordinate with Ben. A suggested reply can start the conversation."],
+    ["dec11-first-report", "Report the games", "After the match, Needs you shows Alex where to report the score and when it’s due."],
+    ["dec11-first-sent", "Wait for confirmation", "The report shows who needs to confirm and when the games will count automatically."],
+    ["dec11-first-win", "A confirmed win", "Ben confirms all three games. Alex sees the 2–1 win and can share the result card."],
+    ["dec11-first-final", "See the result", "The final result shows who confirmed the score. Alex can start a rematch without entering the venue again."],
+    ["dec11-first-again", "Play again", "Rematch carries over Ben and Practice Courts. Alex can pick a time or agree on one with Ben later."],
+  ]},
   { id: "join", title: "Join the League", person: "Alex", shots: [
     ["dec05-welcome-signed-out","Signed out","Before signing in, the welcome screen offers a join code, a QR scan, nearby tournaments and Circuit League sign-up."],
     ["nov10-join-landing", "Before you join", "The League tab offers year-round sign-up and a nearby-player lookup."],
@@ -177,7 +194,7 @@ const CHAPTERS = [
     ["nov10-join-venue", "Choose a venue", "Alex marks Practice Courts as a favorite venue."],
     ["nov10-join-map", "Venues on a map", "A green marker shows the favorite court on the street map. Explore map opens a larger view."],
     ["nov10-join-day-sheet", "Choose your hours", "Sunday has four half-hour slots selected, from 7 to 9 AM Japan Standard Time."],
-    ["nov10-join-times", "Your times", "The weekly schedule now shows Sunday from 7 to 9 AM."],
+    ["nov10-join-times", "Your times", "Sunday from 7 to 9 AM repeats each week. Matches may be set automatically during saved times."],
     ["nov10-join-terms", "Release and terms", "Alex reviews the League release and terms before joining."],
     ["nov10-join-accepted", "Both accepted", "Both boxes are checked and Alex can join."],
     ["nov10-join-success", "You’re in", "Matchmaking has started for men’s rotating doubles at Practice Courts. The confirmation recaps the Sunday window, 7–9 AM."],
@@ -237,7 +254,7 @@ const CHAPTERS = [
   ]},
   { id: "booked", title: "Booking and check-in", person: "Alex, Ben", shots: [
     ["nov09-current-jade-matcher-home", "A match already booked", "Matches far enough in advance can be booked directly within everyone’s saved times. Alex can open his booking with Ben from the League tab."],
-    ["nov09-current-jade-matcher-detail", "Match booked", "The match detail shows who is playing, where to meet and which scoring rules apply."],
+    ["nov09-current-jade-matcher-detail", "Match booked", "The match details show where to meet. Players arrange court access separately."],
     ["nov09-current-jade-search-restarted", "Look for another match", "After Alex restarts singles, Matchmaking says it is still looking for another match this week."],
     ["dec05-next-week-search-on","Next week’s match leaves this week open","Jordan is booked against Taylor on Monday, which is next week. His singles search stays on, so he can still be matched this week."],
     ["nov10-checkin-prompt", "Optional automatic check-in", "A player can allow location for automatic check-in or choose Not now."],
@@ -423,12 +440,12 @@ const CHAPTERS = [
     ["nov09-current-invite-regulars", "Invite your regulars", "Ben can invite friends from the Bring your regulars prompt."],
     ["nov09-883-blake-empty-time", "An empty time", "Too few players have saved those hours for a team match. Alex can invite a friend who plays then."],
     ["dec05-group-chat-card","Challenge your group chat","The Bring your regulars card offers Invite friends or Challenge your group chat. A friend who joins and plays a match earns the inviter the Brought a friend badge."],
-    ["nov10-drew-near-city", "Who plays near you", "The pre-join sheet offers a nearby player and venue lookup."],
+    ["nov10-drew-near-city", "Who plays near you", "Look up players and venues by city. The local goal of 20 players is not required to play singles."],
     ["nov09-current-growth-city", "City and venue progress in Friends", "The Friends page shows how the League is growing in the player’s city and at Practice Courts."],
     ["nov10-faa-friends-brought", "Brought to the League", "Brought to the League lists the friend who played a first match."],
   ]},
   { id: "notifications", title: "Notifications", person: "Ben, Alex", shots: [
-    ["nov10-join-notifications", "Turn on notifications?", "The reminder explains match alerts and offers Turn on or Not now."],
+    ["nov10-join-notifications", "Turn on notifications?", "With push off, check email for offers and cancellations. The one-hour reminder needs push."],
     ["nov10-notification-repeat", "After Not now", "The League tab is available after the reminder is dismissed."],
     ["nov10-notification-recovery", "Notifications off in Matchmaking", "After returning from iOS Settings, the player sees Notifications are off and a Turn on button."],
     ["nov09-riley-inbox", "Inbox", "The inbox shows a new match notice with its court and start time."],
