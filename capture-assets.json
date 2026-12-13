@@ -3686,5 +3686,29 @@
     "sha256": "faba03ff70f2733bbad9d2945e5fc1652bae2446dcbcf43e15ede151e0740646",
     "profile": "ios-dark-default",
     "review": "accepted"
+  },
+  "dec13-dupr-approved": {
+    "file": "img/captures/908ee7994/dec13-dupr-approved-b2cda35455fa.webp",
+    "sourceHead": "908ee799440ca2e68a06ebc2fee69fbde34e757f",
+    "stage": "dupr-offer",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T15:48:48.630234-06:00",
+    "evidenceLevel": "Manual iOS Simulator capture with fictional local accounts. DUPR offer state prepared locally.",
+    "originalSha256": "b2cda35455faf140db061e3f5b817797995a0ce64c125ab090e1f80bec524962",
+    "sha256": "444042d3075f2641a8c57a547b778b073c3f5dac2eaf07d1c1212dad1533fd36",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec13-settings-add-format": {
+    "file": "img/captures/908ee7994/dec13-settings-add-format-4a7260266403.webp",
+    "sourceHead": "908ee799440ca2e68a06ebc2fee69fbde34e757f",
+    "stage": "play-settings",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T15:49:09.341707-06:00",
+    "evidenceLevel": "Manual iOS Simulator capture with fictional local accounts. DUPR offer state prepared locally.",
+    "originalSha256": "4a726026640317e60e1056064cbed828675b36956fd3b34e2c5106f820077903",
+    "sha256": "4910afaebb1c78e15e3baeb4956802773256028dbca4207227d6370adc2bbfce",
+    "profile": "ios-dark-default",
+    "review": "accepted"
   }
 }

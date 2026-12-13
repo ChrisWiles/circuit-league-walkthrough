@@ -1,6 +1,6 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 277 screens across 30 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 278 screens across 30 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
@@ -30,7 +30,7 @@ Four screens in Growing your local League show the early-area emails and the web
 
 ### December 13 Open doubles, DUPR offer and leaderboard filters
 
-Six screens come from the iPhone app on `908ee7994` (main), with no local code changes, on the Circuit Guide Audit simulator in Dark appearance with Default text. Five are new and one replaces the earlier League settings How you play screen. They show the Open chip for rotating doubles in setup and League settings, the one-week DUPR offer in Needs you with its sheet and the search setting it changes, the leaderboard filters with Singles, Doubles and Team doubles, and the empty Open doubles board. To show the DUPR offer, the fictional player's search was set locally to Don't send to DUPR with its start time moved back past a day. The images do not show Monday's reset; that rule comes from the database tests.
+Eight screens come from the iPhone app on `908ee7994` (main), with no local code changes, on the Circuit Guide Audit simulator in Dark appearance with Default text. Six are new and two replace the earlier League settings How you play and Add a format screens. They show the Open chip for rotating doubles in setup and League settings, the one-week DUPR offer in Needs you with its sheet, the notice after Yes, this week and the search setting it changes, the leaderboard filters with Singles, Doubles and Team doubles, and the empty Open doubles board. To show the DUPR offer, the fictional player's search was set locally to Don't send to DUPR with its start time moved back past a day. The images do not show Monday's reset; that rule comes from the database tests.
 
 ### Earlier examples
 

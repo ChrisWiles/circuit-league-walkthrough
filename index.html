@@ -139,7 +139,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   <h1>Circuit League, screen by screen</h1>
   <p class="lede">Follow Alex from a quiet local League to a first singles win. Tap any screen to open the viewer.</p>
   <p><a href="#first-match">First match</a> · <a href="#teams">Regular partners</a> · <a href="#scan">Play at the court</a> · <a href="#challenges">Challenge a friend</a> · <a href="#recovery">Troubleshooting</a></p>
-  <p>We refreshed 201 of 259 screens on December 11 added 9 Follow a player screens on December 12, and added 4 screens on December 13 for the early-area emails and the invite page a friend opens. Also on December 13 we added 5 screens and replaced 1 for Open rotating doubles, the one-week DUPR offer and the new leaderboard filters. Screens marked “Earlier build” may show different controls.</p>
+  <p>We refreshed 201 of 259 screens on December 11 added 9 Follow a player screens on December 12, and added 4 screens on December 13 for the early-area emails and the invite page a friend opens. Also on December 13 we added 6 screens and replaced 2 for Open rotating doubles, the one-week DUPR offer and the new leaderboard filters. Screens marked “Earlier build” may show different controls.</p>
   <div class="facts" id="facts"></div>
 </header>
 
@@ -166,7 +166,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=dec13-open-dupr"></script>
+<script src="capture-assets.js?v=dec13-open-dupr-2"></script>
 <script>
 const IMAGE_VERSION = 'c2bf15804b60';
 const CHAPTERS = [
@@ -219,6 +219,7 @@ const CHAPTERS = [
     ["dec05-widen-not-now","Not now","After Not now, a notice confirms that the search continues at Jordan’s saved venues."],
     ["dec13-dupr-needs-you","A DUPR-rated match is possible","Jordan’s singles search is set to Don’t send to DUPR, and nothing has turned up in a day. Someone could play him if the match went to DUPR, so Needs you asks about DUPR-rated matches this week."],
     ["dec13-dupr-offer-sheet","Only for this week","The sheet says a match is possible if it’s sent to DUPR. Yes, this week sets his DUPR choice to Either until Sunday. On Monday it goes back to Don’t send to DUPR. Not now leaves it as it is."],
+    ["dec13-dupr-approved","Yes, this week","After Yes, this week, a notice confirms Either for this week and that the search continues."],
     ["dec13-dupr-this-week","Either for this week","After Yes, this week, the search settings show Either with a note that it lasts only this week."],
   ]},
   { id: "times", title: "Your times", person: "Alex", shots: [
@@ -485,7 +486,7 @@ const CHAPTERS = [
   ]},
   { id: "how-you-play", title: "Changing how you play", person: "Alex", shots: [
     ["dec13-settings-open", "How you play", "In League settings the player can change formats and level. Rotating doubles shows Men’s and Open. Here both are picked, so the player gets men’s and mixed-group rotating matches."],
-    ["nov10-e7-formats-saved-clean", "Add a format", "Alex adds singles alongside both doubles formats. Tap Save to apply the change to new matches."],
+    ["dec13-settings-add-format", "Add a format", "The player ticks Team doubles alongside singles and rotating doubles. Save applies the change to new matches only."],
   ]},
   { id: "safety", title: "Safety and conduct", person: "Ben, Alex", shots: [
     ["nov09-priya-elena-block", "Block from the … menu", "The other player’s options menu includes Block."],
