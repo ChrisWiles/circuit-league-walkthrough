@@ -3602,5 +3602,89 @@
     "sha256": "eb25a8958871c6eb730631efba0f0991d8bd676401d53f65e1953b0c487eb242",
     "profile": "email-web-dark",
     "review": "accepted"
+  },
+  "dec13-join-how-open": {
+    "file": "img/captures/908ee7994/dec13-join-how-open-4b65bb946286.webp",
+    "sourceHead": "908ee799440ca2e68a06ebc2fee69fbde34e757f",
+    "stage": "setup",
+    "actor": "Alex",
+    "capturedAt": "2026-12-13T15:43:31.842016-06:00",
+    "evidenceLevel": "Manual iOS Simulator capture with fictional local accounts. DUPR offer state prepared locally.",
+    "originalSha256": "4b65bb94628636c75c8d2f41ee73f042a022e6c6f0c8e480a54e9f99b14bd1b7",
+    "sha256": "6275ce17d632e120b25469bf5d1aaec996d68557563cdaa816516b0a5ee9ceef",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec13-settings-open": {
+    "file": "img/captures/908ee7994/dec13-settings-open-3e6477f182ff.webp",
+    "sourceHead": "908ee799440ca2e68a06ebc2fee69fbde34e757f",
+    "stage": "play-settings",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T15:41:48.434766-06:00",
+    "evidenceLevel": "Manual iOS Simulator capture with fictional local accounts. DUPR offer state prepared locally.",
+    "originalSha256": "3e6477f182ff07468480359ce5ef9ac51a285ca11dc102c3a534aca613973202",
+    "sha256": "26e9508ead9fb277d28787335a21f5374b95ea524da5562b32ae5e15cafcdc0e",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec13-dupr-needs-you": {
+    "file": "img/captures/908ee7994/dec13-dupr-needs-you-0d02e6f77bff.webp",
+    "sourceHead": "908ee799440ca2e68a06ebc2fee69fbde34e757f",
+    "stage": "dupr-offer",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T15:38:33.516790-06:00",
+    "evidenceLevel": "Manual iOS Simulator capture with fictional local accounts. DUPR offer state prepared locally.",
+    "originalSha256": "0d02e6f77bffe4715777c5e78216abbbfc5cbca051ab5e7c7fddc5109f688ab1",
+    "sha256": "4dd3e9eb2338e5986217b35ece7b4ace120a4c4dc013abff6f347740ae3666bd",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec13-dupr-offer-sheet": {
+    "file": "img/captures/908ee7994/dec13-dupr-offer-sheet-46f9c0491b66.webp",
+    "sourceHead": "908ee799440ca2e68a06ebc2fee69fbde34e757f",
+    "stage": "dupr-offer",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T15:40:55.662659-06:00",
+    "evidenceLevel": "Manual iOS Simulator capture with fictional local accounts. DUPR offer state prepared locally.",
+    "originalSha256": "46f9c0491b66c6bb484c204b1db804849b4be78ec5cbb547075d90146ba52c6d",
+    "sha256": "76e72d3abd4ec8b26e9d961bd12f328c43d2e760b149779dbcd792f72c8ecc35",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec13-dupr-this-week": {
+    "file": "img/captures/908ee7994/dec13-dupr-this-week-b6f89e11b13c.webp",
+    "sourceHead": "908ee799440ca2e68a06ebc2fee69fbde34e757f",
+    "stage": "dupr-offer",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T15:41:18.636908-06:00",
+    "evidenceLevel": "Manual iOS Simulator capture with fictional local accounts. DUPR offer state prepared locally.",
+    "originalSha256": "b6f89e11b13cd98ede80950ca71cbf29ed02f4cb71e7dbaea2f2b367c167b4a4",
+    "sha256": "a0082bb5e7f2b297ad5257f28fa0f29a24c2a3aeda116b83ac4a4f0ea6f71897",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec13-board-filters-open": {
+    "file": "img/captures/908ee7994/dec13-board-filters-open-a2d2f6decfba.webp",
+    "sourceHead": "908ee799440ca2e68a06ebc2fee69fbde34e757f",
+    "stage": "leaderboard",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T15:42:06.914388-06:00",
+    "evidenceLevel": "Manual iOS Simulator capture with fictional local accounts. DUPR offer state prepared locally.",
+    "originalSha256": "a2d2f6decfba71d15b4c284a10426717c97e24f599f8d4cd3fdd14f7cbf96c46",
+    "sha256": "ce10c537834458d4738c8a136faf0d17876b6b18b4526dd7eb3905b3ef0f408e",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec13-board-open-empty": {
+    "file": "img/captures/908ee7994/dec13-board-open-empty-62f672c973b9.webp",
+    "sourceHead": "908ee799440ca2e68a06ebc2fee69fbde34e757f",
+    "stage": "leaderboard",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T15:42:14.711650-06:00",
+    "evidenceLevel": "Manual iOS Simulator capture with fictional local accounts. DUPR offer state prepared locally.",
+    "originalSha256": "62f672c973b9c3867354fa2c4ab6fcd3060c456b93cff3e6b4de24700af25da3",
+    "sha256": "faba03ff70f2733bbad9d2945e5fc1652bae2446dcbcf43e15ede151e0740646",
+    "profile": "ios-dark-default",
+    "review": "accepted"
   }
 }
