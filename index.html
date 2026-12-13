@@ -139,7 +139,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   <h1>Circuit League, screen by screen</h1>
   <p class="lede">Follow Alex from a quiet local League to a first singles win. Tap any screen to open the viewer.</p>
   <p><a href="#first-match">First match</a> · <a href="#teams">Regular partners</a> · <a href="#scan">Play at the court</a> · <a href="#challenges">Challenge a friend</a> · <a href="#recovery">Troubleshooting</a></p>
-  <p>We refreshed 201 of 259 screens on December 11. Screens marked “Earlier build” may show different controls.</p>
+  <p>We refreshed 201 of 259 screens on December 11 and added 9 Follow a player screens on December 12. Screens marked “Earlier build” may show different controls.</p>
   <div class="facts" id="facts"></div>
 </header>
 
@@ -429,11 +429,19 @@ const CHAPTERS = [
     ["nov10-home-lower", "Agree on the new match time", "All four players have accepted. Alex can use the chat to discuss a time or tap Suggest a time to propose one."],
     ["nov10-challenge-all-accepted", "The challenge becomes a match", "Both teams are booked at Practice Courts. Alex can check the four-player roster, get directions or open the match chat."],
   ]},
-  { id: "following", title: "Following players", person: "Ben, Alex", shots: [
-    ["nov10-follow-after-match", "Follow after a match", "Ben can follow Alex from the finished match."],
+  { id: "following", title: "Follow a player", person: "Pat, Ben, Jordan", shots: [
+    ["dec12-follow-player-page", "Follow from a player’s page", "The line under Follow says what you get: a push when they’re called to a court and after each game, in tournaments and the League. A phone that isn’t signed in can still follow, for that one tournament."],
+    ["dec12-follow-confirmed-alerts-prompt", "Following, and turning alerts on", "The confirmation repeats what will arrive. If notifications are off, the app asks to turn them on, because a follow without them sends nothing."],
+    ["dec12-follow-alert-choices", "Choose your alerts", "Tap Following to pick court calls and scores, scores only, or court calls only. Mute this tournament, all tournaments, the League or everything, or unfollow."],
+    ["dec12-follow-tournament-strip", "Players you follow, on the tournament page", "The tournament page lists who you follow and where each one is now. Pause alerts for 1 hour when you need quiet."],
+    ["dec12-follow-bracket-marked", "Find them in the bracket", "A star and a light tint mark the followed player in every match of the draw."],
+    ["dec12-follow-live-board", "Find them on the live board", "A followed player’s match says Following and has a green border."],
+    ["dec12-follow-live-board-only-followed", "Only the players you follow", "Players you follow narrows the live board to their matches."],
+    ["nov10-follow-after-match", "Follow after a League match", "Ben can follow Alex from the finished League match. The same follow covers Alex’s tournaments."],
     ["nov10-following-after-match", "Following after a match", "Following replaces Follow after Ben saves the choice."],
-    ["nov10-faa-friends-following", "Following", "The Following list shows Alex."],
-    ["nov10-faa-friends-followers", "Followers", "The Followers list shows Ben."],
+    ["nov10-faa-friends-following", "Who you follow", "The Following list shows Alex."],
+    ["dec12-follow-league-friends-count", "Followers are a count", "Followed players see how many people follow them, never who."],
+    ["dec12-follow-privacy-count", "Let people follow me", "Privacy shows the same count. Turning this off ends every follow, and followers aren’t told."],
     ["dec07-follow-offline", "Follow without a connection", "Without a connection, Follow names the cause and what to do: check the connection and try again."],
   ]},
   { id: "growth", title: "Growing your local League", person: "Alex, Ben", shots: [
@@ -614,7 +622,9 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
 });
 // Named links from the 239-image interim publication keep their original captures.
-const ARCHIVED_SCAN_SHOTS = new Set(['nov10-scan-waiting-current', 'nov10-scan-guest-confirmed-current']);
+const ARCHIVED_SCAN_SHOTS = new Set(['nov10-scan-waiting-current', 'nov10-scan-guest-confirmed-current',
+  // The League Followers list was replaced by a follower count when Follow a player shipped.
+  'nov10-faa-friends-followers']);
 if (location.hash.startsWith('#shot-') && ARCHIVED_SCAN_SHOTS.has(location.hash.slice(6))) {
   location.replace(`archive-before-scan-update.html${location.hash}`);
 }

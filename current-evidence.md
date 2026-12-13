@@ -1,6 +1,6 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 259 screens across 30 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 267 screens across 30 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
@@ -34,3 +34,7 @@ The six recovery screens use the December 11 build based on `04efb610f` with loc
 - 3 from `2d0fd6f76`
 
 [Original gallery](archive-20261110.html) · [Earlier draft](archive-20261110-draft.html) · [Previous progress gallery](archive-20261110-progress.html)
+
+## Follow a player (December 12)
+
+Nine Follow screens were captured on December 12 from the Circuit app at its local revision, on the same iPhone 17 Pro simulator profile (iOS 26.4, Dark, Default text). The spectator screens follow Harper Adams in Summer Slam and Emily Larson's live match in the Texas State Championship; the count screens show Jordan with two League followers. Follower counts were seeded locally. Push delivery and the signed-out (one-tournament) follow were not captured. The League Followers list screen was retired because the app now shows only a follower count; its named link opens the earlier gallery.
