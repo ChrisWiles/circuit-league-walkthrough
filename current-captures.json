@@ -10,7 +10,7 @@
   "systemContentSize": "large (iOS default)"
  },
  "data": "Fictional local fixtures",
- "count": 267,
+ "count": 271,
  "screens": [
   {
    "n": 1,
@@ -5422,6 +5422,94 @@
   },
   {
    "n": 235,
+   "chapter": "Growing your local League",
+   "person": "Alex",
+   "title": "When nobody nearby is looking yet",
+   "file": "img/captures/f95db8176/dec13-area-early-email-1d9ff07fbc8d.webp",
+   "source": "dec13-area-early-email.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/f95db8176/dec13-area-early-email-1d9ff07fbc8d.webp",
+    "sourceHead": "f95db81763f6172133c48b369b793ac4b5edce85",
+    "stage": "area-early-email",
+    "actor": "Alex",
+    "capturedAt": "2026-12-13T16:40:00Z",
+    "evidenceLevel": "Email from the process-outbox template with fictional data, shown in a 402-point phone-width browser in dark mode. Not a delivered email.",
+    "originalSha256": "1d9ff07fbc8d0710a7b44bef101314c872090c2e90aef5b8144d8cc31817041c",
+    "sha256": "deeaf427ac84ca44cdf86eed05c0a4249d8a63ef61824e3d34d2bf736808b072",
+    "profile": "email-web-dark",
+    "review": "accepted"
+   },
+   "sha256": "deeaf427ac84ca44cdf86eed05c0a4249d8a63ef61824e3d34d2bf736808b072"
+  },
+  {
+   "n": 236,
+   "chapter": "Growing your local League",
+   "person": "Alex",
+   "title": "His invite link in the email",
+   "file": "img/captures/f95db8176/dec13-area-early-invite-link-fb30dd3cfc7d.webp",
+   "source": "dec13-area-early-invite-link.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/f95db8176/dec13-area-early-invite-link-fb30dd3cfc7d.webp",
+    "sourceHead": "f95db81763f6172133c48b369b793ac4b5edce85",
+    "stage": "area-early-email",
+    "actor": "Alex",
+    "capturedAt": "2026-12-13T16:40:00Z",
+    "evidenceLevel": "Email from the process-outbox template with fictional data, shown in a 402-point phone-width browser in dark mode. Not a delivered email.",
+    "originalSha256": "fb30dd3cfc7d9ac6baadf4ba2104627379eaca9fcc19cfe06df4c4cbf6d1637b",
+    "sha256": "d3f40ff27b5f326210f508676fafc32a6ea8da1e6d39c3984826a3c6ed3aaa4b",
+    "profile": "email-web-dark",
+    "review": "accepted"
+   },
+   "sha256": "d3f40ff27b5f326210f508676fafc32a6ea8da1e6d39c3984826a3c6ed3aaa4b"
+  },
+  {
+   "n": 237,
+   "chapter": "Growing your local League",
+   "person": "Jordan",
+   "title": "What a friend sees",
+   "file": "img/captures/f95db8176/dec13-invite-page-1bb356dad147.webp",
+   "source": "dec13-invite-page.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/f95db8176/dec13-invite-page-1bb356dad147.webp",
+    "sourceHead": "f95db81763f6172133c48b369b793ac4b5edce85",
+    "stage": "invite-page",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T16:40:00Z",
+    "evidenceLevel": "Web invite page signed out, Chromium emulating an iPhone (402 x 874), local stack with a fictional League member.",
+    "originalSha256": "1bb356dad147589c4e857cb9cb239b6823654b611076dba2803379d09f3b51b8",
+    "sha256": "eb25a8958871c6eb730631efba0f0991d8bd676401d53f65e1953b0c487eb242",
+    "profile": "email-web-dark",
+    "review": "accepted"
+   },
+   "sha256": "eb25a8958871c6eb730631efba0f0991d8bd676401d53f65e1953b0c487eb242"
+  },
+  {
+   "n": 238,
+   "chapter": "Growing your local League",
+   "person": "Alex",
+   "title": "Players are here now",
+   "file": "img/captures/f95db8176/dec13-area-ready-email-9cacc8e418a6.webp",
+   "source": "dec13-area-ready-email.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/f95db8176/dec13-area-ready-email-9cacc8e418a6.webp",
+    "sourceHead": "f95db81763f6172133c48b369b793ac4b5edce85",
+    "stage": "area-ready-email",
+    "actor": "Alex",
+    "capturedAt": "2026-12-13T16:40:00Z",
+    "evidenceLevel": "Email from the process-outbox template with fictional data, shown in a 402-point phone-width browser in dark mode. Not a delivered email.",
+    "originalSha256": "9cacc8e418a69196812e6c8e7a21bd61d9866cd63cdddc6efc33c322927e2f64",
+    "sha256": "f3393af75cb830c7ab939bad4172997eacad111da035601118ca713edf9ceacd",
+    "profile": "email-web-dark",
+    "review": "accepted"
+   },
+   "sha256": "f3393af75cb830c7ab939bad4172997eacad111da035601118ca713edf9ceacd"
+  },
+  {
+   "n": 239,
    "chapter": "Notifications",
    "person": "Ben",
    "title": "Turn on notifications?",
@@ -5445,7 +5533,7 @@
    "sha256": "1577c78eb3d5ab7c02bad56a95e883be72b7617b4451df210370f523dbc4c638"
   },
   {
-   "n": 236,
+   "n": 240,
    "chapter": "Notifications",
    "person": "Ben",
    "title": "After Not now",
@@ -5468,7 +5556,7 @@
    "sha256": "370c716e02743c0013e6f627aad955eadf5ee0fa8542c0c8a9b3fbf360bf6643"
   },
   {
-   "n": 237,
+   "n": 241,
    "chapter": "Notifications",
    "person": "Ben",
    "title": "Notifications off in Matchmaking",
@@ -5491,7 +5579,7 @@
    "sha256": "df8afd42e58fd1d472e8da60b0042ab7da0cb4fd2151033edb39e87a18be9b79"
   },
   {
-   "n": 238,
+   "n": 242,
    "chapter": "Notifications",
    "person": "Ben",
    "title": "Inbox",
@@ -5515,7 +5603,7 @@
    "sha256": "c99b0a66dbb6c0f1a8ad5ca696c8a8a11609f410a085d37e93c441a0d82a22f6"
   },
   {
-   "n": 239,
+   "n": 243,
    "chapter": "Settings",
    "person": "Alex",
    "title": "League settings",
@@ -5538,7 +5626,7 @@
    "sha256": "6ebf768e34c4c520e90380e30518fa341c32e889f3b87bbf14349f7a7afc4cc6"
   },
   {
-   "n": 240,
+   "n": 244,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Privacy and safety",
@@ -5561,7 +5649,7 @@
    "sha256": "b4f00ffc42f2f81c0aac666dde5010b0fc2e69c93a9c157e2d0e0d19bf305ba8"
   },
   {
-   "n": 241,
+   "n": 245,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Notification choices",
@@ -5584,7 +5672,7 @@
    "sha256": "b6974b3f501a2ee647d39edb23e3950d1bf70e1aff55a26cccdf658d05552cfb"
   },
   {
-   "n": 242,
+   "n": 246,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Required safety notices",
@@ -5607,7 +5695,7 @@
    "sha256": "0e0bc991c97e395ff6005416a387bf3440eb03dca33b21043bbe5fe0b3dc9f7d"
   },
   {
-   "n": 243,
+   "n": 247,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Your times",
@@ -5630,7 +5718,7 @@
    "sha256": "9ce0da19d43bc4b5c93c2576ba9ffe25c55fd8195014a7da649ea1b6c0ba8c22"
   },
   {
-   "n": 244,
+   "n": 248,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Saved venues",
@@ -5653,7 +5741,7 @@
    "sha256": "2d8806e4e8a7461ae9237e3488bf6eb77828ffaaf40587e422909b8f2fae8b34"
   },
   {
-   "n": 245,
+   "n": 249,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "Choose when to return",
@@ -5676,7 +5764,7 @@
    "sha256": "943aa8e1eb6c2e64964ae06d8226190bda586200d6c5582923c04c3996c9f895"
   },
   {
-   "n": 246,
+   "n": 250,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "Search paused",
@@ -5699,7 +5787,7 @@
    "sha256": "359ec5649bed4f2e33840bb0f1b8197d345c1138a6b222dc463b70aed7a0841c"
   },
   {
-   "n": 247,
+   "n": 251,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "End the pause",
@@ -5722,7 +5810,7 @@
    "sha256": "ab97aa6d19cd6334c7ce05367cff4fe92cce503dc097832e5e7085a66ea413d9"
   },
   {
-   "n": 248,
+   "n": 252,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "League home after ending a pause",
@@ -5745,7 +5833,7 @@
    "sha256": "cb3d9d41b8d33a6b376db75cd1a55a147e97458aebd1d598db31d05471f1d67e"
   },
   {
-   "n": 249,
+   "n": 253,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "Paused after inactivity",
@@ -5768,7 +5856,7 @@
    "sha256": "ef9a2bb053c1a55e77813a01c2ce6a888d65562296b707ca2f32baee60fd8c33"
   },
   {
-   "n": 250,
+   "n": 254,
    "chapter": "Changing how you play",
    "person": "Alex",
    "title": "How you play",
@@ -5791,7 +5879,7 @@
    "sha256": "1e273673612a86ccc0642745fb208f300afae0fed7cada4d43f84d6e8fa8cb2d"
   },
   {
-   "n": 251,
+   "n": 255,
    "chapter": "Changing how you play",
    "person": "Alex",
    "title": "Add a format",
@@ -5814,7 +5902,7 @@
    "sha256": "a04031f38fe018fb95bbe86ecb5f8466d583bb39e7caf5640276b510bad79ae2"
   },
   {
-   "n": 252,
+   "n": 256,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "Block from the … menu",
@@ -5837,7 +5925,7 @@
    "sha256": "88e36bf520e552dc81d89eee8edf0f0dacda2ca3e7bb03388e4379422cd01f7c"
   },
   {
-   "n": 253,
+   "n": 257,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "Review before blocking",
@@ -5860,7 +5948,7 @@
    "sha256": "f40dbc682962642499f4c1b6f1c54ed36c8b866d95447a3c832f8eeb4d37badb"
   },
   {
-   "n": 254,
+   "n": 258,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "Blocked players",
@@ -5883,7 +5971,7 @@
    "sha256": "7a2a4478e542548d7fb296b6041052a564fcbfb0057a711143fce7b8bb4b6469"
   },
   {
-   "n": 255,
+   "n": 259,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "Unblocked",
@@ -5906,7 +5994,7 @@
    "sha256": "37708e6373e6dee9702882d713a08984244030cab58d52457482c2e11abbed81"
   },
   {
-   "n": 256,
+   "n": 260,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "Conduct record",
@@ -5929,7 +6017,7 @@
    "sha256": "93667ce007739b5964d0a3d569f8eaf2930e1078a5ba290705e82a6c132bf8c8"
   },
   {
-   "n": 257,
+   "n": 261,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "The late cancellation",
@@ -5952,7 +6040,7 @@
    "sha256": "95d83e3ca507091ab4a8bf81127d191801ee97fac88c63aad0feb1b0a11b7805"
   },
   {
-   "n": 258,
+   "n": 262,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "Challenge",
@@ -5975,7 +6063,7 @@
    "sha256": "b4c72470f5511cedf4bf5cfd2d6a2dc5476bda8e13269a6883a7328203187472"
   },
   {
-   "n": 259,
+   "n": 263,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "Challenge saved",
@@ -5999,7 +6087,7 @@
    "sha256": "3715c8660daef299f4ffc8543b1cf6255841428d601be5145fd07c9e28e1a45b"
   },
   {
-   "n": 260,
+   "n": 264,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "Under review",
@@ -6023,7 +6111,7 @@
    "sha256": "224c34d110e39a2b2e412d45614152ca7b4bc258fb376007b7cabbe382a5d5a5"
   },
   {
-   "n": 261,
+   "n": 265,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "A separate no-show report",
@@ -6046,7 +6134,7 @@
    "sha256": "702523aa88c1ac588ddacce99738d9ba7579f2124c66cb51a4e8a4c4d707bb64"
   },
   {
-   "n": 262,
+   "n": 266,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "League settings failed to load",
@@ -6069,7 +6157,7 @@
    "sha256": "2b5f76b4d5e8b6d3fe8cc70643823b10f213e3e3e964ed54af742dcb5c6debbe"
   },
   {
-   "n": 263,
+   "n": 267,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "Saved venues failed to load",
@@ -6092,7 +6180,7 @@
    "sha256": "c87f2fe1d98d9a772b1d2522bd77cdb084c1b27fd139d74f4de6f172856e075a"
   },
   {
-   "n": 264,
+   "n": 268,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "A recap is unavailable",
@@ -6115,7 +6203,7 @@
    "sha256": "e6e5fbcdbf60dfa49b6ef7b46d9876a4f27add40aedaa18b8e121c752bb578e6"
   },
   {
-   "n": 265,
+   "n": 269,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "A conduct report is unavailable",
@@ -6138,7 +6226,7 @@
    "sha256": "73aa3a7956fd06247377c28da9ae249049bec2556012902bbb5df73d02e4caec"
   },
   {
-   "n": 266,
+   "n": 270,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "A match chat is unavailable",
@@ -6161,7 +6249,7 @@
    "sha256": "68a42abdb72c68a0e62aadf3d1b677d793bafdcd4650c13154c38c4fe4a91a5a"
   },
   {
-   "n": 267,
+   "n": 271,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "A match is no longer available",
@@ -6184,7 +6272,7 @@
    "sha256": "6ecb2408e95c141b058efd17904d24eb12387b3123151788f56d4195aef7658e"
   }
  ],
- "freshReplacements": 267,
+ "freshReplacements": 271,
  "reviewedNativeCaptures": 259,
  "previousRefreshSummary": {
   "targetSourceHead": "b9ce4384865d473dded22983213ce03c91e11ce7",

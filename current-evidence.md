@@ -1,6 +1,6 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 267 screens across 30 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 271 screens across 30 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
@@ -23,6 +23,10 @@ The first chapter adds 14 reviewed iOS Simulator screens from the December 11 lo
 181 screens were recaptured in the iOS development client based on `2eb11ecfa` with local changes. The capture run used the original walkthrough’s fictional scenarios on an isolated local database with current migrations. Test dates were moved forward for time-sensitive examples. Each screen was reviewed against its caption. These examples combine separate sessions in a development build. The App Store version may differ.
 
 The six recovery screens use the December 11 build based on `04efb610f` with local changes. Pat represents separate fictional accounts.
+
+### December 13 emails and invite page
+
+Four screens in Growing your local League show the early-area emails and the web invite page, from `f95db8176` on main. The emails were rendered from the `process-outbox` templates with fictional data and photographed in a 402-point phone-width browser in dark mode; they show what the template produces, not a delivered email or a particular mail app. The invite page was opened signed out in Chromium emulating an iPhone against a local stack with a fictional League member. Sending times (9 AM local) and the once-ever rules come from the database tests, not from these images.
 
 ### Earlier examples
 

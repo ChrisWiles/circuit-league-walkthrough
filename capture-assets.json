@@ -3554,5 +3554,53 @@
     "sha256": "fb48c15dff3355129d364b6dafae81c9f700eb9d4582dcbcb93ae5ff7028e6e7",
     "profile": "ios-dark-default",
     "review": "accepted"
+  },
+  "dec13-area-early-email": {
+    "file": "img/captures/f95db8176/dec13-area-early-email-1d9ff07fbc8d.webp",
+    "sourceHead": "f95db81763f6172133c48b369b793ac4b5edce85",
+    "stage": "area-early-email",
+    "actor": "Alex",
+    "capturedAt": "2026-12-13T16:40:00Z",
+    "evidenceLevel": "Email from the process-outbox template with fictional data, shown in a 402-point phone-width browser in dark mode. Not a delivered email.",
+    "originalSha256": "1d9ff07fbc8d0710a7b44bef101314c872090c2e90aef5b8144d8cc31817041c",
+    "sha256": "deeaf427ac84ca44cdf86eed05c0a4249d8a63ef61824e3d34d2bf736808b072",
+    "profile": "email-web-dark",
+    "review": "accepted"
+  },
+  "dec13-area-early-invite-link": {
+    "file": "img/captures/f95db8176/dec13-area-early-invite-link-fb30dd3cfc7d.webp",
+    "sourceHead": "f95db81763f6172133c48b369b793ac4b5edce85",
+    "stage": "area-early-email",
+    "actor": "Alex",
+    "capturedAt": "2026-12-13T16:40:00Z",
+    "evidenceLevel": "Email from the process-outbox template with fictional data, shown in a 402-point phone-width browser in dark mode. Not a delivered email.",
+    "originalSha256": "fb30dd3cfc7d9ac6baadf4ba2104627379eaca9fcc19cfe06df4c4cbf6d1637b",
+    "sha256": "d3f40ff27b5f326210f508676fafc32a6ea8da1e6d39c3984826a3c6ed3aaa4b",
+    "profile": "email-web-dark",
+    "review": "accepted"
+  },
+  "dec13-area-ready-email": {
+    "file": "img/captures/f95db8176/dec13-area-ready-email-9cacc8e418a6.webp",
+    "sourceHead": "f95db81763f6172133c48b369b793ac4b5edce85",
+    "stage": "area-ready-email",
+    "actor": "Alex",
+    "capturedAt": "2026-12-13T16:40:00Z",
+    "evidenceLevel": "Email from the process-outbox template with fictional data, shown in a 402-point phone-width browser in dark mode. Not a delivered email.",
+    "originalSha256": "9cacc8e418a69196812e6c8e7a21bd61d9866cd63cdddc6efc33c322927e2f64",
+    "sha256": "f3393af75cb830c7ab939bad4172997eacad111da035601118ca713edf9ceacd",
+    "profile": "email-web-dark",
+    "review": "accepted"
+  },
+  "dec13-invite-page": {
+    "file": "img/captures/f95db8176/dec13-invite-page-1bb356dad147.webp",
+    "sourceHead": "f95db81763f6172133c48b369b793ac4b5edce85",
+    "stage": "invite-page",
+    "actor": "Jordan",
+    "capturedAt": "2026-12-13T16:40:00Z",
+    "evidenceLevel": "Web invite page signed out, Chromium emulating an iPhone (402 x 874), local stack with a fictional League member.",
+    "originalSha256": "1bb356dad147589c4e857cb9cb239b6823654b611076dba2803379d09f3b51b8",
+    "sha256": "eb25a8958871c6eb730631efba0f0991d8bd676401d53f65e1953b0c487eb242",
+    "profile": "email-web-dark",
+    "review": "accepted"
   }
 }
