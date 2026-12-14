@@ -8,7 +8,7 @@ The app has five main destinations. Home brings together a player’s current to
 
 - The venue map uses Apple MapKit on the locally installed iOS development client. [Choosing a court on the map](./#shot-nov10-join-map)
 
-- Alex saves four consecutive half-hour slots on Sunday, December 13, from 7 to 9 AM in Tokyo. The same hours appear the following Sunday. [Choosing hours](./#shot-nov10-times-wip-picked)
+- Alex saves four Sunday start times in Tokyo, 7, 7:30, 8 and 8:30 AM. A match starting at 8:30 can finish later. Plan to stay about an hour after the start for 3 games, up to 2 hours for longer matches. [Choosing start times](./#shot-nov10-times-wip-picked)
 - Alex reports three rotating doubles games. Ben’s review screen shows the results from his side, followed by the confirmed match. [Reviewing a score](./#shot-nov10-faa-rotating-review)
 - Some examples start from prepared standings, awards or provider records. The Scan to play screens add scanned players through the same host calls the camera makes, because the simulator has no camera. Camera recognition, provider delivery and physical attendance require separate verification.
 
@@ -38,12 +38,18 @@ Fourteen screens were captured from the iPhone app on `70cb2e042` (main, PR 442)
 
 Nine of those fourteen were recaptured the same day on `59ca6f5a8` (main, PR 443), the same way: both scanner cameras, now with Close and the flashlight visible, and seven Match plan screens, now with the host listed first, a three-player plan reading Doubles, one DUPR line for guests, and no skill-gap notice on a cancelled plan. Five still show `70cb2e042`: the QR, host line, venue change, started match and guest added screens, which PR 443 did not change. PR 443 also refuses a host's first scan when the host has another booked match; that refusal was checked through `create_league_scan_session` and is described under Scan players, not pictured.
 
+### December 14 match start times
+
+We replaced 41 screens using app commit `322bbcbd0` on main, including PR 438. The installed iPhone 17 Pro development client ran the unmodified app on iOS 26.4 in Dark appearance with Default text. The capture runner reported local stack configuration drift, so we used manual simulator controls, visually reviewed each replacement and recorded acceptance and both image hashes in the manifest.
+
+Separate fictional accounts on an isolated local stack demonstrate recurring starts, a single 8 AM start for one week, a 6 PM suggestion and partners sharing just one start. The search history, inactivity pause and one-week suggestion were prepared locally. The matcher produced the singles booking and the team offer. The screenshots do not test the Sunday setup rollover.
+
 ### Earlier examples
 
-58 screens retain their earlier captures. The [per-image manifest](current-captures.json) records the source revision, actor, stage, and original and published image hashes for each example.
+53 screens retain their earlier captures. The [per-image manifest](current-captures.json) records the source revision, actor, stage, and original and published image hashes for each example.
 
 - 18 from `8498cbace`
-- 34 from `b9ce43848`
+- 29 from `b9ce43848`
 - 3 from `1fc33ae8c`
 - 3 from `2d0fd6f76`
 
