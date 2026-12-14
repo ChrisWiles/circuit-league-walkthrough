@@ -52,11 +52,17 @@ The simulator used the same Dark and Default profile and manual capture process.
 
 A mobile setup test checked Sunday at 11:59 PM and Monday at midnight in Chicago. With only a Tuesday 8 AM start saved, setup showed and confirmed the same week and revision on both sides of midnight. The test used a controlled clock and week responses. It did not run a live server through midnight.
 
+### December 14 button review
+
+We reviewed all 282 screens and replaced 14 using the source in `deab4f867` (PR 454). Twelve iPhone captures show the current welcome screen, match searches, team invitation, suggested starts and day picker. Selected starts have checkmarks, while Save times stays filled. Update times leaves space for the menu when a search is active. Two local email previews show the full-width Invite friends and Start matchmaking buttons.
+
+We used the same manual simulator process, fictional data and Dark appearance with Default text. Each replacement was visually reviewed. The email previews used Chromium at phone width. Email clients without responsive styling may display compact links. No messages were sent.
+
 ### Earlier examples
 
-53 screens retain their earlier captures. The [per-image manifest](current-captures.json) records the source revision, actor, stage, and original and published image hashes for each example.
+52 screens retain their earlier captures. The [per-image manifest](current-captures.json) records the source revision, actor, stage, and original and published image hashes for each example.
 
-- 18 from `8498cbace`
+- 17 from `8498cbace`
 - 29 from `b9ce43848`
 - 3 from `1fc33ae8c`
 - 3 from `2d0fd6f76`
