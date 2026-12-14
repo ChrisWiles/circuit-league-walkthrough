@@ -395,19 +395,23 @@ const CHAPTERS = [
     ["nov09-883-alex-team-confirm", "Confirm your partner", "Alex sees that Ben accepted the link and how long he has to confirm their partnership."],
     ["nov09-883-alex-team-formed", "You’re a team", "Alex and Ben are partners. They share Practice Courts and can add times for this week."],
   ]},
-  { id: "scan", title: "Scan to play", person: "Alex, Ben", shots: [
-    ["nov10-scan-venue-current", "Find the court", "The host has selected Practice Courts for the Scan match."],
-    ["nov10-scan-rotating-current", "Choose the format", "Rotating doubles explains that players switch partners between games."],
-    ["nov10-scan-fixed-teams-current", "What changes for fixed teams", "The Scan setup shows the fixed-team format available to the host."],
-    ["nov10-scan-roster-current", "Everyone is added", "The plan shows four added players and their roles."],
-    ["nov10-scan-guest-review-current", "Added to the plan", "The guest sees the four-player plan on their own phone."],
-    ["nov10-scan-host-ready-current", "The host can start", "Back on Alex’s phone, all four places are filled. He can now start the match."],
-    ["nov10-scan-started-current", "The Scan plan becomes a match", "The started match shows its time, court and first rotating lineup."],
-    ["nov10-my-code-3c", "My QR", "My QR code identifies the player the host can add."],
+  { id: "scan", title: "Scan to play", person: "Riley, Quinn, Blake, Harper", shots: [
+    ["dec14-scan-to-play-qr", "One screen for everyone", "League › Scan to play shows your own QR code. One player hosts and scans everyone else; to join, show this QR to the host."],
+    ["dec14-scan-to-play-host", "Hosting", "Below the QR, the host line explains the rules: two players play singles, four play doubles, the match is rated and you report the score after you play. The nearest League venue within half a mile fills in."],
+    ["dec14-scan-to-play-venue-change", "Change the venue", "Tap the venue to pick another one or search by venue or city. When no venue is close, the host chooses one before scanning."],
+    ["dec14-scan-to-play-camera", "Scan players", "Scan players opens the camera. Whoever scans first becomes the host; there is no form to fill in first. (The simulator has no camera, so the viewfinder is black.)"],
+    ["dec14-match-plan-scan-more", "The camera stays open", "After the first scan Riley lands on the Match plan with the camera still open. Two players is singles: scan 2 more for doubles, or close the camera to play singles."],
+    ["dec14-match-plan-singles", "Two players: singles", "With Quinn added, the match plan is Men’s singles. Scan 2 more for doubles is offered, and Start stays off until the host answers the DUPR question."],
+    ["dec14-match-plan-three", "Three players", "A third player turns the plan toward doubles. The host scans one more player for doubles, or removes one for singles."],
+    ["dec14-match-plan-doubles-choices", "Four players: doubles", "With four players the host picks Rotate partners or Set teams. DUPR has no answer yet: the host must choose Send to DUPR or Don’t send to DUPR, even when everyone has linked DUPR."],
+    ["dec14-match-plan-set-teams", "Set teams", "Set teams keeps the same partner for every game. Under Your partner, Riley picks Quinn; the list shows Team A and Team B."],
+    ["dec14-match-plan-ready", "Choose DUPR, then Start", "Riley chooses Send to DUPR and the plan is ready to start. Send to DUPR is unavailable when a player hasn’t linked DUPR."],
+    ["dec14-scan-match-started", "The match plan becomes a match", "Start match books the team doubles match at Urban Pickleball Club now, with check-in, directions and match chat. Scores are reported after play."],
   ]},
-  { id: "scanned", title: "Being scanned", person: "Ben", shots: [
-    ["nov10-scan-guest-added", "The guest sees they were added", "Ben’s My QR code screen shows that Alex added him and offers View match."],
-    ["nov10-scan-cancelled-guest-current", "The host cancels a plan", "The guest’s plan shows who cancelled it."],
+  { id: "scanned", title: "Being scanned", person: "Quinn, Pat", shots: [
+    ["dec14-scan-to-play-guest-added", "Riley added you", "Quinn’s Scan to play screen shows that Riley added Quinn, offers View match and says Quinn can leave before the host starts."],
+    ["dec14-match-plan-guest-waiting", "Waiting for the host", "Guests see the same match plan with their team. Until the host picks, DUPR reads “The host hasn’t chosen yet.”"],
+    ["dec14-match-plan-cancelled-guest", "The host cancels a plan", "In a separate plan, Jordan cancels. Pat’s match plan shows who cancelled it and offers Back to League."],
   ]},
   { id: "challenges", title: "Challenge a friend", person: "Alex, Ben", shots: [
     ["nov10-direct-challenge-compose", "Choose a player and place", "Alex has chosen Ben and Practice Courts. Tapping the venue row reopens the court picker."],
@@ -638,6 +642,14 @@ const ARCHIVED_SCAN_SHOTS = new Set(['nov10-scan-waiting-current', 'nov10-scan-g
   'nov10-faa-friends-followers']);
 if (location.hash.startsWith('#shot-') && ARCHIVED_SCAN_SHOTS.has(location.hash.slice(6))) {
   location.replace(`archive-before-scan-update.html${location.hash}`);
+}
+// Scan to play became one screen for everyone (2026-12-14); the create-form screens keep their links.
+const ARCHIVED_SCAN_FORM_SHOTS = new Set(['nov10-scan-venue-current', 'nov10-scan-rotating-current',
+  'nov10-scan-fixed-teams-current', 'nov10-scan-roster-current', 'nov10-scan-guest-review-current',
+  'nov10-scan-host-ready-current', 'nov10-scan-started-current', 'nov10-my-code-3c',
+  'nov10-scan-guest-added', 'nov10-scan-cancelled-guest-current']);
+if (location.hash.startsWith('#shot-') && ARCHIVED_SCAN_FORM_SHOTS.has(location.hash.slice(6))) {
+  location.replace(`archive-before-one-screen-scan.html${location.hash}`);
 }
 const ARCHIVED_DRAFT_SHOTS = new Set([
   "11a-welcome-push",
