@@ -42,7 +42,15 @@ Nine of those fourteen were recaptured the same day on `59ca6f5a8` (main, PR 443
 
 We replaced 41 screens using app commit `322bbcbd0` on main, including PR 438. The installed iPhone 17 Pro development client ran the unmodified app on iOS 26.4 in Dark appearance with Default text. The capture runner reported local stack configuration drift, so we used manual simulator controls, visually reviewed each replacement and recorded acceptance and both image hashes in the manifest.
 
-Separate fictional accounts on an isolated local stack demonstrate recurring starts, a single 8 AM start for one week, a 6 PM suggestion and partners sharing just one start. The search history, inactivity pause and one-week suggestion were prepared locally. The matcher produced the singles booking and the team offer. The screenshots do not test the Sunday setup rollover.
+Separate fictional accounts on an isolated local stack demonstrate recurring starts, a single 8 AM start for one week, a 6 PM suggestion and partners sharing just one start. The search history, inactivity pause and one-week suggestion were prepared locally. The matcher produced the singles booking and the team offer. The first refresh did not exercise the Sunday setup rollover.
+
+### December 14 wording and phone buttons
+
+We replaced 30 screens after the wording changes in `f82557301` (PR 452). These include 26 iPhone screens and three local email previews from that revision. The invite page uses `dddab81fb` (PR 453), which also makes the League download and open buttons fill the phone column. The later web-only change leaves the iPhone and email sources unchanged. We reviewed each replacement before accepting it.
+
+The simulator used the same Dark and Default profile and manual capture process. The one-week DUPR choice used a fictional linked profile and prepared local settings. Chromium rendered the email templates and a phone-sized invite page with fictional preview data. No emails were sent or store installs attempted.
+
+A mobile setup test checked Sunday at 11:59 PM and Monday at midnight in Chicago. With only a Tuesday 8 AM start saved, setup showed and confirmed the same week and revision on both sides of midnight. The test used a controlled clock and week responses. It did not run a live server through midnight.
 
 ### Earlier examples
 
