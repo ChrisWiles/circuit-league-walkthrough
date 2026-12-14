@@ -139,7 +139,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   <h1>Circuit League, screen by screen</h1>
   <p class="lede">Follow Alex from a quiet local League to a first singles win. Tap any screen to open the viewer.</p>
   <p><a href="#first-match">First match</a> · <a href="#teams">Regular partners</a> · <a href="#scan">Play at the court</a> · <a href="#challenges">Challenge a friend</a> · <a href="#recovery">Troubleshooting</a></p>
-  <p>We refreshed 201 of 259 screens on December 11, added 9 Follow a player screens on December 12, and added 4 screens on December 13 for the early-area emails and the invite page a friend opens. Also on December 13 we added 7 screens and replaced 2 for Open rotating doubles, the one-week DUPR offer and the new leaderboard filters. Screens marked “Earlier build” may show different controls.</p>
+  <p>We refreshed 201 of 259 screens on December 11, added 9 Follow a player screens on December 12, and added 4 screens on December 13 for the early-area emails and the invite page a friend opens. Also on December 13 we added 7 screens and replaced 2 for Open rotating doubles, the one-week DUPR offer and the new leaderboard filters. On December 14 we refreshed 41 screens to show how match start times work. Screens marked “Earlier build” may show different controls.</p>
   <div class="facts" id="facts"></div>
 </header>
 
@@ -166,18 +166,18 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=dec13-open-dupr-2"></script>
+<script src="capture-assets.js?v=20261214a"></script>
 <script>
-const IMAGE_VERSION = 'c2bf15804b60';
+const IMAGE_VERSION = '20261214a';
 const CHAPTERS = [
   { id: "first-match", title: "Alex’s first singles match", person: "Alex", shots: [
     ["dec11-first-city", "Who plays nearby?", "The goal is 20 local players. In an open area, two compatible singles players can already match."],
     ["dec11-first-singles", "Choose how to play", "Alex chooses singles. Rotating doubles changes partners between games. Team doubles keeps the same partner."],
     ["dec11-first-venue", "Find a court", "Alex selects Practice Courts in Honolulu. Players check court access and arrange reservations themselves."],
-    ["dec11-first-week", "Commit to a time", "Alex saves Saturdays from 7 to 9 AM. Circuit can schedule a match automatically. If an offer needs an answer, reply by the deadline shown."],
+    ["dec11-first-week", "Save match start times", "Alex saves Saturday start times from 7 to 8:30 AM. Circuit can book a match automatically at any of those starts. If an offer needs an answer, reply by the deadline shown."],
     ["dec11-first-alerts", "Choose alerts", "Alex keeps push off. Circuit can email offers and cancellations. The one-hour reminder needs push."],
-    ["dec11-first-waiting", "While Circuit looks", "Alex can close the app while the search runs. Review times to add more availability, invite a friend to join, or challenge someone for one match."],
-    ["dec11-first-match", "A match is set", "Alex and Ben have compatible schedules. Their match appears automatically without a separate offer to accept."],
+    ["dec11-first-waiting", "While Circuit looks", "Alex can close the app while the search runs. He can tap Review times to add start times, invite a friend to join, or challenge someone for one match."],
+    ["dec11-first-match", "A match is set", "Alex and Ben both saved a 7 AM start. Their match appears automatically without a separate offer to accept."],
     ["dec11-first-plan", "Arrange court access", "The match is set for Saturday at 7 AM. The players still need to arrange a court."],
     ["dec11-first-chat", "Make a plan together", "Alex opens Match chat to coordinate with Ben. A suggested reply can start the conversation."],
     ["dec11-first-report", "Report the games", "After the match, Needs you shows Alex where to report the score and when it’s due."],
@@ -194,16 +194,16 @@ const CHAPTERS = [
     ["nov10-join-level", "Your level", "Alex can select a starting level or link a DUPR rating."],
     ["nov10-join-venue", "Choose a venue", "Alex marks Practice Courts as a favorite venue."],
     ["nov10-join-map", "Venues on a map", "A green marker shows the favorite court on the street map. Explore map opens a larger view."],
-    ["nov10-join-day-sheet", "Choose your hours", "Sunday has four half-hour slots selected, from 7 to 9 AM Japan Standard Time."],
-    ["nov10-join-times", "Your times", "Sunday from 7 to 9 AM repeats each week. Matches may be set automatically during saved times."],
+    ["nov10-join-day-sheet", "Choose your start times", "Tap 7 AM, then 8:30 AM to select four Sunday start times in Japan Standard Time, including 7:30 and 8 AM."],
+    ["nov10-join-times", "Your times", "Sunday start times repeat each week. Circuit can book an 8:30 AM start even if the match runs past 8:30. Plan to stay about an hour after the start for 3 games, up to 2 hours for longer matches."],
     ["nov10-join-terms", "Release and terms", "Alex reviews the League release and terms before joining."],
     ["nov10-join-accepted", "Both accepted", "Both boxes are checked and Alex can join."],
-    ["nov10-join-success", "You’re in", "Circuit is looking for a rotating doubles match at Practice Courts on Sunday from 7 to 9 AM. Alex can answer the optional referral question or tap Done."],
+    ["nov10-join-success", "You’re in", "Circuit is looking for a rotating doubles match at Practice Courts with a Sunday start time from 7 to 8:30 AM. Alex can answer the optional referral question or tap Done."],
     ["nov10-join-home", "Your League home", "The League tab shows the search for a first match."],
   ]},
   { id: "home", title: "League home", person: "Alex", shots: [
     ["nov10-home-needs-next", "Your next League match", "Open the League tab to see whether matchmaking has found a game."],
-    ["nov10-matchmaking-searches-framed", "Matchmaking", "Alex’s rotating doubles search is on. He can add a team, add times for this week or turn on notifications."],
+    ["nov10-matchmaking-searches-framed", "Matchmaking", "Alex’s rotating doubles search is on. He can add a team, update this week’s start times or turn on notifications."],
     ["nov10-home-shortcuts", "Season and Friends", "The League tab links to the season, match history, leaderboards and friends."],
     ["nov10-home-menu", "League menu", "More League actions opens the QR code, settings and rules."],
     ["nov09-current-booked-home", "Current and upcoming matches", "League home shows the current match and a separate upcoming booking."],
@@ -211,9 +211,9 @@ const CHAPTERS = [
     ["dec05-home-waiting-on","Waiting on the other player","Riley’s Sunday 1 AM offer shows Waiting on Quinn W. until Quinn answers. Riley’s own cancelled match sits below it."],
   ]},
   { id: "search", title: "Your matchmaking search", person: "Alex", shots: [
-    ["nov17-search-details-top", "What Circuit looks for", "Alex opens his rotating doubles search. Circuit looks for players near his level at his saved venues and times. He can change his categories, venues or times here."],
-    ["nov17-search-details-lower", "Match, variety and settings", "The same group can meet again after a week. Below that rule, Alex can choose how to handle DUPR and whether to receive other time or venue suggestions."],
-    ["nov10-rotating-preferences-current", "Result preferences", "The preferences sheet shows three DUPR choices and the option to suggest other times or places."],
+    ["nov17-search-details-top", "What Circuit looks for", "Alex opens his rotating doubles search. Circuit looks for players near his level who share a venue and a start time with him. He can change his categories, venues or start times here."],
+    ["nov17-search-details-lower", "Match, variety and settings", "The same group can meet again after a week. Below that rule, Alex can choose how to handle DUPR and whether to receive other start time or venue suggestions."],
+    ["nov10-rotating-preferences-current", "Result preferences", "The preferences sheet shows three DUPR choices and the option to suggest other start times or places."],
     ["dec05-widen-needs-you","A match is possible at another venue","Needs you asks whether Jordan wants to add Arlington Tennis Center to his singles venues."],
     ["dec05-widen-sheet","Add the venue or keep searching","The sheet says a match is possible there and that the venue can be removed later. Add it saves the venue. Not now leaves his venues as they are."],
     ["dec05-widen-not-now","Not now","After Not now, a notice confirms that the search continues at Jordan’s saved venues."],
@@ -223,29 +223,29 @@ const CHAPTERS = [
     ["dec13-dupr-this-week","Either for this week","After Yes, this week, the search settings show Either with a note that it lasts only this week."],
   ]},
   { id: "times", title: "Your times", person: "Alex", shots: [
-    ["nov10-times-wip-before", "Choose a day", "Alex starts with an empty week and opens Sunday to add his usual hours."],
-    ["nov10-times-wip-picked", "Select half-hour slots", "Four half-hour blocks cover 7–9 AM. The last block ends at 9."],
-    ["nov10-times-wip-saved", "Times saved", "Sunday now shows 7–9 AM, and Alex can turn on matchmaking."],
-    ["nov10-times-wip-next-week", "Check the following week", "Alex’s usual Sunday hours carry into the following week, from 7 to 9 AM."],
-    ["nov09-current-matchmaking-saved", "Saved times in Matchmaking", "Ben can check his usual hours and see that his rotating doubles search is on."],
-    ["nov09-latest-times-choose-format", "Choose a format", "Singles is the selected format for time suggestions."],
+    ["nov10-times-wip-before", "Choose a day", "Alex opens Sunday to add his usual start times. Plan to stay about an hour after the start for 3 games, up to 2 hours for longer matches."],
+    ["nov10-times-wip-picked", "Select four start times", "Tap 7 AM and then 8:30 AM. The match can start at 7, 7:30, 8 or 8:30 AM."],
+    ["nov10-times-wip-saved", "Start times saved", "Sunday now shows 7–8:30 AM. A match can start at 8:30 and finish later. Alex can turn on matchmaking."],
+    ["nov10-times-wip-next-week", "Check the following week", "Alex’s usual Sunday start times carry into the following week, from 7 to 8:30 AM."],
+    ["nov09-current-matchmaking-saved", "Start times in Matchmaking", "Ben can check his Sunday start times and see that his rotating doubles search is on."],
+    ["nov09-latest-times-choose-format", "Choose a format", "Alex has selected Singles for start time suggestions."],
     ["nov09-latest-times-format-sheet", "Singles or rotating doubles", "The format picker also offers rotating doubles."],
-    ["nov09-current-next-week-scope", "Choose how long the change lasts", "Before saving, Alex chooses the dated week or changes his usual hours."],
-    ["nov09-current-next-week-saved", "A one-week change is saved", "The next-week view identifies the saved hours as a one-week change."],
-    ["nov10-one-week-suggestion", "Add a time for one week", "The suggested time shows the proposed hours and how long the change would last."],
-    ["nov09-883-alex-this-week", "This week’s times", "The current week includes the usual 7–9 AM window."],
-    ["nov09-883-matching-opportunities", "Times that could work", "Alex can add a recurring Saturday evening window for rotating doubles. Each option shows the full two hours."],
-    ["nov09-883-matching-grid", "When your usual time is quiet", "In singles, Saturday evenings are popular. Alex can also invite a friend to play during his usual Sunday morning hours."],
-    ["nov09-casey-popular-times", "Popular times", "Five singles players saved the Saturday evening times at Alex’s venues."],
-    ["nov09-casey-popular-grid", "Explore the popular-times grid", "Tap Saturday at 8 PM to see that five players saved the hour. Alex can then add it to his own times."],
-    ["nov09-casey-popular-choice", "Choose a popular time", "The editor shows a morning range and an evening range before saving."],
-    ["nov09-casey-popular-saved", "See the saved time", "Both ranges appear together on the saved day next week."],
-    ["nov09-latest-times-empty", "No suggested times", "With no suggested times for singles, Alex can still add his own hours."],
+    ["nov09-current-next-week-scope", "Choose how long the change lasts", "Alex picks an 8 AM start for Sunday. He can save it for just next week or change his usual start times."],
+    ["nov09-current-next-week-saved", "A one-week change is saved", "Next Sunday has one start time, 8 AM. The change lasts only for that week."],
+    ["nov10-one-week-suggestion", "Add one start this week", "Alex can tap Add it to save a single 6 PM start this Saturday. His usual start times stay the same."],
+    ["nov09-883-alex-this-week", "This week’s start times", "This week shows Alex’s usual Sunday start times, 7, 7:30, 8 and 8:30 AM."],
+    ["nov09-883-matching-opportunities", "Start times that could work", "Alex can add a recurring Saturday start for rotating doubles. “Add 6 PM every week” adds only 6 PM. The 6:30 and 7 PM starts are separate choices."],
+    ["nov09-883-matching-grid", "When your usual time is quiet", "In singles, Saturday evenings are popular. Alex can also invite a friend who shares one of his Sunday morning start times."],
+    ["nov09-casey-popular-times", "Popular times", "Five singles players at Alex’s venues saved Saturday evening start times."],
+    ["nov09-casey-popular-grid", "Explore the popular-times grid", "Tap Saturday at 8 PM to see that five players saved starts in that hour. Alex can add 8 PM to his own start times."],
+    ["nov09-casey-popular-choice", "Choose a popular time", "Before saving, Alex checks his Saturday start times. He picked 7:30, 8 and 8:30 AM, plus 8 PM."],
+    ["nov09-casey-popular-saved", "Check the saved starts", "Saturday shows the morning start times together as 7:30–8:30 AM and the single evening start as 8 PM."],
+    ["nov09-latest-times-empty", "No suggested times", "With no suggested start times for singles, Alex can still add his own."],
   ]},
   { id: "venues", title: "Venues and court activity", person: "Alex", shots: [
-    ["nov10-venue-3c-popular", "Activity at the saved venue", "The venue’s popular-times grid shows activity for the selected format."],
+    ["nov10-venue-3c-popular", "Activity at the saved venue", "The venue’s popular-times grid groups players’ saved start times by hour for the selected format."],
     ["nov10-venue-3c-access", "Reopen access information", "The venue page explains access and reservation responsibility."],
-    ["nov10-venue-3c-empty", "Not enough recent data", "The venue explains when it has too little recent activity to show popular times."],
+    ["nov10-venue-3c-empty", "Not enough recent data", "The venue explains when too few players have saved start times to show popular hours."],
     ["dec05-venue-no-match","No venue matches the search","No League venue matches Lakeside Courts. Suggest a venue lets Jordan send it for review."],
     ["dec05-venue-suggest","Suggest a venue","Jordan enters the venue name, city, state and street address. A public map link or court details can also help Circuit identify the courts."],
     ["dec05-venue-suggested","Suggestion received","Circuit confirms it will check the venue before it can be used for matches."],
@@ -258,7 +258,7 @@ const CHAPTERS = [
     ["dec05-offer-waiting-quinn","Accepted · Quinn still pending","Riley has accepted the Sunday offer at Campbell Green Park. Quinn W. still shows Pending in the player list."],
   ]},
   { id: "booked", title: "Booking and check-in", person: "Alex, Ben", shots: [
-    ["nov09-current-jade-matcher-home", "A match already booked", "Matches far enough in advance can be booked directly within everyone’s saved times. Alex can open his booking with Ben from the League tab."],
+    ["nov09-current-jade-matcher-home", "A match already booked", "Circuit can book a match far enough in advance when everyone has saved the same start time. The match can run past the last saved start. Alex can open his booking with Ben from the League tab."],
     ["nov09-current-jade-matcher-detail", "Match booked", "The match details show where to meet. Players arrange court access separately."],
     ["nov09-current-jade-search-restarted", "Look for another match", "After Alex restarts singles, Matchmaking says it is still looking for another match this week."],
     ["dec05-next-week-search-on","Next week’s match leaves this week open","Jordan is booked against Taylor on Monday, which is next week. His singles search stays on, so he can still be matched this week."],
@@ -379,11 +379,11 @@ const CHAPTERS = [
     ["nov10-team-invite-waiting", "Link saved", "The sender can share the pending link again. Matchmaking shows the date and local time it expires."],
     ["nov09-team-jade-receives", "Review the invitation", "The recipient can check who sent the invitation and when it expires before accepting."],
     ["nov09-team-jade-formed", "The team forms", "The confirmation offers to open the new team."],
-    ["nov09-883-several-teams", "Several partners", "Multiple partnerships can appear in Matchmaking."],
-    ["nov10-team-3c-shared-availability", "Compare shared availability", "The partners share Practice Courts. Neither has added times this week, so Alex can tap Update times."],
+    ["nov09-883-several-teams", "Several partners", "Alex can see both partnerships in Matchmaking. He and Chris share no start times this week, while his search with Ben is on."],
+    ["nov10-team-3c-shared-availability", "Compare shared start times", "Alex and Ben share Practice Courts. Every start time they both save counts, even a single Sunday start at 8 AM. Alex can tap Update times."],
     ["nov10-team-offer-roster", "Fixed partners", "The roster separates the player’s fixed partnership from the opponents."],
-    ["nov10-team-offer", "A team match offer", "The team match offer shows the deadline, venue and proposed game format."],
-    ["nov10-team-offer-waiting", "Who still needs to answer?", "Alex answers for himself and Ben. Chris and Diego have yet to respond."],
+    ["nov10-team-offer", "A team match offer", "The team match offer shows the deadline, venue and proposed game format. Both partners saved the 7 PM start."],
+    ["nov10-team-offer-waiting", "Who still needs to answer?", "Alex answers for himself and Ben because they both saved the proposed start time. Chris and Diego have yet to respond."],
     ["nov10-team-ended-3c", "Partner left", "A former team retains its record after a partner leaves."],
   ]},
   { id: "team-link", title: "Joining from a team link", person: "Alex, Ben", shots: [
@@ -393,7 +393,7 @@ const CHAPTERS = [
     ["nov09-883-blake-team-accept", "Accept the invitation", "In this example, Ben is already in the League and opens Alex’s invitation to play doubles."],
     ["nov09-883-blake-team-waiting", "Waiting for your partner", "The recipient sees that the partnership is waiting for the sender’s confirmation."],
     ["nov09-883-alex-team-confirm", "Confirm your partner", "Alex sees that Ben accepted the link and how long he has to confirm their partnership."],
-    ["nov09-883-alex-team-formed", "You’re a team", "Alex and Ben are partners. They share Practice Courts and can add times for this week."],
+    ["nov09-883-alex-team-formed", "You’re a team", "Alex and Ben are partners. They share Practice Courts and can add start times for this week."],
   ]},
   { id: "scan", title: "Scan to play", person: "Riley, Quinn, Blake, Harper", shots: [
     ["dec14-scan-to-play-qr", "One screen for everyone", "League › Scan to play shows your own QR code. One player hosts and scans everyone else; to join, show this QR to the host."],
@@ -457,7 +457,7 @@ const CHAPTERS = [
   ]},
   { id: "growth", title: "Growing your local League", person: "Alex, Ben", shots: [
     ["nov09-current-invite-regulars", "Invite your regulars", "Ben can invite friends from the Bring your regulars prompt."],
-    ["nov09-883-blake-empty-time", "An empty time", "Too few players have saved those hours for a team match. Alex can invite a friend who plays then."],
+    ["nov09-883-blake-empty-time", "Too few players for a suggestion", "Too few players are looking for a team match at Alex’s Sunday start times. He can invite a friend who plays then."],
     ["dec05-group-chat-card","Challenge your group chat","The Bring your regulars card offers Invite friends or Challenge your group chat. A friend who joins and plays a match earns the inviter the Brought a friend badge."],
     ["nov10-drew-near-city", "Who plays near you", "Look up players and venues by city. The local goal of 20 players is not required to play singles."],
     ["nov09-current-growth-city", "City and venue progress in Friends", "The Friends page shows how the League is growing in the player’s city and at Practice Courts."],
@@ -478,7 +478,7 @@ const CHAPTERS = [
     ["nov10-settings-3c-lower-healthy", "Privacy and safety", "Privacy, account, safety and help actions appear farther down."],
     ["nov10-faa-notifications-top", "Notification choices", "Push is off on this phone. Email is on for recaps and nudges."],
     ["nov10-faa-notifications-lower", "Required safety notices", "The lower settings explain required account and safety notices."],
-    ["nov09-settings-times", "Your times", "Your times shows which days and hours the player has saved."],
+    ["nov09-settings-times", "Your times", "Your times shows the days and start times the player has saved."],
     ["nov10-saved-venues-3c", "Saved venues", "Practice Courts appears under Favorites."],
   ]},
   { id: "break", title: "Pause and return", person: "Alex", shots: [
