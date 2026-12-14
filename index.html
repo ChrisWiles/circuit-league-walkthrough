@@ -399,10 +399,10 @@ const CHAPTERS = [
     ["dec14-scan-to-play-qr", "One screen for everyone", "League › Scan to play shows your own QR code. One player hosts and scans everyone else; to join, show this QR to the host."],
     ["dec14-scan-to-play-host", "Hosting", "Below the QR, the host line explains the rules: two players play singles, four play doubles, the match is rated and you report the score after you play. The nearest League venue within half a mile fills in."],
     ["dec14-scan-to-play-venue-change", "Change the venue", "Tap the venue to pick another one or search by venue or city. When no venue is close, the host chooses one before scanning."],
-    ["dec14-scan-to-play-camera", "Scan players", "Scan players opens the camera. Whoever scans first becomes the host; there is no form to fill in first. (The simulator has no camera, so the viewfinder is black.)"],
+    ["dec14-scan-to-play-camera", "Scan players", "Scan players opens the camera. Whoever scans first becomes the host; there is no form to fill in first. Close is at the top right and the flashlight at the top left. If you already have a booked match then, the first scan is refused before anyone is added. (The simulator has no camera, so the viewfinder is black.)"],
     ["dec14-match-plan-scan-more", "The camera stays open", "After the first scan Riley lands on the Match plan with the camera still open. Two players is singles: scan 2 more for doubles, or close the camera to play singles."],
     ["dec14-match-plan-singles", "Two players: singles", "With Quinn added, the match plan is Men’s singles. Scan 2 more for doubles is offered, and Start stays off until the host answers the DUPR question."],
-    ["dec14-match-plan-three", "Three players", "A third player turns the plan toward doubles. The host scans one more player for doubles, or removes one for singles."],
+    ["dec14-match-plan-three", "Three players", "A third player makes the plan Doubles. The host, listed first, scans one more player for doubles or removes one for singles."],
     ["dec14-match-plan-doubles-choices", "Four players: doubles", "With four players the host picks Rotate partners or Set teams. DUPR has no answer yet: the host must choose Send to DUPR or Don’t send to DUPR, even when everyone has linked DUPR."],
     ["dec14-match-plan-set-teams", "Set teams", "Set teams keeps the same partner for every game. Under Your partner, Riley picks Quinn; the list shows Team A and Team B."],
     ["dec14-match-plan-ready", "Choose DUPR, then Start", "Riley chooses Send to DUPR and the plan is ready to start. Send to DUPR is unavailable when a player hasn’t linked DUPR."],
@@ -410,8 +410,8 @@ const CHAPTERS = [
   ]},
   { id: "scanned", title: "Being scanned", person: "Quinn, Pat", shots: [
     ["dec14-scan-to-play-guest-added", "Riley added you", "Quinn’s Scan to play screen shows that Riley added Quinn, offers View match and says Quinn can leave before the host starts."],
-    ["dec14-match-plan-guest-waiting", "Waiting for the host", "Guests see the same match plan with their team. Until the host picks, DUPR reads “The host hasn’t chosen yet.”"],
-    ["dec14-match-plan-cancelled-guest", "The host cancels a plan", "In a separate plan, Jordan cancels. Pat’s match plan shows who cancelled it and offers Back to League."],
+    ["dec14-match-plan-guest-waiting", "Waiting for the host", "Guests see the same match plan with their team, the host listed first. Until the host picks, DUPR reads “The host hasn’t chosen yet.”"],
+    ["dec14-match-plan-cancelled-guest", "The host cancels a plan", "In a separate plan, Jordan cancels. Pat’s match plan shows who cancelled it and offers Back to League; a closed plan no longer shows the skill-gap notice."],
   ]},
   { id: "challenges", title: "Challenge a friend", person: "Alex, Ben", shots: [
     ["nov10-direct-challenge-compose", "Choose a player and place", "Alex has chosen Ben and Practice Courts. Tapping the venue row reopens the court picker."],
