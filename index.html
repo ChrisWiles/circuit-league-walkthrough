@@ -139,7 +139,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   <h1>Circuit League, screen by screen</h1>
   <p class="lede">Follow Alex from a quiet local League to a first singles win. Tap any screen to open the viewer.</p>
   <p><a href="#first-match">First match</a> · <a href="#teams">Regular partners</a> · <a href="#scan">Play at the court</a> · <a href="#challenges">Challenge a friend</a> · <a href="#recovery">Troubleshooting</a></p>
-  <p>We refreshed 201 of 259 screens on December 11, added 9 Follow a player screens on December 12, and added 4 screens on December 13 for the early-area emails and the invite page a friend opens. Also on December 13 we added 7 screens and replaced 2 for Open rotating doubles, the one-week DUPR offer and the new leaderboard filters. On December 14 we refreshed 41 screens to show how match start times work. Screens marked “Earlier build” may show different controls.</p>
+  <p>We refreshed 201 of 259 screens on December 11, added 9 Follow a player screens on December 12, and added 4 screens on December 13 for the early-area emails and the invite page a friend opens. Also on December 13 we added 7 screens and replaced 2 for Open rotating doubles, the one-week DUPR offer and the new leaderboard filters. On December 14 we refreshed 41 screens to show how match start times work. Also on December 14 we rebuilt Join the League around the new first-time setup and added three screens for areas where few players are looking yet. Screens marked “Earlier build” may show different controls.</p>
   <div class="facts" id="facts"></div>
 </header>
 
@@ -168,7 +168,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 
 <script src="capture-assets.js?v=20261214c"></script>
 <script>
-const IMAGE_VERSION = '20261214c';
+const IMAGE_VERSION = '20261214d';
 const CHAPTERS = [
   { id: "first-match", title: "Alex’s first singles match", person: "Alex", shots: [
     ["dec11-first-city", "Who plays nearby?", "The goal is 20 local players. In an open area, two compatible singles players can already match."],
@@ -186,20 +186,22 @@ const CHAPTERS = [
     ["dec11-first-final", "See the result", "The final result shows who confirmed the score. Alex can start a rematch without entering the venue again."],
     ["dec11-first-again", "Play again", "Rematch carries over Ben and Practice Courts. Alex can pick a time or agree on one with Ben later."],
   ]},
-  { id: "join", title: "Join the League", person: "Alex", shots: [
-    ["dec05-welcome-signed-out","Signed out","Before signing in, the welcome screen offers a join code, a QR scan, nearby tournaments and Circuit League sign-up."],
-    ["nov10-join-landing", "Before you join", "The League tab offers year-round sign-up and a nearby-player lookup."],
-    ["nov10-join-how", "How you play", "Ben’s invitation appears above the formats. Alex chooses men’s rotating doubles to play with a different partner each game."],
-    ["dec13-join-how-open", "Men’s or Open", "Ticking Rotating doubles shows two chips. Men’s is picked for Alex. Open adds rotating matches with any mix of men and women."],
-    ["nov10-join-level", "Your level", "Alex can select a starting level or link a DUPR rating."],
-    ["nov10-join-venue", "Choose a venue", "Alex marks Practice Courts as a favorite venue."],
-    ["nov10-join-map", "Venues on a map", "A green marker shows the favorite court on the street map. Explore map opens a larger view."],
-    ["nov10-join-day-sheet", "Choose your start times", "Tap 7 AM, then 8:30 AM to select four Sunday start times in Japan Standard Time, including 7:30 and 8 AM."],
-    ["nov10-join-times", "Your times", "Sunday start times repeat each week. Circuit can book an 8:30 AM start even if the match runs past 8:30. Plan to stay about an hour after the start for 3 games, up to 2 hours for longer matches."],
-    ["nov10-join-terms", "Release and terms", "Alex reviews the League release and terms before joining."],
-    ["nov10-join-accepted", "Both accepted", "Both boxes are checked and Alex can join."],
-    ["nov10-join-success", "You’re in", "Circuit is looking for a rotating doubles match at Practice Courts with a Sunday start time from 7 to 8:30 AM. Alex can answer the optional referral question or tap Done."],
+  { id: "join", title: "Join the League", person: "Jordan", shots: [
+    ["dec14-welcome","Welcome","Before signing in, the welcome screen leads with Get matched with players near me. Tournament search, a join code and a QR scan sit below it."],
+    ["dec14-create-account","Create an account","Get matched opens account creation. After Sign Up, Jordan goes straight into League setup."],
+    ["dec14-join-before","Before you join","Gender and an optional photo are added right here, without leaving setup."],
+    ["dec14-join-gender-done","Gender added","Tapping Male marks the row Added. Setup stays on this step until Continue, so a photo can still be added first."],
+    ["dec14-join-how","How you play","Sam picks women’s singles. A friend’s invite code can also be added here."],
+    ["dec14-join-how-open","Men’s or Open","Ticking Rotating doubles shows two chips. Men’s is picked for Alex. Open adds rotating matches with any mix of men and women."],
+    ["dec14-join-level","Your level","Four levels, each with a short guide: 2.5 or lower, 3.0, 3.5 and 4.0 or higher. Linking DUPR is optional, and Skip for now starts around 3.0."],
+    ["dec14-join-venue","Choose a venue","Nearby courts are listed nearest first. Play here makes Urban Pickleball Club the favorite and sets the home area."],
+    ["dec14-join-map","Venues on a map","Map shows nearby courts around Anchorage. A green dot marks the favorite, and Explore map opens a larger view."],
+    ["dec14-join-times","Your times","Quick picks fill a usual week in one tap. Weekday evenings and Weekend mornings cover all seven days, and any day can still be changed on its own."],
+    ["dec14-join-terms","Release and terms","Both boxes must be checked to join."],
+    ["dec14-join-success","You’re in","Circuit starts looking for a first match. The confirmation recaps the format, the favorite venue and the weekly start times."],
     ["nov10-join-home", "Your League home", "The League tab shows the search for a first match."],
+    ["dec14-join-success-quiet","You’re in, in a new area","Few players are looking near Anchorage yet, so the confirmation says so and offers Invite friends."],
+    ["dec14-join-home-quiet","League home in a new area","While the area is quiet, Next match leads with Invite friends. Matchmaking stays on."],
   ]},
   { id: "home", title: "League home", person: "Alex", shots: [
     ["nov10-home-needs-next", "Your next League match", "Open the League tab to see whether matchmaking has found a game."],
@@ -209,6 +211,7 @@ const CHAPTERS = [
     ["nov09-current-booked-home", "Current and upcoming matches", "League home shows the current match and a separate upcoming booking."],
     ["dec05-home-cancelled-challenge","After a cancellation","Riley cancelled their singles match, so the latest match is marked Cancelled by Riley P. Matchmaking stays on, and Challenge is the highlighted way to play someone Jordan already knows."],
     ["dec05-home-waiting-on","Waiting on the other player","Riley’s Sunday 1 AM offer shows Waiting on Quinn W. until Quinn answers. Riley’s own cancelled match sits below it."],
+    ["dec14-home-quiet-denver","Nobody to play yet","Three players are looking in Denver, but fewer than three play women’s singles at Dana’s court. Next match still leads with Invite friends."],
   ]},
   { id: "search", title: "Your matchmaking search", person: "Alex", shots: [
     ["nov17-search-details-top", "What Circuit looks for", "Alex opens his rotating doubles search. Circuit looks for players near his level who share a venue and a start time with him. He can change his categories, venues or start times here."],

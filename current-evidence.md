@@ -1,12 +1,12 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 282 screens across 30 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 285 screens across 30 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
 ## What the captures show
 
-- The venue map uses Apple MapKit on the locally installed iOS development client. [Choosing a court on the map](./#shot-nov10-join-map)
+- The venue map in setup uses Google Maps on the locally installed iOS development client. [Choosing a court on the map](./#shot-dec14-join-map)
 
 - Alex saves four Sunday start times in Tokyo, 7, 7:30, 8 and 8:30 AM. A match starting at 8:30 can finish later. Plan to stay about an hour after the start for 3 games, up to 2 hours for longer matches. [Choosing start times](./#shot-nov10-times-wip-picked)
 - Alex reports three rotating doubles games. Ben’s review screen shows the results from his side, followed by the confirmed match. [Reviewing a score](./#shot-nov10-faa-rotating-review)
