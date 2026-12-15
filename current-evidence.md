@@ -1,8 +1,18 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 285 screens across 30 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 290 screens across 31 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
+
+## December 14 · Playing with friends
+
+[Host a match](index.html#scan) · [Join from a message](index.html#scanned) · [Record games](index.html#record-games)
+
+Sixteen iPhone simulator screens and three 390 px Chromium frames replace the two [earlier camera chapters](archive-before-play-links.html#scan). Captures used local changes on `f5870b46a` during development of `0e8761674`. The app and backend have separate release steps.
+
+Cal joined in the app. Taylor registered in a local browser with automatic verification, accepted the link and signed in on the simulator. Quick sign-up opened without another tap on the link. The roster included two other players added by authenticated local calls. These are separate runs. The browser frames use an iPhone store link in the local configuration. Store installation, real email delivery, Android and live DUPR were outside this walkthrough.
+
+In the scoring run Alex sent one game, then three, then six. The database held ten pending results across three lineups. Starting another match opened a new plan at Practice Courts. No opponent confirmed these sample scores. The local fixture sweep left no users, plans or matches.
 
 ## What the captures show
 
@@ -10,7 +20,7 @@ The app has five main destinations. Home brings together a player’s current to
 
 - Alex saves four Sunday start times in Tokyo, 7, 7:30, 8 and 8:30 AM. A match starting at 8:30 can finish later. Plan to stay about an hour after the start for 3 games, up to 2 hours for longer matches. [Choosing start times](./#shot-nov10-times-wip-picked)
 - Alex reports three rotating doubles games. Ben’s review screen shows the results from his side, followed by the confirmed match. [Reviewing a score](./#shot-nov10-faa-rotating-review)
-- Some examples start from prepared standings, awards or provider records. The Scan to play screens add scanned players through the same host calls the camera makes, because the simulator has no camera. Camera recognition, provider delivery and physical attendance require separate verification.
+- Some examples start from prepared standings, awards or provider records. The archived Scan to play screens add scanned players through the same host calls the camera makes, because the simulator has no camera. Camera recognition, provider delivery and physical attendance require separate verification.
 
 The settings and venues examples use a local service failure. After service was restored, Try again reopened each screen. The recap, conduct, chat and match examples use unavailable links opened in the signed-in app. [Errors and unavailable links](./#recovery)
 
