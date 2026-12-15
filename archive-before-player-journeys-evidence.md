@@ -1,0 +1,84 @@
+# Circuit League iPhone captures
+
+The walkthrough covers 290 screens across 31 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+
+The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
+
+## December 14 · Playing with friends
+
+[Host a match](archive-before-player-journeys.html#scan) · [Join from a message](archive-before-player-journeys.html#scanned) · [Record games](archive-before-player-journeys.html#record-games)
+
+Sixteen iPhone simulator screens and three 390 px Chromium frames replace the two [earlier camera chapters](archive-before-play-links.html#scan). Captures used local changes on `f5870b46a` during development of `0e8761674`. The app and backend have separate release steps.
+
+Cal joined in the app. Taylor registered in a local browser with automatic verification, accepted the link and signed in on the simulator. Quick sign-up opened without another tap on the link. The roster included two other players added by authenticated local calls. These are separate runs. The browser frames use an iPhone store link in the local configuration. Store installation, real email delivery, Android and live DUPR were outside this walkthrough.
+
+In the scoring run Alex sent one game, then three, then six. The database held ten pending results across three lineups. Starting another match opened a new plan at Practice Courts. No opponent confirmed these sample scores. The local fixture sweep left no users, plans or matches.
+
+## What the captures show
+
+- The venue map in setup uses Google Maps on the locally installed iOS development client. [Choosing a court on the map](archive-before-player-journeys.html#shot-dec14-join-map)
+
+- Alex saves four Sunday start times in Tokyo, 7, 7:30, 8 and 8:30 AM. A match starting at 8:30 can finish later. Plan to stay about an hour after the start for 3 games, up to 2 hours for longer matches. [Choosing start times](archive-before-player-journeys.html#shot-nov10-times-wip-picked)
+- Alex reports three rotating doubles games. Ben’s review screen shows the results from his side, followed by the confirmed match. [Reviewing a score](archive-before-player-journeys.html#shot-nov10-faa-rotating-review)
+- Some examples start from prepared standings, awards or provider records. The archived Scan to play screens add scanned players through the same host calls the camera makes, because the simulator has no camera. Camera recognition, provider delivery and physical attendance require separate verification.
+
+The settings and venues examples use a local service failure. After service was restored, Try again reopened each screen. The recap, conduct, chat and match examples use unavailable links opened in the signed-in app. [Errors and unavailable links](./#recovery)
+
+## Image provenance
+
+The first chapter adds 14 reviewed iOS Simulator screens from the December 11 local build based on `c2bf15804`. The manifest records working changes for these frames. Alex joined on a local stack. Two active searches produced one booking. The fixture moved the match into the reporting window. Alex submitted three games from the simulator and the other account confirmed through an authenticated test client. The images show a development preview. The store build may differ.
+
+### December 11 refresh
+
+181 screens were recaptured in the iOS development client based on `2eb11ecfa` with local changes. The capture run used the original walkthrough’s fictional scenarios on an isolated local database with current migrations. Test dates were moved forward for time-sensitive examples. Each screen was reviewed against its caption. These examples combine separate sessions in a development build. The App Store version may differ.
+
+The six recovery screens use the December 11 build based on `04efb610f` with local changes. Pat represents separate fictional accounts.
+
+### December 13 emails and invite page
+
+Four screens in Growing your local League show the early-area emails and the web invite page, from `f95db8176` on main. The emails were rendered from the `process-outbox` templates with fictional data and photographed in a 402-point phone-width browser in dark mode; they show what the template produces, not a delivered email or a particular mail app. The invite page was opened signed out in Chromium emulating an iPhone against a local stack with a fictional League member. Sending times (9 AM local) and the once-ever rules come from the database tests, not from these images.
+
+### December 13 Open doubles, DUPR offer and leaderboard filters
+
+Eight screens come from the iPhone app on `908ee7994` (main), with no local code changes, on the Circuit Guide Audit simulator in Dark appearance with Default text. Six are new and two replace the earlier League settings How you play and Add a format screens. They show the Open chip for rotating doubles in setup and League settings, the one-week DUPR offer in Needs you with its sheet, the notice after Yes, this week and the search setting it changes, the leaderboard filters with Singles, Doubles and Team doubles, and the empty Open doubles board. To show the DUPR offer, the fictional player's search was set locally to Don't send to DUPR with its start time moved back past a day. The images do not show Monday's reset; that rule comes from the database tests.
+
+### December 14 Scan to play as one screen
+
+Fourteen screens were captured from the iPhone app on `70cb2e042` (main, PR 442), with no local code changes, on the Circuit Guide Audit simulator in Dark appearance with Default text. Scan to play is now one screen for everyone: your QR code, a host line, the nearest venue and Scan players. Whoever scans first hosts, the match plan follows the headcount (two players singles, four doubles), and the host must choose Send to DUPR or Don't send to DUPR before Start. Riley hosts Quinn, Blake and Harper at Urban Pickleball Club; a separate cancelled plan is seen by Pat. The simulator location was set 0.2 mi from the venue. Scans were entered with each player's real local code through `create_league_scan_session` and `add_league_scan_player`, the calls the camera makes, so camera recognition was not exercised. The players were marked DUPR-linked in the local database for these captures and restored afterwards. Ten earlier Scan screens (the create-a-plan form, the four-place roster, the old guest review and start, My QR, and the old added and cancelled guest screens) were retired; their named links open the [archived gallery](archive-before-one-screen-scan.html).
+
+Nine of those fourteen were recaptured the same day on `59ca6f5a8` (main, PR 443), the same way: both scanner cameras, now with Close and the flashlight visible, and seven Match plan screens, now with the host listed first, a three-player plan reading Doubles, one DUPR line for guests, and no skill-gap notice on a cancelled plan. Five still show `70cb2e042`: the QR, host line, venue change, started match and guest added screens, which PR 443 did not change. PR 443 also refuses a host's first scan when the host has another booked match; that refusal was checked through `create_league_scan_session` and is described under Scan players, not pictured.
+
+### December 14 match start times
+
+We replaced 41 screens using app commit `322bbcbd0` on main, including PR 438. The installed iPhone 17 Pro development client ran the unmodified app on iOS 26.4 in Dark appearance with Default text. The capture runner reported local stack configuration drift, so we used manual simulator controls, visually reviewed each replacement and recorded acceptance and both image hashes in the manifest.
+
+Separate fictional accounts on an isolated local stack demonstrate recurring starts, a single 8 AM start for one week, a 6 PM suggestion and partners sharing just one start. The search history, inactivity pause and one-week suggestion were prepared locally. The matcher produced the singles booking and the team offer. The first refresh did not exercise the Sunday setup rollover.
+
+### December 14 wording and phone buttons
+
+We replaced 30 screens after the wording changes in `f82557301` (PR 452). These include 26 iPhone screens and three local email previews from that revision. The invite page uses `dddab81fb` (PR 453), which also makes the League download and open buttons fill the phone column. The later web-only change leaves the iPhone and email sources unchanged. We reviewed each replacement before accepting it.
+
+The simulator used the same Dark and Default profile and manual capture process. The one-week DUPR choice used a fictional linked profile and prepared local settings. Chromium rendered the email templates and a phone-sized invite page with fictional preview data. No emails were sent or store installs attempted.
+
+A mobile setup test checked Sunday at 11:59 PM and Monday at midnight in Chicago. With only a Tuesday 8 AM start saved, setup showed and confirmed the same week and revision on both sides of midnight. The test used a controlled clock and week responses. It did not run a live server through midnight.
+
+### December 14 button review
+
+We reviewed all 282 screens and replaced 14 using the source in `deab4f867` (PR 454). Twelve iPhone captures show the current welcome screen, match searches, team invitation, suggested starts and day picker. Selected starts have checkmarks, while Save times stays filled. Update times leaves space for the menu when a search is active. Two local email previews show the full-width Invite friends and Start matchmaking buttons.
+
+We used the same manual simulator process, fictional data and Dark appearance with Default text. Each replacement was visually reviewed. The email previews used Chromium at phone width. Email clients without responsive styling may display compact links. No messages were sent.
+
+### Earlier examples
+
+52 screens retain their earlier captures. The [per-image manifest](current-captures.json) records the source revision, actor, stage, and original and published image hashes for each example.
+
+- 17 from `8498cbace`
+- 29 from `b9ce43848`
+- 3 from `1fc33ae8c`
+- 3 from `2d0fd6f76`
+
+[Original gallery](archive-20261110.html) · [Earlier draft](archive-20261110-draft.html) · [Previous progress gallery](archive-20261110-progress.html)
+
+## Follow a player (December 12)
+
+Nine Follow screens were captured on December 12 from the Circuit app at its local revision, on the same iPhone 17 Pro simulator profile (iOS 26.4, Dark, Default text). The spectator screens follow Harper Adams in Summer Slam and Emily Larson's live match in the Texas State Championship; the count screens show Jordan with two League followers. Follower counts were seeded locally. Push delivery and the signed-out (one-tournament) follow were not captured. The League Followers list screen was retired because the app now shows only a follower count; its named link opens the earlier gallery.

@@ -55,7 +55,8 @@ manifest.screens = chapters.flatMap(chapter => chapter.shots.map(([id, title]) =
   if (capture && sha256 !== capture.sha256) throw new Error(`Published capture changed: ${id}`);
   return { n: 0, chapter: chapter.title, person: capture?.actor ?? chapter.person,
     title, file, source: `${id}.png`,
-    status: capture ? 'reviewed-native-capture' : 'earlier-reference',
+    status: !capture ? 'earlier-reference'
+      : capture.profile?.split('-').includes('web') ? 'reviewed-web-capture' : 'reviewed-native-capture',
     ...(capture ? { capture } : {}), sha256 };
 }));
 manifest.screens.forEach((row, index) => row.n = index + 1);
@@ -63,4 +64,5 @@ manifest.count = manifest.screens.length;
 manifest.capturedOn = new Date().toISOString().slice(0, 10);
 manifest.appBase = 'The screens come from separate local player journeys. Each entry identifies its source and review status.';
 manifest.freshReplacements = manifest.screens.filter(row => row.capture).length;
+manifest.reviewedNativeCaptures = manifest.screens.filter(row => row.status === 'reviewed-native-capture').length;
 writeFileSync(join(root, 'current-captures.json'), JSON.stringify(manifest, null, 1) + '\n');

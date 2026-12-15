@@ -2,7 +2,7 @@
 
 [Open the tour](https://chriswiles.github.io/circuit-league-walkthrough/).
 
-The gallery covers joining, courts and times, matchmaking, chat, results, standings, teams, playing with friends, challenges, following players and recovery. The gallery contains 290 screenshots across 31 chapters. There are 283 iPhone app screens and seven email or browser frames. Each image records its app revision. The manifest identifies local changes on refreshed frames and includes patch fingerprints where available. See [capture evidence](current-evidence.md) and [the per-image manifest](current-captures.json) for current counts and limits.
+The first 6 chapters show the updated League experience. The tour includes 302 screenshots across 36 chapters, with 295 iPhone app screens and 7 browser or email frames. Each image records its app revision. The manifest identifies local changes on refreshed frames and includes patch fingerprints where available. See [capture evidence](current-evidence.md) and [the per-image manifest](current-captures.json) for current counts and limits.
 
 The images use fictional local data on retained iPhone 17 Pro simulators, iOS 26.4, Dark appearance and Default app text. Chapters combine separate journeys. They do not establish production gameplay or external provider delivery.
 
