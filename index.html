@@ -167,7 +167,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261215b"></script>
+<script src="capture-assets.js?v=20261215c"></script>
 <script>
 const IMAGE_VERSION = '20261215b';
 const CHAPTERS = [
@@ -198,7 +198,9 @@ const CHAPTERS = [
     ["dec15-sent","Wait for confirmation","The scores count when an opponent confirms or the review deadline passes. Alex can finish, play another rotation or start a new match with different players."],
   ]},
   { id: "timeline", title: "My matches", person: "Alex Player", shots: [
-    ["dec15-pending","Check the score at a glance","Alex went 2–1. His teams scored 31 and allowed 25. Divide the six-point difference by 56 total points to get +10.7% PD. Score sent means the result is pending. You can already open the match and tap Follow beside a partner or opponent."],
+    ["dec15-pending","Check the score at a glance","Alex went 2–1. His teams scored 31 and allowed 25. Divide the six-point difference by 56 total points to get +10.7% PD. Score sent means the result is pending. Open the match to see who played."],
+    ["dec15-pending-follow","Follow before the score counts","Alex is waiting for an opponent to confirm. Under Players, he can tap Follow beside Ben, Cal or Dan. The three dots open Report and Block."],
+    ["dec15-pending-following","Ben is now in Following","Alex tapped Follow beside Ben. The score is still pending. Alex can find Ben under League → Friends → Following."],
     ["dec15-celebration","Share a confirmed win","Once the result is confirmed, Alex can share a card with the three scores."],
     ["dec15-matches","Find bookings and results by date","Tonight’s singles booking sits above Now. The morning rotation is final. Share match history creates a public link that stays up to date with confirmed results. Pending scores stay private."],
     ["dec15-public-history","What the link shows","Anyone with Alex’s link can see his confirmed scores. The three games count as two wins and one loss in one match. The link updates as more results become final."],
@@ -581,7 +583,7 @@ CHAPTERS.forEach((c, ci) => {
       <span class="num">${n}${earlier ? ' · Earlier build' : ''}</span><h3>${t}</h3><p>${d}${capture ? '' : ' · Earlier reference · refresh pending'}</p>`;
     if (file === 'dec15-pending') {
       const link = document.createElement('a');
-      link.href = '#shot-nov10-follow-after-match';
+      link.href = '#shot-dec15-pending-follow';
       link.textContent = 'See where to tap Follow';
       el.querySelector('p').append(' ', link);
     }

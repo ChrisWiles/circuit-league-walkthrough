@@ -4468,15 +4468,16 @@
     "review": "accepted"
   },
   "dec15-pending": {
-    "file": "img/captures/193721dab/dec15-pending-d2687253c831.webp",
-    "sourceHead": "193721dabdc6dd7d7c28b564f033beef3352b15c",
+    "file": "img/captures/56d3547b6/dec15-pending-b0d1375e6efc.webp",
+    "sourceHead": "56d3547b6e688bff08a7b7d82783883865de76d1",
+    "appSourcePatchHash": "26cf7da98fd980ac39b2c6ff380cd091eb0c0dfe1529d43a4b175b632514fdbf",
     "localWorkingChanges": true,
     "stage": "pending",
     "actor": "Alex Player",
-    "capturedAt": "2026-12-15T15:44:24.143Z",
-    "evidenceLevel": "Alex Player used fictional local data on an iOS 26.4 simulator at 402 × 874 points, Dark appearance and Default text. The examples use separate match states. Push delivery, physical QR recognition, release builds and live DUPR were outside this walkthrough.",
-    "originalSha256": "d2687253c8314cd95557253e62892b2bf587f1e98a1eea3b6eb0ea63243c6dcc",
-    "sha256": "df870be90fe2cd6a7447d34823be4c35415ed0a51b233723725588ae2125e0af",
+    "capturedAt": "2026-12-15T19:30:46.442Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with fictional players. Alex reported a rotating doubles score on the local server. The same match remains pending before and after following. Unrelated local account edits are present.",
+    "originalSha256": "b0d1375e6efc68f00940266e8a200f4286d01a6c27b358506a665222ab07dff4",
+    "sha256": "d1a6f824fb936aa862821fdc4ded2881fac8c14ac1457ba59c3c4cc449f01415",
     "profile": "ios-dark-default",
     "review": "accepted"
   },
@@ -4711,6 +4712,34 @@
     "originalSha256": "01be955ac4a6ed4ac6783a639108807990cd0cf0b4af245a9ac73479b0aecb0f",
     "sha256": "626b3615e5207abb4c2c986cc02ca50dc00ada9d5a6f7f4d181a01f84f068b9e",
     "profile": "web-dark-390",
+    "review": "accepted"
+  },
+  "dec15-pending-follow": {
+    "file": "img/captures/56d3547b6/dec15-pending-follow-af135817d6d2.webp",
+    "sourceHead": "56d3547b6e688bff08a7b7d82783883865de76d1",
+    "appSourcePatchHash": "26cf7da98fd980ac39b2c6ff380cd091eb0c0dfe1529d43a4b175b632514fdbf",
+    "localWorkingChanges": true,
+    "stage": "pending-follow",
+    "actor": "Alex Player",
+    "capturedAt": "2026-12-15T19:30:32.033Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with fictional players. Alex reported a rotating doubles score on the local server. The same match remains pending before and after following. Unrelated local account edits are present.",
+    "originalSha256": "af135817d6d2999ba893685af1695d1fba282ee79f320928656fc838d463687d",
+    "sha256": "fb1c66c81ddc17ae6ca74fc694289f3f51248a168f8a4cd2850214e8197b7657",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec15-pending-following": {
+    "file": "img/captures/56d3547b6/dec15-pending-following-d875f810be17.webp",
+    "sourceHead": "56d3547b6e688bff08a7b7d82783883865de76d1",
+    "appSourcePatchHash": "26cf7da98fd980ac39b2c6ff380cd091eb0c0dfe1529d43a4b175b632514fdbf",
+    "localWorkingChanges": true,
+    "stage": "pending-following",
+    "actor": "Alex Player",
+    "capturedAt": "2026-12-15T19:30:40.743Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with fictional players. Alex reported a rotating doubles score on the local server. The same match remains pending before and after following. Unrelated local account edits are present.",
+    "originalSha256": "d875f810be17e3009e4ec251f1b234bdc19522468cc3cd51b252177644ec202b",
+    "sha256": "fc141e4082291f2b321efb6da21852c465774c581b7ccfb34cf97eb919d1dca7",
+    "profile": "ios-dark-default",
     "review": "accepted"
   }
 }

@@ -1,6 +1,6 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 306 screens across 36 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 308 screens across 36 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
@@ -8,7 +8,9 @@ The app has five main destinations. Home brings together a player’s current to
 
 [League home](index.html#home) · [Find a game](index.html#find-game) · [Play now with friends](index.html#play-now) · [Score a rotation](index.html#rotation-scores) · [My matches](index.html#timeline) · [Club and Friends standings](index.html#live-standings)
 
-We reviewed 20 new captures from `2a0ddf65d` on December 15. Fifteen came from the iPhone simulator and five from Chrome at 390 × 844. The first 19 screens retain the earlier local build at `193721dab`. The remaining screens in the first six chapters show the new game record and public history. Each screenshot has its own source revision in the [manifest](current-captures.json).
+[Follow before the score counts](index.html#shot-dec15-pending-follow) shows the match Alex opens from My matches. The three screenshots from `56d3547b6` show the same rotation at 1:28 PM. After Alex tapped Follow, the local server listed Ben in Following and still reported the result as pending. The confirmed result comes from a separate run.
+
+We reviewed 20 new captures from `2a0ddf65d` on December 15. Fifteen came from the iPhone simulator and five from Chrome at 390 × 844. Other screens retain their earlier builds. Each screenshot has its own source revision in the [manifest](current-captures.json).
 
 Alex’s teams scored 11–8, 9–11 and 11–6 in a local rotation. Ben confirmed the result. We checked the standings, season, shared games and signed-out history against those scores. Alex went 2–1 with a six-point lead across 56 points (+10.7%). The score-entry and confirmed examples use separate runs with the same lineups and scores.
 
