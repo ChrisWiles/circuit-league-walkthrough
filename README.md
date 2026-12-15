@@ -2,11 +2,13 @@
 
 [Open the tour](https://chriswiles.github.io/circuit-league-walkthrough/).
 
-Start with [joining by link](https://chriswiles.github.io/circuit-league-walkthrough/#scanned), [public match history](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec15-public-history) or [game records](https://chriswiles.github.io/circuit-league-walkthrough/#live-standings). The tour includes 308 screenshots across 36 chapters, with 299 iPhone app screens and 9 browser or email frames. Each image records its app revision. The manifest identifies local changes on refreshed frames and includes patch fingerprints where available. See [capture evidence](current-evidence.md) and [the per-image manifest](current-captures.json) for current counts and limits.
+Start with [tonight’s available starts](https://chriswiles.github.io/circuit-league-walkthrough/#matching-times), [whose QR to scan](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec15-host-or-join) or [an unsent challenge](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec15-keep-editing).
+
+See also [joining by link](https://chriswiles.github.io/circuit-league-walkthrough/#scanned), [public match history](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec15-public-history) or [game records](https://chriswiles.github.io/circuit-league-walkthrough/#live-standings). The tour includes 323 screenshots across 37 chapters, with 314 iPhone app screens and 9 browser or email frames. Each image records its app revision. The manifest identifies local changes on refreshed frames and includes patch fingerprints where available. See [capture evidence](current-evidence.md) and [the per-image manifest](current-captures.json) for current counts and limits.
 
 The images use fictional local data on retained iPhone 17 Pro simulators, iOS 26.4, Dark appearance and Default app text. Chapters combine separate journeys. They do not establish production gameplay or external provider delivery.
 
-Tap an image for the viewer; use arrows, swipes and Escape. Named links use `#shot-<image-id>`. Older numbered links such as `#s12` open the original archived gallery. Preserve archived HTML, manifests and image assets.
+Tap an image to open the viewer. On a phone, tap **Details** to read the caption while swiping between screens. On a keyboard, use the arrow keys and Escape. Named links use `#shot-<image-id>`. Older numbered links such as `#s12` open the original archived gallery. Preserve archived HTML, manifests and image assets.
 
 ## Refreshing images
 
