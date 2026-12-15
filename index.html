@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Circuit League Walkthrough</title>
-<meta name="description" content="Circuit League on iPhone, screen by screen: joining, match offers, chat, scores, leaderboards, recaps, teams, Scan to play, settings and safety.">
+<meta name="description" content="Circuit League on iPhone, screen by screen: joining, match offers, chat, scores, leaderboards, recaps, teams, playing with friends, settings and safety.">
 <link rel="canonical" href="https://chriswiles.github.io/circuit-league-walkthrough/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -138,8 +138,8 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   <span class="eyebrow">Circuit Pickleball · Circuit League · iPhone</span>
   <h1>Circuit League, screen by screen</h1>
   <p class="lede">Follow Alex from a quiet local League to a first singles win. Tap any screen to open the viewer.</p>
-  <p><a href="#first-match">First match</a> · <a href="#teams">Regular partners</a> · <a href="#scan">Play at the court</a> · <a href="#challenges">Challenge a friend</a> · <a href="#recovery">Troubleshooting</a></p>
-  <p>We refreshed 201 of 259 screens on December 11, added 9 Follow a player screens on December 12, and added 4 screens on December 13 for the early-area emails and the invite page a friend opens. Also on December 13 we added 7 screens and replaced 2 for Open rotating doubles, the one-week DUPR offer and the new leaderboard filters. On December 14 we refreshed 41 screens to show how match start times work. Also on December 14 we rebuilt Join the League around the new first-time setup and added three screens for areas where few players are looking yet. Screens marked “Earlier build” may show different controls.</p>
+  <p><a href="#first-match">First match</a> · <a href="#teams">Regular partners</a> · <a href="#scan">Host a match</a> · <a href="#scanned">Join from a message</a> · <a href="#record-games">Record games</a> · <a href="#challenges">Challenge a friend</a> · <a href="#recovery">Troubleshooting</a></p>
+  <p>New in this preview: share a match link, join after creating an account, and record games one at a time. These screens show a local build. Your installed version may look different.</p>
   <div class="facts" id="facts"></div>
 </header>
 
@@ -166,7 +166,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261214c"></script>
+<script src="capture-assets.js?v=20261214-play"></script>
 <script>
 const IMAGE_VERSION = '20261214d';
 const CHAPTERS = [
@@ -398,23 +398,30 @@ const CHAPTERS = [
     ["nov09-883-alex-team-confirm", "Confirm your partner", "Alex sees that Ben accepted the link and how long he has to confirm their partnership."],
     ["nov09-883-alex-team-formed", "You’re a team", "Alex and Ben are partners. They share Practice Courts and can add start times for this week."],
   ]},
-  { id: "scan", title: "Scan to play", person: "Riley, Quinn, Blake, Harper", shots: [
-    ["dec14-scan-to-play-qr", "One screen for everyone", "League › Scan to play shows your own QR code. One player hosts and scans everyone else; to join, show this QR to the host."],
-    ["dec14-scan-to-play-host", "Hosting", "Below the QR, the host line explains the rules: two players play singles, four play doubles, the match is rated and you report the score after you play. The nearest League venue within half a mile fills in."],
-    ["dec14-scan-to-play-venue-change", "Change the venue", "Tap the venue to pick another one or search by venue or city. When no venue is close, the host chooses one before scanning."],
-    ["dec14-scan-to-play-camera", "Scan players", "Scan players opens the camera. Whoever scans first becomes the host; there is no form to fill in first. Close is at the top right and the flashlight at the top left. If you already have a booked match then, the first scan is refused before anyone is added. (The simulator has no camera, so the viewfinder is black.)"],
-    ["dec14-match-plan-scan-more", "The camera stays open", "After the first scan Riley lands on the Match plan with the camera still open. Two players is singles: scan 2 more for doubles, or close the camera to play singles."],
-    ["dec14-match-plan-singles", "Two players: singles", "With Quinn added, the match plan is Men’s singles. Scan 2 more for doubles is offered, and Start stays off until the host answers the DUPR question."],
-    ["dec14-match-plan-three", "Three players", "A third player makes the plan Doubles. The host, listed first, scans one more player for doubles or removes one for singles."],
-    ["dec14-match-plan-doubles-choices", "Four players: doubles", "With four players the host picks Rotate partners or Set teams. DUPR has no answer yet: the host must choose Send to DUPR or Don’t send to DUPR, even when everyone has linked DUPR."],
-    ["dec14-match-plan-set-teams", "Set teams", "Set teams keeps the same partner for every game. Under Your partner, Riley picks Quinn; the list shows Team A and Team B."],
-    ["dec14-match-plan-ready", "Choose DUPR, then Start", "Riley chooses Send to DUPR and the plan is ready to start. Send to DUPR is unavailable when a player hasn’t linked DUPR."],
-    ["dec14-scan-match-started", "The match plan becomes a match", "Start match books the team doubles match at Urban Pickleball Club now, with check-in, directions and match chat. Scores are reported after play."],
+  { id: "scan", title: "Host a match", person: "Cal, Alex", shots: [
+    ["play-home", "Play at the court", "Open League. Tap Host a match to invite friends, or Join a match to scan a host’s QR code."],
+    ["play-host", "Choose the venue", "Alex checks Practice Courts and taps Create match. The group can play singles with two players or doubles with four."],
+    ["play-copy", "Share one link with the group", "Alex copies the link for the group chat. With three players on the roster, one more can join for doubles."],
+    ["play-manage", "Control the invitation", "Replace and share creates a new link. Disable link stops the old one. Everyone already on the roster keeps their spot."],
   ]},
-  { id: "scanned", title: "Being scanned", person: "Quinn, Pat", shots: [
-    ["dec14-scan-to-play-guest-added", "Riley added you", "Quinn’s Scan to play screen shows that Riley added Quinn, offers View match and says Quinn can leave before the host starts."],
-    ["dec14-match-plan-guest-waiting", "Waiting for the host", "Guests see the same match plan with their team, the host listed first. Until the host picks, DUPR reads “The host hasn’t chosen yet.”"],
-    ["dec14-match-plan-cancelled-guest", "The host cancels a plan", "In a separate plan, Jordan cancels. Pat’s match plan shows who cancelled it and offers Back to League; a closed plan no longer shows the skill-gap notice."],
+  { id: "scanned", title: "Join from a message", person: "Taylor, Cal", shots: [
+    ["play-preview", "Open the link", "Taylor checks who invited them and when the plan closes. Opening the page leaves the spot available."],
+    ["play-direct", "Already have the app?", "Cal opens Circuit from the message and taps Join match. No camera or venue selection is needed."],
+    ["play-accept", "New to Circuit?", "Taylor creates an account in the browser. Tapping Join match before installing saves this invitation to that account."],
+    ["play-saved", "Use the same account", "Taylor can now install Circuit and sign in. The roster can still fill up before Taylor finishes joining."],
+    ["play-newuser", "Resume in the app", "Circuit opens Quick sign-up for the saved match. Taylor can leave matchmaking preferences for later."],
+    ["play-checked", "Finish joining", "Taylor chooses a starting level, reviews the release and terms, then taps Join match. Linking DUPR is optional."],
+    ["play-newseat", "Check the roster", "Taylor takes the fourth spot. Alex is hosting. Players can leave through the menu before the match starts."],
+  ]},
+  { id: "record-games", title: "Record games with friends", person: "Alex", shots: [
+    ["play-team", "Pick the first partner", "In another match, Alex chooses Ben as a partner and keeps scores in League. The host starts when everyone is ready."],
+    ["play-record", "Record the first game", "After playing, Alex taps Record game 1 below the teams. Scores can go in together or one at a time."],
+    ["play-sent", "Send just one score", "Alex sends 11–8. The other side can confirm it. Alex can stop here or record game 2 right away."],
+    ["play-partners", "Change partners", "Alex selects Dan for game 2. The first game stays with Ben."],
+    ["play-keep", "Keep the same teams", "Game 3 starts with Dan again. Alex can send the two new scores now or add game 4."],
+    ["play-four", "Continue after game four", "Alex switched to Lee for the fourth game. Record game 5 keeps this group together. A different player needs a new match."],
+    ["play-ten", "Keep playing after ten", "Start a new match opens a fresh roster at the same venue. Invite everyone again. The first ten games keep their scores and teams."],
+    ["play-results", "Share match history", "Match history opens on Active. Share match history creates a separate public link to confirmed results this season. This pending score stays private."],
   ]},
   { id: "challenges", title: "Challenge a friend", person: "Alex, Ben", shots: [
     ["nov10-direct-challenge-compose", "Choose a player and place", "Alex has chosen Ben and Practice Courts. Tapping the venue row reopens the court picker."],
@@ -639,6 +646,26 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
   if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
 });
+// Preserve links to the earlier camera-first walkthrough.
+const PRE_LINK_SHOTS = new Set([
+  "dec14-scan-to-play-qr",
+  "dec14-scan-to-play-host",
+  "dec14-scan-to-play-venue-change",
+  "dec14-scan-to-play-camera",
+  "dec14-match-plan-scan-more",
+  "dec14-match-plan-singles",
+  "dec14-match-plan-three",
+  "dec14-match-plan-doubles-choices",
+  "dec14-match-plan-set-teams",
+  "dec14-match-plan-ready",
+  "dec14-scan-match-started",
+  "dec14-scan-to-play-guest-added",
+  "dec14-match-plan-guest-waiting",
+  "dec14-match-plan-cancelled-guest"
+]);
+if (location.hash.startsWith('#shot-') && PRE_LINK_SHOTS.has(location.hash.slice(6))) {
+  location.replace(`archive-before-play-links.html${location.hash}`);
+}
 // Named links from the 239-image interim publication keep their original captures.
 const ARCHIVED_SCAN_SHOTS = new Set(['nov10-scan-waiting-current', 'nov10-scan-guest-confirmed-current',
   // The League Followers list was replaced by a follower count when Follow a player shipped.
