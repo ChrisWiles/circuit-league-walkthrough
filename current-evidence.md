@@ -1,6 +1,6 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 302 screens across 36 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 306 screens across 36 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
@@ -8,7 +8,11 @@ The app has five main destinations. Home brings together a player’s current to
 
 [League home](index.html#home) · [Find a game](index.html#find-game) · [Play now with friends](index.html#play-now) · [Score a rotation](index.html#rotation-scores) · [My matches](index.html#timeline) · [Club and Friends standings](index.html#live-standings)
 
-The first 6 chapters contain 29 reviewed iPhone screenshots from `193721dab` with local changes. Alex Player used fictional local data on an iOS 26.4 simulator at 402 × 874 points, Dark appearance and Default text. The examples use separate match states. Push delivery, physical QR recognition, release builds and live DUPR were outside this walkthrough.
+We reviewed 20 new captures from `2a0ddf65d` on December 15. Fifteen came from the iPhone simulator and five from Chrome at 390 × 844. The first 19 screens retain the earlier local build at `193721dab`. The remaining screens in the first six chapters show the new game record and public history. Each screenshot has its own source revision in the [manifest](current-captures.json).
+
+Alex’s teams scored 11–8, 9–11 and 11–6 in a local rotation. Ben confirmed the result. We checked the standings, season, shared games and signed-out history against those scores. Alex went 2–1 with a six-point lead across 56 points (+10.7%). The score-entry and confirmed examples use separate runs with the same lineups and scores.
+
+[Join from a message](index.html#scanned) combines two runs with Lee’s invitation. Pat opened the local verification email in a separate browser context, signed in and reopened the invitation. Jules used the same account across web and iPhone, quit during Quick sign-up, reopened Circuit and finished joining. The host’s roster included Jules once. The web pages used a configured App Store link. We did not test installation, public email delivery, physical QR recognition, Android, push delivery or live DUPR.
 
 The [December 14 gallery](archive-before-player-journeys.html) preserves the previous layout and controls. Links to all 17 superseded screenshots still open the original frames. Earlier examples in the main gallery are marked **Earlier build**.
 
@@ -16,9 +20,7 @@ The [December 14 gallery](archive-before-player-journeys.html) preserves the pre
 
 [Host a match](index.html#scan) · [Join from a message](index.html#scanned) · [Record games](index.html#record-games)
 
-Sixteen iPhone simulator screens and three 390 px Chromium frames replace the two [earlier camera chapters](archive-before-play-links.html#scan). Captures used local changes on `f5870b46a` during development of `0e8761674`. The app and backend have separate release steps.
-
-Cal joined in the app. Taylor registered in a local browser with automatic verification, accepted the link and signed in on the simulator. Quick sign-up opened without another tap on the link. The roster included two other players added by authenticated local calls. These are separate runs. The browser frames use an iPhone store link in the local configuration. Store installation, real email delivery, Android and live DUPR were outside this walkthrough.
+The host, direct app join and scoring examples come from the December 14 capture with local changes on `f5870b46a`. The [December 14 gallery](archive-before-player-journeys.html#scanned) preserves Taylor’s earlier browser and Quick sign-up sequence.
 
 In the scoring run Alex sent one game, then three, then six. The database held ten pending results across three lineups. Starting another match opened a new plan at Practice Courts. No opponent confirmed these sample scores. The local fixture sweep left no users, plans or matches.
 
