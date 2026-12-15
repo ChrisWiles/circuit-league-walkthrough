@@ -106,7 +106,8 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   font-family: var(--body); font-size: 0.95rem; cursor: pointer; display: inline-grid; place-items: center; }
 .lb-btn:hover { border-color: #c7e14a; }
 .lb-btn svg { width: 20px; height: 20px; }
-/* Keep the counter and Close above both app and browser captures. */
+#notes-toggle { display: none; }
+/* On a phone, keep the screenshot full height until the reader asks for the caption. */
 @media (max-width: 720px) {
   dialog#lb, dialog#lb::backdrop { background: #000; }
   dialog#lb[open] { grid-template-rows: auto minmax(0, 1fr); padding-bottom: env(safe-area-inset-bottom); box-sizing: border-box; }
@@ -114,9 +115,22 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   .lb-top .count { grid-column: 2; color: #e8edf2; }
   .lb-top .count .ch { display: none; }
   .lb-top .lb-btn { grid-column: 3; justify-self: end; background: rgba(27, 38, 51, 0.85); }
+  .lb-top #notes-toggle { display: inline-grid; grid-column: 1; justify-self: start; padding-inline: 12px; }
   .lb-side, .lb-bottom { display: none; }
+  dialog#lb:has(#notes-toggle[aria-expanded="true"]) { grid-template-rows: auto minmax(0, 1fr) auto; }
+  #lb:has(#notes-toggle[aria-expanded="true"]) .lb-bottom { display: grid; max-height: 34dvh; overflow-y: auto; padding-bottom: 14px; }
+  #notes-toggle[aria-expanded="true"] { color: var(--volt-fill); border-color: currentColor; }
   .lb-frame { inset: 0; }
   .lb-frame img { border-radius: 0; }
+}
+/* A caption below a landscape phone can leave almost no height for the image. */
+@media (orientation: landscape) {
+  dialog#lb[open] { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }
+}
+@media (min-width: 721px) and (max-height: 540px) {
+  dialog#lb[open] { grid-template: auto minmax(0, 1fr) / 1fr 1fr; }
+  .lb-top { grid-column: 1 / -1; }
+  .lb-bottom { overflow-y: auto; align-content: safe center; justify-items: start; text-align: left; }
 }
 @media (max-width: 520px) {
   .wrap { padding-inline: 16px; }
@@ -138,8 +152,8 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <header class="wrap top">
   <span class="eyebrow">Circuit Pickleball · iPhone tour</span>
   <h1>Circuit League</h1>
-  <p class="lede">Follow Alex through a three-game rotation at Apex. See how to join from a message and how each game counts.</p>
-  <p class="jump"><a href="#find-game">Find a game</a><a href="#play-now">Play now</a><a href="#scanned">Join by link</a><a href="#timeline">My matches</a><a href="#live-standings">Standings</a></p>
+  <p class="lede">See when you can play tonight, find out whose QR code to scan and follow a three-game rotation at Apex.</p>
+  <p class="jump"><a href="#matching-times">Saved times</a><a href="#find-game">Find a game</a><a href="#play-now">Host or join</a><a href="#scanned">Join by link</a><a href="#challenges">Challenges</a><a href="#rotation-scores">Record scores</a><a href="#timeline">My matches</a><a href="#live-standings">Standings</a></p>
   <p class="version-note">Local preview with fictional players. Earlier builds may show different controls.</p>
   <div class="facts" id="facts"></div>
 </header>
@@ -155,22 +169,38 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 </footer>
 
 <dialog id="lb" aria-label="Screen viewer" autofocus>
-  <div class="lb-top"><span class="count"><span id="lbcount"></span><span class="ch" id="lbchap"></span></span><button class="lb-btn" id="close" type="button" aria-label="Close viewer">
+  <div class="lb-top">
+    <button class="lb-btn" id="notes-toggle" type="button" aria-controls="lbnotes" aria-expanded="false">Details</button>
+    <span class="count"><span id="lbcount"></span><span class="ch" id="lbchap"></span></span><button class="lb-btn" id="close" type="button" aria-label="Close viewer">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <div class="lb-stage">
     <button class="lb-btn lb-side prev" id="prev" type="button" aria-label="Previous screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <div class="lb-track" id="lbtrack" role="region" aria-label="Walkthrough screens" tabindex="0"></div>
     <button class="lb-btn lb-side next" id="next" type="button" aria-label="Next screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
   </div>
-  <div class="lb-bottom" aria-live="polite">
+  <div class="lb-bottom" id="lbnotes" aria-live="polite">
     <h3 id="lbtitle"></h3><p id="lbcap"></p>
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261215c"></script>
+<script src="capture-assets.js?v=20261215d"></script>
 <script>
 const IMAGE_VERSION = '20261215b';
+// These examples predate the new controls, even though they were taken on the same day.
+const EARLIER_CONTROLS = new Set([
+  'dec15-finding', 'dec15-home-active', 'dec15-searches', 'dec15-one-search',
+  'dec15-just-date', 'dec15-date-starts', 'dec15-play-now',
+]);
 const CHAPTERS = [
+  { id: "matching-times", title: "Saved times and available starts", person: "Jordan Smith", shots: [
+    ["dec15-available-starts","Which starts still work tonight?","Jordan saved 6–8:30 PM on Tuesdays. At 2:09 PM, only 8:30 PM is still far enough ahead for Circuit to schedule a match. Wednesday through Sunday still show the full range."],
+    ["dec15-manage-searches","Check both searches","Tap Manage searches. Jordan has singles and rotating doubles on at one venue. Both use the same available starts. Turning off a search leaves booked matches in place."],
+    ["dec15-saved-times","Compare the saved schedule","Tap Manage matchmaking. Saved times still shows Tuesday through Sunday, 6–8:30 PM. Tap Update times to edit the schedule."],
+    ["dec15-evening-grid","Open Wednesday at the saved hours","Under Weekly times, tap Wednesday. The six selected starts from 6 to 8:30 PM are already in view. Choose Just this week for a temporary change or Every week to update the usual schedule."],
+    ["dec15-extra-starts","Add time on one date","Choose Just this date. “No extra starts” means Jordan hasn’t added anything beyond the weekly schedule. It leaves the weekly hours in place."],
+    ["dec15-tuesday-hours","Check Tuesday’s usual hours","Tuesday still shows 6–8:30 PM above the picker. The first extra start is 9 PM. Save this date stays dimmed until Jordan makes a change."],
+    ["dec15-late-starts","Review two later starts","Jordan selected 9 and 9:30 PM for Tuesday only. Saving would let Circuit book a match at Urban Pickleball Club. Short-notice offers still need approval. Jordan leaves without saving."],
+  ]},
   { id: "home", title: "League home", person: "Alex Player", shots: [
     ["dec15-home-empty","Start with no bookings","Matchmaking is off. Alex can add start times, play with friends now or challenge a player. The Apex leaderboard is available even before anyone has a rank."],
     ["dec15-finding","Look for a game","Alex has two searches running at Apex for Thursday at 6 or 6:30 PM. Tap the indicator in the header to review both."],
@@ -184,8 +214,12 @@ const CHAPTERS = [
     ["dec15-date-starts","Save alternative starts","Alex saves Thursday, Dec 17 at 6 or 6:30 PM. Neither time repeats next week. Review matchmaking shows which searches can use those starts."],
     ["dec15-date-review","Review matchmaking","At Apex, Alex can start both singles and rotating doubles or choose one. Circuit can book automatically at a selected start. Short-notice offers still need an answer."],
   ]},
-  { id: "play-now", title: "Play now with friends", person: "Alex Player", shots: [
-    ["dec15-play-now","Choose the court","Alex checks the selected venue and taps Create match to share a link. Players at the court can also join by QR code."],
+  { id: "play-now", title: "Play now with friends", person: "Jordan Smith, Alex Player", shots: [
+    ["dec15-host-or-join","Whose code should I scan?","Jordan chose Urban Pickleball Club. To host, tap Create match to share a link or Scan players to read a personal code. To join, scan the host’s match code or show your own QR."],
+    ["dec15-keep-venue","Keep or change the venue","Tap the venue under Host a match. The checkmark shows the current choice. Search by venue or city, pick another court, or tap Keep current to return to Urban Pickleball Club."],
+    ["dec15-scan-players","The host scans a player","Jordan taps Scan players. The other player can tap Show my QR on their phone. As host, point the camera at that player’s personal League code."],
+    ["dec15-join-qr","The player scans the match","If someone else is hosting, tap Join with QR and point the camera at the host’s match code. The instruction under the frame tells you which code to use."],
+    ["dec15-play-now","Alex starts a match at Apex","In a separate game, Alex checks the venue and taps Create match to share a link. With four players on the roster, the group can play doubles."],
     ["dec15-formats","Choose how to rotate","Four players are ready. Free play lets the group choose teams each game. Three games pairs everyone once. Six games repeats the rotation."],
     ["dec15-rotation","Choose the first partner","Alex picks Dan to play against Ben and Cal. The group can start without linking DUPR."],
     ["dec15-match-details","Check the lineup","Game 1 shows Alex and Dan together. After playing, Alex can tap Record game 1."],
@@ -452,7 +486,11 @@ const CHAPTERS = [
     ["play-four", "Continue after game four", "Alex switched to Lee for the fourth game. Record game 5 keeps this group together. A different player needs a new match."],
     ["play-ten", "Keep playing after ten", "Start a new match opens a fresh roster at the same venue. Invite everyone again. The first ten games keep their scores and teams."],
   ]},
-  { id: "challenges", title: "Challenge a friend", person: "Alex, Ben", shots: [
+  { id: "challenges", title: "Challenge a friend", person: "Jordan Smith, Alex, Ben", shots: [
+    ["dec15-challenge-draft","Choose a venue and a time","Jordan selects a singles challenge by link at Urban Pickleball Club. Anyone with the link can take it. Choose Pick a time to propose a start, or Let’s find a time to agree on one after everyone accepts."],
+    ["dec15-challenge-venue","Keep the court you picked","Tap Change venue to look for another court. A checkmark identifies Urban Pickleball Club. Keep this venue closes the choices without changing the draft."],
+    ["dec15-keep-editing","Leave an unsent challenge","Jordan picked Wednesday at 6 PM and tapped Back. Keep editing returns to the same venue, day and time. Discard changes closes the draft without sharing a link."],
+    ["dec15-discarded","Start over when ready","Jordan checked the choices with Keep editing, then went back and discarded the draft. No invitation went out. New challenge starts a fresh one."],
     ["nov10-direct-challenge-compose", "Choose a player and place", "Alex has chosen Ben and Practice Courts. Tapping the venue row reopens the court picker."],
     ["dec05-challenge-now","Now","With Now selected, the link challenge starts when everyone accepts and expires in one hour."],
     ["dec05-challenge-find-a-time","Let’s find a time","With Let’s find a time, one side suggests a time after everyone accepts and the other side confirms it."],
@@ -574,7 +612,7 @@ CHAPTERS.forEach((c, ci) => {
     const idx = all.length;
     const n = String(idx + 1).padStart(2, '0');
     const capture = CAPTURE_ASSETS[file];
-    const earlier = !capture?.capturedAt || Date.parse(capture.capturedAt) < Date.parse('2026-12-15T00:00:00-06:00');
+    const earlier = EARLIER_CONTROLS.has(file) || !capture?.capturedAt || Date.parse(capture.capturedAt) < Date.parse('2026-12-15T00:00:00-06:00');
     const src = `${capture?.file ?? `img/oct26/${file}.webp`}?v=${IMAGE_VERSION}`;
     all.push({ n, file, t, d: capture ? `${d} · ${earlier ? 'Earlier build' : 'Local capture'} · ${capture.sourceHead.slice(0, 9)}${capture.appSourcePatchHash ? ` + patch ${capture.appSourcePatchHash.slice(0, 9)}` : capture.localWorkingChanges ? ' + local changes' : ''} · ${capture.actor}` : d, src, chapter: c.title });
     const el = document.createElement('article');
@@ -617,6 +655,11 @@ document.querySelectorAll('section.chapter').forEach((s) => io.observe(s));
 // Viewer
 const lb = document.getElementById('lb');
 const track = document.getElementById('lbtrack');
+const notesToggle = document.getElementById('notes-toggle');
+const notes = document.getElementById('lbnotes');
+notesToggle.addEventListener('click', () => {
+  notesToggle.setAttribute('aria-expanded', String(notesToggle.getAttribute('aria-expanded') !== 'true'));
+});
 const imgs = all.map((s) => {
   const slide = document.createElement('div');
   slide.className = 'lb-slide';
@@ -636,6 +679,7 @@ function show(i) {
   document.getElementById('lbchap').textContent = ` · ${s.chapter}`;
   document.getElementById('lbtitle').textContent = s.t;
   document.getElementById('lbcap').textContent = s.d;
+  notes.scrollTop = 0;
   for (let k = -1; k <= 2; k++) { const j = cur + k; if (imgs[j] && !imgs[j].src) imgs[j].src = all[j].src; }
   history.replaceState(null, '', `#shot-${s.file}`);
 }
@@ -652,6 +696,7 @@ function goTo(i, smooth) {
 function openLb(i) { if (!lb.open) lb.showModal(); goTo(i, false); }
 function closeLb() { lb.close(); }
 lb.addEventListener('close', () => {
+  notesToggle.setAttribute('aria-expanded', 'false');
   history.replaceState(null, '', location.pathname + location.search);
   const currentShot = document.getElementById(`shot-${all[cur].file}`);
   currentShot?.scrollIntoView({ block: 'center' });
