@@ -1,8 +1,20 @@
-# Circuit League iPhone captures
+# Circuit League iPhone and web captures
 
-The walkthrough covers 323 screens across 37 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 337 screens across 39 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
+
+## December 15 · Public profiles, match history and single results
+
+[My matches](index.html#timeline) · [Profiles and history](index.html#sharing) · [One pending or final match](index.html#share-match)
+
+We reviewed 21 captures from the same local League example, 17 on the iPhone simulator and four in signed-out Chrome. The app checkout was based on `354ec1108` with working changes. The [manifest](current-captures.json) records the SHA-256 of the source patch (`38ad057af`), each original PNG and the corresponding WebP. We captured these screens interactively with a dedicated local fixture, reviewed each image and imported it with the capture kit’s review model and the gallery importer.
+
+Alex Ellis, Jamie Brooks, Riley Singh and Taylor Reed played a fictional rotation at Lakeside Courts. The earlier singles scores, provisional standings, badges and a 6 PM booking were prepared locally. An authenticated test client submitted the three scores. Alex followed Jamie in the app while the report was pending. We opened **Share match** from the match menu and checked the copied address. We also opened the three-dot menus on My matches, a roster row, player stats and a signed-out profile. Jamie’s history shows Game 2 as 11–9 and Alex’s shows it as 9–11.
+
+We kept the profile, history and [match](index.html#shot-dec15-public-pending) open in three signed-out browser contexts at 390 × 844 with the built web app and local services. Jamie’s separate authenticated client confirmed the report. All three pages updated at the original addresses after 60 seconds without a reload. The [final result](index.html#shot-dec15-public-final) shows each winning pair first. Alex’s record moved from 5 wins and 1 loss in 2 matches to 7 wins and 2 losses in 3 matches. The web profile is a full-page capture. The public links omit the booking, venue, start time, photo and chat.
+
+The app showed Alex’s win once the score counted. Its three-dot menu opened the same sharing options as a final match. The separate image can show the player’s name and location. We opened and dismissed the iPhone share sheet without sending anything. This is a local preview. It does not establish a hosted app release, an external message or delivery to DUPR.
 
 ## December 15 · Jordan’s schedule, QR choices and challenge draft
 
@@ -18,11 +30,9 @@ Some of Alex’s screens captured earlier the same day show the previous control
 
 [League home](index.html#home) · [Find a game](index.html#find-game) · [Play now with friends](index.html#play-now) · [Score a rotation](index.html#rotation-scores) · [My matches](index.html#timeline) · [Club and Friends standings](index.html#live-standings)
 
-[Follow before the score counts](index.html#shot-dec15-pending-follow) shows the match Alex opens from My matches. The three screenshots from `56d3547b6` show the same rotation at 1:28 PM. After Alex tapped Follow, the local server listed Ben in Following and still reported the result as pending. The confirmed result comes from a separate run.
+The earlier Apex rotation and standings use Alex Player, Ben, Cal and Dan. Ben confirmed the games. We checked scores of 11–8, 9–11 and 11–6 against the standings. Alex went 2–1 with a six-point lead across 56 points (+10.7%). The Lakeside Courts chapters above use a separate group and the same score sequence.
 
-We reviewed 20 new captures from `2a0ddf65d` on December 15. Fifteen came from the iPhone simulator and five from Chrome at 390 × 844. Other screens retain their earlier builds. Each screenshot has its own source revision in the [manifest](current-captures.json).
-
-Alex’s teams scored 11–8, 9–11 and 11–6 in a local rotation. Ben confirmed the result. We checked the standings, season, shared games and signed-out history against those scores. Alex went 2–1 with a six-point lead across 56 points (+10.7%). The score-entry and confirmed examples use separate runs with the same lineups and scores.
+Sixteen of the 20 captures from `2a0ddf65d` remain in the gallery. The new Lakeside Courts sequence replaced four of those captures and the three earlier Follow screens from `56d3547b6`. Their named links now open the corresponding updated screens. The original image files remain in the repository.
 
 [Join from a message](index.html#scanned) combines two runs with Lee’s invitation. Pat opened the local verification email in a separate browser context, signed in and reopened the invitation. Jules used the same account across web and iPhone, quit during Quick sign-up, reopened Circuit and finished joining. The host’s roster included Jules once. The web pages used a configured App Store link. We did not test installation, public email delivery, physical QR recognition, Android, push delivery or live DUPR.
 
