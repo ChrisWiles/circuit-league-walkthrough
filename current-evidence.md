@@ -1,8 +1,16 @@
 # Circuit League iPhone captures
 
-The walkthrough covers 290 screens across 31 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 302 screens across 36 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
+
+## December 15 · League player journeys
+
+[League home](index.html#home) · [Find a game](index.html#find-game) · [Play now with friends](index.html#play-now) · [Score a rotation](index.html#rotation-scores) · [My matches](index.html#timeline) · [Club and Friends standings](index.html#live-standings)
+
+The first 6 chapters contain 29 reviewed iPhone screenshots from `193721dab` with local changes. Alex Player used fictional local data on an iOS 26.4 simulator at 402 × 874 points, Dark appearance and Default text. The examples use separate match states. Push delivery, physical QR recognition, release builds and live DUPR were outside this walkthrough.
+
+The [December 14 gallery](archive-before-player-journeys.html) preserves the previous layout and controls. Links to all 17 superseded screenshots still open the original frames. Earlier examples in the main gallery are marked **Earlier build**.
 
 ## December 14 · Playing with friends
 
