@@ -198,7 +198,7 @@ const CHAPTERS = [
     ["dec15-sent","Wait for confirmation","The scores count when an opponent confirms or the review deadline passes. Alex can finish, play another rotation or start a new match with different players."],
   ]},
   { id: "timeline", title: "My matches", person: "Alex Player", shots: [
-    ["dec15-pending","Check the score at a glance","Alex went 2–1. His teams scored 31 and allowed 25. Divide the six-point difference by 56 total points to get +10.7% PD. Score sent means the result is still pending."],
+    ["dec15-pending","Check the score at a glance","Alex went 2–1. His teams scored 31 and allowed 25. Divide the six-point difference by 56 total points to get +10.7% PD. Score sent means the result is pending. You can already open the match and tap Follow beside a partner or opponent."],
     ["dec15-celebration","Share a confirmed win","Once the result is confirmed, Alex can share a card with the three scores."],
     ["dec15-matches","Find bookings and results by date","Tonight’s singles booking sits above Now. The morning rotation is final. Share match history creates a public link that stays up to date with confirmed results. Pending scores stay private."],
     ["dec15-public-history","What the link shows","Anyone with Alex’s link can see his confirmed scores. The three games count as two wins and one loss in one match. The link updates as more results become final."],
@@ -485,9 +485,9 @@ const CHAPTERS = [
     ["dec12-follow-bracket-marked", "Find them in the bracket", "A star and a light tint mark the followed player in every match of the draw."],
     ["dec12-follow-live-board", "Find them on the live board", "A followed player’s match says Following and has a green border."],
     ["dec12-follow-live-board-only-followed", "Only the players you follow", "Players you follow narrows the live board to their matches."],
-    ["nov10-follow-after-match", "Follow after a League match", "Ben can follow Alex from the finished League match. The same follow covers Alex’s tournaments."],
-    ["nov10-following-after-match", "Following after a match", "Following replaces Follow after Ben saves the choice."],
-    ["nov10-faa-friends-following", "Who you follow", "The Following list shows Alex."],
+    ["nov10-follow-after-match", "Follow from any League match", "Open any match in My matches. Under Players, tap Follow beside the name, just left of the three dots. Ben can follow Alex before they play, while a score is pending or after the match."],
+    ["nov10-following-after-match", "Check or undo a follow", "Following means Ben has saved Alex. The same follow covers Alex’s tournaments. Tap Following to unfollow."],
+    ["nov10-faa-friends-following", "Find a player again", "On the League tab, open Friends → Following. Ben can find Alex here without looking up their match."],
     ["dec12-follow-league-friends-count", "Followers are a count", "Followed players see how many people follow them, never who."],
     ["dec12-follow-privacy-count", "Let people follow me", "Privacy shows the same count. Turning this off ends every follow, and followers aren’t told."],
     ["dec07-follow-offline", "Follow without a connection", "Without a connection, Follow names the cause and what to do: check the connection and try again."],
@@ -579,6 +579,12 @@ CHAPTERS.forEach((c, ci) => {
     el.className = 'shot'; el.id = `shot-${file}`;
     el.innerHTML = `<button class="img" type="button" aria-label="Open screen ${n}: ${t}"><img loading="${idx < 4 ? 'eager' : 'lazy'}" decoding="async" width="1206" height="2622" src="${src}" alt=""></button>
       <span class="num">${n}${earlier ? ' · Earlier build' : ''}</span><h3>${t}</h3><p>${d}${capture ? '' : ' · Earlier reference · refresh pending'}</p>`;
+    if (file === 'dec15-pending') {
+      const link = document.createElement('a');
+      link.href = '#shot-nov10-follow-after-match';
+      link.textContent = 'See where to tap Follow';
+      el.querySelector('p').append(' ', link);
+    }
     el.querySelector('button.img').addEventListener('click', () => openLb(idx));
     strip.appendChild(el);
   }
