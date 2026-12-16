@@ -1,14 +1,18 @@
 # Circuit League iPhone and web captures
 
-The walkthrough covers 353 screens across 42 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 356 screens across 42 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
+## Quarter-hour matching
+
+Three reviewed iPhone views and one Chrome view show the [start pickers and overlap example](index.html#shot-dec15-first-start-league). Local previews mounted the app calendar and web page with a fictional week. The iPhone preview exercised wheel selection and Done. These screenshots demonstrate controls and the review summary only. They do not establish a server save, a booking or production availability. Older schedule examples are marked in the gallery. The current picker offers nine starts from 7 through 9 AM.
+
 ## December 15 · Start times, one match QR and Play again
 
-This update adds 52 reviewed iPhone captures from [app PR #534](https://github.com/ChrisWiles/Pickleball-Tournaments/pull/534). The tour now includes 341 iPhone screens and 12 web or email views. The [previous edition](archive-before-calendar.html) preserves the 36 replaced screens. Bookmarks to those images still open them.
+This update adds 52 reviewed iPhone captures from [app PR #534](https://github.com/ChrisWiles/Pickleball-Tournaments/pull/534). That edition included 341 iPhone screens and 12 web or email views. The [previous edition](archive-before-calendar.html) preserves the 36 replaced screens. Bookmarks to those images still open them.
 
-- [Jordan’s split schedule](index.html#matching-times) has two sets of half-hour starts on Monday, Tuesday, Thursday and Friday. Wednesday keeps only the evening. The saved week contains 45 possible starts across nine ranges. [Jamie’s Thursday](index.html#find-game) has exactly one start and an explicit review before starting searches.
+- [Jordan’s split schedule](index.html#matching-times) showed two sets of half-hour starts on Monday, Tuesday, Thursday and Friday. Wednesday keeps only the evening. That older saved week contained 45 possible starts across nine ranges. [Jamie’s Thursday](index.html#find-game) has exactly one start and an explicit review before starting searches.
 - [Taylor’s setup](index.html#shot-dec15-setup-repeat-league) repeats both ranges on weekdays. The confirmation shows the saved hours before Taylor opens the optional dropdown. The screen after answering shows both searches running.
 - [One host QR](index.html#shot-dec15-qr-league) was decoded from the unmodified simulator image. Three separate local accounts joined with the same code. The full roster hid the QR. We started a rotating match. No physical camera or live code is involved in this tour.
 - [Play again](index.html#play-again) opened an existing four-person chat after a different completed rotation. We verified that opening it created no message, challenge or booking.
