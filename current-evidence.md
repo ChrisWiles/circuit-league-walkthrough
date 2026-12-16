@@ -1,6 +1,12 @@
 # Circuit League iPhone and web captures
 
-The walkthrough covers 356 screens across 42 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 353 screens across 43 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+
+## Private courts and rotating doubles
+
+Seven [Garden Court screens](index.html#rotations) show Jordan hosting, switching between rotating and fixed teams, and starting a nine-game match without DUPR. The simulator used an isolated database and local app changes before the branch was rebased. The extension to twelve games was checked in the database. The screenshots stop at game one.
+
+[Earlier invitations](index.html#challenges) can still be answered. Some older screens show retired Challenge buttons. See the [previous walkthrough](archive-before-rematches.html#challenges) for the original composer.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
 
