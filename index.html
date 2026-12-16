@@ -152,8 +152,8 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <header class="wrap top">
   <span class="eyebrow">Circuit Pickleball · iPhone and web tour</span>
   <h1>Circuit League</h1>
-  <p class="lede">Find a game, record a three-game rotation and see what someone can open when you share a profile or score.</p>
-  <p class="jump"><a href="#matching-times">Saved times</a><a href="#find-game">Find a game</a><a href="#play-now">Host or join</a><a href="#scanned">Join by link</a><a href="#challenges">Challenges</a><a href="#rotation-scores">Record scores</a><a href="#timeline">My matches</a><a href="#sharing">Profiles and history</a><a href="#share-match">Share a match</a><a href="#live-standings">Standings</a></p>
+  <p class="lede">Pick the hours you can play, get everyone into a match with one QR code, and ask the group to play again.</p>
+  <p class="jump"><a href="#matching-times">Pick start times</a><a href="#find-game">Find a game</a><a href="#play-now">Host or join</a><a href="#scanned">Join by link</a><a href="#challenges">Challenges</a><a href="#play-again">Play again</a><a href="#join">Join</a><a href="#rotation-scores">Record scores</a><a href="#timeline">My matches</a><a href="#sharing">Profiles and history</a><a href="#share-match">Share a match</a><a href="#live-standings">Standings</a></p>
   <p class="version-note">Local preview with fictional players. Earlier builds may show different controls.</p>
   <div class="facts" id="facts"></div>
 </header>
@@ -183,49 +183,104 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261215e"></script>
+<script src="capture-assets.js?v=20261215f"></script>
 <script>
-const IMAGE_VERSION = '20261215e';
+const IMAGE_VERSION = '20261215f';
 // These examples predate the new controls, even though they were taken on the same day.
 const EARLIER_CONTROLS = new Set([
-  'dec15-finding', 'dec15-home-active', 'dec15-searches', 'dec15-one-search',
-  'dec15-just-date', 'dec15-date-starts', 'dec15-play-now',
+  'dec15-finding', 'dec15-home-active', 'dec15-searches', 'dec15-one-search', 'dec15-challenge',
+  'dec15-evening-grid', 'dec15-join-qr', 'dec15-scan-players',
+]);
+// Existing links to replaced screenshots still open their original images.
+const BEFORE_CALENDAR = new Set([
+  'dec05-challenge-find-a-time',
+  'dec05-challenge-now',
+  'dec11-first-again',
+  'dec11-first-city',
+  'dec11-first-final',
+  'dec14-join-success',
+  'dec14-join-success-quiet',
+  'dec14-join-terms',
+  'dec14-join-times',
+  'dec15-challenge-draft',
+  'dec15-challenge-venue',
+  'dec15-date-review',
+  'dec15-date-starts',
+  'dec15-discarded',
+  'dec15-formats',
+  'dec15-home-empty',
+  'dec15-host-or-join',
+  'dec15-just-date',
+  'dec15-keep-editing',
+  'dec15-keep-venue',
+  'dec15-play-now',
+  'dec15-rotation',
+  'nov09-challenges-current-list',
+  'nov09-current-challenge-empty',
+  'nov09-current-challenge-needs-you',
+  'nov09-current-growth-city',
+  'nov10-challenge-waiting',
+  'nov10-direct-challenge-accepted',
+  'nov10-direct-challenge-compose',
+  'nov10-direct-challenge-response',
+  'nov10-direct-challenge-time',
+  'nov10-drew-near-city',
+  'nov10-home-lower',
+  'nov10-link-challenge-compose',
+  'nov10-link-challenge-ready',
+  'nov10-link-private-place',
 ]);
 const CHAPTERS = [
-  { id: "matching-times", title: "Saved times and available starts", person: "Jordan Smith", shots: [
-    ["dec15-available-starts","Which starts still work tonight?","Jordan saved 6–8:30 PM on Tuesdays. At 2:09 PM, only 8:30 PM is still far enough ahead for Circuit to schedule a match. Wednesday through Sunday still show the full range."],
-    ["dec15-manage-searches","Check both searches","Tap Manage searches. Jordan has singles and rotating doubles on at one venue. Both use the same available starts. Turning off a search leaves booked matches in place."],
-    ["dec15-saved-times","Compare the saved schedule","Tap Manage matchmaking. Saved times still shows Tuesday through Sunday, 6–8:30 PM. Tap Update times to edit the schedule."],
-    ["dec15-evening-grid","Open Wednesday at the saved hours","Under Weekly times, tap Wednesday. The six selected starts from 6 to 8:30 PM are already in view. Choose Just this week for a temporary change or Every week to update the usual schedule."],
-    ["dec15-extra-starts","Add time on one date","Choose Just this date. “No extra starts” means Jordan hasn’t added anything beyond the weekly schedule. It leaves the weekly hours in place."],
-    ["dec15-tuesday-hours","Check Tuesday’s usual hours","Tuesday still shows 6–8:30 PM above the picker. The first extra start is 9 PM. Save this date stays dimmed until Jordan makes a change."],
-    ["dec15-late-starts","Review two later starts","Jordan selected 9 and 9:30 PM for Tuesday only. Saving would let Circuit book a match at Urban Pickleball Club. Short-notice offers still need approval. Jordan leaves without saving."],
+  { id: "matching-times", title: "Mornings, evenings and one exception", person: "Jordan Smith", shots: [
+    ["dec15-calendar-league","Pick dates together","Jordan can play on several weekdays. The two rows show what’s left of this week and all of next week in Central Time."],
+    ["dec15-week-league","Choose the week for the shortcuts","Jordan taps This week and selects Next week. Individual dates in either row can also be tapped."],
+    ["dec15-weekdays-league","Select Monday through Friday","Mon–Fri selects Dec 21–25 together. Jordan only needs to enter the shared hours once."],
+    ["dec15-first-start-league","When can a match start?","Starts run in half-hour steps. Jordan chooses 7 AM for the earliest start."],
+    ["dec15-morning-league","Leave time to finish","With 9 AM as the latest start, a match can run until 11 AM. The green marks show the five possible start times."],
+    ["dec15-second-range-league","Keep midday free","Tap Add another range. The morning stays in place while Jordan fills in the evening."],
+    ["dec15-split-league","Check both ranges","A start between 7 and 9 AM or between 6 and 8 PM works. A noon start is outside both ranges."],
+    ["dec15-adjust-league","Make an exception","Tap Adjust one day and open the day list. Jordan has an appointment on Wednesday morning."],
+    ["dec15-wednesday-league","Keep Wednesday evening","Remove Wednesday’s morning row and tap Apply times. Use shared times restores both ranges."],
+    ["dec15-review-league","Read the dates before saving","Dec 22 and 24 both have mornings and evenings. Only the 6–8 PM range applies on Dec 23. Repeat weekly is off."],
+    ["dec15-saved-league","Check the saved week","Five dots mark the saved dates. Wednesday is still evenings only. None of these hours carry over to the following week."],
+    ["dec15-edit-saved-league","Change a date after saving","Open Edit saved times. Under Just this date, Jordan can change one day and keep any regular weekly hours."],
+    ["dec15-date-detail-league","Remove a single start","The five checked starts run from 6 through 8 PM. Jordan can tap one to remove it and save just that date."],
   ]},
-  { id: "home", title: "League home", person: "Alex Player", shots: [
-    ["dec15-home-empty","Start with no bookings","Matchmaking is off. Alex can add start times, play with friends now or challenge a player. The Apex leaderboard is available even before anyone has a rank."],
+  { id: "home", title: "League home", person: "Taylor Chen, Alex Player", shots: [
+    ["dec15-home-league","See which searches are on","Taylor’s two searches are running at Lakeside Courts. Manage searches opens their settings. Play now with friends starts a separate game."],
+    ["dec15-off-league","Find a game or start one","Alex has no start times saved. Set up matchmaking adds times for future games. Friends already at the court can open Play now with friends."],
     ["dec15-finding","Look for a game","Alex has two searches running at Apex for Thursday at 6 or 6:30 PM. Tap the indicator in the header to review both."],
     ["dec15-home-active","A booking and a challenge","Tonight’s 6 PM game against Dan is set. Ben’s challenge for Wednesday still needs a response. Two searches are running."],
     ["dec15-searches","Manage two searches","Tap the indicator in the header. Singles and rotating doubles share one-time starts on Dec 17. Alex can turn either search off and keep the booking with Dan."],
     ["dec15-one-search","Keep just one search on","Alex turns off Singles. Rotating doubles stays on for Thursday and the count drops to one. The 6 PM booking with Dan stays in place."],
-    ["dec15-challenge","Answer a challenge","Ben has already accepted Wednesday at 5 PM. Alex can accept or decline. If that time doesn’t work, Alex can decline and suggest another time in a new challenge."],
+    ["dec15-challenge","Answer an earlier invitation","Ben sent this invitation under the previous scheduling rules. Alex can still accept or decline. New challenges start when everyone accepts."],
   ]},
-  { id: "find-game", title: "Find a game", person: "Alex Player", shots: [
-    ["dec15-just-date","Choose one date","Under Just this date, Alex can choose any available day this week or next. Weekly times stay the same."],
-    ["dec15-date-starts","Save alternative starts","Alex saves Thursday, Dec 17 at 6 or 6:30 PM. Neither time repeats next week. Review matchmaking shows which searches can use those starts."],
-    ["dec15-date-review","Review matchmaking","At Apex, Alex can start both singles and rotating doubles or choose one. Circuit can book automatically at a selected start. Short-notice offers still need an answer."],
+  { id: "find-game", title: "Find a game at one exact time", person: "Jamie Lee", shots: [
+    ["dec15-one-date-league","Play once on Thursday","Jamie selects Dec 17. Repeat weekly is off by default."],
+    ["dec15-same-time-league","Choose one exact start","Jamie can start at 6 PM sharp. After choosing 6 PM as the earliest start, Jamie chooses it again as the latest."],
+    ["dec15-exact-league","Check the end of the evening","One green mark means one possible start. A 6 PM game could last until 8."],
+    ["dec15-date-saved-league","Choose whether to search","The date is saved. Jamie’s searches were off, so Jamie can still review them before turning anything on."],
+    ["dec15-search-league","Confirm the court and formats","Jamie can start singles and rotating doubles together or choose one. Circuit can book the selected start automatically. Players arrange court access."],
   ]},
-  { id: "play-now", title: "Play now with friends", person: "Jordan Smith, Alex Player", shots: [
-    ["dec15-host-or-join","Whose code should I scan?","Jordan chose Urban Pickleball Club. To host, tap Create match to share a link or Scan players to read a personal code. To join, scan the host’s match code or show your own QR."],
-    ["dec15-keep-venue","Keep or change the venue","Tap the venue under Host a match. The checkmark shows the current choice. Search by venue or city, pick another court, or tap Keep current to return to Urban Pickleball Club."],
-    ["dec15-scan-players","The host scans a player","Jordan taps Scan players. The other player can tap Show my QR on their phone. As host, point the camera at that player’s personal League code."],
-    ["dec15-join-qr","The player scans the match","If someone else is hosting, tap Join with QR and point the camera at the host’s match code. The instruction under the frame tells you which code to use."],
-    ["dec15-play-now","Alex starts a match at Apex","In a separate game, Alex checks the venue and taps Create match to share a link. With four players on the roster, the group can play doubles."],
-    ["dec15-formats","Choose how to rotate","Four players are ready. Free play lets the group choose teams each game. Three games pairs everyone once. Six games repeats the rotation."],
-    ["dec15-rotation","Choose the first partner","Alex picks Dan to play against Ben and Cal. The group can start without linking DUPR."],
-    ["dec15-match-details","Check the lineup","Game 1 shows Alex and Dan together. After playing, Alex can tap Record game 1."],
-    ["dec15-change-plans","If plans change","At match time, Change plans lets Alex ask everyone to call it off. The others must agree. A message in chat leaves the booking in place."],
+  { id: "play-now", title: "Play now with one match QR", person: "Jordan Smith", shots: [
+    ["dec15-host-league","Start with one phone","Jordan checks Lakeside Courts and taps Create match. Everyone else opens Play now with friends and chooses Join with QR."],
+    ["dec15-qr-league","Show one match code","Everyone joining scans the same code on Jordan’s screen. Jordan can also send the join link. This example code is no longer active."],
+    ["dec15-join-qr","Join from another phone","Tap Join with QR and point the camera at the host’s match code. This earlier simulator example shows the camera prompt."],
+    ["dec15-two-league","Welcome the next player","Ben has joined. The same QR stays on screen for Cal and Dan. Jordan could also start singles after choosing the DUPR setting."],
+    ["dec15-four-league","Check all four names","The roster is full, so the QR disappears. Jordan, Ben, Cal and Dan are ready to pick how to play."],
+    ["dec15-rotation-league","Pick the first partner","Rotate partners gives each person a game with every other player. Jordan chooses Cal for game 1."],
+    ["dec15-confirm-league","Decide on DUPR","Jordan chooses Don’t send to DUPR for this match. Start match is now available."],
+    ["dec15-start-league","See the first lineup","Jordan and Cal face Ben and Dan. Record game 1 is ready for the first score."],
+    ["dec15-scan-players","Another way to add a player","If someone shows a personal League code instead, the host can choose Scan players. The camera prompt names the type of code it expects."],
+  ]},
+  { id: "play-again", title: "Play again with the same group", person: "Alex Player", shots: [
+    ["dec15-result-league","A finished rotation","In a separate match, Alex won two games out of three. Each game paired Alex with a different player."],
+    ["dec15-play-again-league","Ask the same group to play","Scroll down and tap Play again. Add games is for continuing the result that’s already here."],
+    ["dec15-chat-league","Pick up the conversation","The existing chat opens with Ben, Cal and Dan. Alex can suggest a time here. Nothing has been sent or scheduled. At the court, one player can show a fresh match QR."],
   ]},
   { id: "rotation-scores", title: "Score a rotation", person: "Alex Player", shots: [
+    ["dec15-match-details","A separate rotation at Apex","Alex and Dan meet Ben and Cal for the first game. After playing, Alex can tap Record game 1."],
+    ["dec15-change-plans","If plans change","At match time, Change plans lets Alex ask everyone to call it off. The others must agree. A message in chat leaves the booking in place."],
     ["dec15-scores","One game is enough","Alex and Dan win 11–8. Alex can send that score alone or choose Next game. Ben is the next partner."],
     ["dec15-next-game","Check the next teams","Alex and Ben lose 9–11 to Cal and Dan. The first score and lineup stay in place. Alex’s next partner is Cal."],
     ["dec15-send","Finish the rotation","Alex and Cal win 11–6. Each player has now partnered with every other player. Alex can send all three scores or play another rotation."],
@@ -270,10 +325,9 @@ const CHAPTERS = [
     ["dec15-together","Filter to games together","Together keeps just the game Alex and Dan won as partners. View match opens the full rotation."],
   ]},
   { id: "first-match", title: "Alex’s first singles match", person: "Alex", shots: [
-    ["dec11-first-city", "Who plays nearby?", "The goal is 20 local players. In an open area, two compatible singles players can already match."],
     ["dec11-first-singles", "Choose how to play", "Alex chooses singles. Rotating doubles changes partners between games. Team doubles keeps the same partner."],
     ["dec11-first-venue", "Find a court", "Alex selects Practice Courts in Honolulu. Players check court access and arrange reservations themselves."],
-    ["dec11-first-week", "Save match start times", "Alex saves Saturday start times from 7 to 8:30 AM. Circuit can book a match automatically at any of those starts. If an offer needs an answer, reply by the deadline shown."],
+    ["dec11-first-week","Saturday start times","This earlier example shows Alex’s Saturday availability. In the calendar, choose Saturday and set the first start to 7 AM and the last to 8:30 AM."],
     ["dec11-first-alerts", "Choose alerts", "Alex keeps push off. Circuit can email offers and cancellations. The one-hour reminder needs push."],
     ["dec11-first-waiting", "While Circuit looks", "Alex can close the app while the search runs. He can tap Review times to add start times, invite a friend to join, or challenge someone for one match."],
     ["dec11-first-match", "A match is set", "Alex and Ben both saved a 7 AM start. Their match appears automatically without a separate offer to accept."],
@@ -282,10 +336,8 @@ const CHAPTERS = [
     ["dec11-first-report", "Report the games", "After the match, Needs you shows Alex where to report the score and when it’s due."],
     ["dec11-first-sent", "Wait for confirmation", "The report shows who needs to confirm and when the games will count automatically."],
     ["dec11-first-win", "A confirmed win", "Ben confirms all three games. Alex sees the 2–1 win and can share the result card."],
-    ["dec11-first-final", "See the result", "The final result shows who confirmed the score. Alex can start a rematch without entering the venue again."],
-    ["dec11-first-again", "Play again", "Rematch carries over Ben and Practice Courts. Alex can pick a time or agree on one with Ben later."],
   ]},
-  { id: "join", title: "Join the League", person: "Jordan", shots: [
+  { id: "join", title: "Join the League", person: "Jordan, Taylor Chen", shots: [
     ["dec14-welcome","Welcome","Before signing in, the welcome screen leads with Get matched with players near me. Tournament search, a join code and a QR scan sit below it."],
     ["dec14-create-account","Create an account","Get matched opens account creation. After Sign Up, Jordan goes straight into League setup."],
     ["dec14-join-before","Before you join","Gender and an optional photo are added right here, without leaving setup."],
@@ -295,10 +347,24 @@ const CHAPTERS = [
     ["dec14-join-level","Your level","Four levels, each with a short guide: 2.5 or lower, 3.0, 3.5 and 4.0 or higher. Linking DUPR is optional, and Skip for now starts around 3.0."],
     ["dec14-join-venue","Choose a venue","Nearby courts are listed nearest first. Play here makes Urban Pickleball Club the favorite and sets the home area."],
     ["dec14-join-map","Venues on a map","Map shows nearby courts around Anchorage. A green dot marks the favorite, and Explore map opens a larger view."],
-    ["dec14-join-times","Your times","Quick picks fill a usual week in one tap. Weekday evenings and Weekend mornings cover all seven days, and any day can still be changed on its own."],
-    ["dec14-join-terms","Release and terms","Both boxes must be checked to join."],
-    ["dec14-join-success","You’re in","Circuit starts looking for a first match. The confirmation recaps the format, the favorite venue and the weekly start times."],
-    ["dec14-join-success-quiet","You’re in, in a new area","Few players are looking near Anchorage yet, so the confirmation says so and offers Invite friends."],
+    ["dec15-setup-venue-league","Check the favorite venue","Taylor has saved Lakeside Courts in Austin. These courts will be used for the search."],
+    ["dec15-setup-times-league","Choose when to play","Taylor can add dates now or choose times later. Matchmaking stays off without start times."],
+    ["dec15-setup-days-league","Set all five weekdays at once","Taylor chooses Next week and taps Mon–Fri. Both time fields are empty until Taylor sets them."],
+    ["dec15-setup-repeat-league","Make it a weekly routine","Taylor adds morning and evening ranges, then turns on Repeat weekly. Future weekdays use the same hours."],
+    ["dec15-release-league","Check what’s public","Anyone can see shared profiles, history and scores. Match locations, start times and chat stay private. Joining requires accepting the release and the terms."],
+    ["dec15-joined-league","Review the signup","Taylor has joined and the search is running. The optional question appears below the saved hours. Tap Done to skip it."],
+    ["dec15-source-league","Choose a single answer","Taylor opens How did you hear about Circuit? and selects My club or venue."],
+    ["dec15-answered-league","Finish","A thank-you replaces the dropdown. Taylor taps Done to return to League."],
+    ["dec15-repeating-league","See the weekly pattern","Your times shows both ranges on every selected weekday. Edit saved times lets Taylor change the pattern."],
+  ]},
+  { id: "weekly-pattern", title: "Saved hours and remaining starts", person: "Jordan Smith", shots: [
+    ["dec15-available-starts","Which starts still work tonight?","Jordan saved 6–8:30 PM on Tuesdays. At 2:09 PM, only 8:30 PM is still far enough ahead for Circuit to schedule a match. Wednesday through Sunday still show the full range."],
+    ["dec15-manage-searches","Check both searches","Tap Manage searches. Jordan has singles and rotating doubles on at one venue. Both use the same available starts. Turning off a search leaves booked matches in place."],
+    ["dec15-saved-times","Compare the saved schedule","Tap Manage matchmaking. Saved times still shows Tuesday through Sunday, 6–8:30 PM. Tap Update times to edit the schedule."],
+    ["dec15-evening-grid","Check the weekly pattern","Open Edit saved times, then Weekly times. Tap Wednesday to see its six saved starts. Just this week changes one week and Every week updates the regular schedule."],
+    ["dec15-extra-starts","Add time on one date","Choose Just this date. “No extra starts” means Jordan hasn’t added anything beyond the weekly schedule. It leaves the weekly hours in place."],
+    ["dec15-tuesday-hours","Check Tuesday’s usual hours","Tuesday still shows 6–8:30 PM above the picker. The first extra start is 9 PM. Save this date stays dimmed until Jordan makes a change."],
+    ["dec15-late-starts","Review two later starts","Jordan selected 9 and 9:30 PM for Tuesday only. Saving would let Circuit book a match at Urban Pickleball Club. Short-notice offers still need approval. Jordan leaves without saving."],
   ]},
   { id: "search", title: "Your matchmaking search", person: "Alex", shots: [
     ["nov17-search-details-top", "What Circuit looks for", "Alex opens his rotating doubles search. Circuit looks for players near his level who share a venue and a start time with him. He can change his categories, venues or start times here."],
@@ -504,36 +570,31 @@ const CHAPTERS = [
     ["play-four", "Continue after game four", "Alex switched to Lee for the fourth game. Record game 5 keeps this group together. A different player needs a new match."],
     ["play-ten", "Keep playing after ten", "Start a new match opens a fresh roster at the same venue. Invite everyone again. The first ten games keep their scores and teams."],
   ]},
-  { id: "challenges", title: "Challenge a friend", person: "Jordan Smith, Alex, Ben", shots: [
-    ["dec15-challenge-draft","Choose a venue and a time","Jordan selects a singles challenge by link at Urban Pickleball Club. Anyone with the link can take it. Choose Pick a time to propose a start, or Let’s find a time to agree on one after everyone accepts."],
-    ["dec15-challenge-venue","Keep the court you picked","Tap Change venue to look for another court. A checkmark identifies Urban Pickleball Club. Keep this venue closes the choices without changing the draft."],
-    ["dec15-keep-editing","Leave an unsent challenge","Jordan picked Wednesday at 6 PM and tapped Back. Keep editing returns to the same venue, day and time. Discard changes closes the draft without sharing a link."],
-    ["dec15-discarded","Start over when ready","Jordan checked the choices with Keep editing, then went back and discarded the draft. No invitation went out. New challenge starts a fresh one."],
-    ["nov10-direct-challenge-compose", "Choose a player and place", "Alex has chosen Ben and Practice Courts. Tapping the venue row reopens the court picker."],
-    ["dec05-challenge-now","Now","With Now selected, the link challenge starts when everyone accepts and expires in one hour."],
-    ["dec05-challenge-find-a-time","Let’s find a time","With Let’s find a time, one side suggests a time after everyone accepts and the other side confirms it."],
-    ["dec05-challenge-agree-time","Both accepted · Agree on a time","Both players have accepted. Riley can suggest a time before Saturday at 1:19 PM or open chat."],
-    ["dec05-challenge-needs-you-confirm","Confirm the suggested time","Riley suggested Tuesday at 7 PM. The request appears in Jordan’s Needs you list with the agreement deadline."],
-    ["dec05-challenge-confirm-time","Confirm or suggest another","Jordan sees Riley’s suggested time. Confirm time books the match for both players, or he can suggest another time."],
-    ["nov09-current-challenge-empty", "No open challenges", "Tap New challenge to invite someone or View your matches to find a challenge everyone accepted."],
-    ["nov10-link-challenge-compose", "Share an open seat", "Choose Link to let someone claim the open place, then select a venue or choose Not listed."],
-    ["nov10-link-private-place", "A place that is not a League venue", "For an unlisted court, enter a place name and city. Only the players in this challenge see the place name."],
-    ["nov10-link-challenge-ready", "Time, DUPR and a note", "The draft includes timing, DUPR and an optional note."],
+  { id: "challenges", title: "Challenge someone who’s ready now", person: "Jamie Lee, Sam Brooks, Alex Player", shots: [
+    ["dec15-challenge-league","Play when everyone accepts","A new challenge is for immediate play and expires in an hour. Jamie can share a link or pick a player directly."],
+    ["dec15-named-league","Choose a recent player","Jamie selects A player, Singles and Lakeside Courts. Sam appears because they’ve played before."],
+    ["dec15-ready-league","Check the invitation","Jamie checks Sam’s name and chooses Don’t send before tapping Send challenge."],
+    ["dec15-sent-league","Wait for one answer","Jamie has accepted by sending the challenge. Sam has until 7:25 PM to respond."],
+    ["dec15-received-league","See the invitation on Sam’s phone","Sam opens the request under Action needed. It names Jamie, the court and the deadline."],
+    ["dec15-accept-league","Accept when ready to play","Sam checks the players and DUPR choice. Accept starts this match now because Jamie already agreed."],
+    ["dec15-accepted-league","Go straight to the match","The match opens at 6:28 PM when Sam accepts. There’s no second step to agree on a time."],
+    ["dec15-receipt-league","Return to the booked match","Both players are marked Accepted. Sam can tap View match to get back to the game."],
+    ["dec15-challenge-link-league","Or share a link","In a separate example, Alex selects Link and a venue. An eligible player with the link can take the open seat before it expires."],
+    ["dec15-unlisted-league","Meet at an unlisted court","Choose Not listed and enter a place name and city. Only the players in this challenge can see the place name."],
+    ["dec15-exit-league","Leave a draft","After choosing Lakeside Courts, Alex taps Back. Keep editing preserves the selection. Discard changes closes the invitation without sharing it."],
     ["nov10-link-challenge-share", "Share the link", "The player can share the challenge link."],
     ["nov10-link-challenge-waiting", "Waiting for a taker", "The challenge shows one accepted seat and one open seat."],
     ["nov10-link-challenge-open", "Opening the link", "Ben can tap the info button beside Close match to see how the players’ League ratings compare before taking the open seat."],
     ["nov10-link-challenge-accepted", "The open seat is taken", "The match is set once both players accept the immediate challenge."],
-    ["nov09-current-challenge-needs-you", "A challenge in Needs you", "A named challenge appears in the recipient’s Needs you section."],
-    ["nov10-direct-challenge-response", "Your response is needed", "The recipient sees a deadline and a request for their response."],
-    ["nov10-direct-challenge-accepted", "Both players have accepted", "Both players accepted. Ben can suggest a time or open the chat to discuss it first."],
-    ["nov10-direct-challenge-time", "Suggest a time", "After both players accept, Ben can choose a start time to propose to Alex."],
-    ["nov09-challenges-current-list", "The Challenges list", "The withdrawn link stays under Closed. View your matches opens the match list."],
     ["nov10-link-withdraw-menu", "Withdraw a challenge", "The challenge options menu includes Withdraw challenge."],
     ["nov10-link-withdraw-confirm", "Confirm withdrawal", "The confirmation explains what withdrawing will do."],
     ["nov10-link-withdrawn-3c", "Withdrawn", "The detail shows the closed challenge and who withdrew it."],
-    ["nov10-challenge-waiting", "Who still needs to answer?", "For a new team challenge, each of the four players answers separately. The roster shows who is still deciding."],
-    ["nov10-home-lower", "Agree on the new match time", "All four players have accepted. Alex can use the chat to discuss a time or tap Suggest a time to propose one."],
-    ["nov10-challenge-all-accepted", "The challenge becomes a match", "Both teams are booked at Practice Courts. Alex can check the four-player roster, get directions or open the match chat."],
+  ]},
+  { id: "existing-invitations", title: "Earlier scheduled invitations", person: "Riley, Jordan, Alex", shots: [
+    ["dec05-challenge-agree-time","Finish an existing invitation","Only invitations sent under the previous rules have this step. Riley and Jordan already accepted. Riley can still propose a time before the deadline."],
+    ["dec05-challenge-needs-you-confirm","Confirm the suggested time","Riley suggested Tuesday at 7 PM. The request appears in Jordan’s Needs you list with the agreement deadline."],
+    ["dec05-challenge-confirm-time","Confirm or suggest another","Jordan sees Riley’s suggested time. Confirm time books the match for both players, or he can suggest another time."],
+    ["nov10-challenge-all-accepted","An earlier team invitation","All four players agreed to this booking at Practice Courts. Existing bookings stay on the schedule."],
   ]},
   { id: "following", title: "Follow a player", person: "Pat, Ben, Jordan", shots: [
     ["dec12-follow-player-page", "Follow from a player’s page", "The line under Follow says what you get: a push when they’re called to a court and after each game, in tournaments and the League. A phone that isn’t signed in can still follow, for that one tournament."],
@@ -554,8 +615,8 @@ const CHAPTERS = [
     ["nov09-current-invite-regulars", "Invite your regulars", "Ben can invite friends from the Bring your regulars prompt."],
     ["nov09-883-blake-empty-time", "Too few players for a suggestion", "Too few players are looking for a team match at Alex’s Saturday morning start times. He can invite a friend who plays then."],
     ["dec05-group-chat-card","Challenge your group chat","The Bring your regulars card offers Invite friends or Challenge your group chat. A friend who joins and plays a match earns the inviter the Brought a friend badge."],
-    ["nov10-drew-near-city", "Who plays near you", "Look up players and venues by city. The local goal of 20 players is not required to play singles."],
-    ["nov09-current-growth-city", "City and venue progress in Friends", "The Friends page shows how the League is growing in the player’s city and at Practice Courts."],
+    ["dec15-city-league","See who plays nearby","Austin has seven League players. Fewer than three are looking this week, so Circuit keeps the exact search count private."],
+    ["dec15-venue-league","Check one venue","Lakeside Courts shows separate counts for rotating doubles and singles. Its progress bars belong to the venue."],
     ["nov10-faa-friends-brought", "Friends who played", "The Invited tab shows that Alex played a first match and how close Ben is to his next badge."],
     ["dec13-area-early-email", "When nobody nearby is looking yet", "Alex has searched men’s singles for two days with no offer, and no other men’s singles player is looking at his courts. Circuit emails him once, at 9 AM his time: the League is brand new in Honolulu, so bring the people he already plays with."],
     ["dec13-area-early-invite-link", "His invite link in the email", "Three steps explain how a first match comes faster. Alex can paste his own invite link into a group chat. The Founding Member note appears during Season 1. Invite friends opens his invite options in the app."],
@@ -1054,7 +1115,8 @@ function openHashScreen() {
   const id = location.hash.startsWith('#shot-') ? location.hash.slice(6) : null;
   const index = id === null ? -1 : all.findIndex((screen) => screen.file === id);
   if (index < 0) {
-    if (ARCHIVED_PLAYER_JOURNEY_SHOTS.has(id)) location.replace(`archive-before-player-journeys.html${location.hash}`);
+    if (BEFORE_CALENDAR.has(id)) location.replace(`archive-before-calendar.html${location.hash}`);
+    else if (ARCHIVED_PLAYER_JOURNEY_SHOTS.has(id)) location.replace(`archive-before-player-journeys.html${location.hash}`);
     else if (ARCHIVED_PROGRESS_SHOTS.has(id)) location.replace(`archive-20261110-progress.html${location.hash}`);
     else if (ARCHIVED_DRAFT_SHOTS.has(id)) location.replace(`archive-20261110-draft.html${location.hash}`);
     return false;
