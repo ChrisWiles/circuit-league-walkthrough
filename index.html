@@ -183,11 +183,14 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261215f"></script>
+<script src="capture-assets.js?v=20261216q"></script>
 <script>
-const IMAGE_VERSION = '20261215f';
+const IMAGE_VERSION = '20261216q';
 // These examples predate the new controls, even though they were taken on the same day.
 const EARLIER_CONTROLS = new Set([
+  'dec15-morning-league', 'dec15-second-range-league', 'dec15-split-league', 'dec15-adjust-league',
+  'dec15-wednesday-league', 'dec15-review-league', 'dec15-saved-league', 'dec15-edit-saved-league',
+  'dec15-date-detail-league', 'dec15-same-time-league', 'dec15-exact-league', 'dec15-setup-repeat-league',
   'dec15-finding', 'dec15-home-active', 'dec15-searches', 'dec15-one-search', 'dec15-challenge',
   'dec15-evening-grid', 'dec15-join-qr', 'dec15-scan-players',
 ]);
@@ -235,8 +238,11 @@ const CHAPTERS = [
     ["dec15-calendar-league","Pick dates together","Jordan can play on several weekdays. The two rows show what’s left of this week and all of next week in Central Time."],
     ["dec15-week-league","Choose the week for the shortcuts","Jordan taps This week and selects Next week. Individual dates in either row can also be tapped."],
     ["dec15-weekdays-league","Select Monday through Friday","Mon–Fri selects Dec 21–25 together. Jordan only needs to enter the shared hours once."],
-    ["dec15-first-start-league","When can a match start?","Starts run in half-hour steps. Jordan chooses 7 AM for the earliest start."],
-    ["dec15-morning-league","Leave time to finish","With 9 AM as the latest start, a match can run until 11 AM. The green marks show the five possible start times."],
+    ["dec15-first-start-league","Pick the earliest start","Jordan can get to the court by 7:15 AM. Choose the hour, minutes and AM or PM, then tap Done. Minutes go in 15-minute steps."],
+    ["quarter-latest","Set the last possible start","Jordan chooses 8:45 AM. The last start can be the same as the first. Pick 7:15 AM twice if that’s the only time that works."],
+    ["quarter-overlap","Find the overlap","Jordan can start from 7:15 through 8:45 AM. If another player can start from 8:30 through 9:15 AM, they share two starts, 8:30 and 8:45. A match starting at 8:45 could run until 10:45."],
+    ["quarter-web","Set times on the web","Sign in and open Profile → League start times. Select dates, choose both times and save. The app and web use the same schedule. Use the app to remove saved starts."],
+    ["dec15-morning-league","Leave time to finish","For a different week, Jordan chooses 7 through 9 AM. That gives nine possible starts in the new picker. The following older screens show how to add evenings and change Wednesday."],
     ["dec15-second-range-league","Keep midday free","Tap Add another range. The morning stays in place while Jordan fills in the evening."],
     ["dec15-split-league","Check both ranges","A start between 7 and 9 AM or between 6 and 8 PM works. A noon start is outside both ranges."],
     ["dec15-adjust-league","Make an exception","Tap Adjust one day and open the day list. Jordan has an appointment on Wednesday morning."],
@@ -244,7 +250,7 @@ const CHAPTERS = [
     ["dec15-review-league","Read the dates before saving","Dec 22 and 24 both have mornings and evenings. Only the 6–8 PM range applies on Dec 23. Repeat weekly is off."],
     ["dec15-saved-league","Check the saved week","Five dots mark the saved dates. Wednesday is still evenings only. None of these hours carry over to the following week."],
     ["dec15-edit-saved-league","Change a date after saving","Open Edit saved times. Under Just this date, Jordan can change one day and keep any regular weekly hours."],
-    ["dec15-date-detail-league","Remove a single start","The five checked starts run from 6 through 8 PM. Jordan can tap one to remove it and save just that date."],
+    ["dec15-date-detail-league","Remove a single start","Jordan can uncheck a saved start and save just that date. Each check now controls one quarter-hour start."],
   ]},
   { id: "home", title: "League home", person: "Taylor Chen, Alex Player", shots: [
     ["dec15-home-league","See which searches are on","Taylor’s two searches are running at Lakeside Courts. Manage searches opens their settings. Play now with friends starts a separate game."],
