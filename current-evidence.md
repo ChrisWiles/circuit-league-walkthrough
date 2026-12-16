@@ -1,8 +1,21 @@
 # Circuit League iPhone and web captures
 
-The walkthrough covers 337 screens across 39 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 353 screens across 42 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
 
 The app has five main destinations. Home brings together a player’s current tournament and League activity. Tournaments supports discovery, League opens Circuit League, Organize contains tournament tools, and Profile holds account settings. The match report and chat use the bottom of the screen for score submission and message entry.
+
+## December 15 · Start times, one match QR and Play again
+
+This update adds 52 reviewed iPhone captures from [app PR #534](https://github.com/ChrisWiles/Pickleball-Tournaments/pull/534). The tour now includes 341 iPhone screens and 12 web or email views. The [previous edition](archive-before-calendar.html) preserves the 36 replaced screens. Bookmarks to those images still open them.
+
+- [Jordan’s split schedule](index.html#matching-times) has two sets of half-hour starts on Monday, Tuesday, Thursday and Friday. Wednesday keeps only the evening. The saved week contains 45 possible starts across nine ranges. [Jamie’s Thursday](index.html#find-game) has exactly one start and an explicit review before starting searches.
+- [Taylor’s setup](index.html#shot-dec15-setup-repeat-league) repeats both ranges on weekdays. The confirmation shows the saved hours before Taylor opens the optional dropdown. The screen after answering shows both searches running.
+- [One host QR](index.html#shot-dec15-qr-league) was decoded from the unmodified simulator image. Three separate local accounts joined with the same code. The full roster hid the QR. We started a rotating match. No physical camera or live code is involved in this tour.
+- [Play again](index.html#play-again) opened an existing four-person chat after a different completed rotation. We verified that opening it created no message, challenge or booking.
+- [Jamie’s challenge](index.html#challenges) went to Sam on a second simulator. Accepting opened a match immediately. Alex’s separate draft shows an unlisted court and the choice to discard before sending. The [earlier invitations](index.html#existing-invitations) are examples of replies still available for previously sent requests.
+- [Friends](index.html#shot-dec15-city-league) shows the number of players in Austin. A count below three stays grouped. Venue milestones remain on the court page.
+
+The per-image manifest records 20 frames from the first working revision and 18 from the next, both based on `d781b5c13` with separate source patch hashes. Eleven frames use `5adce19be` and three use `33086b340`. We inspected each capture and verified its original and published checksums. These are local simulator journeys, separate from the app’s five-screen automated help capture. They establish no physical attendance, production booking, message delivery or DUPR submission.
 
 ## December 15 · Public profiles, match history and single results
 
@@ -16,13 +29,13 @@ We kept the profile, history and [match](index.html#shot-dec15-public-pending) o
 
 The app showed Alex’s win once the score counted. Its three-dot menu opened the same sharing options as a final match. The separate image can show the player’s name and location. We opened and dismissed the iPhone share sheet without sending anything. This is a local preview. It does not establish a hosted app release, an external message or delivery to DUPR.
 
-## December 15 · Jordan’s schedule, QR choices and challenge draft
+## December 15 · Earlier schedule, QR choices and challenge draft
 
 The 15 new iPhone screens came from a clean checkout at `8963e5108`. The League changes landed in [app PR #519](https://github.com/ChrisWiles/Pickleball-Tournaments/pull/519). The captures use the same local player and Default app text with the standard iOS text size.
 
-- [Available starts](index.html#matching-times) compares the remaining Tuesday start at 8:30 PM with the saved 6–8:30 PM range. Jordan opened Wednesday, selected 9 and 9:30 PM as extra Tuesday starts, then cleared the selection without saving. The local fixture retains its earlier search category labels. The separate suggested-times service was unavailable, so this sequence covers saved hours and the picker only.
-- [Host or join](index.html#shot-dec15-host-or-join) shows the chosen Austin venue, Keep current and both camera prompts. The simulator shows a black camera background. No personal QR was published and no code was scanned.
-- [Challenge a friend](index.html#challenges) shows a draft at Urban Pickleball Club. Keep editing preserved Wednesday at 6 PM. Jordan discarded the draft and returned to an empty list. No invitation was shared.
+- [Available starts](index.html#weekly-pattern) compares the remaining Tuesday start at 8:30 PM with the saved 6–8:30 PM range. Jordan opened Wednesday, selected 9 and 9:30 PM as extra Tuesday starts, then cleared the selection without saving. The local fixture retains its earlier search category labels. The separate suggested-times service was unavailable, so this sequence covers saved hours and the picker only.
+- [Earlier host or join screen](archive-before-calendar.html#shot-dec15-host-or-join) shows the chosen Austin venue, Keep current and both camera prompts. The simulator shows a black camera background. No personal QR was published and no code was scanned.
+- [Earlier challenge draft](archive-before-calendar.html#challenges) shows a draft at Urban Pickleball Club. Keep editing preserved Wednesday at 6 PM. Jordan discarded the draft and returned to an empty list. No invitation was shared.
 
 Some of Alex’s screens captured earlier the same day show the previous controls. The gallery marks those versions **Earlier build**. Existing links still open their original images.
 
@@ -32,7 +45,7 @@ Some of Alex’s screens captured earlier the same day show the previous control
 
 The earlier Apex rotation and standings use Alex Player, Ben, Cal and Dan. Ben confirmed the games. We checked scores of 11–8, 9–11 and 11–6 against the standings. Alex went 2–1 with a six-point lead across 56 points (+10.7%). The Lakeside Courts chapters above use a separate group and the same score sequence.
 
-Sixteen of the 20 captures from `2a0ddf65d` remain in the gallery. The new Lakeside Courts sequence replaced four of those captures and the three earlier Follow screens from `56d3547b6`. Their named links now open the corresponding updated screens. The original image files remain in the repository.
+In the previous edition, 16 of the 20 captures from `2a0ddf65d` remained in the gallery. The new Lakeside Courts sequence replaced four of those captures and the three earlier Follow screens from `56d3547b6`. Their named links now open the corresponding updated screens. The original image files remain in the repository.
 
 [Join from a message](index.html#scanned) combines two runs with Lee’s invitation. Pat opened the local verification email in a separate browser context, signed in and reopened the invitation. Jules used the same account across web and iPhone, quit during Quick sign-up, reopened Circuit and finished joining. The host’s roster included Jules once. The web pages used a configured App Store link. We did not test installation, public email delivery, physical QR recognition, Android, push delivery or live DUPR.
 
