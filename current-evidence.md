@@ -1,6 +1,12 @@
 # Circuit League iPhone and web captures
 
-The walkthrough covers 353 screens across 43 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+The walkthrough covers 354 screens across 44 chapters. The local iPhone 17 Pro simulators ran iOS 26.4 in Dark appearance with Default text. Each chapter follows fictional players. Separate match and season examples let the tour show both sides of an invitation, score review or cancellation.
+
+## League follow bells
+
+Ten [iPhone screens](index.html#league-follow) follow Jordan from a match to the Friends list. After canceling and reopening the first explanation, Jordan followed Alex, then Ben with one tap. The local standings use two fictional confirmed results. Following Cal from stats updated the leaderboard. After unfollowing Ben and restarting the app, Jordan could follow him again without repeating the explanation.
+
+The captures use local edits based on `e07596289`. Tests separately cover a failed request and retry. The [previous gallery](archive-before-follow-bells.html#following) retains the earlier controls. These checks cover the interface and saved follows. They do not verify push delivery.
 
 ## Private courts and rotating doubles
 

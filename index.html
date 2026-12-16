@@ -153,7 +153,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   <span class="eyebrow">Circuit Pickleball · iPhone and web tour</span>
   <h1>Circuit League</h1>
   <p class="lede">Pick the hours you can play, get everyone into a match with one QR code, and ask the group to play again.</p>
-  <p class="jump"><a href="#matching-times">Pick start times</a><a href="#find-game">Find a game</a><a href="#play-now">Host or join</a><a href="#rotations">Plan 3, 6 or 9 games</a><a href="#scanned">Join by link</a><a href="#challenges">Earlier invites</a><a href="#play-again">Play again</a><a href="#join">Join</a><a href="#rotation-scores">Record scores</a><a href="#timeline">My matches</a><a href="#sharing">Profiles and history</a><a href="#share-match">Share a match</a><a href="#live-standings">Standings</a></p>
+  <p class="jump"><a href="#matching-times">Pick start times</a><a href="#find-game">Find a game</a><a href="#play-now">Host or join</a><a href="#rotations">Plan 3, 6 or 9 games</a><a href="#scanned">Join by link</a><a href="#challenges">Earlier invites</a><a href="#play-again">Play again</a><a href="#join">Join</a><a href="#rotation-scores">Record scores</a><a href="#timeline">My matches</a><a href="#sharing">Profiles and history</a><a href="#share-match">Share a match</a><a href="#live-standings">Standings</a><a href="#league-follow">Follow a player</a></p>
   <p class="version-note">Local preview with fictional players. Earlier builds may show different controls.</p>
   <div class="facts" id="facts"></div>
 </header>
@@ -188,6 +188,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 const IMAGE_VERSION = '20261216q';
 // These examples predate the new controls, even though they were taken on the same day.
 const EARLIER_CONTROLS = new Set([
+  'dec15-share-stats',
   'dec15-morning-league', 'dec15-second-range-league', 'dec15-split-league', 'dec15-adjust-league',
   'dec15-wednesday-league', 'dec15-review-league', 'dec15-saved-league', 'dec15-edit-saved-league',
   'dec15-date-detail-league', 'dec15-same-time-league', 'dec15-exact-league', 'dec15-setup-repeat-league',
@@ -302,8 +303,6 @@ const CHAPTERS = [
   { id: "timeline", title: "My matches", person: "Alex Ellis", shots: [
     ["dec15-pending","Read the day’s matches","At Lakeside Courts, Alex has a 6 PM booking and a score waiting for confirmation. His teams scored 31 points and allowed 25 this morning. The six-point difference divided by 56 points gives +10.7% PD."],
     ["dec15-score-sent","Find the partners in each game","Alex opens the 11:30 AM match. He won with Jamie and Taylor and lost with Riley. The scores are public, but they count only after an opponent confirms or the review deadline passes."],
-    ["dec15-pending-follow","Follow before the score counts","Scroll to Players. Alex can tap Follow beside Jamie even while the score is pending."],
-    ["dec15-pending-following","Find Jamie again","The button now says Following. Alex can find Jamie in League → Friends → Following."],
   ]},
   { id: "sharing", title: "Share profiles and match history", person: "Alex Ellis", shots: [
     ["dec15-records-menu","Choose what to share","In League, open My matches → View all and tap the three dots at the top right. Choose Share profile for your record or Share match history for the list of scores."],
@@ -328,11 +327,8 @@ const CHAPTERS = [
   ]},
   { id: "live-standings", title: "Club and Friends standings", person: "Alex Player", shots: [
     ["dec15-venue","Start at the club","League recognizes Apex Pickleball Clubs and shows the top three players. Alex is first among four provisional doubles players. View full standings keeps the same venue."],
-    ["dec15-standings","Read the game record","Game W–L counts each game. Alex, Cal and Dan each went 2–1. Their point differentials were +10.7%, +7.1% and 0%. Ben went 0–3."],
     ["dec15-season-games","One match, three games","Tap your row and open More stats. Alex partnered with each of the other three players once. His record shows two wins and one loss in one match."],
-    ["dec15-stats","Check Cal’s form","Tap Cal’s row to see his 2–1 game record and +7.1% point differential."],
     ["dec15-cal-games","See how Cal came back","Expand the match on Cal’s profile. After losing 8–11, he won 11–9 with Dan and 11–6 with Alex."],
-    ["dec15-following","Find the Friends leaderboard","Alex follows Cal, Ben and Dan. Open Friends leaderboard to compare results."],
     ["dec15-friends","Compare games against and together","Alex beat Ben twice and lost their one game together. Tap Shared games under Dan to see how the partners changed."],
     ["dec15-shared-games","Teammates and opponents","Alex won with Dan in game 1, lost to him in game 2 and beat him in game 3. That’s 1–0 together and 1–1 against."],
     ["dec15-together","Filter to games together","Together keeps just the game Alex and Dan won as partners. View match opens the full rotation."],
@@ -602,7 +598,19 @@ const CHAPTERS = [
     ["dec05-challenge-confirm-time","Confirm or suggest another","Jordan sees Riley’s suggested time. Confirm time books the match for both players, or he can suggest another time."],
     ["nov10-challenge-all-accepted","An earlier team invitation","All four players agreed to this booking at Practice Courts. Existing bookings stay on the schedule."],
   ]},
-  { id: "following", title: "Follow a player", person: "Pat, Ben, Jordan", shots: [
+  { id: "league-follow", title: "Follow a League player", person: "Jordan Player", shots: [
+    ["dec16-bell-before", "Follow from a match", "In Players, Jordan taps Follow beside Alex. On a stats page the same outline bell appears with Follow."],
+    ["dec16-bell-intro", "What happens when you follow?", "Jordan can get alerts for League results, tournament court calls and scores. Alex sees a follower count, never Jordan’s name. Cancel leaves the choice open."],
+    ["dec16-bell-after", "Look for the filled bell", "Jordan confirms Follow. The green bell and Following label show that Alex is saved. Turning off alerts in notification settings keeps the follow."],
+    ["dec16-bell-second", "One tap next time", "Jordan taps Follow beside Ben. After the first successful League follow on this account and device, the explanation stays out of the way."],
+    ["dec16-bell-board", "Compare the bells", "After two matches, Jordan checks the standings. Alex and Ben have filled bells. Cal’s is empty. Tap the bell to follow or the name to open stats."],
+    ["dec16-bell-stats", "Check Cal’s stats", "Jordan taps Cal’s name, sees the game record and taps Follow."],
+    ["dec16-bell-statsafter", "See more on the profile", "Cal’s button now says Following. Jordan can see Cal’s streak and home venue."],
+    ["dec16-bell-boardafter", "Return to the standings", "Cal’s bell is green too. Jordan’s own row has no follow control."],
+    ["dec16-bell-three", "Find everyone again", "League → Friends → Following lists all three players. Friends leaderboard compares Jordan’s results with theirs."],
+    ["dec16-bell-undoprompt", "Choose whether to unfollow", "Tapping Ben’s filled bell opens two choices. Jordan can keep following or confirm Unfollow Ben P."],
+  ]},
+  { id: "following", title: "Tournament alerts and privacy", person: "Pat, Ben, Jordan", shots: [
     ["dec12-follow-player-page", "Follow from a player’s page", "The line under Follow says what you get: a push when they’re called to a court and after each game, in tournaments and the League. A phone that isn’t signed in can still follow, for that one tournament."],
     ["dec12-follow-confirmed-alerts-prompt", "Following, and turning alerts on", "The confirmation repeats what will arrive. If notifications are off, the app asks to turn them on, because a follow without them sends nothing."],
     ["dec12-follow-alert-choices", "Choose your alerts", "Tap Following to pick court calls and scores, scores only, or court calls only. Mute this tournament, all tournaments, the League or everything, or unfollow."],
@@ -610,10 +618,6 @@ const CHAPTERS = [
     ["dec12-follow-bracket-marked", "Find them in the bracket", "A star and a light tint mark the followed player in every match of the draw."],
     ["dec12-follow-live-board", "Find them on the live board", "A followed player’s match says Following and has a green border."],
     ["dec12-follow-live-board-only-followed", "Only the players you follow", "Players you follow narrows the live board to their matches."],
-    ["nov10-follow-after-match", "Follow from any League match", "Open any match in My matches. Under Players, tap Follow beside the name, just left of the three dots. Ben can follow Alex before they play, while a score is pending or after the match."],
-    ["nov10-following-after-match", "Check or undo a follow", "Following means Ben has saved Alex. The same follow covers Alex’s tournaments. Tap Following to unfollow."],
-    ["nov10-faa-friends-following", "Find a player again", "On the League tab, open Friends → Following. Ben can find Alex here without looking up their match."],
-    ["dec12-follow-league-friends-count", "Followers are a count", "Followed players see how many people follow them, never who."],
     ["dec12-follow-privacy-count", "Let people follow me", "Privacy shows the same count. Turning this off ends every follow, and followers aren’t told."],
     ["dec07-follow-offline", "Follow without a connection", "Without a connection, Follow names the cause and what to do: check the connection and try again."],
   ]},
@@ -705,8 +709,8 @@ CHAPTERS.forEach((c, ci) => {
       <span class="num">${n}${earlier ? ' · Earlier build' : ''}</span><h3>${t}</h3><p>${d}${capture ? '' : ' · Earlier reference · refresh pending'}</p>`;
     if (file === 'dec15-pending') {
       const link = document.createElement('a');
-      link.href = '#shot-dec15-pending-follow';
-      link.textContent = 'See where to tap Follow';
+      link.href = '#shot-dec16-bell-before';
+      link.textContent = 'See how to follow a player';
       el.querySelector('p').append(' ', link);
     }
     el.querySelector('button.img').addEventListener('click', () => openLb(idx));
@@ -838,6 +842,10 @@ if (location.hash.startsWith('#shot-') && PRE_LINK_SHOTS.has(location.hash.slice
   location.replace(`archive-before-play-links.html${location.hash}`);
 }
 // Named links from the 239-image interim publication keep their original captures.
+const EARLIER_FOLLOW_SHOTS = new Set(["dec15-pending-follow", "dec15-pending-following", "dec15-standings", "dec15-stats", "dec15-following", "nov10-follow-after-match", "nov10-following-after-match", "nov10-faa-friends-following", "dec12-follow-league-friends-count"]);
+if (location.hash.startsWith('#shot-') && EARLIER_FOLLOW_SHOTS.has(location.hash.slice(6))) {
+  location.replace('archive-before-follow-bells.html' + location.hash);
+}
 const EARLIER_SETUP_SHOTS = new Set(["dec15-rotation-league", "dec15-confirm-league", "dec15-challenge-league", "dec15-named-league", "dec15-ready-league", "dec15-challenge-link-league", "dec15-unlisted-league", "dec15-exit-league", "nov10-link-challenge-share", "dec05-group-chat-card"]);
 if (location.hash.startsWith('#shot-') && EARLIER_SETUP_SHOTS.has(location.hash.slice(6))) {
   location.replace('archive-before-rematches.html' + location.hash);
