@@ -10,7 +10,7 @@
   "systemContentSize": "large (iOS default)"
  },
  "data": "Fictional local fixtures",
- "count": 353,
+ "count": 354,
  "screens": [
   {
    "n": 1,
@@ -1258,54 +1258,6 @@
   },
   {
    "n": 54,
-   "chapter": "My matches",
-   "person": "Alex Ellis",
-   "title": "Follow before the score counts",
-   "file": "img/captures/354ec1108/dec15-pending-follow-1a347abf53f0.webp",
-   "source": "dec15-pending-follow.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/354ec1108/dec15-pending-follow-1a347abf53f0.webp",
-    "sourceHead": "354ec1108dfed948c127b7e80c885c03157b8a06",
-    "appSourcePatchHash": "38ad057afe8db87612402f2428220337463e976d09b00ef1f0004bc9fedc78e1",
-    "localWorkingChanges": true,
-    "stage": "roster-follow",
-    "actor": "Alex Ellis",
-    "capturedAt": "2026-12-15T21:11:53.489Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4, Dark appearance, Default app text. Fictional local League member.",
-    "originalSha256": "1a347abf53f04050ca549db40ce77a6a0c29409c016d169f9d8653a3e30127f9",
-    "sha256": "898a884fb9440648436d00bc81737f8138e227f256efa6525c7eec53d4ad31c7",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "898a884fb9440648436d00bc81737f8138e227f256efa6525c7eec53d4ad31c7"
-  },
-  {
-   "n": 55,
-   "chapter": "My matches",
-   "person": "Alex Ellis",
-   "title": "Find Jamie again",
-   "file": "img/captures/354ec1108/dec15-pending-following-66e3c0387bd7.webp",
-   "source": "dec15-pending-following.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/354ec1108/dec15-pending-following-66e3c0387bd7.webp",
-    "sourceHead": "354ec1108dfed948c127b7e80c885c03157b8a06",
-    "appSourcePatchHash": "38ad057afe8db87612402f2428220337463e976d09b00ef1f0004bc9fedc78e1",
-    "localWorkingChanges": true,
-    "stage": "roster-following",
-    "actor": "Alex Ellis",
-    "capturedAt": "2026-12-15T21:12:02.821Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4, Dark appearance, Default app text. Fictional local League member.",
-    "originalSha256": "66e3c0387bd7cbe1a2f95343fdb01f77bfb33bd41697fd73c430fd6bdc6f04d4",
-    "sha256": "d2c5789f25fce9f7294c578f27c784e2fdf031a6fb0cb0392b463360de697067",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "d2c5789f25fce9f7294c578f27c784e2fdf031a6fb0cb0392b463360de697067"
-  },
-  {
-   "n": 56,
    "chapter": "Share profiles and match history",
    "person": "Alex Ellis",
    "title": "Choose what to share",
@@ -1329,7 +1281,7 @@
    "sha256": "85fffd4f73b09387fefeb2031ee5dc3df395d0a350e985aee0bf799a5e580682"
   },
   {
-   "n": 57,
+   "n": 55,
    "chapter": "Share profiles and match history",
    "person": "Alex Ellis",
    "title": "Preview the link",
@@ -1353,7 +1305,7 @@
    "sha256": "58724ce222ec10c0cf99e06f2e3c3eee080a856afd70d2d2306a0af9e849ce63"
   },
   {
-   "n": 58,
+   "n": 56,
    "chapter": "Share profiles and match history",
    "person": "Public viewer",
    "title": "Open it without an account",
@@ -1377,7 +1329,7 @@
    "sha256": "14b224eaab9b361842d62030506a2313c0277f0e8c1e7c175b7b572f5e47c3ed"
   },
   {
-   "n": 59,
+   "n": 57,
    "chapter": "Share profiles and match history",
    "person": "Public viewer",
    "title": "See what counts",
@@ -1401,7 +1353,7 @@
    "sha256": "a9b33a1f873226799f92e9440563d7d984fa76dd162f775a7e7452ac80c6254a"
   },
   {
-   "n": 60,
+   "n": 58,
    "chapter": "Share profiles and match history",
    "person": "Public viewer",
    "title": "Pass along a public profile",
@@ -1425,7 +1377,7 @@
    "sha256": "677f76a016aa8f7d0f21d0d18f08640aac30faff2d71a17247036964af814ee4"
   },
   {
-   "n": 61,
+   "n": 59,
    "chapter": "Share profiles and match history",
    "person": "Alex Ellis",
    "title": "Share another player’s profile",
@@ -1449,7 +1401,7 @@
    "sha256": "ff703e9530a56c90de33a02cabf2eba7d296a569d81381ed6a3c60e7a8b5a043"
   },
   {
-   "n": 62,
+   "n": 60,
    "chapter": "Share profiles and match history",
    "person": "Alex Ellis",
    "title": "Share another player’s history",
@@ -1473,7 +1425,7 @@
    "sha256": "0c408cfaef74faf04e2039cb760cf4f5596f4370147eaea247ef63c8a3465e8a"
   },
   {
-   "n": 63,
+   "n": 61,
    "chapter": "Share profiles and match history",
    "person": "Alex Ellis",
    "title": "Read the score from Jamie’s side",
@@ -1497,7 +1449,7 @@
    "sha256": "007fc75ac34fe557df00791366a6d5e9c7683402d8127965eea7f4a609c648b0"
   },
   {
-   "n": 64,
+   "n": 62,
    "chapter": "Share a pending or final match",
    "person": "Alex Ellis",
    "title": "Share just this match",
@@ -1521,7 +1473,7 @@
    "sha256": "e28077ae00f4df1a73aafd79cd4cac1591234fa039649b84d0245852271a2362"
   },
   {
-   "n": 65,
+   "n": 63,
    "chapter": "Share a pending or final match",
    "person": "Alex Ellis",
    "title": "Send the link right away",
@@ -1545,7 +1497,7 @@
    "sha256": "20a71e37241257422f364ff6a4916b2d194b7578cda9b9e07a89e66c60ea70f6"
   },
   {
-   "n": 66,
+   "n": 64,
    "chapter": "Share a pending or final match",
    "person": "Public viewer",
    "title": "Check all three games",
@@ -1569,7 +1521,7 @@
    "sha256": "758891867079573cc12da365eb7670fc4a00d2daa9436c486f965c87403782f3"
   },
   {
-   "n": 67,
+   "n": 65,
    "chapter": "Share a pending or final match",
    "person": "Alex Ellis",
    "title": "Jamie confirms the result",
@@ -1593,7 +1545,7 @@
    "sha256": "1191cd9487a7f5865f084f2313ac33640be7e5d2305b328d8136d5dc91c2e91f"
   },
   {
-   "n": 68,
+   "n": 66,
    "chapter": "Share a pending or final match",
    "person": "Alex Ellis",
    "title": "Choose a link or an image",
@@ -1617,7 +1569,7 @@
    "sha256": "4f0b58d882815ac8ee32332b0ecd1602ad40a1f0b09502bdce75a962577929e8"
   },
   {
-   "n": 69,
+   "n": 67,
    "chapter": "Share a pending or final match",
    "person": "Public viewer",
    "title": "Revisit the same address",
@@ -1641,7 +1593,7 @@
    "sha256": "8d33011a05fc414edb8cbc529f45faa49b24703b47220245786356cef714c573"
   },
   {
-   "n": 70,
+   "n": 68,
    "chapter": "Share a pending or final match",
    "person": "Public viewer",
    "title": "See the new totals",
@@ -1665,7 +1617,7 @@
    "sha256": "8dffc8b61c3e066a9dabfedf7f7b3729ea03f3e0494d897b8811611e2643f26b"
   },
   {
-   "n": 71,
+   "n": 69,
    "chapter": "Share a pending or final match",
    "person": "Alex Ellis",
    "title": "Return to My matches",
@@ -1689,7 +1641,7 @@
    "sha256": "72e7cd13b8f41c98340c7eb139bbbe4cfb5cd3c807788139de206d567100b943"
   },
   {
-   "n": 72,
+   "n": 70,
    "chapter": "Share a pending or final match",
    "person": "Alex Ellis",
    "title": "Compare games with Jamie",
@@ -1713,7 +1665,7 @@
    "sha256": "0b6cae0a80b8ab4b2038ca8bae9c565bded29734e2deda0e6c8a59d7ebfcdfe9"
   },
   {
-   "n": 73,
+   "n": 71,
    "chapter": "Club and Friends standings",
    "person": "Alex Player",
    "title": "Start at the club",
@@ -1735,29 +1687,7 @@
    "sha256": "2e708175b192f1eacba2d7102f1ffd5bb6daacc760da40b747d5f8f0c5bd37cf"
   },
   {
-   "n": 74,
-   "chapter": "Club and Friends standings",
-   "person": "Alex Player",
-   "title": "Read the game record",
-   "file": "img/captures/2a0ddf65d/dec15-standings-ece3c1512c75.webp",
-   "source": "dec15-standings.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/2a0ddf65d/dec15-standings-ece3c1512c75.webp",
-    "sourceHead": "2a0ddf65db8e91fbedf9ccb52920b276b1ed26ca",
-    "stage": "board",
-    "actor": "Alex Player",
-    "capturedAt": "2026-12-15T17:40:54.246Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4, Dark appearance and Default text. Fictional local fixtures. The web and native examples use separate runs.",
-    "originalSha256": "ece3c1512c75d58f3e672962cff0df3a5922abc01c0a0cf3b296c7d90a75e735",
-    "sha256": "f2ff078da5a06b2090458723bfc0873366e0b4a0c65d19296375701409653c41",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "f2ff078da5a06b2090458723bfc0873366e0b4a0c65d19296375701409653c41"
-  },
-  {
-   "n": 75,
+   "n": 72,
    "chapter": "Club and Friends standings",
    "person": "Alex Player",
    "title": "One match, three games",
@@ -1779,29 +1709,7 @@
    "sha256": "7d40b57bb04cbc20e6fcca2a7bed8d82630b4cf32987bb906d23763a5d860276"
   },
   {
-   "n": 76,
-   "chapter": "Club and Friends standings",
-   "person": "Alex Player",
-   "title": "Check Cal’s form",
-   "file": "img/captures/2a0ddf65d/dec15-stats-ce7a0b16db34.webp",
-   "source": "dec15-stats.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/2a0ddf65d/dec15-stats-ce7a0b16db34.webp",
-    "sourceHead": "2a0ddf65db8e91fbedf9ccb52920b276b1ed26ca",
-    "stage": "cal",
-    "actor": "Alex Player",
-    "capturedAt": "2026-12-15T17:41:00.698Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4, Dark appearance and Default text. Fictional local fixtures. The web and native examples use separate runs.",
-    "originalSha256": "ce7a0b16db3482a6db431913552727768d20d80afec2a7b89a19842d41dd7452",
-    "sha256": "875d8b6a0635df3af95544e274d9b554f012c2da77ac97cb9de2f34c074cfd1a",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "875d8b6a0635df3af95544e274d9b554f012c2da77ac97cb9de2f34c074cfd1a"
-  },
-  {
-   "n": 77,
+   "n": 73,
    "chapter": "Club and Friends standings",
    "person": "Alex Player",
    "title": "See how Cal came back",
@@ -1823,29 +1731,7 @@
    "sha256": "8e6a01b082b09f66c754c0e84f49165132154e0374a20db73ff39938388fec63"
   },
   {
-   "n": 78,
-   "chapter": "Club and Friends standings",
-   "person": "Alex Player",
-   "title": "Find the Friends leaderboard",
-   "file": "img/captures/2a0ddf65d/dec15-following-573522079098.webp",
-   "source": "dec15-following.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/2a0ddf65d/dec15-following-573522079098.webp",
-    "sourceHead": "2a0ddf65db8e91fbedf9ccb52920b276b1ed26ca",
-    "stage": "following",
-    "actor": "Alex Player",
-    "capturedAt": "2026-12-15T17:43:14.736Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4, Dark appearance and Default text. Fictional local fixtures. The web and native examples use separate runs.",
-    "originalSha256": "57352207909843be02889d3717f92d48d08caa730fe182ae58053aae48ef520d",
-    "sha256": "3b5ca29374222366f2880e88a9f554fc93816644683bf90972b84ec6d7de6b3f",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "3b5ca29374222366f2880e88a9f554fc93816644683bf90972b84ec6d7de6b3f"
-  },
-  {
-   "n": 79,
+   "n": 74,
    "chapter": "Club and Friends standings",
    "person": "Alex Player",
    "title": "Compare games against and together",
@@ -1867,7 +1753,7 @@
    "sha256": "b5d30175880d00f8eb6a6e87376e1ffe3c33cf3bf3ac25fdf879fe3e0d3d7ddf"
   },
   {
-   "n": 80,
+   "n": 75,
    "chapter": "Club and Friends standings",
    "person": "Alex Player",
    "title": "Teammates and opponents",
@@ -1889,7 +1775,7 @@
    "sha256": "03cb0c0ff87d60189ab7571316f865c358dd8b726b3bd5d5786316567c3b48f6"
   },
   {
-   "n": 81,
+   "n": 76,
    "chapter": "Club and Friends standings",
    "person": "Alex Player",
    "title": "Filter to games together",
@@ -1911,7 +1797,7 @@
    "sha256": "fef1b6ad77e98bf1bd775424c87391c0ef10fc3ffcac2713a9d2c9b8f18405bc"
   },
   {
-   "n": 82,
+   "n": 77,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "Choose how to play",
@@ -1935,7 +1821,7 @@
    "sha256": "749d596d8ae74e84908d5b0b81bbfd181ea7a63238f278a438ba7a262f53b251"
   },
   {
-   "n": 83,
+   "n": 78,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "Find a court",
@@ -1959,7 +1845,7 @@
    "sha256": "c26fcea929e41fb90116f09528c03ac9b7889fb60fb1b2c600a62a5fef783534"
   },
   {
-   "n": 84,
+   "n": 79,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "Saturday start times",
@@ -1982,7 +1868,7 @@
    "sha256": "327d511e96b64767d6eb86cdc9035235370956d2f97d8dd08618dceff5bcaba8"
   },
   {
-   "n": 85,
+   "n": 80,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "Choose alerts",
@@ -2005,7 +1891,7 @@
    "sha256": "41966e16d081791a86956ac936054ff7047985da3b65f0e994fc0baccb23253d"
   },
   {
-   "n": 86,
+   "n": 81,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "While Circuit looks",
@@ -2028,7 +1914,7 @@
    "sha256": "fb88d725305070c9c39a0b33d71473524c9084cc3a2dd1666ad9fc328b92c51c"
   },
   {
-   "n": 87,
+   "n": 82,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "A match is set",
@@ -2052,7 +1938,7 @@
    "sha256": "d6a79d73f12c4d77ebd11417b07598b0b3b33c3001f2345fe5e9fb679dd6f93c"
   },
   {
-   "n": 88,
+   "n": 83,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "Arrange court access",
@@ -2076,7 +1962,7 @@
    "sha256": "5d38d7da6fefaa7cdcf2750447d6196910ff98e731e74ee2b8144904505e1b27"
   },
   {
-   "n": 89,
+   "n": 84,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "Make a plan together",
@@ -2100,7 +1986,7 @@
    "sha256": "370ec34f3e7f1037b67eb8359dd42b4234004c55ea455bf0d5f5c00ead2c1bd4"
   },
   {
-   "n": 90,
+   "n": 85,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "Report the games",
@@ -2124,7 +2010,7 @@
    "sha256": "3f97d11484b16e21e7023b9763dbba52fae114b1aac1c5581df9532f56687a2d"
   },
   {
-   "n": 91,
+   "n": 86,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "Wait for confirmation",
@@ -2148,7 +2034,7 @@
    "sha256": "31e331f51200ec055ea211db83cf6230a05ba7408d482de96ca603f47cccc0fb"
   },
   {
-   "n": 92,
+   "n": 87,
    "chapter": "Alex’s first singles match",
    "person": "Alex",
    "title": "A confirmed win",
@@ -2172,7 +2058,7 @@
    "sha256": "4730f893600ed2e4cbe164738f7c9de578c2fea3ac2208e6f87d3b2d6faafd37"
   },
   {
-   "n": 93,
+   "n": 88,
    "chapter": "Join the League",
    "person": "Jordan",
    "title": "Welcome",
@@ -2194,7 +2080,7 @@
    "sha256": "5d531e5d566dbe1a27d42481b88f34d8399530568faaf7e490b648cbe76b1275"
   },
   {
-   "n": 94,
+   "n": 89,
    "chapter": "Join the League",
    "person": "Jordan",
    "title": "Create an account",
@@ -2216,7 +2102,7 @@
    "sha256": "c1f78ac9b1dbc4207db41f80dcf769d9dd6eaa98512ba255155ad4b7837bcc40"
   },
   {
-   "n": 95,
+   "n": 90,
    "chapter": "Join the League",
    "person": "Jordan",
    "title": "Before you join",
@@ -2238,7 +2124,7 @@
    "sha256": "dcfc787ae03549053b1b1019f3a354c81cb8a70ac6a135a2760629b8464f7f18"
   },
   {
-   "n": 96,
+   "n": 91,
    "chapter": "Join the League",
    "person": "Jordan",
    "title": "Gender added",
@@ -2260,7 +2146,7 @@
    "sha256": "a7406c9d07e8b7c188be451c3ac91b5515a32910731039f5784070945647f9ae"
   },
   {
-   "n": 97,
+   "n": 92,
    "chapter": "Join the League",
    "person": "Sam",
    "title": "How you play",
@@ -2282,7 +2168,7 @@
    "sha256": "3b209958c02c3ff4d1d046e4672ca54587f2c7242607bd5c9579b7b4de8e4e6b"
   },
   {
-   "n": 98,
+   "n": 93,
    "chapter": "Join the League",
    "person": "Alex",
    "title": "Men’s or Open",
@@ -2304,7 +2190,7 @@
    "sha256": "ea34b0e70218e9f007dd946062012c2f9189a25acef0229daf2227559e034983"
   },
   {
-   "n": 99,
+   "n": 94,
    "chapter": "Join the League",
    "person": "Jordan",
    "title": "Your level",
@@ -2326,7 +2212,7 @@
    "sha256": "b0fc1271cac9dc07e975938f1b33e1a9f8338fdf959083895934f6a69956b913"
   },
   {
-   "n": 100,
+   "n": 95,
    "chapter": "Join the League",
    "person": "Jordan",
    "title": "Choose a venue",
@@ -2348,7 +2234,7 @@
    "sha256": "4e73db527fd8f782c8c4521d844c25a036e95b0eeea890e6b228a9b2a46af197"
   },
   {
-   "n": 101,
+   "n": 96,
    "chapter": "Join the League",
    "person": "Alex",
    "title": "Venues on a map",
@@ -2370,7 +2256,7 @@
    "sha256": "21221a1a1637277c089d30b89e9ad6d7ca4b135e4e3d10a8e48fafe3d6278896"
   },
   {
-   "n": 102,
+   "n": 97,
    "chapter": "Join the League",
    "person": "Taylor Chen",
    "title": "Check the favorite venue",
@@ -2392,7 +2278,7 @@
    "sha256": "addf88397464f65ea8cfe4faaecad2c4713fac672eca5d541c8d26aeb5681e48"
   },
   {
-   "n": 103,
+   "n": 98,
    "chapter": "Join the League",
    "person": "Taylor Chen",
    "title": "Choose when to play",
@@ -2414,7 +2300,7 @@
    "sha256": "b73fc36c0d3b67fb54cd0d3bb0920a0b25ad79afc22f207283ee575d868b3f23"
   },
   {
-   "n": 104,
+   "n": 99,
    "chapter": "Join the League",
    "person": "Taylor Chen",
    "title": "Set all five weekdays at once",
@@ -2436,7 +2322,7 @@
    "sha256": "80c7d371a092593c6f1a023df0f7e65eed598d6be50c286dd8eb34eec915f4dd"
   },
   {
-   "n": 105,
+   "n": 100,
    "chapter": "Join the League",
    "person": "Taylor Chen",
    "title": "Make it a weekly routine",
@@ -2458,7 +2344,7 @@
    "sha256": "97b7fa8633e21ceb2343c0c22034b483165bfe05960764d00fa2ead9663b4bee"
   },
   {
-   "n": 106,
+   "n": 101,
    "chapter": "Join the League",
    "person": "Taylor Chen",
    "title": "Check what’s public",
@@ -2480,7 +2366,7 @@
    "sha256": "2ae021f34a16c476e02bd74b255407aeb757c79ae41777cdf84d79f04910c604"
   },
   {
-   "n": 107,
+   "n": 102,
    "chapter": "Join the League",
    "person": "Taylor Chen",
    "title": "Review the signup",
@@ -2502,7 +2388,7 @@
    "sha256": "2b7a0b26710ae1b76227c52b5fc5f67d0b9f275c6da86e47f637168613d953fa"
   },
   {
-   "n": 108,
+   "n": 103,
    "chapter": "Join the League",
    "person": "Taylor Chen",
    "title": "Choose a single answer",
@@ -2524,7 +2410,7 @@
    "sha256": "9ab22b802e02e5bad48b5ff8edcbd89567b54db3545c2b431fd0e75a59f18a36"
   },
   {
-   "n": 109,
+   "n": 104,
    "chapter": "Join the League",
    "person": "Taylor Chen",
    "title": "Finish",
@@ -2546,7 +2432,7 @@
    "sha256": "fc3e0a2f80304768b04b8276ee04aedbda6392d5e0a908629b5ec9738a30c7da"
   },
   {
-   "n": 110,
+   "n": 105,
    "chapter": "Join the League",
    "person": "Taylor Chen",
    "title": "See the weekly pattern",
@@ -2568,7 +2454,7 @@
    "sha256": "1471549461957222031e9fcbdca3d0fbf7d0c27ade9bc4375f98aa49be0b8e6d"
   },
   {
-   "n": 111,
+   "n": 106,
    "chapter": "Saved hours and remaining starts",
    "person": "Jordan Smith",
    "title": "Which starts still work tonight?",
@@ -2590,7 +2476,7 @@
    "sha256": "6ff4913507201369cd340dfb9a9150e59c8dc441893cd4307ddb648addf18c51"
   },
   {
-   "n": 112,
+   "n": 107,
    "chapter": "Saved hours and remaining starts",
    "person": "Jordan Smith",
    "title": "Check both searches",
@@ -2612,7 +2498,7 @@
    "sha256": "66c9820dabb685970b7a86b8446afd4ef21357563464cc5f0b88000fa8bafb1a"
   },
   {
-   "n": 113,
+   "n": 108,
    "chapter": "Saved hours and remaining starts",
    "person": "Jordan Smith",
    "title": "Compare the saved schedule",
@@ -2634,7 +2520,7 @@
    "sha256": "de74cf61f1ec9489b1e70c1078f1998431461eca7f48c3fb038b4a540ddf2920"
   },
   {
-   "n": 114,
+   "n": 109,
    "chapter": "Saved hours and remaining starts",
    "person": "Jordan Smith",
    "title": "Check the weekly pattern",
@@ -2656,7 +2542,7 @@
    "sha256": "043c38e7b5d053ed11efa734a9b1512008685279e0773c58187107c943dfa57f"
   },
   {
-   "n": 115,
+   "n": 110,
    "chapter": "Saved hours and remaining starts",
    "person": "Jordan Smith",
    "title": "Add time on one date",
@@ -2678,7 +2564,7 @@
    "sha256": "2ded38ae1bd89e0d0513708be1236d373909764bddcf2f5d4a3a418b8786549d"
   },
   {
-   "n": 116,
+   "n": 111,
    "chapter": "Saved hours and remaining starts",
    "person": "Jordan Smith",
    "title": "Check Tuesday’s usual hours",
@@ -2700,7 +2586,7 @@
    "sha256": "12a14c8e5b514a42154d8db563ab93a6d3426d78694f10f3ed8bc1672e26a151"
   },
   {
-   "n": 117,
+   "n": 112,
    "chapter": "Saved hours and remaining starts",
    "person": "Jordan Smith",
    "title": "Review two later starts",
@@ -2722,7 +2608,7 @@
    "sha256": "63127c69b99fa6cb72fd4e0bdebf5e4d0ab5ff2c06e2abf2eabe8e92152797d9"
   },
   {
-   "n": 118,
+   "n": 113,
    "chapter": "Your matchmaking search",
    "person": "Alex",
    "title": "What Circuit looks for",
@@ -2745,7 +2631,7 @@
    "sha256": "0d256b24d0622c51189cafc741c67ce009b385c8d8fd196f8650a461de742f5f"
   },
   {
-   "n": 119,
+   "n": 114,
    "chapter": "Your matchmaking search",
    "person": "Alex",
    "title": "Match, variety and settings",
@@ -2768,7 +2654,7 @@
    "sha256": "e63a6643250a5af00f53a5461bc6d5bf63068dedb449b2ec016e6781371eb20d"
   },
   {
-   "n": 120,
+   "n": 115,
    "chapter": "Your matchmaking search",
    "person": "Alex",
    "title": "Result preferences",
@@ -2791,7 +2677,7 @@
    "sha256": "7b992d682b379b6bd67baa16dd4f277f7c890f5efd42917a2904c457907c17da"
   },
   {
-   "n": 121,
+   "n": 116,
    "chapter": "Your matchmaking search",
    "person": "Jordan",
    "title": "A match is possible at another venue",
@@ -2813,7 +2699,7 @@
    "sha256": "dbff715e8492de21c560c45937e22e31f0bb20509746d2d7a640d692fdccd886"
   },
   {
-   "n": 122,
+   "n": 117,
    "chapter": "Your matchmaking search",
    "person": "Jordan",
    "title": "Add the venue or keep searching",
@@ -2835,7 +2721,7 @@
    "sha256": "4fa74cfa015f2223cfc5e64e78e963b93b9d6d233d949be68a08be4cb1c132a7"
   },
   {
-   "n": 123,
+   "n": 118,
    "chapter": "Your matchmaking search",
    "person": "Jordan",
    "title": "Not now",
@@ -2857,7 +2743,7 @@
    "sha256": "04356b75dcf2d69335b4c8bd184599467ec2b531ca828eb639f93160bb108884"
   },
   {
-   "n": 124,
+   "n": 119,
    "chapter": "Your matchmaking search",
    "person": "Jordan",
    "title": "A DUPR-rated match is possible",
@@ -2879,7 +2765,7 @@
    "sha256": "4dd3e9eb2338e5986217b35ece7b4ace120a4c4dc013abff6f347740ae3666bd"
   },
   {
-   "n": 125,
+   "n": 120,
    "chapter": "Your matchmaking search",
    "person": "Jordan",
    "title": "Only for this week",
@@ -2901,7 +2787,7 @@
    "sha256": "76e72d3abd4ec8b26e9d961bd12f328c43d2e760b149779dbcd792f72c8ecc35"
   },
   {
-   "n": 126,
+   "n": 121,
    "chapter": "Your matchmaking search",
    "person": "Jordan",
    "title": "Yes, this week",
@@ -2923,7 +2809,7 @@
    "sha256": "444042d3075f2641a8c57a547b778b073c3f5dac2eaf07d1c1212dad1533fd36"
   },
   {
-   "n": 127,
+   "n": 122,
    "chapter": "Your matchmaking search",
    "person": "Jordan",
    "title": "Either for this week",
@@ -2946,7 +2832,7 @@
    "sha256": "f5bc1fc090c0e186f4bdc6e91a5c1fe68cf152bd52544d00cafab633df40aaae"
   },
   {
-   "n": 128,
+   "n": 123,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Choose a day",
@@ -2969,7 +2855,7 @@
    "sha256": "5b567201c9aad17c3be63691d974fd8865b78f43c983368bd9bb7ff1eb5390d7"
   },
   {
-   "n": 129,
+   "n": 124,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Select four start times",
@@ -2992,7 +2878,7 @@
    "sha256": "beb135074c41eaa997d179c473e40a28ba7e84bdba8211be01c3db0989ccf833"
   },
   {
-   "n": 130,
+   "n": 125,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Start times saved",
@@ -3015,7 +2901,7 @@
    "sha256": "3dbd55a227f51402e9b426f696c8225efa2a25028c8536731802fc895c20ec89"
   },
   {
-   "n": 131,
+   "n": 126,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Check the following week",
@@ -3038,7 +2924,7 @@
    "sha256": "41bd949ebf90bf5d2cc4da5245c43d31d5f376c83866a1adb533c668ef17a4bd"
   },
   {
-   "n": 132,
+   "n": 127,
    "chapter": "Your times",
    "person": "Ben",
    "title": "Start times in Matchmaking",
@@ -3061,7 +2947,7 @@
    "sha256": "d0f1c815fe15f54534c923696d796144715b34f024e458cad20162c821c5d583"
   },
   {
-   "n": 133,
+   "n": 128,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Choose a format",
@@ -3084,7 +2970,7 @@
    "sha256": "d9135de31b4a5ef197ad617bcca972e4fd7c29e99c2a0fbb79376e2169d08cb6"
   },
   {
-   "n": 134,
+   "n": 129,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Singles or rotating doubles",
@@ -3107,7 +2993,7 @@
    "sha256": "76182277e71bbf1f3c1c8f184ee19391e1ee14e415ad69017649ad35eb05f155"
   },
   {
-   "n": 135,
+   "n": 130,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Choose how long the change lasts",
@@ -3130,7 +3016,7 @@
    "sha256": "b3d8125643748259db6672b85799e8b54b533ce39d0b9d35eaa30dd6feffa600"
   },
   {
-   "n": 136,
+   "n": 131,
    "chapter": "Your times",
    "person": "Alex",
    "title": "A one-week change is saved",
@@ -3153,7 +3039,7 @@
    "sha256": "00ca099e1001921ef022a8a040c2cfc7ff9c14dd1f7a51e5c8a561c02be75e8f"
   },
   {
-   "n": 137,
+   "n": 132,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Add one start this week",
@@ -3176,7 +3062,7 @@
    "sha256": "1307804cd3d18cad81daddca30c416a57d729f87ff298923c31e6ec3186c9d39"
   },
   {
-   "n": 138,
+   "n": 133,
    "chapter": "Your times",
    "person": "Alex",
    "title": "This week’s start times",
@@ -3199,7 +3085,7 @@
    "sha256": "b1d012877f2d9e54f30c4f323c0a8b967ebd2d772d09bf67be0157f871e8870d"
   },
   {
-   "n": 139,
+   "n": 134,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Start times that could work",
@@ -3222,7 +3108,7 @@
    "sha256": "64d26cf19dd1bf1e320d9d5f737ab9496b461292301236513804e5758c8ef884"
   },
   {
-   "n": 140,
+   "n": 135,
    "chapter": "Your times",
    "person": "Alex",
    "title": "When your usual time is quiet",
@@ -3245,7 +3131,7 @@
    "sha256": "a260f719a368445fed33461b4ad689ad4b3efa38f2a4e7117354eb7941fb97e4"
   },
   {
-   "n": 141,
+   "n": 136,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Popular times",
@@ -3268,7 +3154,7 @@
    "sha256": "0eb8e724ccb4cdd833c6b171d01cce1c0a3f41f8e43b8485f5e542e18c71e763"
   },
   {
-   "n": 142,
+   "n": 137,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Explore the popular-times grid",
@@ -3291,7 +3177,7 @@
    "sha256": "a260f719a368445fed33461b4ad689ad4b3efa38f2a4e7117354eb7941fb97e4"
   },
   {
-   "n": 143,
+   "n": 138,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Choose a popular start time",
@@ -3314,7 +3200,7 @@
    "sha256": "ba26cc128a006655304d9d67ce8d11ddabaf7c9de0ddc966fc060ec4bbdf880b"
   },
   {
-   "n": 144,
+   "n": 139,
    "chapter": "Your times",
    "person": "Alex",
    "title": "Check the saved starts",
@@ -3337,7 +3223,7 @@
    "sha256": "38520a3aa7d8a8171bcfff2c2b772c38cd94cf911f22929377be79e499e6d4cc"
   },
   {
-   "n": 145,
+   "n": 140,
    "chapter": "Your times",
    "person": "Alex",
    "title": "No suggested times",
@@ -3360,7 +3246,7 @@
    "sha256": "73ce0cdf419e3333a450cca11dd1515207285677c11223d31c27868514d519c2"
   },
   {
-   "n": 146,
+   "n": 141,
    "chapter": "Venues and court activity",
    "person": "Alex",
    "title": "Activity at the saved venue",
@@ -3383,7 +3269,7 @@
    "sha256": "edc480eeb207d05541fa5b9d9e094a03adf99e836e9fcd2df03b74b7005ede93"
   },
   {
-   "n": 147,
+   "n": 142,
    "chapter": "Venues and court activity",
    "person": "Alex",
    "title": "Reopen access information",
@@ -3406,7 +3292,7 @@
    "sha256": "1e7c61d30a26711ac7a3be93a8e05520dee8bac888c83bf0a7ee99c82a68af3f"
   },
   {
-   "n": 148,
+   "n": 143,
    "chapter": "Venues and court activity",
    "person": "Alex",
    "title": "Not enough recent data",
@@ -3429,7 +3315,7 @@
    "sha256": "04d2dbc6520b5a6352ecd8c502dc3b4aeb0b9a512d76766fd55f5f22db51d915"
   },
   {
-   "n": 149,
+   "n": 144,
    "chapter": "Venues and court activity",
    "person": "Jordan",
    "title": "No venue matches the search",
@@ -3451,7 +3337,7 @@
    "sha256": "5070fa01f18dbcdad6d36b12bb4fb37db77eb833b0df94b5aecd3e57d4654097"
   },
   {
-   "n": 150,
+   "n": 145,
    "chapter": "Venues and court activity",
    "person": "Jordan",
    "title": "Suggest a venue",
@@ -3473,7 +3359,7 @@
    "sha256": "93edc28bb92fb39992bdd453d9f301026b60690d43c2b62f76d127444bfac692"
   },
   {
-   "n": 151,
+   "n": 146,
    "chapter": "Venues and court activity",
    "person": "Jordan",
    "title": "Suggestion received",
@@ -3495,7 +3381,7 @@
    "sha256": "240881022fc8bece9a73525fd67baa55f728c8ad16cbeb0228a49a7e06ce380c"
   },
   {
-   "n": 152,
+   "n": 147,
    "chapter": "Match offers",
    "person": "Alex",
    "title": "A short-notice offer",
@@ -3518,7 +3404,7 @@
    "sha256": "3395abdb7bf5e0440e158a60d307a39da98f653e3c10c677557ceacf77f56224"
   },
   {
-   "n": 153,
+   "n": 148,
    "chapter": "Match offers",
    "person": "Alex",
    "title": "Players and answer rules",
@@ -3541,7 +3427,7 @@
    "sha256": "4e541fef60b081cf45124375253f2810faa5f121287320ad1784d4dc30d98b4a"
   },
   {
-   "n": 154,
+   "n": 149,
    "chapter": "Match offers",
    "person": "Alex",
    "title": "Not this time",
@@ -3564,7 +3450,7 @@
    "sha256": "d4ce32c4009e7be38e8c4aa274471cd2171949498f8d9d09ce844828253dca58"
   },
   {
-   "n": 155,
+   "n": 150,
    "chapter": "Match offers",
    "person": "Alex",
    "title": "Accepted · Waiting for the other player",
@@ -3587,7 +3473,7 @@
    "sha256": "3883dfd55f7b963430972f5bb3cb4058d82f815a86f3527d0e9cf7fa0062ae71"
   },
   {
-   "n": 156,
+   "n": 151,
    "chapter": "Match offers",
    "person": "Riley",
    "title": "Accepted · Quinn still pending",
@@ -3609,7 +3495,7 @@
    "sha256": "93f66f3b3758d2661cdfe3bb272a34e22d74d81a570b091eea751bbc7867ba8d"
   },
   {
-   "n": 157,
+   "n": 152,
    "chapter": "Booking and check-in",
    "person": "Alex",
    "title": "A match already booked",
@@ -3632,7 +3518,7 @@
    "sha256": "fa67d9db4369464647710b6b732ab3f5f4e5151e640a2fed25cb3ba255dd2fa2"
   },
   {
-   "n": 158,
+   "n": 153,
    "chapter": "Booking and check-in",
    "person": "Alex",
    "title": "Match booked",
@@ -3655,7 +3541,7 @@
    "sha256": "5256e9c937b5d7038e73356a911d3fd247bbbad795d032c70195abfc57998361"
   },
   {
-   "n": 159,
+   "n": 154,
    "chapter": "Booking and check-in",
    "person": "Alex",
    "title": "Look for another match",
@@ -3678,7 +3564,7 @@
    "sha256": "2b057bcbbf0edb244f5084be3ddcfa075d756ec9ee2b1a0df1ae54baffa07a69"
   },
   {
-   "n": 160,
+   "n": 155,
    "chapter": "Booking and check-in",
    "person": "Jordan",
    "title": "Next week’s match leaves this week open",
@@ -3700,7 +3586,7 @@
    "sha256": "67086ba3577caa8f1c63a90062f05cdb6065e1f925c12233eea89465ed77f850"
   },
   {
-   "n": 161,
+   "n": 156,
    "chapter": "Booking and check-in",
    "person": "Alex",
    "title": "Optional automatic check-in",
@@ -3723,7 +3609,7 @@
    "sha256": "716af17942ad63bde32f2d60aded9d1d43e4f3f8260395f0adfdcfb605e2f34d"
   },
   {
-   "n": 162,
+   "n": 157,
    "chapter": "Booking and check-in",
    "person": "Alex",
    "title": "Automatic check-in off",
@@ -3746,7 +3632,7 @@
    "sha256": "6708d2aba3d1b35af26403c37b3e20a3af56b38671a05f92a24517248a2679f2"
   },
   {
-   "n": 163,
+   "n": 158,
    "chapter": "Confirmed matches and chat",
    "person": "Alex",
    "title": "Match details",
@@ -3769,7 +3655,7 @@
    "sha256": "f9ef101a833a590a854ef2fa85de6a77db6c90c66d0e06cfb6b623422aa62f5b"
   },
   {
-   "n": 164,
+   "n": 159,
    "chapter": "Confirmed matches and chat",
    "person": "Alex",
    "title": "Match actions",
@@ -3792,7 +3678,7 @@
    "sha256": "97c6b51b126b9f710c641e17996c113d63681aeab33fbf3945526b41076b17ff"
   },
   {
-   "n": 165,
+   "n": 160,
    "chapter": "Confirmed matches and chat",
    "person": "Alex",
    "title": "The rotating plan",
@@ -3815,7 +3701,7 @@
    "sha256": "deb03fd4c9fa402508d753747a86bd1dea1dea9f0b6fc055b2e828254cb59de3"
   },
   {
-   "n": 166,
+   "n": 161,
    "chapter": "Confirmed matches and chat",
    "person": "Alex",
    "title": "Every partnership",
@@ -3838,7 +3724,7 @@
    "sha256": "a59a1a40ab549b5c41e0d943b80de3395e78e10bbe96b00d36e185e298124fe1"
   },
   {
-   "n": 167,
+   "n": 162,
    "chapter": "Confirmed matches and chat",
    "person": "Ben",
    "title": "Match chat",
@@ -3861,7 +3747,7 @@
    "sha256": "50289aa32ead5fe35e1a5dadac7336ec077c397a95b80c2cb05322dcdb694520"
   },
   {
-   "n": 168,
+   "n": 163,
    "chapter": "Confirmed matches and chat",
    "person": "Jordan",
    "title": "A match after sunset",
@@ -3883,7 +3769,7 @@
    "sha256": "86cfa705d8428f62dd188e975d173439831895da281170324f581fcd779c4072"
   },
   {
-   "n": 169,
+   "n": 164,
    "chapter": "Confirmed matches and chat",
    "person": "Ben",
    "title": "Muted players",
@@ -3906,7 +3792,7 @@
    "sha256": "a245ead70b0365674b56a34ee67d9b2be385fcc4c412d98882d75b052229bc23"
   },
   {
-   "n": 170,
+   "n": 165,
    "chapter": "Confirmed matches and chat",
    "person": "Ben",
    "title": "Hold a message",
@@ -3929,7 +3815,7 @@
    "sha256": "0f63731bebfa24ba05e6137a300a8376fbf67fabea560890fcb4ad7ee7a53d45"
   },
   {
-   "n": 171,
+   "n": 166,
    "chapter": "Confirmed matches and chat",
    "person": "Ben",
    "title": "All reactions",
@@ -3952,7 +3838,7 @@
    "sha256": "16584ee383092237ffcda2ff6a3961975950b5e813dbb27f98c65ab4b74e2b5a"
   },
   {
-   "n": 172,
+   "n": 167,
    "chapter": "Confirmed matches and chat",
    "person": "Ben",
    "title": "Reply",
@@ -3975,7 +3861,7 @@
    "sha256": "990acf4dbfe630c421b99924516afdd08d70602bcd1ec7f9610f24e841b9728b"
   },
   {
-   "n": 173,
+   "n": 168,
    "chapter": "Confirmed matches and chat",
    "person": "Ben",
    "title": "A reaction and a reply",
@@ -3998,7 +3884,7 @@
    "sha256": "8cb80a21f111a6342000c850833a20615761f14c38861f3128fe40398a6ae5a1"
   },
   {
-   "n": 174,
+   "n": 169,
    "chapter": "Confirmed matches and chat",
    "person": "Ben",
    "title": "Report a message",
@@ -4021,7 +3907,7 @@
    "sha256": "14434ab93d1a8f38444e71287dcb0107f9e67ef3add28688577b68ec5da6ebf3"
   },
   {
-   "n": 175,
+   "n": 170,
    "chapter": "Confirmed matches and chat",
    "person": "Alex",
    "title": "Unsent message",
@@ -4044,7 +3930,7 @@
    "sha256": "94667372fa7a4d632a9d7a875e0783a1f53c109f3f73d7cfb66d73616a0a363c"
   },
   {
-   "n": 176,
+   "n": 171,
    "chapter": "Cancelling a match",
    "person": "Alex",
    "title": "Cancel before the free deadline",
@@ -4067,7 +3953,7 @@
    "sha256": "7691cb8beb0c9b33653f3c379f936a44b5990bc30c122c071d0e83fc015cb6b7"
   },
   {
-   "n": 177,
+   "n": 172,
    "chapter": "Cancelling a match",
    "person": "Alex",
    "title": "Your cancelled match",
@@ -4090,7 +3976,7 @@
    "sha256": "ccffa6d8087caf892aff9445f204c043f91602993f1978993e32da232aeea9cb"
   },
   {
-   "n": 178,
+   "n": 173,
    "chapter": "Cancelling a match",
    "person": "Ben",
    "title": "See who cancelled",
@@ -4113,7 +3999,7 @@
    "sha256": "88ac5b898bd87ba88a3f38e72a5cbb368e74f02bc3bd1a698625f7fe1073da6e"
   },
   {
-   "n": 179,
+   "n": 174,
    "chapter": "Cancelling a match",
    "person": "Alex",
    "title": "Inside the late window",
@@ -4136,7 +4022,7 @@
    "sha256": "3c873ac901109ebdaaa2539dda8353770934033ebd952f5c4bc5ad15481bea67"
   },
   {
-   "n": 180,
+   "n": 175,
    "chapter": "Cancelling a match",
    "person": "Alex",
    "title": "Waiting for Ben",
@@ -4159,7 +4045,7 @@
    "sha256": "f4e1da6bc95306c61bc14c96364d055c99a697bd39ebe16b831076b1122f8dd9"
   },
   {
-   "n": 181,
+   "n": 176,
    "chapter": "Cancelling a match",
    "person": "Ben",
    "title": "Ben responds",
@@ -4182,7 +4068,7 @@
    "sha256": "d2089256eecfa941e01f40d1db60f68a688249a61236015a44810e8c9c4007d1"
   },
   {
-   "n": 182,
+   "n": 177,
    "chapter": "Cancelling a match",
    "person": "Alex",
    "title": "Called off by agreement",
@@ -4205,7 +4091,7 @@
    "sha256": "cf611bd03c7b6adbb3710e51156ce32f51b6972afd46d7951e86bc3f834acedd"
   },
   {
-   "n": 183,
+   "n": 178,
    "chapter": "Cancelling a match",
    "person": "Alex",
    "title": "Alex cancels inside the late window",
@@ -4228,7 +4114,7 @@
    "sha256": "8900a9c721b1e74aa746225e5a1415a4b5dcdd5ae27adedc6b742fcc0e440e32"
   },
   {
-   "n": 184,
+   "n": 179,
    "chapter": "Cancelling a match",
    "person": "Alex",
    "title": "Read the cancellation consequence",
@@ -4251,7 +4137,7 @@
    "sha256": "b233171c49f7832d7f3fc9051d7b1bb303ffc20ace5c79c5b9411c705534c42f"
   },
   {
-   "n": 185,
+   "n": 180,
    "chapter": "Cancelling a match",
    "person": "Ben",
    "title": "A partner cancels",
@@ -4274,7 +4160,7 @@
    "sha256": "f2756a8166ecec488dbcc9082384a03508fb2bcb91b63eeddecc8d6bd0ca12d3"
   },
   {
-   "n": 186,
+   "n": 181,
    "chapter": "Cancelling a match",
    "person": "Ben",
    "title": "Open a player’s menu",
@@ -4297,7 +4183,7 @@
    "sha256": "09c2cde607d4c2a4e9e06fa6c56e0e871c3985a2ace1f57e45fd2c5e7752842e"
   },
   {
-   "n": 187,
+   "n": 182,
    "chapter": "When someone doesn’t come",
    "person": "Alex",
    "title": "Report a missing opponent",
@@ -4320,7 +4206,7 @@
    "sha256": "c894d62bf7411a373fccce449d1c7b19cc0077d02ba2decd200077191399e03e"
   },
   {
-   "n": 188,
+   "n": 183,
    "chapter": "When someone doesn’t come",
    "person": "Alex",
    "title": "Reported as not played",
@@ -4343,7 +4229,7 @@
    "sha256": "1a5164737e6954c127e6f6a0aac24a1da80de584d50d54167ce1fde3a11c7565"
   },
   {
-   "n": 189,
+   "n": 184,
    "chapter": "When someone doesn’t come",
    "person": "Ben",
    "title": "Ben’s side",
@@ -4366,7 +4252,7 @@
    "sha256": "402c0b3cf6c2dc6c59d8dd05f53fc6e48f86bd49fee7d8da21aa4d45d4d030a5"
   },
   {
-   "n": 190,
+   "n": 185,
    "chapter": "When someone doesn’t come",
    "person": "Ben",
    "title": "Answer the report",
@@ -4389,7 +4275,7 @@
    "sha256": "e3a23dbe41b9fecaf426c02189bbad1ac47e9c828f88262b7f77914eaf398145"
   },
   {
-   "n": 191,
+   "n": 186,
    "chapter": "When someone doesn’t come",
    "person": "Ben",
    "title": "Answer sent",
@@ -4412,7 +4298,7 @@
    "sha256": "4a4c751b940c12797aaa8b0cb54b27b3bac9f7f22398681f1d3118504229327d"
   },
   {
-   "n": 192,
+   "n": 187,
    "chapter": "When someone doesn’t come",
    "person": "Alex",
    "title": "Check a missing-player report",
@@ -4436,7 +4322,7 @@
    "sha256": "1d30d5384a92329e26ab56f3b44307ed54200c20f1055dcd87934dbc62c60af0"
   },
   {
-   "n": 193,
+   "n": 188,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "A score needs reporting",
@@ -4459,7 +4345,7 @@
    "sha256": "a2b0bcbc615293269bac1dacf80aa50a06d8f7b845bc22f0fdd5ec8500858d97"
   },
   {
-   "n": 194,
+   "n": 189,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "A score is due",
@@ -4482,7 +4368,7 @@
    "sha256": "e1a1c4a4ea7f548e0def2710321d5df5b77ad47f0f2897238818682793f54d6f"
   },
   {
-   "n": 195,
+   "n": 190,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "Enter one game",
@@ -4505,7 +4391,7 @@
    "sha256": "5ab6f1f921cd5c96294ac1ecd02459382e540dbff05856f4d9082ebefd91dbec"
   },
   {
-   "n": 196,
+   "n": 191,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "Score sent · Alex",
@@ -4528,7 +4414,7 @@
    "sha256": "6d26b4699a2a2d9d839125d1b15b3b34646329171732bae2fcd016c23d696e25"
   },
   {
-   "n": 197,
+   "n": 192,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "Score sent",
@@ -4551,7 +4437,7 @@
    "sha256": "ec73c22b0c8af6656c81a73b76ec4647ebd84a7f2c25810abec26dacb65b9d7f"
   },
   {
-   "n": 198,
+   "n": 193,
    "chapter": "Report and review a score",
    "person": "Ben",
    "title": "Review needs another phone",
@@ -4575,7 +4461,7 @@
    "sha256": "0ebf897bec4954fefa5e4740a74d0fb5c6b6e17cee209f98efd0ec8ec0d1c3c7"
   },
   {
-   "n": 199,
+   "n": 194,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "Add a game you played",
@@ -4598,7 +4484,7 @@
    "sha256": "4b895183334cec0855c876a3e60516cecdbe80f4e4f5a9b357979475b86ad0a8"
   },
   {
-   "n": 200,
+   "n": 195,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "Reconnect DUPR for an eligible match",
@@ -4622,7 +4508,7 @@
    "sha256": "ec686dc8a8d3aed97d721b23817baed3dbc37c822a88def9d6caca0572815bd6"
   },
   {
-   "n": 201,
+   "n": 196,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "The first rotating game",
@@ -4645,7 +4531,7 @@
    "sha256": "d319d39ab7bd27a264e346ec57e4d6e93e1d8228d45d6af9cd59021185f4e7c5"
   },
   {
-   "n": 202,
+   "n": 197,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "Changing partners across games",
@@ -4668,7 +4554,7 @@
    "sha256": "c2e14f318eb6c3a947a8f5ad75566b390b917eb3c71864632776b10dd7d223aa"
   },
   {
-   "n": 203,
+   "n": 198,
    "chapter": "Report and review a score",
    "person": "Ben",
    "title": "An opposing player reviews",
@@ -4691,7 +4577,7 @@
    "sha256": "7975d65d3b28db334fbe4c959b626c8ff2ac02b6ecc5e4ceb4ec193cf79356da"
   },
   {
-   "n": 204,
+   "n": 199,
    "chapter": "Report and review a score",
    "person": "Ben",
    "title": "Ben’s answer is saved",
@@ -4714,7 +4600,7 @@
    "sha256": "ce40e48f9ad9c569c0fe63ff5d7fc520271b64bc0f619d74b606461aa237ca28"
   },
   {
-   "n": 205,
+   "n": 200,
    "chapter": "Report and review a score",
    "person": "Alex",
    "title": "The app-generated result card",
@@ -4738,7 +4624,7 @@
    "sha256": "da87d9d7ee7a10961ce610ada721097c8784536ab86a03c955f8d52ce5b53d57"
   },
   {
-   "n": 206,
+   "n": 201,
    "chapter": "Correct or dispute a score",
    "person": "Alex",
    "title": "Correct from the menu",
@@ -4761,7 +4647,7 @@
    "sha256": "6da6f72b222db31b94794e2e51c7486173384bde396addd66b8a21ffb985f0b8"
   },
   {
-   "n": 207,
+   "n": 202,
    "chapter": "Correct or dispute a score",
    "person": "Alex",
    "title": "Change the score",
@@ -4785,7 +4671,7 @@
    "sha256": "ca6c6c96356a27e66216146226c38624d008c471a726940faa79c13477b157eb"
   },
   {
-   "n": 208,
+   "n": 203,
    "chapter": "Correct or dispute a score",
    "person": "Alex",
    "title": "Corrected score sent",
@@ -4809,7 +4695,7 @@
    "sha256": "d69ea56eeedb15faa7c0df21f340baef493963c98365fc950dd70cfa9e3bd6d1"
   },
   {
-   "n": 209,
+   "n": 204,
    "chapter": "Correct or dispute a score",
    "person": "Ben",
    "title": "Ben reviews the correction",
@@ -4832,7 +4718,7 @@
    "sha256": "05f54c4eaad96952407929de659fba49c925c912098cb6f3484d16e0ee48b5b8"
   },
   {
-   "n": 210,
+   "n": 205,
    "chapter": "Correct or dispute a score",
    "person": "Ben",
    "title": "The corrected result",
@@ -4855,7 +4741,7 @@
    "sha256": "934f8b938ec463a1a0b6ecd98ac4ca5395023f0284bd8d0c9223a56e55f6d5d0"
   },
   {
-   "n": 211,
+   "n": 206,
    "chapter": "Correct or dispute a score",
    "person": "Ben",
    "title": "Send a different score",
@@ -4879,7 +4765,7 @@
    "sha256": "81c346df46b38c63cb26cba34bf5a430a398df4ea3283e0e1a062fadde00579d"
   },
   {
-   "n": 212,
+   "n": 207,
    "chapter": "Correct or dispute a score",
    "person": "Ben",
    "title": "Proposal sent",
@@ -4902,7 +4788,7 @@
    "sha256": "6d876e76e0dbaf9c724903b43793809fc4f0bce956bda0ce6c9c2e3fcaf1d806"
   },
   {
-   "n": 213,
+   "n": 208,
    "chapter": "Correct or dispute a score",
    "person": "Alex",
    "title": "Alex reviews the proposal",
@@ -4925,7 +4811,7 @@
    "sha256": "8e7fdb5fb4175939644906c5a3d0fcc4fd64690e13d052cb001813bf2c0b3d75"
   },
   {
-   "n": 214,
+   "n": 209,
    "chapter": "Correct or dispute a score",
    "person": "Alex",
    "title": "The agreed result",
@@ -4948,7 +4834,7 @@
    "sha256": "34e19830436b885855d11525e6dbf4cf5e87ab12f96b3ee3f36b502c1a0db7a2"
   },
   {
-   "n": 215,
+   "n": 210,
    "chapter": "Correct or dispute a score",
    "person": "Alex",
    "title": "Request a change to a confirmed score",
@@ -4971,7 +4857,7 @@
    "sha256": "893c48f5177bded7d0de4f44d7286182ed2b767cf601e18cedede91e0001414d"
   },
   {
-   "n": 216,
+   "n": 211,
    "chapter": "Correct or dispute a score",
    "person": "Alex",
    "title": "A request is with Circuit",
@@ -4995,7 +4881,7 @@
    "sha256": "39aaec2b1c25ed09b8c98fa08004bb6add17106d2b6a076c36cacb6870dad233"
   },
   {
-   "n": 217,
+   "n": 212,
    "chapter": "Your season",
    "person": "Alex",
    "title": "Your season at a glance",
@@ -5018,7 +4904,7 @@
    "sha256": "e64344b6b2a688e7e42a002ccaa6e1f1d6b1b03e59e2ec7ac923d8b457d49a83"
   },
   {
-   "n": 218,
+   "n": 213,
    "chapter": "Your season",
    "person": "Alex",
    "title": "Read your season record",
@@ -5040,7 +4926,7 @@
    "sha256": "a91cb478a6b6fcfead1ea775cc8713a518d72e8669114c76f7dcecb61cedaa86"
   },
   {
-   "n": 219,
+   "n": 214,
    "chapter": "Your season",
    "person": "Alex",
    "title": "The DUPR observations",
@@ -5064,7 +4950,7 @@
    "sha256": "4a9f3f1d0afb658cd3ff32c0f923ad3365538d37dae85c3ea2a62c9250722fc4"
   },
   {
-   "n": 220,
+   "n": 215,
    "chapter": "Your season",
    "person": "Alex",
    "title": "Share your season",
@@ -5088,7 +4974,7 @@
    "sha256": "915e939f5451afcecef2ba6b5119fa91740091445851a441f4e0f8e111ac1646"
   },
   {
-   "n": 221,
+   "n": 216,
    "chapter": "Your season",
    "person": "Alex",
    "title": "Team doubles results",
@@ -5111,7 +4997,7 @@
    "sha256": "275feaa9483d7182173e2a06bc2d2551409843e796a377d5ef53f2cbbbca58ae"
   },
   {
-   "n": 222,
+   "n": 217,
    "chapter": "Your season",
    "person": "Alex",
    "title": "Alex’s season recap",
@@ -5134,7 +5020,7 @@
    "sha256": "7c6ca77b603d9c9f7d05f3e5069730e1bf5ed997d6f378c1d77b641285fa7977"
   },
   {
-   "n": 223,
+   "n": 218,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "Individual Doubles standings",
@@ -5157,7 +5043,7 @@
    "sha256": "128c63671d32287d7add0b10f7766ac98c87feeab2ec50be071d69be91fe16a4"
   },
   {
-   "n": 224,
+   "n": 219,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "DUPR rating",
@@ -5181,7 +5067,7 @@
    "sha256": "b599ed0bb2acdadf3ce478c61a14b750f23f81a7483a2b8221ae662951d02dd4"
   },
   {
-   "n": 225,
+   "n": 220,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "Near you",
@@ -5204,7 +5090,7 @@
    "sha256": "116607cc03d849b4243105dd6728ed76b616c2cc1d3ae6e0e1d510988f1f3a0f"
   },
   {
-   "n": 226,
+   "n": 221,
    "chapter": "Leaderboards",
    "person": "Jordan",
    "title": "Leaderboard filters",
@@ -5226,7 +5112,7 @@
    "sha256": "ce10c537834458d4738c8a136faf0d17876b6b18b4526dd7eb3905b3ef0f408e"
   },
   {
-   "n": 227,
+   "n": 222,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "About this board",
@@ -5249,7 +5135,7 @@
    "sha256": "10dca9b231fa8c7b8e2d1cf43c502f3b2929d954c836550678752d8a209f4e21"
   },
   {
-   "n": 228,
+   "n": 223,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "Find a player by name",
@@ -5272,7 +5158,7 @@
    "sha256": "6cd3e6c760399bec0216b5ba289f3eccfcdeeaf41b76e71fa956308d1ccfa77e"
   },
   {
-   "n": 229,
+   "n": 224,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "No search results",
@@ -5295,7 +5181,7 @@
    "sha256": "a59c9e2b773462607ea58ea0e6a1da3e8530033e96751f286b9dc93e69f795c7"
   },
   {
-   "n": 230,
+   "n": 225,
    "chapter": "Leaderboards",
    "person": "Jordan",
    "title": "The Open doubles board",
@@ -5317,7 +5203,7 @@
    "sha256": "faba03ff70f2733bbad9d2945e5fc1652bae2446dcbcf43e15ede151e0740646"
   },
   {
-   "n": 231,
+   "n": 226,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "Find a leaderboard",
@@ -5340,7 +5226,7 @@
    "sha256": "7ecf4d170ddb23954f58fa81946f17be87f957cc615f3b08dfebfc9f949e16e6"
   },
   {
-   "n": 232,
+   "n": 227,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "Location is off",
@@ -5362,7 +5248,7 @@
    "sha256": "37e446d999c7544f955180d979b4cf9560232bdecbf227b82593df4e6d747f67"
   },
   {
-   "n": 233,
+   "n": 228,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "A pinned venue",
@@ -5385,7 +5271,7 @@
    "sha256": "89ffec511f5ceca3cbbf17e26b1427d669d1af6d78ca92520872f76bb5ff1b1a"
   },
   {
-   "n": 234,
+   "n": 229,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "One venue’s standings",
@@ -5408,7 +5294,7 @@
    "sha256": "cc879abef3aa10ed78e1cfab4fa5b4fa65d3824d4b2ab3f29600ee7d35e5dad5"
   },
   {
-   "n": 235,
+   "n": 230,
    "chapter": "Leaderboards",
    "person": "Alex",
    "title": "Fixed-partnership final standings",
@@ -5432,7 +5318,7 @@
    "sha256": "06afa4ad672cd650415683fbf31280fe2b119822bc8960c7ca7f09fe10dcd201"
   },
   {
-   "n": 236,
+   "n": 231,
    "chapter": "Player records",
    "person": "Alex",
    "title": "Badges and weekly history",
@@ -5456,7 +5342,7 @@
    "sha256": "e58ae8f7b512d1b293dfa772725b5d2f8bcb2a13d6edfbbad2334ac06770666b"
   },
   {
-   "n": 237,
+   "n": 232,
    "chapter": "Player records",
    "person": "Alex",
    "title": "Badge details",
@@ -5480,7 +5366,7 @@
    "sha256": "8880498e620627d2da18057281b68f46158767263c71adc291aaea607abc18a8"
   },
   {
-   "n": 238,
+   "n": 233,
    "chapter": "Player records",
    "person": "Alex",
    "title": "A badge that grows",
@@ -5504,7 +5390,7 @@
    "sha256": "2a8d4cabbacea28ca5fac0fd31dd9bc2b8449a81c52200eb28fa668c2b29ee18"
   },
   {
-   "n": 239,
+   "n": 234,
    "chapter": "Player records",
    "person": "Alex",
    "title": "Venue founder badge",
@@ -5528,7 +5414,7 @@
    "sha256": "f13888f17d6eb305b49c0b69e1208307fe7c2f1bd67e122241c298d6cc4caf7f"
   },
   {
-   "n": 240,
+   "n": 235,
    "chapter": "Player records",
    "person": "Ben",
    "title": "Another player and head to head",
@@ -5552,7 +5438,7 @@
    "sha256": "d2f0c33607357cb657a0dc17160ad19ae15fadb2c039f40a245c24f3e94815a1"
   },
   {
-   "n": 241,
+   "n": 236,
    "chapter": "Player records",
    "person": "Alex",
    "title": "Another player’s season: early weeks",
@@ -5576,7 +5462,7 @@
    "sha256": "64a4886d49def62459773ec0fbffd57d0e03acd6ab460272138430a9ad2c8153"
   },
   {
-   "n": 242,
+   "n": 237,
    "chapter": "Player records",
    "person": "Alex",
    "title": "Another player’s season: recent weeks",
@@ -5600,7 +5486,7 @@
    "sha256": "297aeb57ceabd64ee6c4e4ebfe767f7faf9ce5fb78f178adfb2e83063a044b4b"
   },
   {
-   "n": 243,
+   "n": 238,
    "chapter": "Weekly recap",
    "person": "Alex",
    "title": "Your week",
@@ -5623,7 +5509,7 @@
    "sha256": "4b6d5a5fcaf5d581b2795120eb4f7891e7c91961e722f78492c67c62c4699ab0"
   },
   {
-   "n": 244,
+   "n": 239,
    "chapter": "Weekly recap",
    "person": "Alex",
    "title": "Swipe to standings",
@@ -5646,7 +5532,7 @@
    "sha256": "3973fff1d412bec81cfd468d46a90af45b1ad7c270cf1f9c381639b6e9804a9a"
   },
   {
-   "n": 245,
+   "n": 240,
    "chapter": "Weekly recap",
    "person": "Alex",
    "title": "Standings from a weekly recap",
@@ -5670,7 +5556,7 @@
    "sha256": "ad63dac6a2ad833ceae9228ed10f850dc00aea1b7a88ecd5e788e8fa370760cf"
   },
   {
-   "n": 246,
+   "n": 241,
    "chapter": "Weekly recap",
    "person": "Alex",
    "title": "Full summary",
@@ -5693,7 +5579,7 @@
    "sha256": "3fa11e5745c1b2b793e446893663e9c56c0230e6daf651d21699f97cf5ed0fcc"
   },
   {
-   "n": 247,
+   "n": 242,
    "chapter": "Weekly recap",
    "person": "Alex",
    "title": "All recaps",
@@ -5716,7 +5602,7 @@
    "sha256": "ddc3449beb968dc0845ef129a7e2fac60c4dce58a4c409de91a544dedf46ab1b"
   },
   {
-   "n": 248,
+   "n": 243,
    "chapter": "Team doubles",
    "person": "Alex",
    "title": "New team",
@@ -5739,7 +5625,7 @@
    "sha256": "1f2f0c36fc189c849ccbbe95126df8e111c519735f8ffe9996daf3f70f8acdc2"
   },
   {
-   "n": 249,
+   "n": 244,
    "chapter": "Team doubles",
    "person": "Alex",
    "title": "Share the invitation",
@@ -5762,7 +5648,7 @@
    "sha256": "b24b794dee584cfad0c1c31261d1a02b0e5085b6e4287332318aea9da6cf9d9b"
   },
   {
-   "n": 250,
+   "n": 245,
    "chapter": "Team doubles",
    "person": "Alex",
    "title": "Link saved",
@@ -5785,7 +5671,7 @@
    "sha256": "da162b71582b8f5472df9cf9fff03b125ab49c0982a573b8e31e3e57d0c14ef1"
   },
   {
-   "n": 251,
+   "n": 246,
    "chapter": "Team doubles",
    "person": "Ben",
    "title": "Review the invitation",
@@ -5808,7 +5694,7 @@
    "sha256": "73d5804062b564f96e4ee44b70608c8140f3b0b3f73a10ddc5606ac5186f55bd"
   },
   {
-   "n": 252,
+   "n": 247,
    "chapter": "Team doubles",
    "person": "Ben",
    "title": "The team forms",
@@ -5831,7 +5717,7 @@
    "sha256": "7adf52e95e0566c914ce1d94208fbbc48f404e86e384257693291fff3cce5f36"
   },
   {
-   "n": 253,
+   "n": 248,
    "chapter": "Team doubles",
    "person": "Alex",
    "title": "Several partners",
@@ -5854,7 +5740,7 @@
    "sha256": "3be38bee8c5a796e5eb2b71af56978794e6fbe319458b1b423df2420b34e8a99"
   },
   {
-   "n": 254,
+   "n": 249,
    "chapter": "Team doubles",
    "person": "Alex",
    "title": "Compare shared start times",
@@ -5877,7 +5763,7 @@
    "sha256": "f262c3f0537ef1c3449e858b366aa71eed04e1ac1c33b066a5573fe8849fcbfc"
   },
   {
-   "n": 255,
+   "n": 250,
    "chapter": "Team doubles",
    "person": "Alex",
    "title": "Fixed partners",
@@ -5900,7 +5786,7 @@
    "sha256": "b09665184ac118ea0ca2b603094e9e09832c910f84654c0fe740073fc01c0b31"
   },
   {
-   "n": 256,
+   "n": 251,
    "chapter": "Team doubles",
    "person": "Alex",
    "title": "A team match offer",
@@ -5923,7 +5809,7 @@
    "sha256": "0e91ff2ef2111b9a25dfb5876947301292d7d91da986ba2739e9728452eb55f7"
   },
   {
-   "n": 257,
+   "n": 252,
    "chapter": "Team doubles",
    "person": "Alex",
    "title": "Who still needs to answer?",
@@ -5946,7 +5832,7 @@
    "sha256": "47c4c9f0e95469e1ca301559c84f760179d61b12b16e624dfb66529c741be873"
   },
   {
-   "n": 258,
+   "n": 253,
    "chapter": "Team doubles",
    "person": "Alex",
    "title": "Partner left",
@@ -5969,7 +5855,7 @@
    "sha256": "7e6df1e22eee9d4ef713b43ad6aed6b1269d87acda626239c69f33175b538144"
   },
   {
-   "n": 259,
+   "n": 254,
    "chapter": "Joining from a team link",
    "person": "Alex",
    "title": "Partner invitation",
@@ -5992,7 +5878,7 @@
    "sha256": "b57f9504073c81545bf14c214a9dac2742a503ef4591c2cb1aa9b47489122ebb"
   },
   {
-   "n": 260,
+   "n": 255,
    "chapter": "Joining from a team link",
    "person": "Alex",
    "title": "How you play",
@@ -6015,7 +5901,7 @@
    "sha256": "20e7c3ee6afdb2d171d8afdb9000f0021e0dd1d78bfabbeede1cdb2dee503c3a"
   },
   {
-   "n": 261,
+   "n": 256,
    "chapter": "Joining from a team link",
    "person": "Alex",
    "title": "In the League",
@@ -6039,7 +5925,7 @@
    "sha256": "73d494a0e079667653dd5935def6b36f93204290314a372c549cdd1560935986"
   },
   {
-   "n": 262,
+   "n": 257,
    "chapter": "Joining from a team link",
    "person": "Ben",
    "title": "Accept the invitation",
@@ -6062,7 +5948,7 @@
    "sha256": "1f977c6c4e9cf639576d472bec070887ba7f96ddb65eb65a8a42e3794d15f10c"
   },
   {
-   "n": 263,
+   "n": 258,
    "chapter": "Joining from a team link",
    "person": "Ben",
    "title": "Waiting for your partner",
@@ -6085,7 +5971,7 @@
    "sha256": "c2293b0bde22017d7063f29991e810ac1b9cf5c802c4e53797977b70f53822bb"
   },
   {
-   "n": 264,
+   "n": 259,
    "chapter": "Joining from a team link",
    "person": "Alex",
    "title": "Confirm your partner",
@@ -6108,7 +5994,7 @@
    "sha256": "60d5c1cc93a6b6fc71ecc88c6ca22da11b1ed11a4da4beb6161b553557695443"
   },
   {
-   "n": 265,
+   "n": 260,
    "chapter": "Joining from a team link",
    "person": "Alex",
    "title": "You’re a team",
@@ -6131,7 +6017,7 @@
    "sha256": "48626d9edb6de5a8c45ca3ff138f9e70cee55ab2dd25f8e0df86870a136b1bf4"
   },
   {
-   "n": 266,
+   "n": 261,
    "chapter": "Share a match link",
    "person": "Alex",
    "title": "Choose the venue",
@@ -6154,7 +6040,7 @@
    "sha256": "c5e9417937c4343dff48643d9ac0c0f5da10b49d5914364864ef8a8080ca93ad"
   },
   {
-   "n": 267,
+   "n": 262,
    "chapter": "Share a match link",
    "person": "Alex",
    "title": "Share one link with the group",
@@ -6177,7 +6063,7 @@
    "sha256": "76ff9a62eb6312daf546e6913ee38f568e5e245314b5c71fd8f96adfca0c04ce"
   },
   {
-   "n": 268,
+   "n": 263,
    "chapter": "Share a match link",
    "person": "Alex",
    "title": "Control the invitation",
@@ -6200,7 +6086,7 @@
    "sha256": "f359866a5883251cc1fada1fae1d71e56c4c1f2abe85b5cf442d9819db862777"
   },
   {
-   "n": 269,
+   "n": 264,
    "chapter": "Share a match link",
    "person": "Cal",
    "title": "Already have the app?",
@@ -6223,7 +6109,7 @@
    "sha256": "4b14ae6f3d888e47f931826b34091c2abda2d6db8cb1595dd388c7f705478be2"
   },
   {
-   "n": 270,
+   "n": 265,
    "chapter": "Join from a message",
    "person": "Pat T.",
    "title": "Open the invitation",
@@ -6245,7 +6131,7 @@
    "sha256": "51df352a6a3ecd5b3184699ffdd4e8294c34b1ca4821befcbfd11d76cffb05b5"
   },
   {
-   "n": 271,
+   "n": 266,
    "chapter": "Join from a message",
    "person": "Pat T.",
    "title": "Email opened in another browser?",
@@ -6267,7 +6153,7 @@
    "sha256": "626b3615e5207abb4c2c986cc02ca50dc00ada9d5a6f7f4d181a01f84f068b9e"
   },
   {
-   "n": 272,
+   "n": 267,
    "chapter": "Join from a message",
    "person": "Pat T.",
    "title": "Save the invitation",
@@ -6289,7 +6175,7 @@
    "sha256": "81548def0971982453ba51d250e75cce496c5b41307d2b3b0281171aefee88c3"
   },
   {
-   "n": 273,
+   "n": 268,
    "chapter": "Join from a message",
    "person": "Pat T.",
    "title": "Open Circuit on your phone",
@@ -6311,7 +6197,7 @@
    "sha256": "fe8083ef6eb88b500f5840afc8affa57b84e30c03b9c32b9bee9546282e49065"
   },
   {
-   "n": 274,
+   "n": 269,
    "chapter": "Join from a message",
    "person": "Jules T.",
    "title": "Choose a starting level",
@@ -6333,7 +6219,7 @@
    "sha256": "4dc3c98e90ddd98d858f47e4c90c34c7bb1cdfe0f62a6f08b855eec4ba04d304"
   },
   {
-   "n": 275,
+   "n": 270,
    "chapter": "Join from a message",
    "person": "Jules T.",
    "title": "Finish joining",
@@ -6355,7 +6241,7 @@
    "sha256": "e7dda2c4a9d2acf15791bf894fff11d8a645365fd4667847e655e64109b6ab3e"
   },
   {
-   "n": 276,
+   "n": 271,
    "chapter": "Join from a message",
    "person": "Jules T.",
    "title": "Check the roster",
@@ -6377,7 +6263,7 @@
    "sha256": "0959b0cbab5e1f99c1af67a652b959810b9369823b79d25f40fadab0e70dfd2a"
   },
   {
-   "n": 277,
+   "n": 272,
    "chapter": "Record games with friends",
    "person": "Alex",
    "title": "Pick the first partner",
@@ -6400,7 +6286,7 @@
    "sha256": "b40494f1d5e21f92d700edded3c62c98ba6ff83c23f0e2030e6f91f7c966638f"
   },
   {
-   "n": 278,
+   "n": 273,
    "chapter": "Record games with friends",
    "person": "Alex",
    "title": "Record the first game",
@@ -6423,7 +6309,7 @@
    "sha256": "dde1ff082563a99f8818b25149a2a0366951cdc7387624c36ae53e342d902d32"
   },
   {
-   "n": 279,
+   "n": 274,
    "chapter": "Record games with friends",
    "person": "Alex",
    "title": "Send just one score",
@@ -6446,7 +6332,7 @@
    "sha256": "6c57738252db770838dceba0befd137c281810cab1c85de10e60cd75e245efab"
   },
   {
-   "n": 280,
+   "n": 275,
    "chapter": "Record games with friends",
    "person": "Alex",
    "title": "Change partners",
@@ -6469,7 +6355,7 @@
    "sha256": "85f26083d781234883160fc0124b85fc715a13a8a39832ff1ffa40bebf61c4ea"
   },
   {
-   "n": 281,
+   "n": 276,
    "chapter": "Record games with friends",
    "person": "Alex",
    "title": "Keep the same teams",
@@ -6492,7 +6378,7 @@
    "sha256": "602c19ca11fcfc526aaf1dd8e0e02ca14cb92998249f28a65fe92062b236d416"
   },
   {
-   "n": 282,
+   "n": 277,
    "chapter": "Record games with friends",
    "person": "Alex",
    "title": "Continue after game four",
@@ -6515,7 +6401,7 @@
    "sha256": "3ad0844499df33da985b78b33b7f26fb5c580310450fad599185bee5079912d9"
   },
   {
-   "n": 283,
+   "n": 278,
    "chapter": "Record games with friends",
    "person": "Alex",
    "title": "Keep playing after ten",
@@ -6538,7 +6424,7 @@
    "sha256": "c42f0ab700ac0df0eb76f7efc4234374d1ac69e67d0d64af66612e1be5501ff9"
   },
   {
-   "n": 284,
+   "n": 279,
    "chapter": "Answer an earlier invitation",
    "person": "Jamie Lee",
    "title": "Wait for one answer",
@@ -6562,7 +6448,7 @@
    "sha256": "6b326615f7518cba0192e0888c71c574cb5c3e4408f336d3974dc110b7787eb7"
   },
   {
-   "n": 285,
+   "n": 280,
    "chapter": "Answer an earlier invitation",
    "person": "Sam Brooks",
    "title": "See the invitation on Sam’s phone",
@@ -6586,7 +6472,7 @@
    "sha256": "4af804dde74f1e16e803dc301695a030764e221fb400e574a2852cbc16d9c45a"
   },
   {
-   "n": 286,
+   "n": 281,
    "chapter": "Answer an earlier invitation",
    "person": "Sam Brooks",
    "title": "Accept when ready to play",
@@ -6610,7 +6496,7 @@
    "sha256": "f5288da5634ff4f7fccc509985d6b6b7feaaddc928948f519277caea61c5176a"
   },
   {
-   "n": 287,
+   "n": 282,
    "chapter": "Answer an earlier invitation",
    "person": "Sam Brooks",
    "title": "Go straight to the match",
@@ -6634,7 +6520,7 @@
    "sha256": "45d30856ee0323559bdab56150de8ae63b8185c8e00f56453af95bc63afdbbdf"
   },
   {
-   "n": 288,
+   "n": 283,
    "chapter": "Answer an earlier invitation",
    "person": "Sam Brooks",
    "title": "Return to the booked match",
@@ -6658,7 +6544,7 @@
    "sha256": "c032da251461cbe0f190a0a98f693a2677924e179a1b03b8f9ee632e0fe510a0"
   },
   {
-   "n": 289,
+   "n": 284,
    "chapter": "Answer an earlier invitation",
    "person": "Alex",
    "title": "Waiting for a taker",
@@ -6681,7 +6567,7 @@
    "sha256": "3ffbcbc7271a36e416a2106b9f4fd3e996b4a75cda06d0bfbee6a5a348a106ea"
   },
   {
-   "n": 290,
+   "n": 285,
    "chapter": "Answer an earlier invitation",
    "person": "Ben",
    "title": "Opening the link",
@@ -6704,7 +6590,7 @@
    "sha256": "7f6cea8cdb296e5311cc0b1c0c7b585f23c33ad5ff5c7b5028e6afa71959bfef"
   },
   {
-   "n": 291,
+   "n": 286,
    "chapter": "Answer an earlier invitation",
    "person": "Ben",
    "title": "The open seat is taken",
@@ -6727,7 +6613,7 @@
    "sha256": "1d97dae394971f37b261ffd48263391e74351563df0c6c5226cc29c1aeeeebec"
   },
   {
-   "n": 292,
+   "n": 287,
    "chapter": "Answer an earlier invitation",
    "person": "Alex",
    "title": "Withdraw a challenge",
@@ -6750,7 +6636,7 @@
    "sha256": "0676df462d9d3b591330bd13ba6d1f61000ae3ebfb6df7299e14abac763ad86a"
   },
   {
-   "n": 293,
+   "n": 288,
    "chapter": "Answer an earlier invitation",
    "person": "Alex",
    "title": "Confirm withdrawal",
@@ -6773,7 +6659,7 @@
    "sha256": "f62f793f1e9fb18c8ce4c7326d437aae0c76e25350ce0a2926d40b3b43417a0e"
   },
   {
-   "n": 294,
+   "n": 289,
    "chapter": "Answer an earlier invitation",
    "person": "Alex",
    "title": "Withdrawn",
@@ -6796,7 +6682,7 @@
    "sha256": "9cf55d0c68cb816f26eef96dc061c3d5f1d176134f68f3c97ec2aa4fd54533ea"
   },
   {
-   "n": 295,
+   "n": 290,
    "chapter": "Earlier scheduled invitations",
    "person": "Riley",
    "title": "Finish an existing invitation",
@@ -6818,7 +6704,7 @@
    "sha256": "191f4fc30783960b0c539f320b20cd8d9ba65e40828b4c261bac70e6472dd7ef"
   },
   {
-   "n": 296,
+   "n": 291,
    "chapter": "Earlier scheduled invitations",
    "person": "Jordan",
    "title": "Confirm the suggested time",
@@ -6840,7 +6726,7 @@
    "sha256": "168e0b52bb1044ff43254a60fad04891107c023c8c6a3a71443e6bac7fa4ee5f"
   },
   {
-   "n": 297,
+   "n": 292,
    "chapter": "Earlier scheduled invitations",
    "person": "Jordan",
    "title": "Confirm or suggest another",
@@ -6862,7 +6748,7 @@
    "sha256": "506b256fd4bd9005e86d5fd7967a582337d2698541c230b34de92df3973fa434"
   },
   {
-   "n": 298,
+   "n": 293,
    "chapter": "Earlier scheduled invitations",
    "person": "Alex",
    "title": "An earlier team invitation",
@@ -6886,8 +6772,248 @@
    "sha256": "0abc4f2faae053b5ee426b2ce53e970199ab4f77fb5792a787d235f5b6c98ec4"
   },
   {
+   "n": 294,
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "Follow from a match",
+   "file": "img/captures/e07596289/dec16-bell-before-e2b51b75861b.webp",
+   "source": "dec16-bell-before.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-before-e2b51b75861b.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "Follow from a match",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:35:48.092280+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "e2b51b75861b66dc095b8be3c4aedb2320a7b0f8db16343c90766be8b3b12e48",
+    "sha256": "8db602124cc3ab82b81a8a791a3aed2be14b6504abd75f2603e756589d43548a",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "8db602124cc3ab82b81a8a791a3aed2be14b6504abd75f2603e756589d43548a"
+  },
+  {
+   "n": 295,
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "What happens when you follow?",
+   "file": "img/captures/e07596289/dec16-bell-intro-43a7318735f3.webp",
+   "source": "dec16-bell-intro.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-intro-43a7318735f3.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "What happens when you follow?",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:35:55.235561+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "43a7318735f35b684e66288efcf5495a6747bedb1b726231413cb7f2aa57ea68",
+    "sha256": "f56db0ecdc8364184466bb9c4ba831b6c4eb85adb7b1a5d26ae08406fa43ec59",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "f56db0ecdc8364184466bb9c4ba831b6c4eb85adb7b1a5d26ae08406fa43ec59"
+  },
+  {
+   "n": 296,
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "Look for the filled bell",
+   "file": "img/captures/e07596289/dec16-bell-after-bd9d01f67f08.webp",
+   "source": "dec16-bell-after.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-after-bd9d01f67f08.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "Look for the filled bell",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:36:01.871171+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "bd9d01f67f0867d16dc399f668539d2b4251d48b8479b88d10170768d831ec7c",
+    "sha256": "63bca3e4d0fe9865a90942c46f412da9b42edf2e2805b59c10a7744bb76c3831",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "63bca3e4d0fe9865a90942c46f412da9b42edf2e2805b59c10a7744bb76c3831"
+  },
+  {
+   "n": 297,
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "One tap next time",
+   "file": "img/captures/e07596289/dec16-bell-second-d577f8ac46ca.webp",
+   "source": "dec16-bell-second.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-second-d577f8ac46ca.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "One tap next time",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:36:11.690631+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "d577f8ac46cab92ce1062f946b427bc137244d3ce2fc86a61e2f72524c4e04a6",
+    "sha256": "48a0aa685e0b37eeb04e760725229624c49562425026007e364f786ca786016b",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "48a0aa685e0b37eeb04e760725229624c49562425026007e364f786ca786016b"
+  },
+  {
+   "n": 298,
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "Compare the bells",
+   "file": "img/captures/e07596289/dec16-bell-board-f3dcd9422acd.webp",
+   "source": "dec16-bell-board.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-board-f3dcd9422acd.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "Compare the bells",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:38:44.544660+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "f3dcd9422acda145ee34d4ef3fa9627453c83531d0f5c82c815875d01aeacd92",
+    "sha256": "42cd639a4d6cb007945a196615f6798411aa1262f828d329630cd8d45a8db778",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "42cd639a4d6cb007945a196615f6798411aa1262f828d329630cd8d45a8db778"
+  },
+  {
    "n": 299,
-   "chapter": "Follow a player",
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "Check Cal’s stats",
+   "file": "img/captures/e07596289/dec16-bell-stats-69c043e0b0e7.webp",
+   "source": "dec16-bell-stats.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-stats-69c043e0b0e7.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "Check Cal’s stats",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:38:49.673300+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "69c043e0b0e7844dff1584d4e3722f49b461b84ab84231ec2b6a324197c467d8",
+    "sha256": "6b1d84efa88bb94721e33c297a6ee2f3ba7443766f64ff1184ae8c893c9f8318",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "6b1d84efa88bb94721e33c297a6ee2f3ba7443766f64ff1184ae8c893c9f8318"
+  },
+  {
+   "n": 300,
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "See more on the profile",
+   "file": "img/captures/e07596289/dec16-bell-statsafter-413d84576b7f.webp",
+   "source": "dec16-bell-statsafter.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-statsafter-413d84576b7f.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "See more on the profile",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:38:56.728766+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "413d84576b7f31c214270345ccce980d9adce82fc2c6054d845418f16f1f128e",
+    "sha256": "2da5452bb783fdb6f2a91e919e117ecb64bee604f6ad75eda81c79b1f459e550",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "2da5452bb783fdb6f2a91e919e117ecb64bee604f6ad75eda81c79b1f459e550"
+  },
+  {
+   "n": 301,
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "Return to the standings",
+   "file": "img/captures/e07596289/dec16-bell-boardafter-a98f9b1814ed.webp",
+   "source": "dec16-bell-boardafter.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-boardafter-a98f9b1814ed.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "Return to the standings",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:39:01.882886+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "a98f9b1814edde481237992908bfc73b15734e9a3b3d4627645fe365c05b736a",
+    "sha256": "4596cd1c15773a0072410517e1da11271bc074f1d16e9982d7f6176af8c0d0cf",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "4596cd1c15773a0072410517e1da11271bc074f1d16e9982d7f6176af8c0d0cf"
+  },
+  {
+   "n": 302,
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "Find everyone again",
+   "file": "img/captures/e07596289/dec16-bell-three-a1c94c6f1fbf.webp",
+   "source": "dec16-bell-three.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-three-a1c94c6f1fbf.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "Find everyone again",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:39:07.361629+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "a1c94c6f1fbfba5feb52f80a08e8eea484f0854a346a32b41e3ad39f478951dd",
+    "sha256": "cabf5acab47afbb6bb4c32d8b35ed560cf8be8259c71b032384cfa1c2388a2f2",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "cabf5acab47afbb6bb4c32d8b35ed560cf8be8259c71b032384cfa1c2388a2f2"
+  },
+  {
+   "n": 303,
+   "chapter": "Follow a League player",
+   "person": "Jordan Player",
+   "title": "Choose whether to unfollow",
+   "file": "img/captures/e07596289/dec16-bell-undoprompt-dbde3a1cdc5e.webp",
+   "source": "dec16-bell-undoprompt.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e07596289/dec16-bell-undoprompt-dbde3a1cdc5e.webp",
+    "sourceHead": "e07596289286c37fb1476d8f64996c37dc7a897b",
+    "appSourcePatchHash": "5dd2315957f820cc90062443301557ff7e6e2c58897d52bdf054b57945beaa3f",
+    "localWorkingChanges": true,
+    "stage": "Choose whether to unfollow",
+    "actor": "Jordan Player",
+    "capturedAt": "2026-12-16T04:39:13.639134+00:00",
+    "evidenceLevel": "iPhone 17 Pro simulator, dark appearance, Default text. Fictional local matches and live standings. Captured before the inline failure message was added.",
+    "originalSha256": "dbde3a1cdc5e0eeb2f468eddc41d8ddd5089c7cab0e8ecb1ccb0cdb37ab3515f",
+    "sha256": "1056a95db21570cda52ba3d045c19ada6d0a59b398c42e6a08b0805835ade4b6",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "1056a95db21570cda52ba3d045c19ada6d0a59b398c42e6a08b0805835ade4b6"
+  },
+  {
+   "n": 304,
+   "chapter": "Tournament alerts and privacy",
    "person": "Pat",
    "title": "Follow from a player’s page",
    "file": "img/captures/e2fa537dd/dec12-follow-player-page-61d64f6a917f.webp",
@@ -6909,8 +7035,8 @@
    "sha256": "b98bfc1b6da699d7ba08df5f028e1ae9b320307dc96694bea096c77b9de83843"
   },
   {
-   "n": 300,
-   "chapter": "Follow a player",
+   "n": 305,
+   "chapter": "Tournament alerts and privacy",
    "person": "Pat",
    "title": "Following, and turning alerts on",
    "file": "img/captures/e2fa537dd/dec12-follow-confirmed-alerts-prompt-ccc8428fdc58.webp",
@@ -6932,8 +7058,8 @@
    "sha256": "a448010ce546afb377484951c22947c48c147dc9c6bf1494ad53cfdf27d42976"
   },
   {
-   "n": 301,
-   "chapter": "Follow a player",
+   "n": 306,
+   "chapter": "Tournament alerts and privacy",
    "person": "Pat",
    "title": "Choose your alerts",
    "file": "img/captures/e2fa537dd/dec12-follow-alert-choices-f9355d6912f8.webp",
@@ -6955,8 +7081,8 @@
    "sha256": "6acd582c639dfbe8e7bdf7c15a125c856e98ea04f662717d3539a63084725e6e"
   },
   {
-   "n": 302,
-   "chapter": "Follow a player",
+   "n": 307,
+   "chapter": "Tournament alerts and privacy",
    "person": "Pat",
    "title": "Players you follow, on the tournament page",
    "file": "img/captures/e2fa537dd/dec12-follow-tournament-strip-13d355d54cda.webp",
@@ -6978,8 +7104,8 @@
    "sha256": "a6a79073d04f9935a3f9c7c6f252b35bf584b289415cb881a165fac039438fda"
   },
   {
-   "n": 303,
-   "chapter": "Follow a player",
+   "n": 308,
+   "chapter": "Tournament alerts and privacy",
    "person": "Pat",
    "title": "Find them in the bracket",
    "file": "img/captures/e2fa537dd/dec12-follow-bracket-marked-b6a9f677c789.webp",
@@ -7001,8 +7127,8 @@
    "sha256": "eeda1d1a7680884f9fa257a1c51421cc14e21f70fcc88e2e0b8a93facf12310b"
   },
   {
-   "n": 304,
-   "chapter": "Follow a player",
+   "n": 309,
+   "chapter": "Tournament alerts and privacy",
    "person": "Pat",
    "title": "Find them on the live board",
    "file": "img/captures/e2fa537dd/dec12-follow-live-board-53fe87b1f8ae.webp",
@@ -7024,8 +7150,8 @@
    "sha256": "5ea4e89e4042c45f0fce77591d658e7c51fad4442f9f74dd305872d588c2c8da"
   },
   {
-   "n": 305,
-   "chapter": "Follow a player",
+   "n": 310,
+   "chapter": "Tournament alerts and privacy",
    "person": "Pat",
    "title": "Only the players you follow",
    "file": "img/captures/e2fa537dd/dec12-follow-live-board-only-followed-3747a6eee216.webp",
@@ -7047,100 +7173,8 @@
    "sha256": "d7a693f1b9db8715c87b4dda262fd2f0bff1c6c4a5bee6d9fcd6d33caf0fd2b3"
   },
   {
-   "n": 306,
-   "chapter": "Follow a player",
-   "person": "Ben",
-   "title": "Follow from any League match",
-   "file": "img/captures/2eb11ecfa/nov10-follow-after-match-07e8fdea76ea.webp",
-   "source": "nov10-follow-after-match.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/2eb11ecfa/nov10-follow-after-match-07e8fdea76ea.webp",
-    "sourceHead": "2eb11ecfa9c6c432bf0fa50258fc6ca63896d0dd",
-    "localWorkingChanges": true,
-    "stage": "friends-follow",
-    "actor": "Ben",
-    "capturedAt": "2026-12-11T20:43:55.782583-06:00",
-    "evidenceLevel": "iOS simulator with fictional data on an isolated local stack. Prepared scenarios include restored match states and shifted dates. Native UI driven by accessibility controls.",
-    "originalSha256": "07e8fdea76eac8e2f91f1b24815d2d68847d139d0322391a7d204674d634ca18",
-    "sha256": "799b439d871e056fd748de58c3bf884f2382d0db662f4a0897c4b658d7b4cc00",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "799b439d871e056fd748de58c3bf884f2382d0db662f4a0897c4b658d7b4cc00"
-  },
-  {
-   "n": 307,
-   "chapter": "Follow a player",
-   "person": "Ben",
-   "title": "Check or undo a follow",
-   "file": "img/captures/2eb11ecfa/nov10-following-after-match-aa2b5de5d551.webp",
-   "source": "nov10-following-after-match.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/2eb11ecfa/nov10-following-after-match-aa2b5de5d551.webp",
-    "sourceHead": "2eb11ecfa9c6c432bf0fa50258fc6ca63896d0dd",
-    "localWorkingChanges": true,
-    "stage": "friends-follow",
-    "actor": "Ben",
-    "capturedAt": "2026-12-11T20:35:52.285781-06:00",
-    "evidenceLevel": "iOS simulator with fictional data on an isolated local stack. Prepared scenarios include restored match states and shifted dates. Native UI driven by accessibility controls.",
-    "originalSha256": "aa2b5de5d551ecbe62a78f7601b57542301675a77e8bd80975de5c37941fa3d4",
-    "sha256": "5f1614fb86e98b1d0dce937c1a1525ce4346a5c8707e0f58e296204bc703a08c",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "5f1614fb86e98b1d0dce937c1a1525ce4346a5c8707e0f58e296204bc703a08c"
-  },
-  {
-   "n": 308,
-   "chapter": "Follow a player",
-   "person": "Ben",
-   "title": "Find a player again",
-   "file": "img/captures/2eb11ecfa/nov10-faa-friends-following-261ccdb97c6a.webp",
-   "source": "nov10-faa-friends-following.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/2eb11ecfa/nov10-faa-friends-following-261ccdb97c6a.webp",
-    "sourceHead": "2eb11ecfa9c6c432bf0fa50258fc6ca63896d0dd",
-    "localWorkingChanges": true,
-    "stage": "friends-following",
-    "actor": "Ben",
-    "capturedAt": "2026-12-11T20:44:01.568013-06:00",
-    "evidenceLevel": "iOS simulator with fictional data on an isolated local stack. Prepared scenarios include restored match states and shifted dates. Native UI driven by accessibility controls.",
-    "originalSha256": "261ccdb97c6aa65e3b4b8ac3e865aeebe4912f8534469acb58b4b01ccefa7687",
-    "sha256": "30023b86f439ef1e5890c5932b86e8e90ae38bbbc83cfeb13b0025234e7bd9c2",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "30023b86f439ef1e5890c5932b86e8e90ae38bbbc83cfeb13b0025234e7bd9c2"
-  },
-  {
-   "n": 309,
-   "chapter": "Follow a player",
-   "person": "Jordan",
-   "title": "Followers are a count",
-   "file": "img/captures/e2fa537dd/dec12-follow-league-friends-count-b1b158d4c2ae.webp",
-   "source": "dec12-follow-league-friends-count.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/e2fa537dd/dec12-follow-league-friends-count-b1b158d4c2ae.webp",
-    "sourceHead": "e2fa537ddf92696ae6c8a7dbe80babf446842d20",
-    "localWorkingChanges": true,
-    "stage": "followed-player",
-    "actor": "Jordan",
-    "capturedAt": "2026-12-13T00:23:00Z",
-    "evidenceLevel": "local seed, native UI read",
-    "originalSha256": "b1b158d4c2ae038a807ebaf0d39517a5d95e0ceb2f529223a073fbab3cd4ffca",
-    "sha256": "fb48c15dff3355129d364b6dafae81c9f700eb9d4582dcbcb93ae5ff7028e6e7",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "fb48c15dff3355129d364b6dafae81c9f700eb9d4582dcbcb93ae5ff7028e6e7"
-  },
-  {
-   "n": 310,
-   "chapter": "Follow a player",
+   "n": 311,
+   "chapter": "Tournament alerts and privacy",
    "person": "Jordan",
    "title": "Let people follow me",
    "file": "img/captures/e2fa537dd/dec12-follow-privacy-count-54376f6911cc.webp",
@@ -7162,8 +7196,8 @@
    "sha256": "404b7c0d6526887047a4a0f128eba8aeda6db8ba005494f86c95ba6ffe874765"
   },
   {
-   "n": 311,
-   "chapter": "Follow a player",
+   "n": 312,
+   "chapter": "Tournament alerts and privacy",
    "person": "Alex",
    "title": "Follow without a connection",
    "file": "img/captures/2d0fd6f76/dec07-follow-offline-ea18c04376c4.webp",
@@ -7184,7 +7218,7 @@
    "sha256": "2b6510b5728f6afc8a3f6e6ff794e748840f7946a7e5b1709bf513e77949287b"
   },
   {
-   "n": 312,
+   "n": 313,
    "chapter": "Growing your local League",
    "person": "Ben",
    "title": "Invite your regulars",
@@ -7207,7 +7241,7 @@
    "sha256": "f3cd4c56433373c7172a3c15d5730a3a72deb5017a5a9e2217431a8ea15e9c25"
   },
   {
-   "n": 313,
+   "n": 314,
    "chapter": "Growing your local League",
    "person": "Alex",
    "title": "Too few players for a suggestion",
@@ -7230,7 +7264,7 @@
    "sha256": "3db55cd88e39bf6ec434f3a8a5a2cb33df3236e1f19bba11e4ce44a82ebe8827"
   },
   {
-   "n": 314,
+   "n": 315,
    "chapter": "Growing your local League",
    "person": "Alex Player",
    "title": "See who plays nearby",
@@ -7254,7 +7288,7 @@
    "sha256": "7c2abfcc7c37fa5a35d3f890b9901d37209d50b3c71663a6f33edc743c57a595"
   },
   {
-   "n": 315,
+   "n": 316,
    "chapter": "Growing your local League",
    "person": "Alex Player",
    "title": "Check one venue",
@@ -7278,7 +7312,7 @@
    "sha256": "9a4e15dec5dfd2799adc8485a0775c32c1828910785ed7cbf622425f1031f2e3"
   },
   {
-   "n": 316,
+   "n": 317,
    "chapter": "Growing your local League",
    "person": "Ben",
    "title": "Friends who played",
@@ -7301,7 +7335,7 @@
    "sha256": "2a70e12768f14697bdbd9eecd43cd28fec9824fe3c80b09f19a1ad4d1a2c9856"
   },
   {
-   "n": 317,
+   "n": 318,
    "chapter": "Growing your local League",
    "person": "Alex",
    "title": "When nobody nearby is looking yet",
@@ -7324,7 +7358,7 @@
    "sha256": "b1a933afb86234fe8c4acf97c4b2d984de07ed701a206f38323ea32f3ca128e2"
   },
   {
-   "n": 318,
+   "n": 319,
    "chapter": "Growing your local League",
    "person": "Alex",
    "title": "His invite link in the email",
@@ -7347,7 +7381,7 @@
    "sha256": "9a0228adbb33a09bb1829d23fabce592e4b3e4260b289428014807deb402b9ea"
   },
   {
-   "n": 319,
+   "n": 320,
    "chapter": "Growing your local League",
    "person": "Jordan",
    "title": "What a friend sees",
@@ -7370,7 +7404,7 @@
    "sha256": "0c9551e1d9201dc3a5eb4619170c19ebc964fb3829e99346176726078c64ec01"
   },
   {
-   "n": 320,
+   "n": 321,
    "chapter": "Growing your local League",
    "person": "Alex",
    "title": "Players are here now",
@@ -7393,7 +7427,7 @@
    "sha256": "d7cbcbc8eaf335bd1b6e0ef76f29a8719ac3f9554753ed7aa7fc7ce00929f7ae"
   },
   {
-   "n": 321,
+   "n": 322,
    "chapter": "Notifications",
    "person": "Ben",
    "title": "Turn on notifications?",
@@ -7417,7 +7451,7 @@
    "sha256": "1577c78eb3d5ab7c02bad56a95e883be72b7617b4451df210370f523dbc4c638"
   },
   {
-   "n": 322,
+   "n": 323,
    "chapter": "Notifications",
    "person": "Ben",
    "title": "After Not now",
@@ -7440,7 +7474,7 @@
    "sha256": "370c716e02743c0013e6f627aad955eadf5ee0fa8542c0c8a9b3fbf360bf6643"
   },
   {
-   "n": 323,
+   "n": 324,
    "chapter": "Notifications",
    "person": "Alex",
    "title": "Notifications off in Matchmaking",
@@ -7463,7 +7497,7 @@
    "sha256": "ccd25d5d1d7e740963dddd3e955b3d9bcaa64fbdcef5bf0d6f4bb524dd1845bb"
   },
   {
-   "n": 324,
+   "n": 325,
    "chapter": "Notifications",
    "person": "Ben",
    "title": "Inbox",
@@ -7487,7 +7521,7 @@
    "sha256": "c99b0a66dbb6c0f1a8ad5ca696c8a8a11609f410a085d37e93c441a0d82a22f6"
   },
   {
-   "n": 325,
+   "n": 326,
    "chapter": "Settings",
    "person": "Alex",
    "title": "League settings",
@@ -7510,7 +7544,7 @@
    "sha256": "6ebf768e34c4c520e90380e30518fa341c32e889f3b87bbf14349f7a7afc4cc6"
   },
   {
-   "n": 326,
+   "n": 327,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Privacy and safety",
@@ -7533,7 +7567,7 @@
    "sha256": "b4f00ffc42f2f81c0aac666dde5010b0fc2e69c93a9c157e2d0e0d19bf305ba8"
   },
   {
-   "n": 327,
+   "n": 328,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Notification choices",
@@ -7556,7 +7590,7 @@
    "sha256": "b6974b3f501a2ee647d39edb23e3950d1bf70e1aff55a26cccdf658d05552cfb"
   },
   {
-   "n": 328,
+   "n": 329,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Required safety notices",
@@ -7579,7 +7613,7 @@
    "sha256": "0e0bc991c97e395ff6005416a387bf3440eb03dca33b21043bbe5fe0b3dc9f7d"
   },
   {
-   "n": 329,
+   "n": 330,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Your times",
@@ -7602,7 +7636,7 @@
    "sha256": "8d58682971ff306fb7edec0dfecc97aed5999f0195e1e8c74619325bd78bd4fe"
   },
   {
-   "n": 330,
+   "n": 331,
    "chapter": "Settings",
    "person": "Alex",
    "title": "Saved venues",
@@ -7625,7 +7659,7 @@
    "sha256": "2d8806e4e8a7461ae9237e3488bf6eb77828ffaaf40587e422909b8f2fae8b34"
   },
   {
-   "n": 331,
+   "n": 332,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "Choose when to return",
@@ -7648,7 +7682,7 @@
    "sha256": "943aa8e1eb6c2e64964ae06d8226190bda586200d6c5582923c04c3996c9f895"
   },
   {
-   "n": 332,
+   "n": 333,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "Search paused",
@@ -7671,7 +7705,7 @@
    "sha256": "359ec5649bed4f2e33840bb0f1b8197d345c1138a6b222dc463b70aed7a0841c"
   },
   {
-   "n": 333,
+   "n": 334,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "End the pause",
@@ -7694,7 +7728,7 @@
    "sha256": "ab97aa6d19cd6334c7ce05367cff4fe92cce503dc097832e5e7085a66ea413d9"
   },
   {
-   "n": 334,
+   "n": 335,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "League home after ending a pause",
@@ -7717,7 +7751,7 @@
    "sha256": "cb3d9d41b8d33a6b376db75cd1a55a147e97458aebd1d598db31d05471f1d67e"
   },
   {
-   "n": 335,
+   "n": 336,
    "chapter": "Pause and return",
    "person": "Alex",
    "title": "Paused after inactivity",
@@ -7740,7 +7774,7 @@
    "sha256": "cf9712a83ffbf40b9fe883f536dcecc57b5d58e7e5bab1e772e18983d69e73c7"
   },
   {
-   "n": 336,
+   "n": 337,
    "chapter": "Changing how you play",
    "person": "Jordan",
    "title": "How you play",
@@ -7762,7 +7796,7 @@
    "sha256": "26e9508ead9fb277d28787335a21f5374b95ea524da5562b32ae5e15cafcdc0e"
   },
   {
-   "n": 337,
+   "n": 338,
    "chapter": "Changing how you play",
    "person": "Jordan",
    "title": "Add a format",
@@ -7784,7 +7818,7 @@
    "sha256": "4910afaebb1c78e15e3baeb4956802773256028dbca4207227d6370adc2bbfce"
   },
   {
-   "n": 338,
+   "n": 339,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "Block from the … menu",
@@ -7807,7 +7841,7 @@
    "sha256": "88e36bf520e552dc81d89eee8edf0f0dacda2ca3e7bb03388e4379422cd01f7c"
   },
   {
-   "n": 339,
+   "n": 340,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "Review before blocking",
@@ -7830,7 +7864,7 @@
    "sha256": "f40dbc682962642499f4c1b6f1c54ed36c8b866d95447a3c832f8eeb4d37badb"
   },
   {
-   "n": 340,
+   "n": 341,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "Blocked players",
@@ -7853,7 +7887,7 @@
    "sha256": "7a2a4478e542548d7fb296b6041052a564fcbfb0057a711143fce7b8bb4b6469"
   },
   {
-   "n": 341,
+   "n": 342,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "Unblocked",
@@ -7876,7 +7910,7 @@
    "sha256": "37708e6373e6dee9702882d713a08984244030cab58d52457482c2e11abbed81"
   },
   {
-   "n": 342,
+   "n": 343,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "Conduct record",
@@ -7899,7 +7933,7 @@
    "sha256": "93667ce007739b5964d0a3d569f8eaf2930e1078a5ba290705e82a6c132bf8c8"
   },
   {
-   "n": 343,
+   "n": 344,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "The late cancellation",
@@ -7922,7 +7956,7 @@
    "sha256": "95d83e3ca507091ab4a8bf81127d191801ee97fac88c63aad0feb1b0a11b7805"
   },
   {
-   "n": 344,
+   "n": 345,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "Challenge",
@@ -7945,7 +7979,7 @@
    "sha256": "b4c72470f5511cedf4bf5cfd2d6a2dc5476bda8e13269a6883a7328203187472"
   },
   {
-   "n": 345,
+   "n": 346,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "Challenge saved",
@@ -7969,7 +8003,7 @@
    "sha256": "3715c8660daef299f4ffc8543b1cf6255841428d601be5145fd07c9e28e1a45b"
   },
   {
-   "n": 346,
+   "n": 347,
    "chapter": "Safety and conduct",
    "person": "Alex",
    "title": "Under review",
@@ -7993,7 +8027,7 @@
    "sha256": "224c34d110e39a2b2e412d45614152ca7b4bc258fb376007b7cabbe382a5d5a5"
   },
   {
-   "n": 347,
+   "n": 348,
    "chapter": "Safety and conduct",
    "person": "Ben",
    "title": "A separate no-show report",
@@ -8016,7 +8050,7 @@
    "sha256": "702523aa88c1ac588ddacce99738d9ba7579f2124c66cb51a4e8a4c4d707bb64"
   },
   {
-   "n": 348,
+   "n": 349,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "League settings failed to load",
@@ -8039,7 +8073,7 @@
    "sha256": "2b5f76b4d5e8b6d3fe8cc70643823b10f213e3e3e964ed54af742dcb5c6debbe"
   },
   {
-   "n": 349,
+   "n": 350,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "Saved venues failed to load",
@@ -8062,7 +8096,7 @@
    "sha256": "c87f2fe1d98d9a772b1d2522bd77cdb084c1b27fd139d74f4de6f172856e075a"
   },
   {
-   "n": 350,
+   "n": 351,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "A recap is unavailable",
@@ -8085,7 +8119,7 @@
    "sha256": "e6e5fbcdbf60dfa49b6ef7b46d9876a4f27add40aedaa18b8e121c752bb578e6"
   },
   {
-   "n": 351,
+   "n": 352,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "A conduct report is unavailable",
@@ -8108,7 +8142,7 @@
    "sha256": "73aa3a7956fd06247377c28da9ae249049bec2556012902bbb5df73d02e4caec"
   },
   {
-   "n": 352,
+   "n": 353,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "A match chat is unavailable",
@@ -8131,7 +8165,7 @@
    "sha256": "68a42abdb72c68a0e62aadf3d1b677d793bafdcd4650c13154c38c4fe4a91a5a"
   },
   {
-   "n": 353,
+   "n": 354,
    "chapter": "Errors and unavailable links",
    "person": "Pat",
    "title": "A match is no longer available",
@@ -8154,8 +8188,8 @@
    "sha256": "6ecb2408e95c141b058efd17904d24eb12387b3123151788f56d4195aef7658e"
   }
  ],
- "freshReplacements": 353,
- "reviewedNativeCaptures": 340,
+ "freshReplacements": 354,
+ "reviewedNativeCaptures": 341,
  "previousRefreshSummary": {
   "targetSourceHead": "8963e510815328ce52aa307e02f156fdfcf6f40e",
   "localWorkingChanges": false,
