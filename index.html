@@ -154,7 +154,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   <span class="eyebrow">Circuit Pickleball · iPhone and web tour</span>
   <h1>Circuit League</h1>
   <p class="lede">Pick the hours you can play, get everyone into a match with one QR code, and ask the group to play again.</p>
-  <p class="jump"><a href="#try-season">Try Your season</a><a href="#matching-times">Pick start times</a><a href="#find-game">Find a game</a><a href="#play-now">Host or join</a><a href="#rotations">Plan 3, 6 or 9 games</a><a href="#scanned">Join by link</a><a href="#challenges">Earlier invites</a><a href="#play-again">Play again</a><a href="#join">Join</a><a href="#rotation-scores">Record scores</a><a href="#timeline">My matches</a><a href="#sharing">Profiles and history</a><a href="#share-match">Share a match</a><a href="#live-standings">Standings</a><a href="#league-follow">Follow a player</a></p>
+  <p class="jump"><a href="#try-season">Try Your season</a><a href="#your-times">Your saved week</a><a href="#matching-times">Pick start times</a><a href="#find-game">Find a game</a><a href="#play-now">Host or join</a><a href="#rotations">Plan 3, 6 or 9 games</a><a href="#scanned">Join by link</a><a href="#challenges">Earlier invites</a><a href="#play-again">Play again</a><a href="#join">Join</a><a href="#rotation-scores">Record scores</a><a href="#timeline">My matches</a><a href="#sharing">Profiles and history</a><a href="#share-match">Share a match</a><a href="#live-standings">Standings</a><a href="#league-follow">Follow a player</a></p>
   <p class="version-note">Local preview with fictional players. Earlier builds may show different controls.</p>
   <div class="facts" id="facts"></div>
 </header>
@@ -279,6 +279,11 @@ const BEFORE_CALENDAR = new Set([
   'nov10-link-private-place',
 ]);
 const CHAPTERS = [
+  { id: "your-times", title: "Your saved week", person: "Jordan Smith", shots: [
+    ["dec17-saved-week","See the whole week","Choose Next week to see Monday through Sunday. Each green line marks a time Jordan can start a match. Tap a day for the exact times."],
+    ["dec17-this-week","Check what’s left today","Switch to This week. Thursday has three starts left at 4 PM, 4:30 PM and 5 PM Central."],
+    ["dec17-friday","Change one day","Tap Friday to see the 8 AM start alongside the three afternoon options. Use Edit times for Friday or Manage week for the weekly schedule."]
+  ]},
   { id: "matching-times", title: "Mornings, evenings and one exception", person: "Jordan Smith", shots: [
     ["dec15-calendar-league","Pick dates together","Jordan can play on several weekdays. The two rows show what’s left of this week and all of next week in Central Time."],
     ["dec15-week-league","Choose the week for the shortcuts","Jordan taps This week and selects Next week. Individual dates in either row can also be tapped."],
@@ -294,7 +299,7 @@ const CHAPTERS = [
     ["dec15-wednesday-league","Keep Wednesday evening","Remove Wednesday’s morning row and tap Apply times. Use shared times restores both ranges."],
     ["dec15-review-league","Read the dates before saving","Dec 22 and 24 both have mornings and evenings. Only the 6–8 PM range applies on Dec 23. Repeat weekly is off."],
     ["dec15-saved-league","Check the saved week","Five dots mark the saved dates. Wednesday is still evenings only. None of these hours carry over to the following week."],
-    ["dec15-edit-saved-league","Change a date after saving","Open Edit saved times. Under Just this date, Jordan can change one day and keep any regular weekly hours."],
+    ["dec15-edit-saved-league","Change a date after saving","In this earlier view, open Edit saved times. Under Just this date, Jordan can change one day and keep any regular weekly hours."],
     ["dec15-date-detail-league","Remove a single start","Jordan can uncheck a saved start and save just that date. Each check now controls one quarter-hour start."],
   ]},
   { id: "home", title: "League home", person: "Taylor Chen, Alex Player", shots: [
@@ -408,13 +413,13 @@ const CHAPTERS = [
     ["dec15-joined-league","Review the signup","Taylor has joined and the search is running. The optional question appears below the saved hours. Tap Done to skip it."],
     ["dec15-source-league","Choose a single answer","Taylor opens How did you hear about Circuit? and selects My club or venue."],
     ["dec15-answered-league","Finish","A thank-you replaces the dropdown. Taylor taps Done to return to League."],
-    ["dec15-repeating-league","See the weekly pattern","Your times shows both ranges on every selected weekday. Edit saved times lets Taylor change the pattern."],
+    ["dec15-repeating-league","See the weekly pattern","Your times shows both ranges on every selected weekday. In this earlier view, Edit saved times lets Taylor change the pattern."],
   ]},
   { id: "weekly-pattern", title: "Saved hours and remaining starts", person: "Jordan Smith", shots: [
     ["dec15-available-starts","Which starts still work tonight?","Jordan saved 6–8:30 PM on Tuesdays. At 2:09 PM, only 8:30 PM is still far enough ahead for Circuit to schedule a match. Wednesday through Sunday still show the full range."],
     ["dec15-manage-searches","Check both searches","Tap Manage searches. Jordan has singles and rotating doubles on at one venue. Both use the same available starts. Turning off a search leaves booked matches in place."],
     ["dec15-saved-times","Compare the saved schedule","Tap Manage matchmaking. Saved times still shows Tuesday through Sunday, 6–8:30 PM. Tap Update times to edit the schedule."],
-    ["dec15-evening-grid","Check the weekly pattern","Open Edit saved times, then Weekly times. Tap Wednesday to see its six saved starts. Just this week changes one week and Every week updates the regular schedule."],
+    ["dec15-evening-grid","Check the weekly pattern","In this earlier view, open Edit saved times, then Weekly times. Tap Wednesday to see its six saved starts. Just this week changes one week and Every week updates the regular schedule."],
     ["dec15-extra-starts","Add time on one date","Choose Just this date. “No extra starts” means Jordan hasn’t added anything beyond the weekly schedule. It leaves the weekly hours in place."],
     ["dec15-tuesday-hours","Check Tuesday’s usual hours","Tuesday still shows 6–8:30 PM above the picker. The first extra start is 9 PM. Save this date stays dimmed until Jordan makes a change."],
     ["dec15-late-starts","Review two later starts","Jordan selected 9 and 9:30 PM for Tuesday only. Saving would let Circuit book a match at Urban Pickleball Club. Short-notice offers still need approval. Jordan leaves without saving."],
