@@ -147,18 +147,62 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 @media (prefers-reduced-motion: reduce) { .shot button.img { transition: none; } }
 </style>
+<link rel="stylesheet" href="season.css">
 </head>
 <body>
 <header class="wrap top">
   <span class="eyebrow">Circuit Pickleball · iPhone and web tour</span>
   <h1>Circuit League</h1>
   <p class="lede">Pick the hours you can play, get everyone into a match with one QR code, and ask the group to play again.</p>
-  <p class="jump"><a href="#matching-times">Pick start times</a><a href="#find-game">Find a game</a><a href="#play-now">Host or join</a><a href="#rotations">Plan 3, 6 or 9 games</a><a href="#scanned">Join by link</a><a href="#challenges">Earlier invites</a><a href="#play-again">Play again</a><a href="#join">Join</a><a href="#rotation-scores">Record scores</a><a href="#timeline">My matches</a><a href="#sharing">Profiles and history</a><a href="#share-match">Share a match</a><a href="#live-standings">Standings</a><a href="#league-follow">Follow a player</a></p>
+  <p class="jump"><a href="#try-season">Try Your season</a><a href="#matching-times">Pick start times</a><a href="#find-game">Find a game</a><a href="#play-now">Host or join</a><a href="#rotations">Plan 3, 6 or 9 games</a><a href="#scanned">Join by link</a><a href="#challenges">Earlier invites</a><a href="#play-again">Play again</a><a href="#join">Join</a><a href="#rotation-scores">Record scores</a><a href="#timeline">My matches</a><a href="#sharing">Profiles and history</a><a href="#share-match">Share a match</a><a href="#live-standings">Standings</a><a href="#league-follow">Follow a player</a></p>
   <p class="version-note">Local preview with fictional players. Earlier builds may show different controls.</p>
   <div class="facts" id="facts"></div>
 </header>
 
 <nav class="toc" aria-label="Chapters"><ol id="toc"></ol></nav>
+
+<section id="try-season" class="wrap" aria-labelledby="season-heading">
+  <div class="season-copy">
+    <span class="eyebrow">Interactive example · Fictional players</span>
+    <h2 id="season-heading">One match, three partners</h2>
+    <p>Alex played three rotating doubles games at Apex. Tap <b>Partners</b> and <b>Opponents</b> to see how each player switched sides. The same person can appear in both lists.</p>
+    <p>Tap Alex’s rank to open the leaderboard. Try searching for <b>Cal</b> one letter at a time. Share copies a link to this example.</p>
+    <details>
+      <summary>How it works in the app</summary>
+      <p>In League, choose <b>View nearby leagues</b>. Use your location or search by city to see the area and courts before choosing how to play. Your saved home area appears on League home.</p>
+      <p>Open <b>Your season</b> to see totals for the selected format. Tap a weekly total to see just that week’s results. New opponents are players you hadn’t faced earlier in the season.</p>
+      <p>On the leaderboard, use Filters to change the format, category or season. About shows the last update and player count. Share sends other League members the selected board. Links to a published week keep that week.</p>
+    </details>
+  </div>
+  <div class="season-demo">
+    <div id="season-summary">
+      <h3>Your season</h3>
+      <p>Apex Pickleball Clubs · Doubles · Open</p>
+      <button class="rank-link" data-panel="board"><span><strong>#1 <small>of 4</small></strong>Current rank</span><b>View leaderboard ›</b></button>
+      <div class="season-grid">
+        <button data-panel="games"><strong>2–1</strong>Game record ›</button>
+        <button data-panel="games"><strong>1</strong>Match played ›</button>
+        <button data-panel="opponents"><strong>3</strong>Opponents ›</button>
+        <button data-panel="partners"><strong>3</strong>Partners ›</button>
+      </div>
+      <button class="points-link" data-panel="points">Point differential <b>+10.7% ›</b></button>
+    </div>
+    <div id="season-detail" hidden>
+      <div class="season-actions">
+        <button id="season-back">‹ Your season</button>
+        <button id="season-share" hidden>Share ↗</button>
+      </div>
+      <h3 id="season-title" tabindex="-1"></h3>
+      <div id="season-board" hidden>
+        <p>Apex Pickleball Clubs · Doubles · Open</p>
+        <input id="season-search" type="search" aria-label="Search example players" placeholder="Search players">
+        <p role="status" id="share-status"></p>
+      </div>
+      <div id="season-rows" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+<script src="season.js" defer></script>
 
 <main class="wrap" id="chapters"></main>
 
@@ -327,7 +371,7 @@ const CHAPTERS = [
   ]},
   { id: "live-standings", title: "Club and Friends standings", person: "Alex Player", shots: [
     ["dec15-venue","Start at the club","League recognizes Apex Pickleball Clubs and shows the top three players. Alex is first among four provisional doubles players. View full standings keeps the same venue."],
-    ["dec15-season-games","One match, three games","Tap your row and open More stats. Alex partnered with each of the other three players once. His record shows two wins and one loss in one match."],
+    ["dec15-season-games","One match, three games","Tap your row to see season stats. This earlier screen shows the old toggle. Alex partnered with each of the other three players once. His record shows two wins and one loss in one match."],
     ["dec15-cal-games","See how Cal came back","Expand the match on Cal’s profile. After losing 8–11, he won 11–9 with Dan and 11–6 with Alex."],
     ["dec15-friends","Compare games against and together","Alex beat Ben twice and lost their one game together. Tap Shared games under Dan to see how the partners changed."],
     ["dec15-shared-games","Teammates and opponents","Alex won with Dan in game 1, lost to him in game 2 and beat him in game 3. That’s 1–0 together and 1–1 against."],
@@ -349,12 +393,12 @@ const CHAPTERS = [
   { id: "join", title: "Join the League", person: "Jordan, Taylor Chen", shots: [
     ["dec14-welcome","Welcome","Before signing in, the welcome screen leads with Get matched with players near me. Tournament search, a join code and a QR scan sit below it."],
     ["dec14-create-account","Create an account","Get matched opens account creation. After Sign Up, Jordan goes straight into League setup."],
-    ["dec14-join-before","Before you join","Gender and an optional photo are added right here, without leaving setup."],
+    ["dec14-join-before","Before you join","Choose Male or Female before joining. A profile photo is optional."],
     ["dec14-join-gender-done","Gender added","Tapping Male marks the row Added. Setup stays on this step until Continue, so a photo can still be added first."],
-    ["dec14-join-how","How you play","Sam picks women’s singles. A friend’s invite code can also be added here."],
+    ["dec14-join-how","How you play","View nearby leagues lets you explore an area first. Here Sam picks women’s singles. A friend’s invite code can also be added here."],
     ["dec14-join-how-open","Men’s or Open","Ticking Rotating doubles shows two chips. Men’s is picked for Alex. Open adds rotating matches with any mix of men and women."],
     ["dec14-join-level","Your level","Four levels, each with a short guide: 2.5 or lower, 3.0, 3.5 and 4.0 or higher. Linking DUPR is optional, and Skip for now starts around 3.0."],
-    ["dec14-join-venue","Choose a venue","Nearby courts are listed nearest first. Play here makes Urban Pickleball Club the favorite and sets the home area."],
+    ["dec14-join-venue","Choose a venue","Nearby courts are listed nearest first. Play here makes Urban Pickleball Club the favorite. The saved area name appears on League home."],
     ["dec14-join-map","Venues on a map","Map shows nearby courts around Anchorage. A green dot marks the favorite, and Explore map opens a larger view."],
     ["dec15-setup-venue-league","Check the favorite venue","Taylor has saved Lakeside Courts in Austin. These courts will be used for the search."],
     ["dec15-setup-times-league","Choose when to play","Taylor can add dates now or choose times later. Matchmaking stays off without start times."],
@@ -496,7 +540,7 @@ const CHAPTERS = [
   ]},
   { id: "season-progress", title: "Your season", person: "Alex", shots: [
     ["nov09-latest-season-home", "Your season at a glance", "Alex’s League home links to Season 3 in this example."],
-    ["nov10-own-season-current", "Read your season record", "In the same Season 3 example, Alex can see his local rank, match record and progress."],
+    ["nov10-own-season-current", "Read your season record", "Tap the rank to view the leaderboard or the game record to jump to matches. This earlier Season 3 screen shows Alex’s progress."],
     ["nov10-dupr-history", "The DUPR observations", "In this separate Season 3 example, Alex’s two synced doubles ratings rise from 4.20 to 4.30."],
     ["nov09-new-season-share", "Share your season", "In the Season 3 example, Alex can share his season record."],
     ["nov10-team-result-wip", "Team doubles results", "The full season summary lists both partnerships and each game score for every match."],
@@ -508,7 +552,7 @@ const CHAPTERS = [
     ["nov10-board-current-near-results", "Near you", "Near you shows the players who play most often within 20 miles of Practice Courts."],
     ["dec13-board-filters-open", "Leaderboard filters", "Filters always offer Singles, Doubles and Team doubles, even where few people play. Doubles has four boards: Men’s, Women’s, Mixed and Open."],
     ["nov10-board-current-about", "About this board", "About this board explains how ratings and recent results affect rank, and when the weekly recap closes."],
-    ["nov10-board-search-alex", "Find a player by name", "Searching Alex returns his row and keeps his rank on the full board."],
+    ["nov10-board-search-alex", "Find a player by name", "Search starts at two characters. Alex keeps his rank on the full board."],
     ["nov10-board-current-empty", "No search results", "When no players match, Clear search returns to the full board."],
     ["dec13-board-open-empty", "The Open doubles board", "Jordan’s Open doubles board in the Austin area has nobody on it yet. It shows how many players it needs and how many more rated matches he needs to appear."],
     ["nov10-board-place-picker", "Find a leaderboard", "Alex can search for an area or venue, use his location or pin a board for later."],
