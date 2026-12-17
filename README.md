@@ -1,5 +1,7 @@
 # Circuit League walkthrough
 
+[Try Your season](https://chriswiles.github.io/circuit-league-walkthrough/#try-season) walks through Alex’s three games, player lists, point differential and leaderboard. This interactive example uses fictional data and illustrates [the season update](https://github.com/ChrisWiles/Pickleball-Tournaments/pull/843). It is separate from the simulator capture count. Earlier screenshots retain their original revisions.
+
 [Open the tour](https://chriswiles.github.io/circuit-league-walkthrough/).
 
 [Follow a League player](https://chriswiles.github.io/circuit-league-walkthrough/#league-follow). See [what the bell means](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec16-bell-intro), [compare the bells on a leaderboard](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec16-bell-board) and find everyone again in Friends.
