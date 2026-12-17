@@ -6098,5 +6098,47 @@
     "sha256": "1056a95db21570cda52ba3d045c19ada6d0a59b398c42e6a08b0805835ade4b6",
     "profile": "ios-dark-default",
     "review": "accepted"
+  },
+  "dec17-friday": {
+    "file": "img/captures/a6f5699fd/dec17-friday-91a29b47c8fe.webp",
+    "sourceHead": "a6f5699fdd25414fd4ef28ef1d5a26c41e54a6ea",
+    "appSourcePatchHash": "ba2ca4846634e78f4398e4d3721078fb28ce75597723828c56c30444f8961c6a",
+    "localWorkingChanges": true,
+    "stage": "saved-week",
+    "actor": "Jordan Smith",
+    "capturedAt": "2026-12-17T21:17:46.780Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4, Dark appearance, Default text. Isolated native component with a fictional schedule and preview header.",
+    "originalSha256": "91a29b47c8fe02e7b0bf9ecdce60d3f1bceffbdbf2e3d9e429178666cfe68c8e",
+    "sha256": "cf6d1588d93bccdda20bb392695184592bcd34c076cca817092149a1accf77d2",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec17-saved-week": {
+    "file": "img/captures/a6f5699fd/dec17-saved-week-237b66007e69.webp",
+    "sourceHead": "a6f5699fdd25414fd4ef28ef1d5a26c41e54a6ea",
+    "appSourcePatchHash": "ba2ca4846634e78f4398e4d3721078fb28ce75597723828c56c30444f8961c6a",
+    "localWorkingChanges": true,
+    "stage": "saved-week",
+    "actor": "Jordan Smith",
+    "capturedAt": "2026-12-17T21:17:46.782Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4, Dark appearance, Default text. Isolated native component with a fictional schedule and preview header.",
+    "originalSha256": "237b66007e699c734637a2b6e74fdae27afd6a299026b52f9195cc43fc916dbd",
+    "sha256": "70748dda77134adba8989f3541fa11a176db87448bb5c35e7d48366acade500b",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec17-this-week": {
+    "file": "img/captures/a6f5699fd/dec17-this-week-b4af18348a1b.webp",
+    "sourceHead": "a6f5699fdd25414fd4ef28ef1d5a26c41e54a6ea",
+    "appSourcePatchHash": "ba2ca4846634e78f4398e4d3721078fb28ce75597723828c56c30444f8961c6a",
+    "localWorkingChanges": true,
+    "stage": "saved-week",
+    "actor": "Jordan Smith",
+    "capturedAt": "2026-12-17T21:17:46.785Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4, Dark appearance, Default text. Isolated native component with a fictional schedule and preview header.",
+    "originalSha256": "b4af18348a1b808dc731e7c51b15d1d73dc42ae1f1fd948e79cb15d738b5f772",
+    "sha256": "a2201fff43ed9cfd9718617de5c32db4527e9ecc8f5e10eb6f47bc65d43e8313",
+    "profile": "ios-dark-default",
+    "review": "accepted"
   }
 }
