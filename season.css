@@ -48,7 +48,7 @@
 }
 .rank-link strong { font-size: 2rem; }
 .rank-link span, .season-demo .points-link { color: #b8c6d7; }
-.points-link b, .season-line b { color: #c7ee61; }
+.season-line b { color: #f7faff; }
 .season-line { padding: 12px 0; }
 .season-actions { margin: -6px 0 8px; }
 #season-search { width: 100%; padding: 11px; margin: 12px 0; border-radius: 10px; font: inherit; border: 1px solid #66768b; background: #162131; color: white; }
@@ -59,3 +59,16 @@
   #try-season { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-block: 22px; }
   .season-demo { padding: 16px; }
 }
+
+.season-demo { --win: #abf743; --loss: #ff9074; scroll-margin-top: calc(var(--nav-h) + 12px); }
+.season-demo .won, .season-demo .points-link b { color: var(--win); }
+.season-demo .lost { color: var(--loss); }
+.season-demo .season-grid strong.record { display: flex; align-items: baseline; gap: 3px; }
+.season-line small { display: block; padding-top: 2px; }
+.season-line.season-columns { color: #afbdd0; font-size: .875rem; padding-block: 8px; }
+.season-game { border-top: 1px solid #304055; padding-block: 12px; }
+.season-game:last-child { padding-bottom: 0; }
+.season-game h4 { margin: 0; font: 600 .94rem/1.25 var(--body); }
+.season-side { display: flex; align-items: center; justify-content: space-between; margin-top: 9px; padding-left: 10px; border-left: 3px solid currentColor; }
+.season-side span { display: block; line-height: 1.23; }
+.season-side b { font-size: 1.45rem; }

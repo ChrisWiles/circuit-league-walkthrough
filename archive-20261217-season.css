@@ -1,0 +1,61 @@
+#try-season {
+  display: grid;
+  grid-template-columns: 1fr minmax(350px, 440px);
+  align-items: center;
+  gap: 24px 8%;
+  padding-block: 32px;
+  scroll-margin-top: calc(var(--nav-h) + 12px);
+  border-bottom: 1px solid var(--line);
+}
+.season-copy { display: grid; gap: 12px; }
+.season-copy p { max-width: 56ch; }
+.season-copy summary { color: var(--volt); cursor: pointer; font-weight: 600; padding-block: 10px; }
+.season-copy details p + p { margin-top: 10px; }
+.season-demo {
+  font: 1rem/1.45 var(--body);
+  font-variant-numeric: tabular-nums;
+  background: #0c1521;
+  color: #f7faff;
+  border-radius: 22px;
+  padding: 20px 24px;
+  min-height: 390px;
+  min-width: 0;
+}
+.season-demo h3 { font: bold 1.9rem/1.15 var(--display); margin-bottom: 4px; }
+.season-demo p, .season-demo small { color: #afbdd0; font-size: .95rem; }
+.season-demo button {
+  background: transparent;
+  color: #c7ee61;
+  border: 0;
+  padding: 8px 0;
+  font: inherit;
+  min-height: 44px;
+  cursor: pointer;
+  text-align: left;
+}
+.season-demo button:hover { background: #182838; }
+.season-demo :focus-visible { outline-color: #c7ee61; }
+.season-demo strong { display: block; font-size: 1.45rem; color: #fff; }
+.season-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.season-grid button, .season-demo .points-link, .season-line { border-top: 1px solid #304055; }
+.season-demo .rank-link, .season-demo .points-link, .season-actions, .season-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 10px;
+  width: 100%;
+}
+.rank-link strong { font-size: 2rem; }
+.rank-link span, .season-demo .points-link { color: #b8c6d7; }
+.points-link b, .season-line b { color: #c7ee61; }
+.season-line { padding: 12px 0; }
+.season-actions { margin: -6px 0 8px; }
+#season-search { width: 100%; padding: 11px; margin: 12px 0; border-radius: 10px; font: inherit; border: 1px solid #66768b; background: #162131; color: white; }
+#season-search::placeholder { color: #b4c2d6; }
+#season-rows p { margin-block: 12px; }
+#share-status { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  #try-season { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-block: 22px; }
+  .season-demo { padding: 16px; }
+}
