@@ -1,0 +1,192 @@
+{
+  "capturedOn": "2026-12-19",
+  "samplePeriodEnds": "2027-12-14",
+  "captures": [
+    {
+      "topic": "story",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "b17e4b3b233433c6fb4f0a737eecd4c879e06b3f68ecaa8abd392feac4131972",
+      "file": "opening.webp",
+      "sha256": "c234e07d9811fc7a871ef98152050194d89ab04c830172820ade81239da24196",
+      "thumb": "opening-516.webp",
+      "thumbSha256": "875ae00bb91ea5b2047b317f2f4d9a28502e170d7c411e6a44daa71459516fd8"
+    },
+    {
+      "topic": "story",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "15a7d956fff17c527a9ec289eff6a360a4f06fe8fb974b6b9646078853d9af6b",
+      "file": "calendar.webp",
+      "sha256": "1b035b9ed5dbbf16a5088be4ed4fde03cbe85a84e1ed0276455c4707f0e72d9c",
+      "thumb": "calendar-516.webp",
+      "thumbSha256": "049ce7306320825484da0d097ba4dffa07b8e5802e66effa53696b6d43f532f4"
+    },
+    {
+      "topic": "story",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "4626b43c74db04db61a3b623c514df3042a62357566ccea63ec7d885bc88fd49",
+      "file": "league.webp",
+      "sha256": "acf1ad6513b8e27a9032e1890cf90a05a8d190178a762c36abe4d9fd03b60ff9",
+      "thumb": "league-516.webp",
+      "thumbSha256": "7ad722a9591c01ae2274e4c6454b34a858b27a4e66cbdf835cf3af205b8a8ebc"
+    },
+    {
+      "topic": "story",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "665aa6120e79955ce07a866a008d8bee8e166b3e340c1a4bf5f4c097699780fe",
+      "file": "tournaments.webp",
+      "sha256": "0caa57f07337d99ec88e41e884b07fb8abbb47963da4514829b9e2b05fdacd0a",
+      "thumb": "tournaments-516.webp",
+      "thumbSha256": "0b4eb3390bd43ce9feacd6fe0fab14cc9b9e9cca1b583b9d8b995b995245779b"
+    },
+    {
+      "topic": "story",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "47dcd3d59d8942cf1e4e2c544927c29c038fff1c6146d14d34df1b72af3beae5",
+      "file": "keepsake.webp",
+      "sha256": "f85b0d8a3bc0fd696b22edcec10d3c7f53002bfc8263725bcb877986dd550b83",
+      "thumb": "keepsake-516.webp",
+      "thumbSha256": "0f67283917ba7ceed08c77750a4bad9f19987a225c66df06464ab6b03dc1250b"
+    },
+    {
+      "topic": "story",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "fb5cecb954cc05c1b29cdcae11a502d56e62fe365e76c5445655102790868ae7",
+      "file": "preview.webp",
+      "sha256": "18d18f8c29e31b7d340ae135f69552c7303986897f4a0157b92a7c2848e789a7",
+      "thumb": "preview-516.webp",
+      "thumbSha256": "c6c111e1e0d2928ecad96cf4891c25b002c5a047d3ea9c42ae79a8b034c15eaa"
+    },
+    {
+      "topic": "players",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "25ed49ba2d40996d8efe1fa05b478457676588933a9ba3801f2d0445d92f7188",
+      "file": "regular.webp",
+      "sha256": "1d1c6c442a0764fdc762ceb0eed5dc36d9c05260dc78f1b097d5b3e9fc0613ae",
+      "thumb": "regular-516.webp",
+      "thumbSha256": "2425f1f8f14fcddb28fb091bc91b7e1ac7600af9eb44d929ae466a51623a8244"
+    },
+    {
+      "topic": "players",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "eceeeca78b86e7d082ca26d5e2ede754d783480884d5cc09ab4a974af113c5d6",
+      "file": "double.webp",
+      "sha256": "6bb449a3298a91ba95838b2e2fa144ae792609a7c96fffb7551e6ede08303b9c",
+      "thumb": "double-516.webp",
+      "thumbSha256": "b0c046247fc08f4d72eaa74aa178fee9d0d41a6c5d2ca8930e262e5e73e1fa20"
+    },
+    {
+      "topic": "players",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "4827ad786cfdbe721faa4ff8f53afb2287eabc181760db9dfdb10aa103b05000",
+      "file": "first.webp",
+      "sha256": "f95678fb354f4f4913f33c5b189fbe05795ed5216bdeaaebc8e60c8a3dbcf8ae",
+      "thumb": "first-516.webp",
+      "thumbSha256": "d0a26f3e4b45ed15326703d780d106485664e3a1feb7d6ba39ade7ca20ca1edf"
+    },
+    {
+      "topic": "alerts",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "a0dd3b46a58d55b33038f9b3dab56570db3c54882ef256d20b34ec6780f3e74f",
+      "file": "history.webp",
+      "sha256": "194f86dc4d12a07706feab52d6e4a0278cce24baf7032f56d505b9045ab2fbf4",
+      "thumb": "history-516.webp",
+      "thumbSha256": "ecfeb5004e5b356a55941565f0609ce6628b210ca5696538c4d548fa6da46370"
+    },
+    {
+      "topic": "alerts",
+      "source": "iOS 26.4 Simulator",
+      "width": 1206,
+      "height": 2622,
+      "originalSha256": "f4777d6f204218bed3d5d2f11bb87b584021c65de6b5a1152f92fc5b107fb987",
+      "file": "settings.webp",
+      "sha256": "720d6344a287a72e96edcde57b94620903507e13a665a169696c1d62a2f55eaa",
+      "thumb": "settings-516.webp",
+      "thumbSha256": "a843c4354936e677be5c2029cc9c573abf7a537856b5d15ab79536d25979262e"
+    },
+    {
+      "topic": "alerts",
+      "source": "iOS 26.4 Simulator",
+      "width": 242,
+      "height": 526,
+      "originalSha256": "acf52c97f1acd8f535674feaec49871db97ffaf283e25f0078542be095abc998",
+      "file": "push.webp",
+      "sha256": "07768b222b6e8134c97487507f8f5c9a9b16dcada019240176184bcd37642235",
+      "thumb": "push-516.webp",
+      "thumbSha256": "ee09d7773de4b0dbdc1b87e953d4aef4730ac1223172396d72f676d20e93b1f6"
+    },
+    {
+      "topic": "email",
+      "source": "Chromium",
+      "width": 390,
+      "height": 1143,
+      "originalSha256": "51d74ede9068eee68fa7475433b4f7f322de45e7f7df42673ee038e8f4daafe5",
+      "file": "light.webp",
+      "sha256": "f670a95360ec7b91af89cb676db615a3478c948bbedeeae6dc9cb6c7f15944a4"
+    },
+    {
+      "topic": "email",
+      "source": "WebKit",
+      "width": 320,
+      "height": 1157,
+      "originalSha256": "faa3349a455c27b8426d6a06cfb9a1e46f98891bbdb1a53e64b8b899fe92c9de",
+      "file": "dark.webp",
+      "sha256": "b08f37d9f9d9440bc91337840c58ead467341795f3c688b9d123e30d75e6038b"
+    },
+    {
+      "topic": "email",
+      "source": "Chromium",
+      "width": 354,
+      "height": 1157,
+      "originalSha256": "66a7b676cad6a05e4ddd7c137061a6ab87b00890c2a9743ba395db6370120cc0",
+      "file": "blocked.webp",
+      "sha256": "0aa3c9fdce4cde096555a277e028553b87348d8c836a33b6e860bcec599ec34a"
+    },
+    {
+      "topic": "email",
+      "source": "Chromium",
+      "width": 390,
+      "height": 1032,
+      "originalSha256": "caf2d4ec0b8c04ade455afbfa180c02a2a3fb8d36ef6d0b934e54430fc2e69f6",
+      "file": "league-mail.webp",
+      "sha256": "c9503759cc28f45eb3f91fa8bfb26e4f8442399112b8cc8ab1b800a0d2bf1de2"
+    },
+    {
+      "topic": "email",
+      "source": "Chromium",
+      "width": 390,
+      "height": 1064,
+      "originalSha256": "fdb152eddf6a958c24279fd1fe2c1fb98538d0beb2008e4c8741794528330e56",
+      "file": "tournament-mail.webp",
+      "sha256": "f1c06ed8f877bba41f605a8f130c2492f46108d0b955f398f17660cb9f4bd74d"
+    },
+    {
+      "topic": "email",
+      "source": "Chromium",
+      "width": 390,
+      "height": 804,
+      "originalSha256": "5c656b079d65d0168340bf431b9d9999e2df7d0ab3d4e7128aa33e913d0357bb",
+      "file": "silver.webp",
+      "sha256": "5bb369403fe2959b9c7882c71905107c7119a176436349138a262895bb929e81"
+    }
+  ]
+}

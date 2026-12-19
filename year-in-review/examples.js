@@ -112,8 +112,8 @@ const examples = {
   events: {
     label: 'Tournaments',
     name: 'Tournaments only',
-    hero: 'Two divisions. Two podiums.',
-    body: 'You won bronze in May, then gold and silver at one tournament in September.',
+    hero: 'One tournament. Two podiums.',
+    body: 'You took bronze in May, then gold and silver across two divisions in September.',
     pre: 'A gold and a silver at the same September tournament.',
     weeks: 0,
     closeGames: 6,

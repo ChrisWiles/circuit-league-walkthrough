@@ -113,6 +113,34 @@ for (const name of [...Object.values(photos), 'story.css', 'story.js', 'circuit.
 }
 assert.ok(text('tour.js').includes("id: 'year-in-review'") && html.includes('id="year-in-review"'));
 assert.ok(demo.includes('id="inbox"') && demo.includes('id="phone-viewer"'));
+// The preview has its own captures. Keep the 46 chapters and their archived links separate.
+const gallery = 'year-in-review/screens/';
+const galleryPage = text(gallery + 'index.html');
+const galleryFiles = json(gallery + 'captures.json').captures;
+assert.ok(html.includes('href="year-in-review/screens/"') && demo.includes('href="screens/"'));
+for (const item of ['screens.css', 'screens.js']) {
+  assert.ok(galleryPage.includes('"' + item + '"') && read(gallery + item).length, item);
+}
+assert.deepEqual(galleryFiles.map(c => c.topic), [
+  ...Array(6).fill('story'), ...Array(3).fill('players'), ...Array(3).fill('alerts'), ...Array(6).fill('email'),
+]);
+const imageNames = new Set();
+for (const capture of galleryFiles) {
+  const { topic, file, thumb, originalSha256, sha256, thumbSha256 } = capture;
+  assert.match(originalSha256, /^[a-f0-9]{64}$/);
+  assert.ok(!imageNames.has(file) && /^[a-z-]+\.webp$/.test(file), file);
+  imageNames.add(file);
+  assert.equal(digest(gallery + 'images/' + file), sha256, file);
+  assert.ok(galleryPage.includes('href="images/' + file + '"'), file);
+  assert.ok(galleryPage.includes('src="images/' + (thumb || file) + '"'), file);
+  assert.ok(galleryPage.includes('href="#' + topic + '"') && galleryPage.includes('data-group="' + topic + '"'), topic);
+  if (topic !== 'email') {
+    assert.equal(thumb, file.replace('.webp', '-516.webp'));
+    assert.equal(digest(gallery + 'images/' + thumb), thumbSha256, thumb);
+  }
+}
+assert.equal((galleryPage.match(/class="frame"/g) ?? []).length, galleryFiles.length);
+console.log('Verified', galleryFiles.length, 'Year in Review captures and their previews.');
 const cases = {
   both: [142, 150, true], league: [60, 63, true], events: [46, 51, true],
   close: [18, 18, true], one: [1, 1, false], none: [0, 0, false],
