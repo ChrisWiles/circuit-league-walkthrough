@@ -277,9 +277,10 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261219-bf6570774"></script>
+<script src="capture-assets.js?v=20261219-6b0c79563"></script>
 <script>
-const CURRENT_HEAD = 'bf657077499907f169870d13446e6f549667efd0';
+const CURRENT_HEAD = '6b0c7956329c6a48b49ee62b9352d063a5a092a6';
+const UPDATED_HEADS = new Set([CURRENT_HEAD, 'bf657077499907f169870d13446e6f549667efd0']);
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
   'dec05-challenge-find-a-time',
@@ -918,7 +919,7 @@ CHAPTERS.forEach((c, ci) => {
     const idx = all.length;
     const n = String(idx + 1).padStart(2, '0');
     const capture = CAPTURE_ASSETS[file];
-    const updated = capture?.sourceHead === CURRENT_HEAD;
+    const updated = UPDATED_HEADS.has(capture?.sourceHead);
     const src = capture?.file ?? 'img/oct26/' + file + '.webp';
     const preview = capture?.thumbnail ?? src;
     const platform = capture?.profile?.startsWith('email-') ? 'Email' : capture?.profile?.includes('web') ? 'Web' : 'iPhone';
