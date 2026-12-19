@@ -566,24 +566,24 @@
    "chapter": "Your personal QR",
    "person": "League player",
    "title": "If your QR is unavailable",
-   "file": "img/captures/bf6570774/dec18-my-unavailable-d0e608758e68.webp",
+   "file": "img/captures/6b0c79563/dec18-my-unavailable-8a1641f4b6da.webp",
    "source": "dec18-my-unavailable.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/bf6570774/dec18-my-unavailable-d0e608758e68.webp",
-    "thumbnail": "img/captures/bf6570774/dec18-my-unavailable-d0e608758e68-516.webp",
-    "thumbnailSha256": "ef3c147e1177b2978dcf17e0c82fbeeeafc73d09d768e427b13178a8b5bddf57",
-    "sourceHead": "bf657077499907f169870d13446e6f549667efd0",
+    "file": "img/captures/6b0c79563/dec18-my-unavailable-8a1641f4b6da.webp",
+    "thumbnail": "img/captures/6b0c79563/dec18-my-unavailable-8a1641f4b6da-516.webp",
+    "thumbnailSha256": "32e4a2cb8c0947bdc1851524b76f9ddb5668c9e43e79c05e8429079bc5e42dc8",
+    "sourceHead": "6b0c7956329c6a48b49ee62b9352d063a5a092a6",
     "stage": "Your personal QR",
     "actor": "League player",
-    "capturedAt": "2026-12-19T07:45:44.253745+00:00",
+    "capturedAt": "2026-12-19T09:00:56.258162+00:00",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "d0e608758e6832b52375d29f78924879431f92a5a025adf50b7f8d186c90a7a5",
-    "sha256": "faeb6c65f1ec784223adcde90dfbb1bdb89d056a8b598e00bd9c4302cad2af95",
+    "originalSha256": "8a1641f4b6da7f4b8894ca13c95eb33a7cd8664579e86de8bcbd5f8fd6fb04d1",
+    "sha256": "6f35e7e4e5da2398ef5425e2b6aa4c4923b3a53c15cdf63012e0c5c852ecea95",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "faeb6c65f1ec784223adcde90dfbb1bdb89d056a8b598e00bd9c4302cad2af95"
+   "sha256": "6f35e7e4e5da2398ef5425e2b6aa4c4923b3a53c15cdf63012e0c5c852ecea95"
   },
   {
    "n": 25,
@@ -8611,8 +8611,8 @@
  "reviewedWebCaptures": 10,
  "chapterCount": 46,
  "refreshSummary": {
-  "targetSourceHead": "bf657077499907f169870d13446e6f549667efd0",
-  "acceptedOnTarget": 58,
+  "targetSourceHead": "6b0c7956329c6a48b49ee62b9352d063a5a092a6",
+  "acceptedOnTarget": 1,
   "total": 358,
   "localWorkingChanges": false
  }

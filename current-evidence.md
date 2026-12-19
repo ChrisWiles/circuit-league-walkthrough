@@ -2,7 +2,7 @@
 
 The [current walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) includes 358 screens across 46 chapters. The chapters cover the 200 reviewed League designs along with related steps and alternate outcomes.
 
-On December 19, 2026 we refreshed 58 screens from Circuit app revision `bf657077499907f169870d13446e6f549667efd0`. They include 51 iPhone routes, 3 individual iPhone views and 4 browser views. The refresh shows the new SVG illustrations and how the app positions them with the message and actions. The remaining 300 screens and the video use the December 18 capture from `58612435a8c3c750e8c86b509a4491d983ef0bbb`. Each screen keeps its existing link.
+On December 19, 2026 we refreshed 58 screens, including 51 iPhone routes, 3 individual iPhone views and 4 browser views. We captured 57 of them from Circuit app revision `bf657077499907f169870d13446e6f549667efd0`. [Screen 24](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec18-my-unavailable) shows the revised padlock on the unavailable QR screen from `6b0c7956329c6a48b49ee62b9352d063a5a092a6`. The refresh shows the new SVG illustrations and how the app positions them with the message and actions. The remaining 300 screens and the video use the December 18 capture from `58612435a8c3c750e8c86b509a4491d983ef0bbb`. Each screen keeps its existing link.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
