@@ -748,7 +748,7 @@ $('letter').addEventListener('click', (event) => {
   if (action === 'preferences')
     note(
       'Manage email preferences',
-      'The proposed Alert Settings screen would have separate email and push choices. This example can’t change your settings.',
+      'Alert Settings has separate email and push choices. This example can’t change your settings.',
     );
   if (action === 'unsubscribe')
     note(
