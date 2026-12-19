@@ -278,10 +278,10 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261219-6b0c79563"></script>
+<script src="capture-assets.js?v=20261219-91be9cc48"></script>
 <script>
-const CURRENT_HEAD = '6b0c7956329c6a48b49ee62b9352d063a5a092a6';
-const UPDATED_HEADS = new Set([CURRENT_HEAD, 'bf657077499907f169870d13446e6f549667efd0']);
+const CURRENT_HEAD = '91be9cc48b0bc04958dd4ca016103386ce843419';
+const UPDATED_HEADS = new Set([CURRENT_HEAD, '6b0c7956329c6a48b49ee62b9352d063a5a092a6', 'bf657077499907f169870d13446e6f549667efd0']);
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
   'dec05-challenge-find-a-time',
@@ -381,7 +381,7 @@ const CHAPTERS = [
     ["dec15-wednesday-league","Keep Wednesday evening","Remove the morning range and tap Apply times. Use shared times restores the weekday pattern."],
     ["dec15-review-league","Check dates before saving","Wednesday now has only evening starts. With Repeat weekly off, this schedule applies just to the dates shown."],
     ["dec15-saved-league","Read the saved week","Wednesday’s morning gap is visible on the chart. The nine evening starts still run from 6 to 8 PM."],
-    ["dec15-date-detail-league","Remove a single extra start","Tap the highlighted 7:45 PM start to remove it for Saturday only. The regular 8–9 AM starts stay in place."]
+    ["dec15-date-detail-league","Remove a single extra start","Move Earliest start to 7:45 PM to drop the 7:30 PM extra for Saturday only. The regular 8–9 AM starts stay in place."]
   ] },
   { id: "find-game", title: "Find a game at one exact time", shots: [
     ["dec15-one-date-league","Choose one date","Select just one day and leave Repeat weekly off if you’re only free that day."],
@@ -468,7 +468,7 @@ const CHAPTERS = [
   { id: "weekly-pattern", title: "Weekly hours and extra starts", shots: [
     ["dec15-repeating-league","Check the weekly pattern","Select Next week to see when the repeating starts fall. Wednesday has the same four options as the rest of this workweek."],
     ["dec15-saved-times","Check the searches using your hours","Matchmaking shows the saved time range and active searches together. Choose Update times to change when you can play."],
-    ["dec15-tuesday-hours","Edit Saturday’s regular hours","Each selected button is a possible match start. Check whether you’re changing this week or every week before saving."],
+    ["dec15-tuesday-hours","Edit Saturday’s regular hours","Every quarter-hour from Earliest start to Latest start is a possible match start. Check whether you’re changing this week or every week before saving."],
     ["dec18-add-time-on-one-date","Add time on one date","Keep the 8–9 AM weekly range and add 7:30 PM and 7:45 PM just for December 19."],
     ["dec15-late-starts","Make room for a late game","Here the usual starts end at 8:30 PM. The two extras at 9 and 9:30 PM apply to this date only."]
   ] },
@@ -488,13 +488,13 @@ const CHAPTERS = [
     ["nov10-one-week-suggestion","Consider a one-time suggestion","A Saturday start at 6 PM could make a match possible this week. Adding it leaves your usual weekly starts alone."],
     ["nov09-casey-popular-times","See when others can play","Popular at your venues shows starts saved by at least five other players in this format."],
     ["nov09-casey-popular-choice","Add a popular start","Select Saturday at 8 PM to review the option. A popular time improves your choices without guaranteeing a match."],
-    ["dec18-extend-just-this-saturday","Extend just this Saturday","Adding 9:15 AM gives you six possible starts. Just this week keeps future Saturdays unchanged."],
+    ["dec18-extend-just-this-saturday","Extend just this Saturday","Set Latest start to 9:15 AM for six possible starts. Just this week keeps future Saturdays unchanged."],
     ["dec18-change-every-saturday","Change every Saturday","Choose Every week if you want the 9:15 AM start to repeat. Check the dates shown before saving."],
     ["dec18-know-when-usual-hours-return","Know when usual hours return","Just next week covers December 21–27. Your usual times resume Monday, December 28."],
     ["dec18-when-saved-times-change","When saved times change","Your draft is still visible. If the saved schedule changed while you were editing, reload it before making new changes."],
     ["dec18-decide-whether-to-replace-the-draft","Decide whether to replace the draft","Back to draft lets you check the six starts. Discard draft and reload replaces them with the latest saved times."],
     ["dec18-360-fail","If reloading fails","The unsaved draft is still there. Check the connection and retry or go back to the draft."],
-    ["dec18-360-retry","Check the reloaded times","The latest saved times run from 10 to 11 AM. Check the selected starts before editing again."]
+    ["dec18-360-retry","Check the reloaded times","The latest saved times run from 10 to 11 AM. Check the start range before editing again."]
   ] },
   { id: "venues", title: "Courts and activity", shots: [
     ["dec18-venue-list","Review your saved courts","Circuit tries favorite venues before backups. Expand Backups to see the rest of your choices."],
