@@ -89,8 +89,10 @@ for (const entry of previous.screens) {
 assert.equal(oldIds.size, previous.count);
 for (const [, link] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
   if (/^https?:/.test(link)) continue;
-  if (!link.startsWith('#')) assert.ok(read(link.split(/[?#]/)[0]).length, link);
-  else {
+  if (!link.startsWith('#')) {
+    const file = link.split(/[?#]/)[0];
+    assert.ok(read(file.endsWith('/') ? file + 'index.html' : file).length, link);
+  } else {
     const hash = link.slice(1);
     assert.ok(hash === 'finding-a-game' || sections.has(hash) || html.includes('id="' + hash + '"'), link);
   }
@@ -98,5 +100,49 @@ for (const [, link] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
 assert.ok(ids.has('dec15-home-league') && ids.has('dec16-bell-before'));
 const media = html.match(/<video [^>]*src="([^"]+)"/)?.[1];
 assert.ok(media && text('current-evidence.md').includes(digest(media)), 'Check video path and hash');
+
+// These local examples belong to the interactive demo, outside the screenshot inventory.
+const demo = text('year-in-review/index.html');
+const { examples, photos } = runInNewContext(
+  text('year-in-review/examples.js') + '\n;({ examples, photos })',
+  {},
+  { timeout: 1000 },
+);
+for (const name of [...Object.values(photos), 'story.css', 'story.js', 'circuit.png']) {
+  assert.ok(read('year-in-review/' + name).length, name);
+}
+assert.ok(text('tour.js').includes("id: 'year-in-review'") && html.includes('id="year-in-review"'));
+assert.ok(demo.includes('id="inbox"') && demo.includes('id="phone-viewer"'));
+const cases = {
+  both: [142, 150, true], league: [60, 63, true], events: [46, 51, true],
+  close: [18, 18, true], one: [1, 1, false], none: [0, 0, false],
+};
+assert.deepEqual(Object.keys(examples).sort(), Object.keys(cases).sort());
+for (const [key, [atCutoff, fullYear, invited]] of Object.entries(cases)) {
+  const profile = examples[key];
+  assert.equal(profile.eligible, invited, key);
+  assert.deepEqual(Array.from(profile.versions, state => state.games), [atCutoff, fullYear], key);
+  for (const state of profile.versions) {
+    assert.equal(state.leagueByMonth.length, 12);
+    assert.equal(state.tournamentByMonth.length, 12);
+    assert.ok(state.monthly.every(n => Number.isInteger(n) && n >= 0));
+    assert.equal(state.monthly.reduce((sum, n) => sum + n, 0), state.games);
+    assert.ok(state.quick <= state.tournaments && state.leagueMatches <= state.leagueGames);
+    assert.equal(state.leagueWins + state.leagueLosses, state.leagueGames);
+    assert.ok(state.podiums <= state.divisions && state.divisions >= state.tournaments);
+    if (state.tournamentWins !== null) assert.ok(state.tournamentWins + state.tournamentLosses <= state.tournamentGames);
+    if (profile.closeGames) assert.ok(profile.closeWins <= profile.closeGames && profile.closeGames <= state.games);
+  }
+}
+assert.equal(examples.close.versions[0].podiums, 0);
+assert.deepEqual(
+  Array.from(examples.both.versions[0].monthly),
+  [6, 11, 9, 13, 18, 6, 14, 9, 25, 9, 16, 6],
+);
+assert.equal(examples.both.versions[1].monthly[11], 14);
+assert.equal(examples.close.closeGames, 7);
+assert.equal(examples.close.closeWins, 3);
+assert.equal(examples.league.versions[0].monthly[6], examples.league.versions[0].monthly[7]);
+console.log('Verified six fictional Year in Review examples at both dates.');
 console.log(count, 'screens and previews in', sections.size, 'chapters,', current, 'on', source.slice(0, 9));
 console.log(previous.count, 'previous screens verified,', aliases.size, 'updated links and', retired.size, 'archive links');

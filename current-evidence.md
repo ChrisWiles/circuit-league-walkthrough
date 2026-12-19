@@ -18,6 +18,7 @@ The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark ap
 - [Availability](index.html#matching-times) shows quarter-hour starts, split ranges and an exception on Wednesday. [Reloading](index.html#times) includes a simulated conflict, failed reload and successful retry.
 - [Review](index.html#scores) and [correction](index.html#fix-score) show partner changes, singles score columns, game counts and the status of unchanged results.
 - [Player records](index.html#stats), [Your season](index.html#season-progress) and [recaps](index.html#recaps) distinguish game wins and losses from match totals. The [interactive example](index.html#try-season) calculates records and point differential from three fictional games. Its example ranks are supplied separately. It is outside the screenshot count.
+- [Year in Review](year-in-review/) is an interactive design proposal for 2027. The fictional totals, phone interface, notification, email and share card run locally in the browser. The example contributes no screenshots to the capture manifest and has no connection to an account or delivery provider.
 
 The tour does not verify physical camera recognition, venue attendance, production matchmaking, saved account changes, provider delivery or DUPR uploads. The browser and email examples use local responses or templates. No live invitation or email is required to view the tour.
 

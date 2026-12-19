@@ -44,6 +44,7 @@
   const shortcuts = [
     { id: 'finding-a-game', title: 'Watch matchmaking', detail: 'Video · 0:11', keywords: 'radar finding a game animation' },
     { id: 'try-season', title: 'Try Your season', detail: 'Interactive example', keywords: 'standings record partners point differential' },
+    { id: 'year-in-review', title: '2027 Year in Review', detail: 'Proposed feature · Interactive example', keywords: 'annual recap year end story slideshow notification push email tournament games podiums monthly highlights share card' },
     ...CHAPTERS.map(chapter => ({ id: chapter.id, title: chapter.title, detail: chapter.shots.length + (chapter.shots.length === 1 ? ' screen' : ' screens') })),
   ];
   const screens = all.map(shot => ({
