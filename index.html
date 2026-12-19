@@ -278,10 +278,10 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261219-91be9cc48"></script>
+<script src="capture-assets.js?v=20261219-70825fc44"></script>
 <script>
-const CURRENT_HEAD = '91be9cc48b0bc04958dd4ca016103386ce843419';
-const UPDATED_HEADS = new Set([CURRENT_HEAD, '6b0c7956329c6a48b49ee62b9352d063a5a092a6', 'bf657077499907f169870d13446e6f549667efd0']);
+const CURRENT_HEAD = '70825fc446d01b63d38135f3b584ca8d91d8baba';
+const UPDATED_HEADS = new Set([CURRENT_HEAD, '91be9cc48b0bc04958dd4ca016103386ce843419', '6b0c7956329c6a48b49ee62b9352d063a5a092a6', 'bf657077499907f169870d13446e6f549667efd0']);
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
   'dec05-challenge-find-a-time',
@@ -521,7 +521,7 @@ const CHAPTERS = [
   { id: "booked", title: "Bookings and check-in", shots: [
     ["dec05-next-week-search-on","Keep different weeks straight","Next Wednesday’s booked match is under My matches. The search count at the top shows other searches still running."],
     ["nov10-checkin-prompt","Check the cancellation cutoff","Find the time you can cancel without a late mark. If singles stopped when you booked, you can look for another match this week."],
-    ["dec18-pause-new-offers-for-the-week","Pause new offers for the week","Check the listed searches. This pause affects new offers for these dates, including both partners on a team. Current offers and bookings stay in place."],
+    ["dec18-pause-new-offers-for-the-week","Want another match this week?","Your other searches are still looking. Choose No, one is enough to stop new offers for these dates, including for both partners on a team search. This match stays set."],
     ["nov10-checkin-off","Choose what this phone does","Under League settings, control calendar updates and automatic check-in for this device."],
     ["dec18-401-off","If location is off","To check in automatically, allow location access while Circuit is open and return to the match. Check-in is optional."],
     ["dec18-if-only-approximate-location-is-on","If only approximate location is on","Open Settings to allow Precise Location for Circuit, then retry automatic check-in."],
@@ -532,7 +532,7 @@ const CHAPTERS = [
   { id: "matches", title: "Match plans and chat", shots: [
     ["nov10-faa-rotating-plan","Read a doubles plan","Check the start, location and format. Use Match chat to agree on a court and Directions to find the venue."],
     ["nov10-faa-rotating-lineups","Check the planned games","See all games lists each pairing in order. When it’s time to report, enter only the games you played."],
-    ["nov10-faa-match-menu-probe","Find the match options","Open the three dots for calendar, venue, player help and cancellation options."],
+    ["nov10-faa-match-menu-probe","Find the match options","Open the three dots to add the match to your calendar, see venue details, report a problem with a player or read the rules."],
     ["dec05-lighting-warning","Plan an evening match","Check the match time and the venue information before heading out. Use the chat to confirm court access."],
     ["dec18-check-the-light-before-you-play","Check the light before you play","This match could finish after sunset. Confirm that the courts have suitable lighting."],
     ["nov09-chat-recovered-draft","Draft a message quickly","Tap a suggested reply to put it in the message field. Read it and make changes before sending."],
@@ -555,7 +555,7 @@ const CHAPTERS = [
     ["dec18-say-whether-you-played","Say whether you played","If you played, say so and report the actual score. If the match couldn’t happen, everyone must agree to call it off."],
     ["dec18-see-whose-reply-is-missing","See whose reply is missing","Cal hasn’t answered yet. Check the deadline before assuming the match is off."],
     ["dec18-374-voted","After you’ve agreed","Alex asked, and you and Ben agreed. Cal’s answer is still needed."],
-    ["dec18-when-the-match-stays-on","When the match stays on","Match set means the booking still stands. Use Change plans if you still can’t make it."],
+    ["dec18-when-the-match-stays-on","When the match stays on","Match set means the booking still stands. Use Cancel match if you still can’t make it."],
     ["nov10-faa-calloff-final","Called off by agreement","Once everyone agrees, the match says Called off. Remove any calendar entry you added."],
     ["nov10-team-cancel-preview","Cancel a team match","Check that you mean to cancel for both teams. The sheet shows the last time you can do so without a late mark."],
     ["nov10-partner-cancelled","Check the team search afterward","The cancellation names the player who cancelled. Read the team’s search status before expecting a replacement."]
@@ -642,7 +642,7 @@ const CHAPTERS = [
     ["dec18-open-an-earlier-week","Open an earlier week","Choose a recap marked Ready. The current week can still be Preparing."]
   ] },
   { id: "teams", title: "Team doubles", shots: [
-    ["nov09-team-invite-compose","Invite a regular partner","Create one invitation link. Your partner has seven days to accept. If you haven’t played together before, you may need to confirm them too."],
+    ["nov09-team-invite-compose","Invite a regular partner","Create one invite link and send it to as many players as you like. Each player you confirm forms a separate team with you, and you have seven days to answer each request."],
     ["nov10-team-invite-waiting","Find an invitation you’ve already made","Check the reply deadline under Waiting for a partner. Use Share invite link to pass the same invitation along."],
     ["dec18-team-invite-menu","Withdraw an invitation","Open the menu beside the invite link for Cancel invite. Check the format before withdrawing it."],
     ["nov09-883-several-teams","Manage different partners","Check each team separately. Matchmaking can be looking for one pairing while another still needs attention."],
@@ -658,7 +658,7 @@ const CHAPTERS = [
   { id: "team-link", title: "Join from a team link", shots: [
     ["nov09-883-blake-team-invite","Open a partner invitation","Read the invitation and deadline. If you’re new to League, finish your profile first. Joining alone doesn’t accept Alex’s invitation."],
     ["nov10-team-link-how","Keep the invitation through setup","Check the invitation reminder above the format choices, then continue through setup before the deadline."],
-    ["nov09-team-jade-receives","Answer Alex’s invitation","Check the format and the account you’re accepting with. Choose Accept invitation if you want to play together."],
+    ["nov09-team-jade-receives","Answer Alex’s invitation","Check the format and the account you’re requesting with. Choose Request to team up, and Alex confirms it’s you before the team forms."],
     ["nov09-883-blake-team-waiting","Wait for confirmation if needed","When the inviter needs to confirm the partnership, the page shows who must answer and when."],
     ["nov09-team-jade-formed","Check that you’re a team","You’re a team means the partnership is in place. Check the matchmaking status or open the team for shared starts and venues."]
   ] },
@@ -738,10 +738,10 @@ const CHAPTERS = [
     ["dec18-replace-a-personal-qr","Replace a personal QR","Resetting invalidates your personal invite link and all copies of this QR, including printed ones. Matches you already joined stay the same."]
   ] },
   { id: "break", title: "Pause and return", shots: [
-    ["dec18-more-search","Find Pause matchmaking","Open the menu beside Saved times in Matchmaking. Use Pause matchmaking when you’re taking a break from new matches."],
-    ["nov10-pause-choice","Decide what to pause","Pause everything or just one team. Check what happens to offers and held spots before choosing a return date. Existing matches stay booked."],
+    ["dec18-more-search","Find Pause matchmaking","Pause matchmaking sits in the Matchmaking list below Venues. Use it when you’re taking a break from new matches."],
+    ["nov10-pause-choice","Decide what to pause","Pause everything or just one team, and check what happens to open offers before choosing a return date. Existing matches stay booked."],
     ["nov10-paused-bookings","Keep up with booked games","A pause stops new matchmaking. You still need to report and review scores for matches you already played."],
-    ["nov10-pause-ended","Check the return date","League settings shows when matchmaking is due to resume. Open the pause controls if you’re ready earlier."],
+    ["nov10-pause-ended","Check the return date","League settings shows when matchmaking is due to resume. Choose Resume matchmaking if you’re ready earlier."],
     ["nov10-inactivity-paused","Restart after a longer break","This rotating doubles search paused after four weeks. Restart when you’re ready to play."]
   ] },
   { id: "how-you-play", title: "Change how you play", shots: [
