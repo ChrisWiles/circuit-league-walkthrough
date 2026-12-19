@@ -377,6 +377,7 @@ select {
   gap: 6%;
 }
 .mail {
+  width: 100%;
   border-radius: 18px;
   background: var(--bg);
   border: 1px solid var(--line);
