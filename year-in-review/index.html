@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>2027 Year in Review preview · Circuit Pickleball</title>
+    <meta
+      name="description"
+      content="Try a proposed mobile recap and email for Circuit League and tournaments with fictional 2027 results."
+    />
+    <link rel="icon" href="../favicon-32x32.png" />
+    <link rel="stylesheet" href="story.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a href="../#year-in-review" class="wordmark"
+          ><img id="logo" src="circuit.png" width="153" height="39" alt="Circuit Pickleball"
+        /></a>
+        <nav aria-label="Demo">
+          <a class="jump-back" href="../#year-in-review">← Walkthrough</a
+          ><a class="story-nav" href="#preview">Mobile story</a
+          ><a href="#inbox">Email &amp; push</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div id="start" class="wrap intro">
+        <div class="pitch">
+          <div class="eyebrow"><i class="dot"></i>2027 Year in Review · Concept preview</div>
+          <h1>Your year <br />on court<span>.</span></h1>
+          <p class="lede">
+            Try a proposed recap of your League and tournament games. These fictional examples run
+            in your browser. The feature isn’t live in Circuit.
+          </p>
+          <div class="start-controls">
+            <div class="toolhead">
+              <span>Fictional player</span
+              ><select aria-label="Recap period" id="period">
+                <option value="0">Through Dec 14</option>
+                <option value="1">Full year</option>
+              </select>
+            </div>
+            <div id="profiles" class="seg" role="group" aria-label="Fictional player"></div>
+            <div id="tapalert"></div>
+            <p id="why" class="caption" aria-live="polite"></p>
+          </div>
+          <div class="actionline">
+            <a href="#inbox" class="primary">Preview the email <span aria-hidden="true">↓</span></a
+            ><button class="simple" type="button" data-open="preview">Open mobile preview</button>
+          </div>
+        </div>
+        <div class="demo" id="preview">
+          <p class="demo-note">Swipe, use the arrows or tap a chapter.</p>
+          <div id="phone-holder">
+            <div id="device" class="device">
+              <div
+                id="player"
+                class="player"
+                role="region"
+                aria-label="Mobile Year in Review"
+              ></div>
+              <div class="device-controls">
+                <button type="button" id="prev" aria-label="Previous chapter">←</button>
+                <button type="button" id="focusphone" aria-label="Expand mobile preview">
+                  Open full screen
+                </button>
+                <span id="chapter-number" aria-hidden="true"></span
+                ><button type="button" id="next" aria-label="Next chapter">→</button>
+              </div>
+              <span class="sr" id="chapter-label" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <dialog id="phone-viewer" aria-label="Mobile slideshow preview">
+        <div id="phone-stage"></div>
+      </dialog>
+      <div class="band">
+        <section class="wrap section" id="inbox">
+          <div class="headline">
+            <div>
+              <div class="eyebrow">2027 preview · Fictional results</div>
+              <h2>A story in your inbox</h2>
+            </div>
+            <p>
+              The email covers play through December 14. The same link opens a recap that keeps
+              counting through the 31st.
+            </p>
+          </div>
+          <div class="outbound">
+            <div class="mail">
+              <div class="mail-header">
+                <div class="toolhead">
+                  <label for="mail-profile">Sample inbox</label
+                  ><select id="mail-profile"></select>
+                </div>
+                <h3 id="subject"></h3>
+                <p class="quiet" id="preheader"></p>
+              </div>
+              <article id="letter" aria-label="Fictional Year in Review email"></article>
+              <p id="mail-empty" hidden></p>
+            </div>
+            <div class="aside">
+              <div class="pinned">
+                <div class="eyebrow">Try the alert choices</div>
+                <h3>Who would get a push?</h3>
+                <p id="signal" class="quiet"></p>
+                <fieldset id="toggles">
+                  <legend class="sr">Sample annual permissions</legend>
+                  <label><input type="checkbox" id="mail-consent" checked /> Email opted in</label>
+                  <label><input type="checkbox" id="push-consent" checked /> Push opted in</label>
+                  <label><input type="checkbox" id="seen" /> Already viewed the recap</label>
+                </fieldset>
+                <div id="delivery" aria-live="polite"></div>
+                <p class="caption">
+                  All times are local in this example. These switches only affect the preview. The
+                  proposed alerts would start off, and players could still see their year in
+                  History.
+                </p>
+                <details class="minor">
+                  <summary>Why do the numbers change?</summary>
+                  <p>
+                    In the combined example, the player had 142 games when the email went out. A
+                    late Quick Tournament adds five games. Three more League games bring the full
+                    year to 150.
+                  </p>
+                  <p>
+                    Try <b>Both</b> and <b>Full year</b> in the <a href="#start">player example</a>.
+                    The email keeps its original count.
+                  </p>
+                </details>
+                <details class="minor">
+                  <summary>Which results count?</summary>
+                  <p>
+                    A match can have several games. The story counts confirmed League games and
+                    scored tournament games in completed divisions. Each division can earn one
+                    overall podium. A bye, a signup or hosting alone earns no games.
+                  </p>
+                  <p>
+                    Players with one recorded game would see a private memory. A December invitation
+                    would require at least five games or a podium with play, plus the player’s
+                    consent.
+                  </p>
+                </details>
+                <details class="minor">
+                  <summary>What could I share?</summary>
+                  <p>
+                    Preview a card with the year, number of games and monthly totals. Include
+                    podiums only if you want to. Records, names and locations stay out of the image.
+                    Downloading a sample saves a picture on this device.
+                  </p>
+                </details>
+                <a class="simple" href="#start">Back to the story ↑</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <a href="../#year-in-review">← Back to the League walkthrough</a
+      ><span>Interactive proposal · No live accounts or sends</span>
+    </footer>
+
+    <dialog id="sharing" aria-labelledby="share-title">
+      <div class="toolhead">
+        <h3 id="share-title">Preview share card</h3>
+        <button data-close="sharing">Close</button>
+      </div>
+      <p id="share-intro">Only these totals will be in the image.</p>
+      <canvas width="1080" height="1350" role="img" id="image-card"></canvas>
+      <label id="podium-option"><input type="checkbox" id="podium" /> Include podiums</label>
+      <div class="actionline">
+        <a class="primary" id="save" download="circuit-2027-fictional-sample.png"
+          >Download sample</a
+        >
+      </div>
+      <p class="caption">
+        Save a fictional image on this device. Player details, scores, win records and links stay
+        out of the card.
+      </p>
+    </dialog>
+    <dialog id="note" aria-labelledby="note-title">
+      <div class="toolhead">
+        <h3 id="note-title"></h3>
+        <button data-close="note">Close</button>
+      </div>
+      <p id="note-content"></p>
+    </dialog>
+    <noscript
+      >Enable JavaScript to try the fictional story, or
+      <a href="../#recaps">see weekly recap screenshots</a>.</noscript
+    >
+    <script src="examples.js"></script>
+    <script src="story.js"></script>
+  </body>
+</html>
