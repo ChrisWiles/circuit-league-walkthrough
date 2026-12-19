@@ -1,6 +1,8 @@
-# How the December 18 walkthrough was captured
+# How the December 19 walkthrough was captured
 
-The [current walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) uses Circuit app revision `58612435a8c3c750e8c86b509a4491d983ef0bbb`. All 358 screens were captured on December 18, 2026. The 46 chapters cover the 200 reviewed League designs along with related steps and alternate outcomes.
+The [current walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) includes 358 screens across 46 chapters. The chapters cover the 200 reviewed League designs along with related steps and alternate outcomes.
+
+On December 19, 2026 we refreshed 58 screens from Circuit app revision `bf657077499907f169870d13446e6f549667efd0`. They include 51 iPhone routes, 3 individual iPhone views and 4 browser views. The refresh shows the new SVG illustrations and how the app positions them with the message and actions. The remaining 300 screens and the video use the December 18 capture from `58612435a8c3c750e8c86b509a4491d983ef0bbb`. Each screen keeps its existing link.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
@@ -13,6 +15,7 @@ The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark ap
 
 ## What to look for
 
+- [Venue search](index.html#shot-dec05-venue-no-match), [a pending suggestion](index.html#shot-dec05-venue-suggested), [a player search](index.html#shot-nov10-board-current-empty) and [a confirmed team](index.html#shot-nov09-team-jade-formed) show how the illustrations change with the outcome.
 - [Finding a game](index.html#finding-a-game) shows the radar sweep, both active searches and the return to League home. The [silent iPhone recording](media/finding-a-game-58612435a.mp4) is 10.87 seconds long. Its SHA-256 is `bde1e296a75d6f69b4d9f1e2d18223dc42afd92b38ad8a6f6e59910170b1a58d`.
 - [Play now with friends](index.html#play-now), [personal QR](index.html#my-code) and [invitation links](index.html#scanned) show League credit and the separate DUPR choices. The codes use sample values.
 - [Availability](index.html#matching-times) shows quarter-hour starts, split ranges and an exception on Wednesday. [Reloading](index.html#times) includes a simulated conflict, failed reload and successful retry.
