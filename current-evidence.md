@@ -1,12 +1,12 @@
 # How the December 20 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 470 screens in 55 chapters. All 358 screen links from December 19 still work. We added 112 screens and recaptured 116. Six of those recaptures looked identical to the previous images.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 473 screens in 55 chapters. All 358 screen links from December 19 still work. We added 115 screens and recaptured 118. Six of those recaptures looked identical to the previous images.
 
-The 228 screens marked **Updated** come from Circuit app revision `9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40` on December 20, 2026. These include 215 iPhone captures, 12 mobile browser captures and one email preview. The remaining 242 screens and the matchmaking video are from December 18–19. The revision describes the source used for these examples. It doesn’t tell you which version is installed on your phone.
+The 233 screens marked **Updated** were captured on December 20, 2026. Of those, 226 came from Circuit app revision `9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40` and seven from `abd68292cf22e6a8ff3dfe381d23707de6211c13` after the change to match check-ins. Together they include 220 iPhone captures, 12 mobile browser captures and one email preview. The remaining 240 screens and the matchmaking video are from December 18–19. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
-| iPhone app with local navigation | 387 | League routes and controls with simulated account and match data |
+| iPhone app with local navigation | 390 | League routes and controls with simulated account and match data |
 | Individual iPhone views | 61 | Native components in isolation, including hard-to-reach states |
 | Mobile browser | 18 | Web pages in Chromium at 390 CSS pixels with simulated responses |
 | Email | 4 | Locally rendered Circuit email templates with fictional details |
@@ -22,6 +22,7 @@ The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark ap
 | Team doubles | Compare [each partner’s start times](index.html#teams) and [answer separate requests from one link](index.html#shot-dec20-partner-requests). The [invited player](index.html#team-link) can finish setup first. |
 | Open Play before arrival | [Choose a date](index.html#open-play) and check the venue’s signup requirements. [Hosting](index.html#host-open-play) covers review, start options, a reusable sign and a link change for one date. |
 | At the courts | [Check in](index.html#check-in), [fill a missing spot or rejoin](index.html#rotations-live), [report and review a game](index.html#open-play-scores) and [compare final PD and records](index.html#open-play-results). |
+| Match check-ins | Review [optional sharing](index.html#shot-dec20-share-time) and compare the roster [before](index.html#shot-dec20-roster) and [after](index.html#shot-dec20-roster-complete) the fourth check-in. Check-in times appear on the match screen without arrival alerts. |
 | Score requests | [App launch](index.html#notifications) shows permission states simulated on the phone. [Confirm your scores](index.html#shot-dec20-score-alert) is an inbox example. [Review on the other side](index.html#scores) shows a report and the restriction on using the submitting phone. |
 | Rotating partners | [Enter three games](index.html#rotation-scores), [check submitted games](index.html#shot-dec20-submitted-games) and [compare session totals](index.html#shot-dec20-rotation-totals). Session PD divides the difference in points by the combined points for both sides before rounding. |
 | Corrected games | Compare [a game left out](index.html#shot-dec20-excluded-game), [a declined change](index.html#shot-dec20-declined-change) and [a stopped game that comes off DUPR](index.html#shot-dec20-dupr-correction). |

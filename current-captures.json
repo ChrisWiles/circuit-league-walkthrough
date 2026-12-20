@@ -5606,24 +5606,24 @@
    "chapter": "Bookings and check-in",
    "person": "League player",
    "title": "Check the cancellation cutoff",
-   "file": "img/captures/70825fc44/nov10-checkin-prompt-a9d35cd8ed20.webp",
+   "file": "img/captures/abd68292c/nov10-checkin-prompt-7aebeb0695d2.webp",
    "source": "nov10-checkin-prompt.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/70825fc44/nov10-checkin-prompt-a9d35cd8ed20.webp",
-    "thumbnail": "img/captures/70825fc44/nov10-checkin-prompt-a9d35cd8ed20-516.webp",
-    "thumbnailSha256": "255a5e7a86fafaa52ddb1ef3ec5ad820d15124b4dde0d1c769b08771ccd4a793",
-    "sourceHead": "70825fc446d01b63d38135f3b584ca8d91d8baba",
+    "file": "img/captures/abd68292c/nov10-checkin-prompt-7aebeb0695d2.webp",
+    "thumbnail": "img/captures/abd68292c/nov10-checkin-prompt-7aebeb0695d2-516.webp",
+    "thumbnailSha256": "dd0b70a8ea09383dbc8b286679b12015d63e45a02ff2b123a1d4fcbe98011e32",
+    "sourceHead": "abd68292cf22e6a8ff3dfe381d23707de6211c13",
     "stage": "Bookings and check-in",
     "actor": "League player",
-    "capturedAt": "2026-12-19T18:15:45.079Z",
+    "capturedAt": "2026-12-20T22:46:38.016Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "a9d35cd8ed2076f7b1b2e269cd524b9cb79fb045a4e978156a5cdd7bcd78fec6",
-    "sha256": "9a38c27f1080493a5b9ac29efc3a97a45699c7547dc5587d04b7e184219d0e62",
+    "originalSha256": "7aebeb0695d2553afd1fc1afe2e276be698ceeadedbe747ea9a0833132513f70",
+    "sha256": "1c2694bde138914fbfb8ef4feb3b3baf6c597b0d526857d49b6ce892254d5d5c",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "9a38c27f1080493a5b9ac29efc3a97a45699c7547dc5587d04b7e184219d0e62"
+   "sha256": "1c2694bde138914fbfb8ef4feb3b3baf6c597b0d526857d49b6ce892254d5d5c"
   },
   {
    "n": 235,
@@ -5654,27 +5654,99 @@
    "chapter": "Bookings and check-in",
    "person": "League player",
    "title": "Choose what this phone does",
-   "file": "img/captures/58612435a/nov10-checkin-off-f58d89f09266.webp",
+   "file": "img/captures/abd68292c/nov10-checkin-off-8f1a34ec02e1.webp",
    "source": "nov10-checkin-off.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/58612435a/nov10-checkin-off-f58d89f09266.webp",
-    "thumbnail": "img/captures/58612435a/nov10-checkin-off-f58d89f09266-516.webp",
-    "thumbnailSha256": "975558b9d2ef1cf76c038b557798b4fa7dc78dfe4943c742ecb22301b236d805",
-    "sourceHead": "58612435a8c3c750e8c86b509a4491d983ef0bbb",
+    "file": "img/captures/abd68292c/nov10-checkin-off-8f1a34ec02e1.webp",
+    "thumbnail": "img/captures/abd68292c/nov10-checkin-off-8f1a34ec02e1-516.webp",
+    "thumbnailSha256": "079ec826f3353dc4117fe44dd04b2ee858cbffb85105d98a11f98590f33458b1",
+    "sourceHead": "abd68292cf22e6a8ff3dfe381d23707de6211c13",
     "stage": "Bookings and check-in",
     "actor": "League player",
-    "capturedAt": "2026-12-18T18:57:57.556Z",
+    "capturedAt": "2026-12-20T22:46:10.137Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "f58d89f09266171e3a57e9e12e624d9fc22dbb381b11fd7eadb57687794a6848",
-    "sha256": "f5c4284ead28034a1ced6c4eda4d14b0100d9fec209fa78ab29ff1ce4c276aec",
+    "originalSha256": "8f1a34ec02e181dc925c4347406b00052acb98a3858c65c0f3acba1bbb255676",
+    "sha256": "e044b5aa144e5792a22de5b5c229267c18a40f2f2188b42f703f85028029f512",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "f5c4284ead28034a1ced6c4eda4d14b0100d9fec209fa78ab29ff1ce4c276aec"
+   "sha256": "e044b5aa144e5792a22de5b5c229267c18a40f2f2188b42f703f85028029f512"
   },
   {
    "n": 237,
+   "chapter": "Bookings and check-in",
+   "person": "League player",
+   "title": "Share your check-in time",
+   "file": "img/captures/abd68292c/dec20-share-time-af760ba8aee4.webp",
+   "source": "dec20-share-time.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/abd68292c/dec20-share-time-af760ba8aee4.webp",
+    "thumbnail": "img/captures/abd68292c/dec20-share-time-af760ba8aee4-516.webp",
+    "thumbnailSha256": "03ce9d5a4f3895e8c70f32bb7c6e587a19d431924eacf247fe0b9ec1d9fff87c",
+    "sourceHead": "abd68292cf22e6a8ff3dfe381d23707de6211c13",
+    "stage": "Bookings and check-in",
+    "actor": "League player",
+    "capturedAt": "2026-12-20T22:47:24.052Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "af760ba8aee49fa40e286641996659296aa9b7eb0fc47a386ee42c7810def4dd",
+    "sha256": "8ef500dce4a421c5d5e375189e4be198d30148c7c44e7805b3fad5001423fd91",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "8ef500dce4a421c5d5e375189e4be198d30148c7c44e7805b3fad5001423fd91"
+  },
+  {
+   "n": 238,
+   "chapter": "Bookings and check-in",
+   "person": "League player",
+   "title": "See who has checked in",
+   "file": "img/captures/abd68292c/dec20-roster-e2bb5e36ef57.webp",
+   "source": "dec20-roster.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/abd68292c/dec20-roster-e2bb5e36ef57.webp",
+    "thumbnail": "img/captures/abd68292c/dec20-roster-e2bb5e36ef57-516.webp",
+    "thumbnailSha256": "1e1fbed3092f4c6d9f0a1567e852e22246ca6331f7c271ff88a65e16e24c8133",
+    "sourceHead": "abd68292cf22e6a8ff3dfe381d23707de6211c13",
+    "stage": "Bookings and check-in",
+    "actor": "League player",
+    "capturedAt": "2026-12-20T22:46:46.082Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "e2bb5e36ef574cb59eab0b1bd6900312bacf9ca99c9850726af3e2c516843528",
+    "sha256": "ad0ada7acbab387b89f544d96b071e0574bd7a08f5abedd9b8fb2544b9899856",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "ad0ada7acbab387b89f544d96b071e0574bd7a08f5abedd9b8fb2544b9899856"
+  },
+  {
+   "n": 239,
+   "chapter": "Bookings and check-in",
+   "person": "League player",
+   "title": "When the fourth player checks in",
+   "file": "img/captures/abd68292c/dec20-roster-complete-542309e86884.webp",
+   "source": "dec20-roster-complete.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/abd68292c/dec20-roster-complete-542309e86884.webp",
+    "thumbnail": "img/captures/abd68292c/dec20-roster-complete-542309e86884-516.webp",
+    "thumbnailSha256": "c598c1a053ac1158321e60c33d6de516f9f15da6b1ffbb38aac0937904ae5daf",
+    "sourceHead": "abd68292cf22e6a8ff3dfe381d23707de6211c13",
+    "stage": "Bookings and check-in",
+    "actor": "League player",
+    "capturedAt": "2026-12-20T22:46:50.172Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "542309e86884ec75fef186818ce2f04c9b0832309489253a9afc80ec6fa6c043",
+    "sha256": "ab888db8383f4194667d4d71a3ec61d80e302546c6eb81b14d092330fc079983",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "ab888db8383f4194667d4d71a3ec61d80e302546c6eb81b14d092330fc079983"
+  },
+  {
+   "n": 240,
    "chapter": "Bookings and check-in",
    "person": "League player",
    "title": "If location is off",
@@ -5698,7 +5770,7 @@
    "sha256": "49d6a6d6c898cd605450c4c2b038e4059edfe77143254cf8c50e3f20cae5bf32"
   },
   {
-   "n": 238,
+   "n": 241,
    "chapter": "Bookings and check-in",
    "person": "League player",
    "title": "If only approximate location is on",
@@ -5722,7 +5794,7 @@
    "sha256": "6b95cb694cb1fe6ad193e307b813a3a6d9b0c8543df8f861b8520ff346bb152b"
   },
   {
-   "n": 239,
+   "n": 242,
    "chapter": "Bookings and check-in",
    "person": "League player",
    "title": "A venue without a pin",
@@ -5746,7 +5818,7 @@
    "sha256": "fa1c3d27e37796e32a4adc90e8276c2792b794f225e6a10cd29f4f0d3ce72129"
   },
   {
-   "n": 240,
+   "n": 243,
    "chapter": "Bookings and check-in",
    "person": "League player",
    "title": "Wait for arrival detection",
@@ -5770,7 +5842,7 @@
    "sha256": "7bca33b061cc9dd77311b20124fbdb7b51bc2aa40864ba5e0c34f82caadbb6be"
   },
   {
-   "n": 241,
+   "n": 244,
    "chapter": "Bookings and check-in",
    "person": "League player",
    "title": "If check-in can’t be confirmed",
@@ -5794,7 +5866,7 @@
    "sha256": "aaea0b048ac0910c8414c70148396570641e11af67ee1d9a8fba92ae1bb79c44"
   },
   {
-   "n": 242,
+   "n": 245,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Read a doubles plan",
@@ -5818,7 +5890,7 @@
    "sha256": "c44286b8758f9b477a89b5c3acae1335effe60ac0c6a6eedb8d86f05fcd5a82b"
   },
   {
-   "n": 243,
+   "n": 246,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Check the planned games",
@@ -5842,7 +5914,7 @@
    "sha256": "74882299cab021b3b7a6873b53692cd3f77d0f337d96e6fb9aaff58b5bab86aa"
   },
   {
-   "n": 244,
+   "n": 247,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Find the match options",
@@ -5866,7 +5938,7 @@
    "sha256": "b9063247c7c96774c62e236e8f7d588c06e8428abbf7853b9e77ebd1c6589c1c"
   },
   {
-   "n": 245,
+   "n": 248,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Plan an evening match",
@@ -5890,7 +5962,7 @@
    "sha256": "f847994c5bf3ef4477e6bf9ff5a9df4cee314fdfed58639be0826b8bc952515e"
   },
   {
-   "n": 246,
+   "n": 249,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Check the light before you play",
@@ -5914,7 +5986,7 @@
    "sha256": "9a2595d247627d8689ee1ef0bab72aafd3ff797ae3ffd1f8bdcaba12cbe773ee"
   },
   {
-   "n": 247,
+   "n": 250,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Draft a message quickly",
@@ -5938,7 +6010,7 @@
    "sha256": "ce0e1ed6b7ee4b7d3154a56a5f974cb228850e8fd3259a9c4e8c029aefb06c31"
   },
   {
-   "n": 248,
+   "n": 251,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Check a message from the group",
@@ -5962,7 +6034,7 @@
    "sha256": "076a9fb4f705477063aeb8950b12a585c7e0aad0635ac031eb61fc6c1325049b"
   },
   {
-   "n": 249,
+   "n": 252,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Respond to a message",
@@ -5986,7 +6058,7 @@
    "sha256": "83fac5386eb96fc92e53d209c12862a9cbb05d7a96e186621e2d352c3e237fde"
   },
   {
-   "n": 250,
+   "n": 253,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Choose another reaction",
@@ -6010,7 +6082,7 @@
    "sha256": "bb56cad433478c6e6d79e35d44a7767d8c12df0f8ba7bb823ea8230f49eafcd5"
   },
   {
-   "n": 251,
+   "n": 254,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Reply in context",
@@ -6034,7 +6106,7 @@
    "sha256": "37dc658ca53c4eba999f2b8fbdfc512293a91a6b5690150fdd57ef25f7233aa6"
   },
   {
-   "n": 252,
+   "n": 255,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Manage muted players",
@@ -6058,7 +6130,7 @@
    "sha256": "ca8379e4c690618c28d42a873b1b18fa723edac23ef0ee23325aca7b133290e4"
   },
   {
-   "n": 253,
+   "n": 256,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Report a message",
@@ -6082,7 +6154,7 @@
    "sha256": "aef62f0190383772ee46a053b7215c397bd95ade38cb9eaa68ecf72395e75e87"
   },
   {
-   "n": 254,
+   "n": 257,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Check the selected reason",
@@ -6106,7 +6178,7 @@
    "sha256": "c30d1cacf33b2e355d0151f6429bd7cad2dae312673d2277510fdb60a327afdc"
   },
   {
-   "n": 255,
+   "n": 258,
    "chapter": "When plans change",
    "person": "League player",
    "title": "Check the free cancellation window",
@@ -6130,7 +6202,7 @@
    "sha256": "fb7451918eb3c9a90583c7352f1802493d86592849f0c0570edc8c09d235619c"
   },
   {
-   "n": 256,
+   "n": 259,
    "chapter": "When plans change",
    "person": "League player",
    "title": "If you cancelled",
@@ -6154,7 +6226,7 @@
    "sha256": "a0aa8cf124f14303b22a87831754ea31f2c0cf2dfd178e1cf8ee0ffcf9979e16"
   },
   {
-   "n": 257,
+   "n": 260,
    "chapter": "When plans change",
    "person": "League player",
    "title": "If the other player cancelled",
@@ -6178,7 +6250,7 @@
    "sha256": "272a133841caf7a58e62a2700ee1e72bba4db1ca83a81bffad5eaa223a20a3d8"
   },
   {
-   "n": 258,
+   "n": 261,
    "chapter": "When plans change",
    "person": "League player",
    "title": "Ask everyone first",
@@ -6202,7 +6274,7 @@
    "sha256": "66e985a6b0bc4c7e8797c7c08ba7785de287c52c316f112f3d89ffd39a2b8b87"
   },
   {
-   "n": 259,
+   "n": 262,
    "chapter": "When plans change",
    "person": "League player",
    "title": "Check whose agreement you need",
@@ -6226,7 +6298,7 @@
    "sha256": "856896255f57d4de47867debc2ad34133807d431f76a78f42afc85168663d14a"
   },
   {
-   "n": 260,
+   "n": 263,
    "chapter": "When plans change",
    "person": "League player",
    "title": "Wait for an answer",
@@ -6250,7 +6322,7 @@
    "sha256": "d6ca6481449ec9a84571135e93531a32911e46185d4a54e52c66e95bf641baba"
   },
   {
-   "n": 261,
+   "n": 264,
    "chapter": "When plans change",
    "person": "League player",
    "title": "Respond to a request",
@@ -6274,7 +6346,7 @@
    "sha256": "d675e8f4eeb5ef933999ce7c61cfed563a04df8ba1f38a551b5e9bc0029ba043"
   },
   {
-   "n": 262,
+   "n": 265,
    "chapter": "When plans change",
    "person": "League player",
    "title": "Say whether you played",
@@ -6298,7 +6370,7 @@
    "sha256": "051c57a133f3c67239cabecd5402cf623d463d1f1617930f035c84f802daa822"
   },
   {
-   "n": 263,
+   "n": 266,
    "chapter": "When plans change",
    "person": "League player",
    "title": "See whose reply is missing",
@@ -6322,7 +6394,7 @@
    "sha256": "d64850364ccd9ff5baf7075b9ae8cc8b653619c83b8a54449715029fd208dca4"
   },
   {
-   "n": 264,
+   "n": 267,
    "chapter": "When plans change",
    "person": "League player",
    "title": "After you’ve agreed",
@@ -6346,7 +6418,7 @@
    "sha256": "b9b71c11205fe034587c1c7cbde3ea13b4df268f7aa691a2830ef27f3e21ec5a"
   },
   {
-   "n": 265,
+   "n": 268,
    "chapter": "When plans change",
    "person": "League player",
    "title": "When the match stays on",
@@ -6370,7 +6442,7 @@
    "sha256": "fe3f084e791682d0d70df50834d521f7135c26aad30471ad5c6e233867ab38b3"
   },
   {
-   "n": 266,
+   "n": 269,
    "chapter": "When plans change",
    "person": "League player",
    "title": "Called off by agreement",
@@ -6394,7 +6466,7 @@
    "sha256": "f2212138b37035d025b5fc8b52170231a54416ff74898181bdefa82352b49dac"
   },
   {
-   "n": 267,
+   "n": 270,
    "chapter": "When plans change",
    "person": "League player",
    "title": "Cancel a team match",
@@ -6418,7 +6490,7 @@
    "sha256": "0a41c6f5bb29e05c1a277be3576c9976ee03270274a09f574fdc01b8edf5a624"
   },
   {
-   "n": 268,
+   "n": 271,
    "chapter": "When plans change",
    "person": "League player",
    "title": "Check the team search afterward",
@@ -6442,7 +6514,7 @@
    "sha256": "bf84d90c257bcdadd2056b18a4d769ff1d64fd88c9570b066f476560e76a41f3"
   },
   {
-   "n": 269,
+   "n": 272,
    "chapter": "When someone doesn’t come",
    "person": "League player",
    "title": "Contact the player first",
@@ -6466,7 +6538,7 @@
    "sha256": "60b604bf005dad4f8f9d7aeb1ffd656b532814f4c94b6d7e2e0d519c1af5dd88"
   },
   {
-   "n": 270,
+   "n": 273,
    "chapter": "When someone doesn’t come",
    "person": "League player",
    "title": "Confirm a missing player",
@@ -6490,7 +6562,7 @@
    "sha256": "a7b1f3dc137c738fd21479cb01c4c79d4580cc7c57b2ccc96adf78e05af88fed"
   },
   {
-   "n": 271,
+   "n": 274,
    "chapter": "When someone doesn’t come",
    "person": "League player",
    "title": "Choose who was absent",
@@ -6514,7 +6586,7 @@
    "sha256": "987963e4d9693baf699c7b3e5fbb1609757cc9f7ed4b6c35bf5109e758f8f020"
   },
   {
-   "n": 272,
+   "n": 275,
    "chapter": "When someone doesn’t come",
    "person": "League player",
    "title": "Check the outcome",
@@ -6538,7 +6610,7 @@
    "sha256": "a952fe0c1c84782403a4ed12488f59bc764a0f3cdc334ac1d826c9fbcb16f23e"
   },
   {
-   "n": 273,
+   "n": 276,
    "chapter": "When someone doesn’t come",
    "person": "League player",
    "title": "If someone reported you absent",
@@ -6562,7 +6634,7 @@
    "sha256": "3fe43b816e5be4284e1f9809d019aa3a1ca9b98e0822b7a68b593583e40504db"
   },
   {
-   "n": 274,
+   "n": 277,
    "chapter": "When someone doesn’t come",
    "person": "League player",
    "title": "Add what happened",
@@ -6586,7 +6658,7 @@
    "sha256": "79234b0622956cf4324138a4e276f560675e9963fa48bb701e80a21160896dc0"
   },
   {
-   "n": 275,
+   "n": 278,
    "chapter": "Report and review scores",
    "person": "League player",
    "title": "Find a score that needs you",
@@ -6610,7 +6682,7 @@
    "sha256": "7cf1423a32ef0078c75bcc3e20caf6cacf07513d653c418bfc08caecb795b312"
   },
   {
-   "n": 276,
+   "n": 279,
    "chapter": "Report and review scores",
    "person": "League player",
    "title": "Keep track of your next booking",
@@ -6634,7 +6706,7 @@
    "sha256": "a024ded0468f0ae26aa877629d7eb52b987b2e0dc1ed4d45feb50f58fbaa977e"
   },
   {
-   "n": 277,
+   "n": 280,
    "chapter": "Report and review scores",
    "person": "League player",
    "title": "Check when the score is due",
@@ -6658,7 +6730,7 @@
    "sha256": "abb0c9021cb1735232578c96f97cbf9585c63cf72c4d81647c90d747d2511068"
   },
   {
-   "n": 278,
+   "n": 281,
    "chapter": "Report and review scores",
    "person": "League player",
    "title": "Enter a singles game",
@@ -6682,7 +6754,7 @@
    "sha256": "c931c38437a2f3c89552b8f3cff28ca7d4d5fc68f35334117ae3e31760408f45"
   },
   {
-   "n": 279,
+   "n": 282,
    "chapter": "Report and review scores",
    "person": "League player",
    "title": "Report just one game",
@@ -6706,7 +6778,7 @@
    "sha256": "004a0c2daf02a31e86e8b2e448b769e6aaeae581edeea57a8f2a7def1bd778fe"
   },
   {
-   "n": 280,
+   "n": 283,
    "chapter": "Report and review scores",
    "person": "Reviewing opponent",
    "title": "Confirm three doubles games",
@@ -6730,7 +6802,7 @@
    "sha256": "1d67efc93e7001660e6071031349d01876046533e92af3e3ddd41c5f3a80694b"
   },
   {
-   "n": 281,
+   "n": 284,
    "chapter": "Report and review scores",
    "person": "League player",
    "title": "Use your own device",
@@ -6754,7 +6826,7 @@
    "sha256": "a947ef798adf628f1ada60e31889d1d230b11015856704034cfe8afcecef3e9d"
   },
   {
-   "n": 282,
+   "n": 285,
    "chapter": "Report and review scores",
    "person": "League player",
    "title": "Check DUPR separately",
@@ -6778,7 +6850,7 @@
    "sha256": "42dc24723373e3e99c46c3cf2bcb7c31aa716acf3db96b2b27d3d0b1ad579360"
   },
   {
-   "n": 283,
+   "n": 286,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Correct a score you sent",
@@ -6802,7 +6874,7 @@
    "sha256": "b2de430d156a1f9543a3156e9503833c899c9af50c26fd074c84e1a30890c70c"
   },
   {
-   "n": 284,
+   "n": 287,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Check the original report",
@@ -6826,7 +6898,7 @@
    "sha256": "902bad39fdfae45565fdb7be9a9b41997649a6585e43235f8609b8e6d5559521"
   },
   {
-   "n": 285,
+   "n": 288,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Check partners in doubles",
@@ -6850,7 +6922,7 @@
    "sha256": "45a827fe4936fe8e9ef64dea0708d6362c023e02ecdd32a0fbd14e1af7a3c24a"
   },
   {
-   "n": 286,
+   "n": 289,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Change one game",
@@ -6874,7 +6946,7 @@
    "sha256": "238ba8436f560af8df61c22611983d4feccf6a8ca90f5df82cf2cf27d008ff83"
   },
   {
-   "n": 287,
+   "n": 290,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "See what’s under review",
@@ -6898,7 +6970,7 @@
    "sha256": "5fb69047dce262af2bd4cdd0872ab3e9291ef188a7a72b4f290f5823e0e613fb"
   },
   {
-   "n": 288,
+   "n": 291,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "When the other player proposes a change",
@@ -6922,7 +6994,7 @@
    "sha256": "7b37bfdab0e522338c83eb3662dde8bac0847d596fefd7d0d3129620016274c4"
   },
   {
-   "n": 289,
+   "n": 292,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Separate confirmed and pending games",
@@ -6946,7 +7018,7 @@
    "sha256": "45a64ad49859a184e4f4a6ff9dc6978465645287b8fc8fe2a8dce74228da6a6a"
   },
   {
-   "n": 290,
+   "n": 293,
    "chapter": "Correct or dispute a score",
    "person": "Reviewing opponent",
    "title": "Review a single corrected game",
@@ -6970,7 +7042,7 @@
    "sha256": "132083090268e6e436fff82718c02861e46a4efa980705335b25399030ede449"
   },
   {
-   "n": 291,
+   "n": 294,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "See what the correction changed",
@@ -6994,7 +7066,7 @@
    "sha256": "923fb45262d3d1f5a86ddb619de0d41fa6057d5077ba5d0fd4d1f82294c5efbb"
   },
   {
-   "n": 292,
+   "n": 295,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "If the result is already final",
@@ -7018,7 +7090,7 @@
    "sha256": "78998311cf54e4bf9c3c90c47fa152fe0b4e1387ae680ad2ae511113a7a35bfa"
   },
   {
-   "n": 293,
+   "n": 296,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Request a correction",
@@ -7042,7 +7114,7 @@
    "sha256": "a6715e79707c33d9798e7994da8cb25a15d9451294b9615c205177c3f2588ee1"
   },
   {
-   "n": 294,
+   "n": 297,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Check the details before sending",
@@ -7066,7 +7138,7 @@
    "sha256": "782d4d7aa18a06d31935826ebef780dd0337f24e8cea2e93737d70064f17d5d2"
   },
   {
-   "n": 295,
+   "n": 298,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Wait for Circuit’s decision",
@@ -7090,7 +7162,7 @@
    "sha256": "1e74700cdea20cd044836be3bc612b344ade9fa33e708b564209089bce0a7d87"
   },
   {
-   "n": 296,
+   "n": 299,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Check which games still count",
@@ -7114,7 +7186,7 @@
    "sha256": "1b097b462bd7f10057d06e55a81a05a41c7136501ab6f9d58d85b1260920ac42"
   },
   {
-   "n": 297,
+   "n": 300,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "When players disagree on a change",
@@ -7138,7 +7210,7 @@
    "sha256": "2b61d1278bb1db36b52cc248e4adef4f84252de498b9aa8e1499aa0294e418b4"
   },
   {
-   "n": 298,
+   "n": 301,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "When a corrected score comes off DUPR",
@@ -7162,7 +7234,7 @@
    "sha256": "c66bbe62fbc8bd313caf0a1b84aa4824b8222eccd91dac39a694b23119fec0da"
   },
   {
-   "n": 299,
+   "n": 302,
    "chapter": "Your season",
    "person": "League player",
    "title": "Open the season summary",
@@ -7186,7 +7258,7 @@
    "sha256": "ee7b43d4fb40c6b173cff372a3bff0d7eb71356efd99d42f63bb84c46216d30a"
   },
   {
-   "n": 300,
+   "n": 303,
    "chapter": "Your season",
    "person": "League player",
    "title": "Read rank and record together",
@@ -7210,7 +7282,7 @@
    "sha256": "68434b4b52294d1d80c38d446d7ab31d14cac3e0765d8284262faf6537a9f4d6"
   },
   {
-   "n": 301,
+   "n": 304,
    "chapter": "Your season",
    "person": "League player",
    "title": "Read recent games left to right",
@@ -7234,7 +7306,7 @@
    "sha256": "e9ecd654fd9f0e9189b5036ab06f6f6c639d4ef8c00c343c6c4857bde8a50260"
   },
   {
-   "n": 302,
+   "n": 305,
    "chapter": "Your season",
    "person": "League player",
    "title": "While standings update",
@@ -7258,7 +7330,7 @@
    "sha256": "10c62629bcc2c294dbe209d3adfb7d1ff8018fa357611cafd8d3e3679d21dd0e"
   },
   {
-   "n": 303,
+   "n": 306,
    "chapter": "Your season",
    "person": "League player",
    "title": "Work out season PD",
@@ -7282,7 +7354,7 @@
    "sha256": "f61d6eda7221173f0298d3d44211960fb4eda56ff06c655471b6446c4c53d422"
   },
   {
-   "n": 304,
+   "n": 307,
    "chapter": "Your season",
    "person": "League player",
    "title": "A winning record with negative PD",
@@ -7306,7 +7378,7 @@
    "sha256": "0f4959117f07210d373a1a2123d7b70dd48b7b1470bfe2076d99c1953ee29d8b"
   },
   {
-   "n": 305,
+   "n": 308,
    "chapter": "Your season",
    "person": "League player",
    "title": "When total points are even",
@@ -7330,7 +7402,7 @@
    "sha256": "0f6c8a48b0466c1144d35720457ef317ea0948e08c1325a802b4968ad9b6b5a8"
   },
   {
-   "n": 306,
+   "n": 309,
    "chapter": "Your season",
    "person": "League player",
    "title": "See who you faced",
@@ -7354,7 +7426,7 @@
    "sha256": "4014c22bce280f27cfbdfc7834c0055df342d34cce24ee59c0ee163c2b5d209f"
   },
   {
-   "n": 307,
+   "n": 310,
    "chapter": "Your season",
    "person": "League player",
    "title": "Check provisional progress",
@@ -7378,7 +7450,7 @@
    "sha256": "811a1c0f644221f4647d78ef2c8adbf7859081adc9f1a8da0e63d35a6cb53cf8"
   },
   {
-   "n": 308,
+   "n": 311,
    "chapter": "Your season",
    "person": "League player",
    "title": "Share a season, profile or history",
@@ -7402,7 +7474,7 @@
    "sha256": "2bf4f0fcb1641d9022b50d49ff745902174373731371c7494b4a3a47a0f830b2"
   },
   {
-   "n": 309,
+   "n": 312,
    "chapter": "Your season",
    "person": "League player",
    "title": "Replay your season",
@@ -7426,7 +7498,7 @@
    "sha256": "3faf522a3c5d187197d195579c7a17ecded391cf7bd09b4725b373ce8e9e8b7a"
   },
   {
-   "n": 310,
+   "n": 313,
    "chapter": "Your season",
    "person": "League player",
    "title": "Separate games from matches",
@@ -7450,7 +7522,7 @@
    "sha256": "487a4cd03edec30e2e50800f37b865b18adaf95c3d8b4852bc8ea4a2f8e41d80"
   },
   {
-   "n": 311,
+   "n": 314,
    "chapter": "Your season",
    "person": "League player",
    "title": "Follow your rank",
@@ -7474,7 +7546,7 @@
    "sha256": "98e4f3398ac696d372b8a290e872ce5217f69675b847acad0815c1310449995b"
   },
   {
-   "n": 312,
+   "n": 315,
    "chapter": "Your season",
    "person": "League player",
    "title": "Count different opponents and partners",
@@ -7498,7 +7570,7 @@
    "sha256": "d60c4fa03ee3dc6a255c7a63b2de1cce858d7694a07d5d494d25b869b8914ffd"
   },
   {
-   "n": 313,
+   "n": 316,
    "chapter": "Your season",
    "person": "League player",
    "title": "Share a season card",
@@ -7522,7 +7594,7 @@
    "sha256": "1f8fa36b3fe7623fb7492256d22a142588f7dd486fdd87bc96247ae2695ca8b1"
   },
   {
-   "n": 314,
+   "n": 317,
    "chapter": "Your season",
    "person": "League player",
    "title": "Check a fixed partnership",
@@ -7546,7 +7618,7 @@
    "sha256": "fa404acb2a6b5ca698053e4e45cade4d3abfba19ecacc5de63026aad9618df93"
   },
   {
-   "n": 315,
+   "n": 318,
    "chapter": "Your season",
    "person": "League player",
    "title": "Read a team’s form",
@@ -7570,7 +7642,7 @@
    "sha256": "3f6f6ea22531c720dc32adc4d918ed7adeb1f2add31e0dbcee01a91cfadc4b5b"
   },
   {
-   "n": 316,
+   "n": 319,
    "chapter": "Your season",
    "person": "League player",
    "title": "Open a match for this pair",
@@ -7594,7 +7666,7 @@
    "sha256": "28b9dfba8dde9ad0d2493e522fedd76d17505aeec0c4d78ae4ea3ed367b32e01"
   },
   {
-   "n": 317,
+   "n": 320,
    "chapter": "Your season",
    "person": "League player",
    "title": "Find this week’s totals",
@@ -7618,7 +7690,7 @@
    "sha256": "990a6dd997cc1f913d572465a4e23f7cdbc04e9f69c93f6b2c146917d07dfa65"
   },
   {
-   "n": 318,
+   "n": 321,
    "chapter": "Your season",
    "person": "League player",
    "title": "Read each win and loss",
@@ -7642,7 +7714,7 @@
    "sha256": "a3350ab79fceb2dd6ee9fe00d01c91b2a13af0aaa787818ab3187e4a2db2427a"
   },
   {
-   "n": 319,
+   "n": 322,
    "chapter": "Your season",
    "person": "League player",
    "title": "Look inside a rotation",
@@ -7666,7 +7738,7 @@
    "sha256": "bf28a802d958bc881995c5d582ea5a8a2b700b1a6b9bb537a77c1c200ccd138b"
   },
   {
-   "n": 320,
+   "n": 323,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Read one bar per game",
@@ -7690,7 +7762,7 @@
    "sha256": "43fdf02e1635cd41037308e6611f0fe060acfed144867686a578eb6e0b15ac74"
   },
   {
-   "n": 321,
+   "n": 324,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "When you’ve played fewer games",
@@ -7714,7 +7786,7 @@
    "sha256": "209a63856c42e275e060ba63e2925f00d05fa6615c8fbd0fd48f9543e5a9b418"
   },
   {
-   "n": 322,
+   "n": 325,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Change the board",
@@ -7738,7 +7810,7 @@
    "sha256": "def5de31552902ec446639f809e95eefd44ad95f638552fd0ea518b5ba90fe1a"
   },
   {
-   "n": 323,
+   "n": 326,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Check who’s included",
@@ -7762,7 +7834,7 @@
    "sha256": "5950cb11864a2c9750b88625120b58217c67f0723c104002cd5c7f0a802743b0"
   },
   {
-   "n": 324,
+   "n": 327,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Why can a win lower my rank?",
@@ -7786,7 +7858,7 @@
    "sha256": "1ccf961136bb8ca54881fa1b5555dd92fbadaa3e8bafa6d207f5d7602f12d90a"
   },
   {
-   "n": 325,
+   "n": 328,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Use the ranking example",
@@ -7810,7 +7882,7 @@
    "sha256": "907452f791764cc0cbbbaea19c073b23d3894d5f8010c22b5bb8c7a103f9ba3a"
   },
   {
-   "n": 326,
+   "n": 329,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "See how repeat games count",
@@ -7834,7 +7906,7 @@
    "sha256": "3dad55b71885a7777a74021e6136b56be9bcaac28d2b7ae8a7fc3bd0ca77221b"
   },
   {
-   "n": 327,
+   "n": 330,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "From rating to rank",
@@ -7858,7 +7930,7 @@
    "sha256": "2da0ec12a1b067e1404a91937dc780469dba0c0b668dcfdd8c7eee8a6d303ff2"
   },
   {
-   "n": 328,
+   "n": 331,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "When there aren’t enough players",
@@ -7882,7 +7954,7 @@
    "sha256": "e0a0046d6a8d29c09d5e4d89566a6c7ed4b1d7b14cb70ea5ebcade6cda8dbce6"
   },
   {
-   "n": 329,
+   "n": 332,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Find a player",
@@ -7906,7 +7978,7 @@
    "sha256": "57d6423a4ba3351ad56685689501443c0d33d24d37d07eab7ca3627fece274b4"
   },
   {
-   "n": 330,
+   "n": 333,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Check a search result",
@@ -7930,7 +8002,7 @@
    "sha256": "0459f39881f4a381049b3ba9a4597c7b3cf2003f186dc627cf2019ae1c5835eb"
   },
   {
-   "n": 331,
+   "n": 334,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "If no names match",
@@ -7954,7 +8026,7 @@
    "sha256": "157994764b7fecf16a9f1b91ca8b2cb7fd359ef38a742d1a341e632fed005ccd"
   },
   {
-   "n": 332,
+   "n": 335,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "What the P means",
@@ -7978,7 +8050,7 @@
    "sha256": "f4541e1fc3da034cce92deb51a214844836351d49b79a92253039c875aced6e6"
   },
   {
-   "n": 333,
+   "n": 336,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Find an area or venue",
@@ -8002,7 +8074,7 @@
    "sha256": "3c26a567e4ec3e546cfc0f5152437ed8f76c962fa5b43acc06eaef89f64f6049"
   },
   {
-   "n": 334,
+   "n": 337,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Look up a pinned court",
@@ -8026,7 +8098,7 @@
    "sha256": "7d7d94beb349170a61e84e853fd3c741f5e97454574e346cdf4bb20c8f929a37"
   },
   {
-   "n": 335,
+   "n": 338,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Read a club board",
@@ -8050,7 +8122,7 @@
    "sha256": "c8c62202086780bbf74169641094747656d8075465d30d2322e51be2a3c855d3"
   },
   {
-   "n": 336,
+   "n": 339,
    "chapter": "Check a player’s game history",
    "person": "Another League player",
    "title": "Start with a dash on the board",
@@ -8074,7 +8146,7 @@
    "sha256": "66127a26087878b6199675d181277173025b9d0b2d12262c761377cdf1779338"
   },
   {
-   "n": 337,
+   "n": 340,
    "chapter": "Check a player’s game history",
    "person": "Another League player",
    "title": "Read Ben’s season record",
@@ -8098,7 +8170,7 @@
    "sha256": "fd368ec67e992e4691fbb7240fc80292bef11349c3c11639e16fbed7ac538ec0"
   },
   {
-   "n": 338,
+   "n": 341,
    "chapter": "Check a player’s game history",
    "person": "Another League player",
    "title": "See who played on each side",
@@ -8122,7 +8194,7 @@
    "sha256": "88b543cd7c69f1d0d0125ed59a044d74a49d33d7107f2977b74121d7d2f51950"
   },
   {
-   "n": 339,
+   "n": 342,
    "chapter": "Check a player’s game history",
    "person": "Another League player",
    "title": "Compare the same group a week earlier",
@@ -8146,7 +8218,7 @@
    "sha256": "ca849a3c1e3bb47611e2d6b50b4968bce96f9016fd120ca8996feceb635710e0"
   },
   {
-   "n": 340,
+   "n": 343,
    "chapter": "Check a player’s game history",
    "person": "Public visitor",
    "title": "Open Ben’s public profile",
@@ -8170,7 +8242,7 @@
    "sha256": "3598421b91aae55b5b2a420b82b5ebfa862294a67213b9ef9be416d5687b08b1"
   },
   {
-   "n": 341,
+   "n": 344,
    "chapter": "Check a player’s game history",
    "person": "Public visitor",
    "title": "Read every game from Ben’s side",
@@ -8194,7 +8266,7 @@
    "sha256": "2c0f89d425b2307ad42447813fcaa89331fbc782c1d364f23bee8e9acb1aca80"
   },
   {
-   "n": 342,
+   "n": 345,
    "chapter": "Check a player’s game history",
    "person": "Public visitor",
    "title": "Check the December 16 result",
@@ -8218,7 +8290,7 @@
    "sha256": "996c2ba7ae3d0de54139a8b51f31385694b127d5305f84066f052a3559bfb1a7"
   },
   {
-   "n": 343,
+   "n": 346,
    "chapter": "Check a player’s game history",
    "person": "Public visitor",
    "title": "Compare a shared season",
@@ -8242,7 +8314,7 @@
    "sha256": "500b7070d812cd9255ad244e15c11d624fe0c06037e1d1c5ad8ecb4c9c786263"
   },
   {
-   "n": 344,
+   "n": 347,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "See how a player did",
@@ -8266,7 +8338,7 @@
    "sha256": "77d60ffe724ad737b3a54f2972afff855283d2007a7846bb2e76fc940551c479"
   },
   {
-   "n": 345,
+   "n": 348,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Compare recent matches",
@@ -8290,7 +8362,7 @@
    "sha256": "a8cae6472fa99bd7b6893ba9dc23e756585185a7e6bd459cf354770d07fe43bc"
   },
   {
-   "n": 346,
+   "n": 349,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Open the loss",
@@ -8314,7 +8386,7 @@
    "sha256": "374a5cffc0e8d1fd49d57db9034fbc9f75f74070dd38d117a8f90ce3b4473c47"
   },
   {
-   "n": 347,
+   "n": 350,
    "chapter": "Player records and recent form",
    "person": "Another League player",
    "title": "Compare matches with individual games",
@@ -8338,7 +8410,7 @@
    "sha256": "e39571d53f5269bef852a4197b893daf097b7aef677986b84d43887d9bdf42f3"
   },
   {
-   "n": 348,
+   "n": 351,
    "chapter": "Player records and recent form",
    "person": "Another League player",
    "title": "Expand a loss",
@@ -8362,7 +8434,7 @@
    "sha256": "3f3b5a83a5e14c5402bc1f66ce49631fa544bf53500b201b261b7a5bd2911387"
   },
   {
-   "n": 349,
+   "n": 352,
    "chapter": "Player records and recent form",
    "person": "Another League player",
    "title": "Read a head-to-head record",
@@ -8386,7 +8458,7 @@
    "sha256": "6dbfef9b891efabb52f625d0f476a89fdcc7f83edc1ae9c27cca92bb148784a4"
   },
   {
-   "n": 350,
+   "n": 353,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Why a higher score can be a loss",
@@ -8410,7 +8482,7 @@
    "sha256": "1c730d4959786b323f626567f310c2ea9be43ec986a54d9b11bd0840b5abca96"
   },
   {
-   "n": 351,
+   "n": 354,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Trace a weekly rank",
@@ -8434,7 +8506,7 @@
    "sha256": "4b2bb1851a537a035d05ce7652a21d50aa5e1246d617596a3d5f20355dbecdf0"
   },
   {
-   "n": 352,
+   "n": 355,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Find out how a badge was earned",
@@ -8458,7 +8530,7 @@
    "sha256": "cab9e4ad23e808e64ed2e030701ecaff5b5d00e94daee3c450182a5df6448e70"
   },
   {
-   "n": 353,
+   "n": 356,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Check the completion threshold",
@@ -8482,7 +8554,7 @@
    "sha256": "7b35cd119772edf3695dadae004090e750c3510eae2578386a710a9f14776cbe"
   },
   {
-   "n": 354,
+   "n": 357,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Check the Founding Member number",
@@ -8506,7 +8578,7 @@
    "sha256": "5664d8882d20b147c6912c8039fad835d3a182f168c09afb8790e26a02ba40f4"
   },
   {
-   "n": 355,
+   "n": 358,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Read your weekly result",
@@ -8530,7 +8602,7 @@
    "sha256": "2632e9ffd620f8a41734fe55e9784fad2ec40c5abb37ec7854cd7870aa703b1b"
   },
   {
-   "n": 356,
+   "n": 359,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Compare two standings",
@@ -8554,7 +8626,7 @@
    "sha256": "f022d1756797a2a6c855c458e07755f89b10c4b8800f2b3cf7576cff73112a1f"
   },
   {
-   "n": 357,
+   "n": 360,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Revisit the rotation",
@@ -8578,7 +8650,7 @@
    "sha256": "e712d8bbc5395a6396a2d98eec9ef15ae8644b2aeda0e11f3f8ad5b8cd9e617c"
   },
   {
-   "n": 358,
+   "n": 361,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "See new badges",
@@ -8602,7 +8674,7 @@
    "sha256": "d4d6e3fc30fc9da5028cf23517c0e209ca64d9f8826271faeaae73cd3777fecd"
   },
   {
-   "n": 359,
+   "n": 362,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Check the season goal",
@@ -8626,7 +8698,7 @@
    "sha256": "138a9a66c7bbaac0fb3a6ccd235533a8858b8263c8f6e917cf655e7379c0da21"
   },
   {
-   "n": 360,
+   "n": 363,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Read the full summary",
@@ -8650,7 +8722,7 @@
    "sha256": "4167db4c4520bc1848da08a6f329899b4f60774e1d219eb4a35be47a4b5de701"
   },
   {
-   "n": 361,
+   "n": 364,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Check each game in the summary",
@@ -8674,7 +8746,7 @@
    "sha256": "276239344eac338b50a4ba7ca6236688bfa0bf20d241115f1579107858645e19"
   },
   {
-   "n": 362,
+   "n": 365,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Open an earlier week",
@@ -8698,7 +8770,7 @@
    "sha256": "0778b1f39256b4e66e6b5c90f28342407ecf60c55ffb87c883abc197bd3cda22"
   },
   {
-   "n": 363,
+   "n": 366,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Invite a regular partner",
@@ -8722,7 +8794,7 @@
    "sha256": "c9fbc5e89305ca73d88ebdeebd8bb7cbffc65a0811bc1a83645a61d0b47afcd0"
   },
   {
-   "n": 364,
+   "n": 367,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Find an invitation you’ve already made",
@@ -8746,7 +8818,7 @@
    "sha256": "b226cbd0e0301c61c8785f37d09223b8d6cc8e3669cede6235c4f772e74de937"
   },
   {
-   "n": 365,
+   "n": 368,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Withdraw an invitation",
@@ -8770,7 +8842,7 @@
    "sha256": "2a428a8f2785e506dd8d61963adc542a4d3ea11e6451d6cf02cfb832057c762b"
   },
   {
-   "n": 366,
+   "n": 369,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Review each request separately",
@@ -8794,7 +8866,7 @@
    "sha256": "b754fcd7933730eb982b767d12d1d534e456f3ccc640ed1c0e7e631fa923be1e"
   },
   {
-   "n": 367,
+   "n": 370,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Confirm one partner",
@@ -8818,7 +8890,7 @@
    "sha256": "9fc8e3f4976fe6ccc047f82ed95c6ff81462eae16e067414fd54df7fb7c93386"
   },
   {
-   "n": 368,
+   "n": 371,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Manage different partners",
@@ -8842,7 +8914,7 @@
    "sha256": "108170d8a53d6dbcd7dc55a0bc0ce5589b1d8adc4ebebc85418206fd7be87445"
   },
   {
-   "n": 369,
+   "n": 372,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Compare your schedules",
@@ -8866,7 +8938,7 @@
    "sha256": "0efb460948740ea4344889856fbe0f7fbe453ea90286dda9c2960ee15cac9667"
   },
   {
-   "n": 370,
+   "n": 373,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Check individual hours",
@@ -8890,7 +8962,7 @@
    "sha256": "3963ee08508af3a108631af4f9f070b87a85ec46e752b231093e52cc562d3425"
   },
   {
-   "n": 371,
+   "n": 374,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Look ahead a week",
@@ -8914,7 +8986,7 @@
    "sha256": "11fdc3792f946b94d7a7d29ebeec077bb148886f34099915a5d2e1bcdf6b3755"
   },
   {
-   "n": 372,
+   "n": 375,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Agree on a venue",
@@ -8938,7 +9010,7 @@
    "sha256": "919cf8cd39805d4682bcadb9cccaf2f1da3983ccc6e6708e79521e064d138ded"
   },
   {
-   "n": 373,
+   "n": 376,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Find a common start",
@@ -8962,7 +9034,7 @@
    "sha256": "07ce8e8cfadf587b44ebbbf82ee193c7911228138245bd37a739c1e278ed97b1"
   },
   {
-   "n": 374,
+   "n": 377,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Agree on time and place",
@@ -8986,7 +9058,7 @@
    "sha256": "1e27841135f3d0ec3e6631d1fba3fee3872015ad9e4ea5be043281a5018892c4"
   },
   {
-   "n": 375,
+   "n": 378,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Change one team’s settings",
@@ -9010,7 +9082,7 @@
    "sha256": "655c30c625a6b29923e1f2a925f6eaf93e4d594f9691591c952f254115011098"
   },
   {
-   "n": 376,
+   "n": 379,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "When a partner leaves",
@@ -9034,7 +9106,7 @@
    "sha256": "61a43434fda2cb02ea49042e8e126580adbb29baf68f5f084c37008ae8f076af"
   },
   {
-   "n": 377,
+   "n": 380,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Open a partner invitation",
@@ -9058,7 +9130,7 @@
    "sha256": "b804205dccf91959ad7a20813910dc34e0de01ac7ad44abf66b846b1c8cc1bab"
   },
   {
-   "n": 378,
+   "n": 381,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Keep the invitation through setup",
@@ -9082,7 +9154,7 @@
    "sha256": "1d943d4c9b5c0785f6c1c9ad6107dde3635b41a70133f580fb5f579b43b58817"
   },
   {
-   "n": 379,
+   "n": 382,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Answer Alex’s invitation",
@@ -9106,7 +9178,7 @@
    "sha256": "e7ca01204398f2b51a61fcffe0b57b8c8a28b178f67f030948deb7cf722ab59c"
   },
   {
-   "n": 380,
+   "n": 383,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Wait for confirmation if needed",
@@ -9130,7 +9202,7 @@
    "sha256": "833e98b0baac4dcb0006f325d3caf29d0ac94120dbb3ab09e9ab09aab305a49b"
   },
   {
-   "n": 381,
+   "n": 384,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Check that you’re a team",
@@ -9154,7 +9226,7 @@
    "sha256": "b44d7336a1fc153d0deb854b0c52ffb67ebe6e559a0391830d439af3b17b0f19"
   },
   {
-   "n": 382,
+   "n": 385,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Fill the last spot",
@@ -9178,7 +9250,7 @@
    "sha256": "4a472f4a0a1968bfa2a9be8032151f66c6f9ef0125696b47f51e2020c0686282"
   },
   {
-   "n": 383,
+   "n": 386,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Tell friends when to join",
@@ -9202,7 +9274,7 @@
    "sha256": "32c06b5206756bac85afac9e1b97282c7e029acd6bad203431d85ad7075c6ff4"
   },
   {
-   "n": 384,
+   "n": 387,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Replace or disable a link",
@@ -9226,7 +9298,7 @@
    "sha256": "26e398633b675b217531850b76af4a3f88a29d02e81b25dcd552c95abaea038d"
   },
   {
-   "n": 385,
+   "n": 388,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Check the roster after managing a link",
@@ -9250,7 +9322,7 @@
    "sha256": "5fb881c7b85f447f577d08613dc0f099d25ebcce75de8a9dbf15bbc45ed4117f"
   },
   {
-   "n": 386,
+   "n": 389,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Check the host and match",
@@ -9274,7 +9346,7 @@
    "sha256": "676c7eb7103add64dafbfada57c1a30cb98e81124839a2c6fa3f526794c78a0e"
   },
   {
-   "n": 387,
+   "n": 390,
    "chapter": "Join a match from a message",
    "person": "Visitor",
    "title": "Open the invitation in a browser",
@@ -9298,7 +9370,7 @@
    "sha256": "0d8ce1cfc8d95bc4b721d6ce77520cffbdca016ca49dcf6defd9bb4eed372d3b"
   },
   {
-   "n": 388,
+   "n": 391,
    "chapter": "Join a match from a message",
    "person": "Signed-in player",
    "title": "If sign-in opened a different tab",
@@ -9322,7 +9394,7 @@
    "sha256": "69c92d8ee613154dc525314960662f561fe6cd03255ed16cc51d7fab5eb6dd05"
   },
   {
-   "n": 389,
+   "n": 392,
    "chapter": "Join a match from a message",
    "person": "Signed-in player",
    "title": "Continue with the right account",
@@ -9346,7 +9418,7 @@
    "sha256": "2a4f3b1c3e51927d1a889a781791889fef540308fa76d3987c2744f7c3c5b601"
   },
   {
-   "n": 390,
+   "n": 393,
    "chapter": "Join a match from a message",
    "person": "Signed-in player",
    "title": "Finish joining in the app",
@@ -9370,7 +9442,7 @@
    "sha256": "0a94065e3bd9e34ae0fd850573ed873766549c4f399d90206bcd2409aba8487c"
   },
   {
-   "n": 391,
+   "n": 394,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Check for your name",
@@ -9394,7 +9466,7 @@
    "sha256": "fb1a5b0ec602d98784926e1b7a32d74e40510aab44274a5e44496a21bb169423"
   },
   {
-   "n": 392,
+   "n": 395,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Wait for the host",
@@ -9418,7 +9490,7 @@
    "sha256": "999cdbaae5ae1f22b1aba5f56d7043e0727c983f18e15624144350747e6b38fb"
   },
   {
-   "n": 393,
+   "n": 396,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "When scores also go to DUPR",
@@ -9442,7 +9514,7 @@
    "sha256": "7a6003c865c71cad7f2170f68f3e42cc0de836d00cf00f7e4b5842e915cfcdf4"
   },
   {
-   "n": 394,
+   "n": 397,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "When scores stay in Circuit",
@@ -9466,7 +9538,7 @@
    "sha256": "e1447d16fa6a69969b087a144047c4c3b5837fa05ce092a54b3406b8c3391139"
   },
   {
-   "n": 395,
+   "n": 398,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Retry an invitation check",
@@ -9490,7 +9562,7 @@
    "sha256": "e9b4f9741fdb901bcfdc869a7542e962312ffe14a36fb862a85b30f36dc175f4"
   },
   {
-   "n": 396,
+   "n": 399,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "When all spots are taken",
@@ -9514,7 +9586,7 @@
    "sha256": "2714bc3830e43b6b0feb157c65d0d3f77eea2ce82911029031f3907b2ce044be"
   },
   {
-   "n": 397,
+   "n": 400,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Replace an inactive link",
@@ -9538,7 +9610,7 @@
    "sha256": "b289e33fcb7f4664bf7e778bdc1c3065a5c12f5baed5530a1d8f577c61b228b8"
   },
   {
-   "n": 398,
+   "n": 401,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "If play has started",
@@ -9562,7 +9634,7 @@
    "sha256": "bf1fbffe731c732e7a83b3121f1a1596123567567e065ba5ada1d4a268fb50d6"
   },
   {
-   "n": 399,
+   "n": 402,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "If the host closed the match",
@@ -9586,7 +9658,7 @@
    "sha256": "6b96874a160469f26f695388a37b399fa93526542c4abe75e98c7ec00041100d"
   },
   {
-   "n": 400,
+   "n": 403,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "If the invitation expired",
@@ -9610,7 +9682,7 @@
    "sha256": "a7ad00a3b532ec8a0b00b7ba46afe062c3a476efe28d13ef9a83e0c998306035"
   },
   {
-   "n": 401,
+   "n": 404,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "After quick sign-up",
@@ -9634,7 +9706,7 @@
    "sha256": "58c60e3342176ce4916a1194c5fd20d0875bf3bcd85dcbd39bec2b2b49b77188"
   },
   {
-   "n": 402,
+   "n": 405,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Record a game at the court",
@@ -9658,7 +9730,7 @@
    "sha256": "3d4c689df142f433322a8231ce17c4a7cc8cb527f44fe4fe274029fcc6a53800"
   },
   {
-   "n": 403,
+   "n": 406,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Stop after one game",
@@ -9682,7 +9754,7 @@
    "sha256": "563530ac9c3e7a67695c5ea6b8b14b797a05da1ad98632ea967e4700dc45ee38"
   },
   {
-   "n": 404,
+   "n": 407,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Check a submitted game",
@@ -9706,7 +9778,7 @@
    "sha256": "2bb7a0a189406ba3376fc8dba296a591af3d80e051f644f3164b29929e0b5506"
   },
   {
-   "n": 405,
+   "n": 408,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Add to the same session",
@@ -9730,7 +9802,7 @@
    "sha256": "3af3e42ecb859d2f0475df788473f7638903c9e52b00bbd66f9332860c454862"
   },
   {
-   "n": 406,
+   "n": 409,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Send two more scores",
@@ -9754,7 +9826,7 @@
    "sha256": "7d33bcfd7a8e25d5e1f8c3b3f41f69093bc6bb860c19a5b994af3fb5738863ab"
   },
   {
-   "n": 407,
+   "n": 410,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Reopen all three games",
@@ -9778,7 +9850,7 @@
    "sha256": "9b499ef514dc668942d2589ece58f6258c68dd1cbdde4ea9ace26a85f8801b53"
   },
   {
-   "n": 408,
+   "n": 411,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Continue a rotation",
@@ -9802,7 +9874,7 @@
    "sha256": "968eec06018c8e9ab4b5dffa0bd88aaf54ec4b91d4db31556ecb2743f697795c"
   },
   {
-   "n": 409,
+   "n": 412,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Add the next game",
@@ -9826,7 +9898,7 @@
    "sha256": "6fd3923a56add36161f4b05ce681942d30afa75aa96335fb56fba6812b0d4178"
   },
   {
-   "n": 410,
+   "n": 413,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Send game ten",
@@ -9850,7 +9922,7 @@
    "sha256": "48d9067393be920064501a15371b8c97b746bfdca06e0b8eabef6936ecdc58e8"
   },
   {
-   "n": 411,
+   "n": 414,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "When you reach ten games",
@@ -9874,7 +9946,7 @@
    "sha256": "35dab955e3cedf52852ebe9e8ccb997074b4400c7001a38d46ac4257cfaf38cb"
   },
   {
-   "n": 412,
+   "n": 415,
    "chapter": "Earlier challenges",
    "person": "League player",
    "title": "Answer an existing challenge",
@@ -9898,7 +9970,7 @@
    "sha256": "43f5efa9b6a4cfd5d8e71ede0b9cd195d1290501806ebb119ebb0590e903d9fc"
   },
   {
-   "n": 413,
+   "n": 416,
    "chapter": "Earlier challenges",
    "person": "League player",
    "title": "If there are no open challenges",
@@ -9922,7 +9994,7 @@
    "sha256": "c7dd664ca1e637584b5c4bdf503f10df7beee2f6f62e25fddcff72b5905434ee"
   },
   {
-   "n": 414,
+   "n": 417,
    "chapter": "Earlier scheduled invitations",
    "person": "League player",
    "title": "Confirm a suggested time",
@@ -9946,7 +10018,7 @@
    "sha256": "749a12f96df36b9d4860f108d07d256e2d277a401c695521ff6d6c7264b6cf02"
   },
   {
-   "n": 415,
+   "n": 418,
    "chapter": "Earlier scheduled invitations",
    "person": "League player",
    "title": "Find a team invitation",
@@ -9970,7 +10042,7 @@
    "sha256": "13947b5eb1ce3e6980177753bca9cd5681f4afdce1b73bbbfd0f90d0c6320cef"
   },
   {
-   "n": 416,
+   "n": 419,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Start from the roster",
@@ -9994,7 +10066,7 @@
    "sha256": "f5bfee51c68d28c3bc8d780c74dce439671f6625e4eb281c8801df7f2b0faf78"
   },
   {
-   "n": 417,
+   "n": 420,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Review what following does",
@@ -10018,7 +10090,7 @@
    "sha256": "0a8c9eac16e20608edc1d074a74bf46de94370ac1054c5d506334db63e12ec99"
   },
   {
-   "n": 418,
+   "n": 421,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Check the filled bell",
@@ -10042,7 +10114,7 @@
    "sha256": "c5caaf0715dc6504f671571d3e01aff8ae491a374332b715e65343f01bdd14b8"
   },
   {
-   "n": 419,
+   "n": 422,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Find them in another match",
@@ -10066,7 +10138,7 @@
    "sha256": "5232ba5a8710f9f6cb2ffe3eed446186a07461af083989e72280b8a3450eeea9"
   },
   {
-   "n": 420,
+   "n": 423,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Return to your players",
@@ -10090,7 +10162,7 @@
    "sha256": "44ac3ea9a5eff580d3583c47ce9c514984e10cad887ae4f50e437c935628bc19"
   },
   {
-   "n": 421,
+   "n": 424,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Undo a follow",
@@ -10114,7 +10186,7 @@
    "sha256": "1338d7b7df6e9b5f5f39a783ffed8502e5a809bae6b758bf7a2e043840f43bdb"
   },
   {
-   "n": 422,
+   "n": 425,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Check your follower count",
@@ -10138,7 +10210,7 @@
    "sha256": "81e2832f341ebffc49109f31126c2a79b2982082fae390b0dbcd1360dffa8f3a"
   },
   {
-   "n": 423,
+   "n": 426,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "If the list won’t refresh",
@@ -10162,7 +10234,7 @@
    "sha256": "2a329e4e38ab6099d532fee4a84fcacbde250bcb5e0af5b53f022cf2b7f4fa79"
   },
   {
-   "n": 424,
+   "n": 427,
    "chapter": "Player alerts and privacy",
    "person": "Another League player",
    "title": "Follow from League stats",
@@ -10186,7 +10258,7 @@
    "sha256": "af5335fde750e94e54240c977e64145981b1f9f558e6a607840f6613afb4e440"
   },
   {
-   "n": 425,
+   "n": 428,
    "chapter": "Player alerts and privacy",
    "person": "League player",
    "title": "Retry an unsuccessful follow",
@@ -10210,7 +10282,7 @@
    "sha256": "4377adfe9f6be7c5c53c5af12496003a77bf91da9bf6fbb44c58c18a7458c67b"
   },
   {
-   "n": 426,
+   "n": 429,
    "chapter": "Player alerts and privacy",
    "person": "League player",
    "title": "See who you follow",
@@ -10234,7 +10306,7 @@
    "sha256": "0992fca7f61bb9af3d517df5429ce79553e7250ddd7176cc9ba1f867d8dc9081"
   },
   {
-   "n": 427,
+   "n": 430,
    "chapter": "Grow your local League",
    "person": "League player",
    "title": "See activity around you",
@@ -10258,7 +10330,7 @@
    "sha256": "749fff85e2e5588dd5e75c60dfda16c90cb5d988b8ac1be355a80cf7e9a24b25"
   },
   {
-   "n": 428,
+   "n": 431,
    "chapter": "Grow your local League",
    "person": "League player",
    "title": "Check invitation progress",
@@ -10282,7 +10354,7 @@
    "sha256": "550364221c56bcd38029b8e8b40e6d391693af078b54311c4545b4cfcbf663b4"
   },
   {
-   "n": 429,
+   "n": 432,
    "chapter": "Grow your local League",
    "person": "Email recipient",
    "title": "When your city is getting started",
@@ -10306,7 +10378,7 @@
    "sha256": "a2d175b92e5441c7a34ab4fa789e3458b113a462a3b7883531f28372383f8aca"
   },
   {
-   "n": 430,
+   "n": 433,
    "chapter": "Grow your local League",
    "person": "Email recipient",
    "title": "Give friends a way in",
@@ -10330,7 +10402,7 @@
    "sha256": "5192462a0a0a793e33b579a63f26ef6dc9d24e7f6ee4c1502138189d4e20f115"
   },
   {
-   "n": 431,
+   "n": 434,
    "chapter": "Grow your local League",
    "person": "Visitor",
    "title": "See what friends receive",
@@ -10354,7 +10426,7 @@
    "sha256": "7bdcb7e51fb9b12a0b69c558b3a89e07b842954e34a2efcc163416f487588d21"
   },
   {
-   "n": 432,
+   "n": 435,
    "chapter": "Grow your local League",
    "person": "Email recipient",
    "title": "When more players are ready",
@@ -10378,7 +10450,7 @@
    "sha256": "2c89968cd2d5f3c5df629e5c716842807b72abe9b038c1c851d42b53a85040e4"
   },
   {
-   "n": 433,
+   "n": 436,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Allow notifications when you open Circuit",
@@ -10402,7 +10474,7 @@
    "sha256": "08dfe30053fee2b357fa2a7fe9d15c5df1ca306cfca5a406f4978b668f99f9dd"
   },
   {
-   "n": 434,
+   "n": 437,
    "chapter": "Notifications",
    "person": "League player",
    "title": "If you declined on this phone",
@@ -10426,7 +10498,7 @@
    "sha256": "2eea51b0954303f177c1e956d141054a4bc8dfd9ec14de6a3621711cf7f6adbf"
   },
   {
-   "n": 435,
+   "n": 438,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Find a new booking",
@@ -10450,7 +10522,7 @@
    "sha256": "706dcd8d94852cf688b4532e6848bb27e1beccc8f296bfde33d3145b49b9ee31"
   },
   {
-   "n": 436,
+   "n": 439,
    "chapter": "Notifications",
    "person": "Reviewing opponent",
    "title": "Open a score request",
@@ -10474,7 +10546,7 @@
    "sha256": "ca4944ea745acbc152c942a257be3b040d835cedf8c67c24a2e60df08f0bd921"
   },
   {
-   "n": 437,
+   "n": 440,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Check phone permissions",
@@ -10498,7 +10570,7 @@
    "sha256": "0fae34ab89930e18d6d56406bb1efc09ae5611ca2a158eb163e7f3b0bb2c8f68"
   },
   {
-   "n": 438,
+   "n": 441,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Choose your League alerts",
@@ -10522,31 +10594,31 @@
    "sha256": "784bb0aa80ef62c4f18c15349295054d3b611195f6537fb80b4279ff63b1e88c"
   },
   {
-   "n": 439,
+   "n": 442,
    "chapter": "League settings",
    "person": "League player",
    "title": "Manage your League preferences",
-   "file": "img/captures/9cbf5c9b8/nov10-settings-3c-top-fa88097ca301.webp",
+   "file": "img/captures/abd68292c/nov10-settings-3c-top-7af0f0e7d2c1.webp",
    "source": "nov10-settings-3c-top.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/9cbf5c9b8/nov10-settings-3c-top-fa88097ca301.webp",
-    "thumbnail": "img/captures/9cbf5c9b8/nov10-settings-3c-top-fa88097ca301-516.webp",
-    "thumbnailSha256": "64adf1eeebd4e863d8616a064961e00ad4c386a04673e55caf1ad968c1d863a3",
-    "sourceHead": "9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40",
+    "file": "img/captures/abd68292c/nov10-settings-3c-top-7af0f0e7d2c1.webp",
+    "thumbnail": "img/captures/abd68292c/nov10-settings-3c-top-7af0f0e7d2c1-516.webp",
+    "thumbnailSha256": "600465b2276151e61c7ea402a83f27ca285e37f798b23a456bc1f3d5bdfa6b55",
+    "sourceHead": "abd68292cf22e6a8ff3dfe381d23707de6211c13",
     "stage": "League settings",
     "actor": "League player",
-    "capturedAt": "2026-12-20T21:49:30.479Z",
+    "capturedAt": "2026-12-20T22:47:15.841Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "fa88097ca3017b9516bfecf24cd5ae3c636a6a2bd5da57628f4eb95a3199ac93",
-    "sha256": "c4d75e504408d8b17c4a8cb94f7e53e10190eb7816cc660e01ac69c05d8c9ea1",
+    "originalSha256": "7af0f0e7d2c18e4289a66f451e33b57dbcb4d727b90118b2d101767ccd8222ab",
+    "sha256": "1f0657d3b2fc7f13321126917f388e4a418abbf7607691a7cbeb7fae2317c9a8",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "c4d75e504408d8b17c4a8cb94f7e53e10190eb7816cc660e01ac69c05d8c9ea1"
+   "sha256": "1f0657d3b2fc7f13321126917f388e4a418abbf7607691a7cbeb7fae2317c9a8"
   },
   {
-   "n": 440,
+   "n": 443,
    "chapter": "League settings",
    "person": "League player",
    "title": "Add dates to a saved schedule",
@@ -10570,31 +10642,31 @@
    "sha256": "14de1107388a1f09692aa9e49e2f65d424f3f3466fc52534ac987365e677ac8c"
   },
   {
-   "n": 441,
+   "n": 444,
    "chapter": "League settings",
    "person": "League player",
    "title": "Hide your record on leaderboards",
-   "file": "img/captures/9cbf5c9b8/nov10-settings-3c-lower-healthy-d34f9cbdd7bc.webp",
+   "file": "img/captures/abd68292c/nov10-settings-3c-lower-healthy-3149766d253b.webp",
    "source": "nov10-settings-3c-lower-healthy.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/9cbf5c9b8/nov10-settings-3c-lower-healthy-d34f9cbdd7bc.webp",
-    "thumbnail": "img/captures/9cbf5c9b8/nov10-settings-3c-lower-healthy-d34f9cbdd7bc-516.webp",
-    "thumbnailSha256": "3c596a0cd20398d2c3a6289d3ae6f8c61bc1ef06037a21e47438ce12e012d65a",
-    "sourceHead": "9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40",
+    "file": "img/captures/abd68292c/nov10-settings-3c-lower-healthy-3149766d253b.webp",
+    "thumbnail": "img/captures/abd68292c/nov10-settings-3c-lower-healthy-3149766d253b-516.webp",
+    "thumbnailSha256": "af8b565892c910680e053b4939f1221e723540113241c57f05232ecfdb9f6a00",
+    "sourceHead": "abd68292cf22e6a8ff3dfe381d23707de6211c13",
     "stage": "League settings",
     "actor": "League player",
-    "capturedAt": "2026-12-20T21:58:31.594Z",
+    "capturedAt": "2026-12-20T22:46:42.093Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "d34f9cbdd7bc00e69ab9fe13e239a680fc81a98f1086ae63bd36f2673295bec9",
-    "sha256": "b67763196165b30ad778724b24a4431a140d2dfa46659c165033f383cc2f565c",
+    "originalSha256": "3149766d253bc36054326bfbe9245638579f3099b7af2b4ad227f6c069cf6036",
+    "sha256": "8cf07f934359ce3383f5c40ffd126d2542d3435500c3af8e58be575b49212121",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "b67763196165b30ad778724b24a4431a140d2dfa46659c165033f383cc2f565c"
+   "sha256": "8cf07f934359ce3383f5c40ffd126d2542d3435500c3af8e58be575b49212121"
   },
   {
-   "n": 442,
+   "n": 445,
    "chapter": "League settings",
    "person": "League player",
    "title": "Change it from Your season",
@@ -10618,7 +10690,7 @@
    "sha256": "f8610045c74699136ce411e33e1393ee2f63dc5b15282f368b550d34200da905"
   },
   {
-   "n": 443,
+   "n": 446,
    "chapter": "League settings",
    "person": "League player",
    "title": "Replace a personal QR",
@@ -10642,7 +10714,7 @@
    "sha256": "3758c18497e3b30405fd97cf7412f7e355deb46a18518b51dab1be2502a82d40"
   },
   {
-   "n": 444,
+   "n": 447,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Find Pause matchmaking",
@@ -10666,7 +10738,7 @@
    "sha256": "33cee8d49373e195b6d81fc35dc8fb1b2a5bd5fd72e405bab7a834af28374de0"
   },
   {
-   "n": 445,
+   "n": 448,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Decide what to pause",
@@ -10690,7 +10762,7 @@
    "sha256": "8e0eec6554747db71bfadec7cd1f3846515fdc2918e6089072ce86091e665ff4"
   },
   {
-   "n": 446,
+   "n": 449,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Keep up with booked games",
@@ -10714,7 +10786,7 @@
    "sha256": "5d4f8f71a9ddd46509a3351aef593abf30b1b51e56a3e7e1850aed9282ee6327"
   },
   {
-   "n": 447,
+   "n": 450,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Check the return date",
@@ -10738,7 +10810,7 @@
    "sha256": "589d13fed0657469551968a1aa4e5b7593c9325bb302c6f68678903ee796bfa0"
   },
   {
-   "n": 448,
+   "n": 451,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Restart after a longer break",
@@ -10762,7 +10834,7 @@
    "sha256": "9efade1b6a3ff29614c3c798390ac7e246aaec249220a8ac99084af69f2d7e32"
   },
   {
-   "n": 449,
+   "n": 452,
    "chapter": "Change how you play",
    "person": "League player",
    "title": "Choose formats in settings",
@@ -10786,7 +10858,7 @@
    "sha256": "b761197cd2cd1734e84cd6c4b5c4b1b53df0b5c1ef97672abd91fc9baede8133"
   },
   {
-   "n": 450,
+   "n": 453,
    "chapter": "Change how you play",
    "person": "League player",
    "title": "Update your level",
@@ -10810,7 +10882,7 @@
    "sha256": "7c6c9af566fd5c3aab80836a2cada5ff55d70b78abe29fdd7284f3ee4511e416"
   },
   {
-   "n": 451,
+   "n": 454,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Find a player’s block option",
@@ -10834,7 +10906,7 @@
    "sha256": "e294144d1e3f3fc66de31de3e13a93eafc8c393e0eea55e43eaa91992d3b88c7"
   },
   {
-   "n": 452,
+   "n": 455,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Read what blocking changes",
@@ -10858,7 +10930,7 @@
    "sha256": "5f0bf04aecb87a62f7ab94d3431abb0907032534744dd1b3b5b68b0a7b38be98"
   },
   {
-   "n": 453,
+   "n": 456,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Check affected matches",
@@ -10882,7 +10954,7 @@
    "sha256": "e11d6b3ef769dab686bc8decaacb15da1c71dc7ee20fdab8dd393c3784572ad8"
   },
   {
-   "n": 454,
+   "n": 457,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "When your block list is full",
@@ -10906,7 +10978,7 @@
    "sha256": "f665d5869c8fb1fe15d2b30234bfbb594683b5e7a40d7e8a4f4f28c7ba8dee63"
   },
   {
-   "n": 455,
+   "n": 458,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Review blocked players",
@@ -10930,7 +11002,7 @@
    "sha256": "f4cbeb60c98ca0c9f7748561dbacac4a9813d320f0a38db14c5a2a3f7a49ca22"
   },
   {
-   "n": 456,
+   "n": 459,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "If the saved list may be old",
@@ -10954,7 +11026,7 @@
    "sha256": "555d754eb1abfaac735fbcc66632516bdbe460949a40f08a0ef5fed1eced32ed"
   },
   {
-   "n": 457,
+   "n": 460,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Confirm an unblock",
@@ -10978,7 +11050,7 @@
    "sha256": "9afec8437577736caa3bd442f46391630eb33e703220a94843cf69fce9944727"
   },
   {
-   "n": 458,
+   "n": 461,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "If no one is blocked",
@@ -11002,7 +11074,7 @@
    "sha256": "20349eb9974e82758bca7f7c5b9a7ae0a26cadcc26055739288d04c46e7314ec"
   },
   {
-   "n": 459,
+   "n": 462,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Read your conduct record",
@@ -11026,7 +11098,7 @@
    "sha256": "b26d3057e33c36c7652e301be8ccb20bec651a6ce3b0759323919d0da2243f9b"
   },
   {
-   "n": 460,
+   "n": 463,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Check a late cancellation",
@@ -11050,7 +11122,7 @@
    "sha256": "1c0e2eb0c8328ae1c527dcf2b9c151ce1542fc0fbe00292301010e46ba973fa5"
   },
   {
-   "n": 461,
+   "n": 464,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Explain what happened",
@@ -11074,7 +11146,7 @@
    "sha256": "c4e2b2ac2e23704c24ce1cd3217515f370469728c6f12bcdc36ef5cf55032093"
   },
   {
-   "n": 462,
+   "n": 465,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Check a challenge in review",
@@ -11098,7 +11170,7 @@
    "sha256": "e55ca4d45333f88ad853be42b954f484d991a14bd2f74b1696412d21dd32f957"
   },
   {
-   "n": 463,
+   "n": 466,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Review a disputed absence",
@@ -11122,7 +11194,7 @@
    "sha256": "c4f7891074c6a8f633e8dce3ee6bbfae7969f278cc25bd154538ccc350fcded1"
   },
   {
-   "n": 464,
+   "n": 467,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Understand a matchmaking pause",
@@ -11146,7 +11218,7 @@
    "sha256": "2cb6a91277ae9a65c10718a499f2cff01147f9d17a0991599ddee7b013e32e54"
   },
   {
-   "n": 465,
+   "n": 468,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If settings don’t load",
@@ -11170,7 +11242,7 @@
    "sha256": "d97fbc7ecb6173c8b4ef24093587e8ae5939a40c0b811e8e7b6cc3a476e21897"
   },
   {
-   "n": 466,
+   "n": 469,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If saved venues don’t load",
@@ -11194,7 +11266,7 @@
    "sha256": "f5ea6580bd1850f8fdeae4d5ba34662b47b7047af51e151954c0c7c9134fd050"
   },
   {
-   "n": 467,
+   "n": 470,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a recap link won’t open",
@@ -11218,7 +11290,7 @@
    "sha256": "22cf8fb1a2f7cbbada4d7e5a665d9260e9ed6fb593a9ad7cabb6a9f061865c87"
   },
   {
-   "n": 468,
+   "n": 471,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a conduct report is unavailable",
@@ -11242,7 +11314,7 @@
    "sha256": "0a897c04475b4f63ffa6e551ba2da5d7d92fa82a455baf0caa908ba8bde806cf"
   },
   {
-   "n": 469,
+   "n": 472,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a chat is unavailable",
@@ -11266,7 +11338,7 @@
    "sha256": "733579da446d9d0c5301a0d7314e63b96664a8e9a117180680114373dbad224d"
   },
   {
-   "n": 470,
+   "n": 473,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a match link is unavailable",
@@ -11290,18 +11362,18 @@
    "sha256": "ca4cff64cfda5f161d4ad12128ed6c76eeaff442a625da27502b4f7901117efa"
   }
  ],
- "count": 470,
+ "count": 473,
  "capturedOn": "2026-12-20",
  "appBase": "The screens come from separate local player journeys. Each entry identifies its source and review status.",
- "freshReplacements": 470,
- "reviewedNativeCaptures": 448,
+ "freshReplacements": 473,
+ "reviewedNativeCaptures": 451,
  "reviewedEmailCaptures": 4,
  "reviewedWebCaptures": 18,
  "chapterCount": 55,
  "refreshSummary": {
-  "targetSourceHead": "9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40",
-  "acceptedOnTarget": 228,
-  "total": 470,
+  "targetSourceHead": "abd68292cf22e6a8ff3dfe381d23707de6211c13",
+  "acceptedOnTarget": 7,
+  "total": 473,
   "localWorkingChanges": false
  }
 }
