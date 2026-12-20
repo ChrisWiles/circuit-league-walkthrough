@@ -1,13 +1,13 @@
 # How the December 20 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 473 screens in 55 chapters. All 358 screen links from December 19 still work. We added 115 screens and recaptured 118. Six of those recaptures looked identical to the previous images.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 474 screens in 55 chapters. All 358 screen links from December 19 still work. We added 116 screens and recaptured 118. Six of those recaptures looked identical to the previous images.
 
-The 233 screens marked **Updated** were captured on December 20, 2026. Of those, 226 came from Circuit app revision `9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40` and seven from `abd68292cf22e6a8ff3dfe381d23707de6211c13` after the change to match check-ins. Together they include 220 iPhone captures, 12 mobile browser captures and one email preview. The remaining 240 screens and the matchmaking video are from December 18–19. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The 234 screens marked **Updated** were captured on December 20, 2026. Of those, 222 came from Circuit app revision `9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40`, seven from `abd68292cf22e6a8ff3dfe381d23707de6211c13` after the change to match check-ins and five from `6ba5e79c70c1180584c958316b3a8b12acd1b7e7` for the illustrated season story. Together they include 221 iPhone captures, 12 mobile browser captures and one email preview. The remaining 240 screens and the matchmaking video are from December 18–19. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
-| iPhone app with local navigation | 390 | League routes and controls with simulated account and match data |
-| Individual iPhone views | 61 | Native components in isolation, including hard-to-reach states |
+| iPhone app with local navigation | 386 | League routes and controls with simulated account and match data |
+| Individual iPhone views | 66 | Native components in isolation, including hard-to-reach states |
 | Mobile browser | 18 | Web pages in Chromium at 390 CSS pixels with simulated responses |
 | Email | 4 | Locally rendered Circuit email templates with fictional details |
 
@@ -26,7 +26,7 @@ The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark ap
 | Score requests | [App launch](index.html#notifications) shows permission states simulated on the phone. [Confirm your scores](index.html#shot-dec20-score-alert) is an inbox example. [Review on the other side](index.html#scores) shows a report and the restriction on using the submitting phone. |
 | Rotating partners | [Enter three games](index.html#rotation-scores), [check submitted games](index.html#shot-dec20-submitted-games) and [compare session totals](index.html#shot-dec20-rotation-totals). Session PD divides the difference in points by the combined points for both sides before rounding. |
 | Corrected games | Compare [a game left out](index.html#shot-dec20-excluded-game), [a declined change](index.html#shot-dec20-declined-change) and [a stopped game that comes off DUPR](index.html#shot-dec20-dupr-correction). |
-| Your season | [Play the season story](index.html#shot-dec20-play-season) after three confirmed matches. Check games, rank and opponents, then [preview the share card](index.html#shot-dec20-story-card). |
+| Your season | [Open the season menu](index.html#shot-dec20-play-season) after three confirmed matches. The five views from the [opening](index.html#shot-dec20-story-intro) through the [share card](index.html#shot-dec20-story-card) come from one replay of the native story in isolation. |
 | Game history | [My matches](index.html#timeline), [head-to-head](index.html#shot-dec20-head-to-head), [weekly recaps](index.html#recaps) and [shared results](index.html#share-match) distinguish individual games from matches. The [stopped game](index.html#shot-dec20-stop-history) shows why the recorded winner can have fewer points. |
 | Leaderboards and player records | Compare [the rating example](index.html#shot-dec20-board-weight) with [the visibility setting](index.html#shot-dec20-leaderboard-visibility). Follow [Ben’s record](index.html#player-history) across two dates on the app and web. Hiding a board record leaves individual results available. |
 
