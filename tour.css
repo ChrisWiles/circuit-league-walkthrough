@@ -67,8 +67,15 @@ nav.toc .wrap { display: flex; align-items: center; padding-right: 0; }
 #film video { min-height: 0; display: block; margin: 0 auto; background: #060a11; height: min(69dvh, 202vw); width: 100%; object-fit: contain; }
 #film p { padding: 12px 16px; color: #d4deeb; font-size: .94rem; line-height: 1.4; }
 #film a, #film :focus-visible { color: #abf743; outline-color: #abf743; }
-#tour-finder[open] { display: grid; grid-template-rows: auto auto minmax(0, 1fr); height: min(600px, 84dvh); }
-#tour-finder input { font: inherit; color: inherit; background: var(--bg); padding: 11px; border: 1px solid var(--muted); border-radius: 10px; margin: 0 16px 12px; min-width: 0; }
+#tour-finder[open] { display: grid; grid-template-rows: auto auto auto minmax(0, 1fr); height: min(600px, 84dvh); }
+#tour-finder #query { font: inherit; color: inherit; background: var(--bg); padding: 11px; border: 1px solid var(--muted); border-radius: 10px; margin: 0 16px; min-width: 0; }
+.facts { align-items: center; }
+#updates { padding: 0; border: none; background: none; color: var(--volt); font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
+.find-options { margin: 0 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 8px; font-size: .9rem; }
+.find-options label { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; cursor: pointer; }
+#updates-only { width: 18px; height: 18px; accent-color: var(--volt); margin: 0; }
+#search-status { color: var(--muted); padding-block: 6px; font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) { #updates { min-height: 44px; } }
 #destinations { padding: 0 18px 14px; overflow-y: auto; overscroll-behavior: contain; }
 #destinations a { display: grid; padding-block: 10px; min-height: 44px; color: var(--ink); text-decoration: none; border-top: 1px solid var(--line); font-weight: 600; }
 #destinations a:hover, #destinations a:focus-visible { color: var(--volt); }
