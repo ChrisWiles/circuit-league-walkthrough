@@ -40,24 +40,37 @@
   const query = document.getElementById('query');
   const destinations = document.getElementById('destinations');
   const status = document.getElementById('search-status');
+  const updatesOnly = document.getElementById('updates-only');
   const normalize = value => value.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const terms = {
+    'open-play': 'league night sessions venue sign',
+    'host-open-play': 'league night courts signup',
+    'check-in': 'league night attendance',
+    'rotations-live': 'league night group court calls',
+    'open-play-scores': 'league night confirmation opponent',
+    'open-play-results': 'league night session standings PD point differential',
+    'player-history': 'leaderboard record privacy partners opponents repeat games',
+    notifications: 'push permission score alerts',
+  };
   const shortcuts = [
     { id: 'finding-a-game', title: 'Watch matchmaking', detail: 'Video · 0:11', keywords: 'radar finding a game animation' },
     { id: 'try-season', title: 'Try Your season', detail: 'Interactive example', keywords: 'standings record partners point differential' },
     { id: 'year-in-review', title: '2027 Year in Review', detail: 'Interactive example · iOS and email captures', keywords: 'annual recap year end app screens gallery iOS iPhone email captures story slideshow notification push tournament games podiums monthly highlights share card' },
-    ...CHAPTERS.map(chapter => ({ id: chapter.id, title: chapter.title, detail: chapter.shots.length + (chapter.shots.length === 1 ? ' screen' : ' screens') })),
+    ...CHAPTERS.map(chapter => ({ id: chapter.id, title: chapter.title, keywords: terms[chapter.id], detail: chapter.shots.length + (chapter.shots.length === 1 ? ' screen' : ' screens') })),
   ];
   const screens = all.map(shot => ({
     id: 'shot-' + shot.file, title: shot.t, detail: shot.n + ' · ' + shot.chapter,
-    keywords: shot.d + ' ' + shot.platform,
+    keywords: [shot.d, shot.platform, terms[shot.chapterId]].join(' '), updated: shot.updated,
   }));
   function display() {
     const term = normalize(query.value);
     const words = term.split(' ');
-    const items = term ? [...shortcuts, ...screens].filter(item => {
+    const choices = updatesOnly.checked ? screens.filter(item => item.updated)
+      : term ? [...shortcuts, ...screens] : shortcuts;
+    const items = term ? choices.filter(item => {
       const haystack = normalize([item.title, item.detail, item.keywords].join(' '));
       return words.every(word => haystack.includes(word));
-    }) : shortcuts;
+    }) : choices;
     destinations.replaceChildren();
     destinations.scrollTop = 0;
     for (const { id, title, detail } of items) {
@@ -71,12 +84,17 @@
     if (!items.length) destinations.textContent = 'No screens found. Try another search.';
     status.textContent = items.length + (items.length === 1 ? ' result' : ' results');
   }
-  document.getElementById('find').addEventListener('click', () => {
+  function openFinder(updated) {
     query.value = '';
+    updatesOnly.checked = updated;
     display();
     finder.showModal();
-    query.focus();
-  });
+    if (updated) updatesOnly.focus();
+    else query.focus();
+  }
+  document.getElementById('find').addEventListener('click', () => openFinder(false));
+  document.getElementById('updates').addEventListener('click', () => openFinder(true));
+  updatesOnly.addEventListener('change', display);
   query.addEventListener('input', display);
   query.addEventListener('keydown', event => {
     if (event.isComposing) return;

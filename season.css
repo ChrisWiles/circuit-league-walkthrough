@@ -72,3 +72,17 @@
 .season-side { display: flex; align-items: center; justify-content: space-between; margin-top: 9px; padding-left: 10px; border-left: 3px solid currentColor; }
 .season-side span { display: block; line-height: 1.23; }
 .season-side b { font-size: 1.45rem; }
+
+.game-strip, .game-legend, .game-legend span { display: flex; align-items: center; gap: 4px; }
+.game-strip { margin-top: 5px; }
+#season-form .game-strip { margin-top: 0; }
+.game-legend { color: #afbdd0; font-size: .9rem; gap: 14px; margin-bottom: 12px; }
+.game-legend span:last-child { margin-left: auto; }
+.game-strip i, .game-legend i { background: currentColor; width: 6px; height: 16px; border-radius: 4px; }
+.game-strip .lost, .game-legend .lost { height: 10px; color: #ff706e; }
+.session-table { width: 100%; margin-bottom: 14px; text-align: right; border-collapse: collapse; }
+.session-table th, .session-table td { padding: 5px 0; }
+.session-table th:first-child { text-align: left; }
+.session-table thead { color: #afbdd0; font-size: .9rem; border-bottom: 1px solid #304055; }
+.season-demo button.season-line { color: white; border-top: 1px solid #304055; padding: 12px 0; min-height: 64px; }
+button.season-line b::after { content: ' ›'; color: #afbdd0; padding-left: 6px; }

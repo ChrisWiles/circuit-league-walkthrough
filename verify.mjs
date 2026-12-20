@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { runInNewContext } from 'node:vm';
+import { runInNewContext, Script } from 'node:vm';
 
 const read = file => readFileSync(new URL(file, import.meta.url));
 const text = file => read(file).toString('utf8');
@@ -87,17 +87,39 @@ for (const entry of previous.screens) {
   assert.equal(digest(entry.file), entry.sha256, entry.file);
 }
 assert.equal(oldIds.size, previous.count);
+// A link shared from a caption, the README or the capture notes must open a real destination.
+const targetExists = hash => hash.startsWith('shot-')
+  ? ids.has(hash.slice(5))
+  : hash === 'finding-a-game' || sections.has(hash) || html.includes('id="' + hash + '"');
 for (const [, link] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
   if (/^https?:/.test(link)) continue;
   if (!link.startsWith('#')) {
     const file = link.split(/[?#]/)[0];
     assert.ok(read(file.endsWith('/') ? file + 'index.html' : file).length, link);
   } else {
-    const hash = link.slice(1);
-    assert.ok(hash === 'finding-a-game' || sections.has(hash) || html.includes('id="' + hash + '"'), link);
+    assert.ok(targetExists(link.slice(1)), link);
   }
 }
-assert.ok(ids.has('dec15-home-league') && ids.has('dec16-bell-before'));
+for (const [id, [link, label]] of inventory(html, 'relatedLinks', '\n]);')) {
+  assert.ok(ids.has(id) && label && link.startsWith('#') && targetExists(link.slice(1)), id + ' → ' + link);
+}
+const root = new URL(html.match(/<link rel="canonical" href="([^"]+)"/)[1]);
+for (const file of ['README.md', 'current-evidence.md']) {
+  const doc = text(file);
+  assert.ok(doc.includes(count + ' screens in ' + sections.size + ' chapters'), file + ' totals');
+  for (const [, href] of doc.matchAll(/\]\(([^)]+)\)/g)) {
+    const link = new URL(href, root);
+    if (!link.hash || link.origin !== root.origin) continue;
+    if (link.pathname === root.pathname || link.pathname === root.pathname + 'index.html') {
+      assert.ok(targetExists(link.hash.slice(1)), file + ' → ' + link.hash);
+    }
+  }
+}
+assert.ok(text('current-evidence.md').includes(source), 'Document the app revision used for the refresh');
+assert.ok(text('current-evidence.md').includes(current + ' screens marked **Updated**'), 'Update the capture notes');
+assert.ok(text('README.md').includes('Browse ' + current + ' updated screens'), 'Update the refresh count');
+for (const path of ['season.js', 'tour.js']) new Script(text(path), { filename: path });
+for (const [, body] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new Script(body, { filename: 'index.html' });
 const media = html.match(/<video [^>]*src="([^"]+)"/)?.[1];
 assert.ok(media && text('current-evidence.md').includes(digest(media)), 'Check video path and hash');
 
@@ -113,7 +135,7 @@ for (const name of [...Object.values(photos), 'story.css', 'story.js', 'circuit.
 }
 assert.ok(text('tour.js').includes("id: 'year-in-review'") && html.includes('id="year-in-review"'));
 assert.ok(demo.includes('id="inbox"') && demo.includes('id="phone-viewer"'));
-// The preview has its own captures. Keep the 46 chapters and their archived links separate.
+// The preview has its own captures. Keep the main tour and its archived links separate.
 const gallery = 'year-in-review/screens/';
 const galleryPage = text(gallery + 'index.html');
 const galleryFiles = json(gallery + 'captures.json').captures;

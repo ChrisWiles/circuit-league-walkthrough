@@ -1,19 +1,35 @@
-# How the December 19 walkthrough was captured
+# How the December 20 walkthrough was captured
 
-The [current walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) includes 358 screens across 46 chapters. The chapters cover the 200 reviewed League designs along with related steps and alternate outcomes.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 470 screens in 55 chapters. All 358 screen links from December 19 still work. We added 112 screens and recaptured 116. Six of those recaptures looked identical to the previous images.
 
-On December 19, 2026 we refreshed 58 screens, including 51 iPhone routes, 3 individual iPhone views and 4 browser views. We captured 57 of them from Circuit app revision `bf657077499907f169870d13446e6f549667efd0`. [Screen 24](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec18-my-unavailable) shows the revised padlock on the unavailable QR screen from `6b0c7956329c6a48b49ee62b9352d063a5a092a6`. The refresh shows the new SVG illustrations and how the app positions them with the message and actions. The remaining 300 screens and the video use the December 18 capture from `58612435a8c3c750e8c86b509a4491d983ef0bbb`. Each screen keeps its existing link.
+The 228 screens marked **Updated** come from Circuit app revision `9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40` on December 20, 2026. These include 215 iPhone captures, 12 mobile browser captures and one email preview. The remaining 242 screens and the matchmaking video are from December 18–19. The revision describes the source used for these examples. It doesn’t tell you which version is installed on your phone.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
-| iPhone app with local navigation | 277 | League routes and controls with simulated account and match data |
-| Individual iPhone views | 68 | Native components in isolation, including hard-to-reach states |
-| Mobile browser | 10 | Real web pages in Chromium at 390 CSS pixels with simulated responses |
-| Email | 3 | Locally rendered Circuit email templates with fictional details |
+| iPhone app with local navigation | 387 | League routes and controls with simulated account and match data |
+| Individual iPhone views | 61 | Native components in isolation, including hard-to-reach states |
+| Mobile browser | 18 | Web pages in Chromium at 390 CSS pixels with simulated responses |
+| Email | 4 | Locally rendered Circuit email templates with fictional details |
 
 The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark appearance and Default text. The simulator ran the merged app code in a local preview with fictional data. The examples combine separate journeys. A change in player, date or venue can indicate a different example. A captured confirmation screen alone does not establish that a change was saved on a server.
 
-## What to look for
+## League workflows reviewed for December 13–20
+
+| What changed | Where to see it |
+| --- | --- |
+| First visit and reminders | [Pick how to play](index.html#shot-dec20-first-visit) or [join a group at the court](index.html#shot-dec20-group-entry). [Try the player tours](index.html#learn), then follow a [reminder through the browser to Your times](index.html#resume). |
+| Finding a game | Check [active searches on Home](index.html#shot-dec20-main-home), [add another search](index.html#shot-dec20-add-search) or check [the skill gap](index.html#shot-dec20-skill-gap) before starting with friends. |
+| Team doubles | Compare [each partner’s start times](index.html#teams) and [answer separate requests from one link](index.html#shot-dec20-partner-requests). The [invited player](index.html#team-link) can finish setup first. |
+| Open Play before arrival | [Choose a date](index.html#open-play) and check the venue’s signup requirements. [Hosting](index.html#host-open-play) covers review, start options, a reusable sign and a link change for one date. |
+| At the courts | [Check in](index.html#check-in), [fill a missing spot or rejoin](index.html#rotations-live), [report and review a game](index.html#open-play-scores) and [compare final PD and records](index.html#open-play-results). |
+| Score requests | [App launch](index.html#notifications) shows permission states simulated on the phone. [Confirm your scores](index.html#shot-dec20-score-alert) is an inbox example. [Review on the other side](index.html#scores) shows a report and the restriction on using the submitting phone. |
+| Rotating partners | [Enter three games](index.html#rotation-scores), [check submitted games](index.html#shot-dec20-submitted-games) and [compare session totals](index.html#shot-dec20-rotation-totals). Session PD divides the difference in points by the combined points for both sides before rounding. |
+| Corrected games | Compare [a game left out](index.html#shot-dec20-excluded-game), [a declined change](index.html#shot-dec20-declined-change) and [a stopped game that comes off DUPR](index.html#shot-dec20-dupr-correction). |
+| Your season | [Play the season story](index.html#shot-dec20-play-season) after three confirmed matches. Check games, rank and opponents, then [preview the share card](index.html#shot-dec20-story-card). |
+| Game history | [My matches](index.html#timeline), [head-to-head](index.html#shot-dec20-head-to-head), [weekly recaps](index.html#recaps) and [shared results](index.html#share-match) distinguish individual games from matches. The [stopped game](index.html#shot-dec20-stop-history) shows why the recorded winner can have fewer points. |
+| Leaderboards and player records | Compare [the rating example](index.html#shot-dec20-board-weight) with [the visibility setting](index.html#shot-dec20-leaderboard-visibility). Follow [Ben’s record](index.html#player-history) across two dates on the app and web. Hiding a board record leaves individual results available. |
+
+## Other examples
 
 - [Venue search](index.html#shot-dec05-venue-no-match), [a pending suggestion](index.html#shot-dec05-venue-suggested), [a player search](index.html#shot-nov10-board-current-empty) and [a confirmed team](index.html#shot-nov09-team-jade-formed) show how the illustrations change with the outcome.
 - [Finding a game](index.html#finding-a-game) shows the radar sweep, both active searches and the return to League home. The [silent iPhone recording](media/finding-a-game-58612435a.mp4) is 10.87 seconds long. Its SHA-256 is `bde1e296a75d6f69b4d9f1e2d18223dc42afd92b38ad8a6f6e59910170b1a58d`.
@@ -22,12 +38,12 @@ The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark ap
 - [Review](index.html#scores) and [correction](index.html#fix-score) show partner changes, singles score columns, game counts and the status of unchanged results.
 - [Player records](index.html#stats), [Your season](index.html#season-progress) and [recaps](index.html#recaps) distinguish game wins and losses from match totals. The [interactive example](index.html#try-season) calculates records and point differential from three fictional games. Its example ranks are supplied separately. It is outside the screenshot count.
 - [Year in Review](year-in-review/) is an interactive 2027 preview. The fictional totals, phone interface, notification, email and share card run locally in the browser. The demo has no connection to an account or delivery provider.
-- The separate [Year in Review gallery](year-in-review/screens/) shows 12 iOS 26.4 simulator screens and six browser renders of the email template. These December 19 captures come from local testing during development of the 2027 feature, with simulated dates, players and results. The banner was simulated and the postal address is a placeholder. The [gallery manifest](year-in-review/screens/captures.json) records the original and published file hashes. These examples sit outside the 358-screen chapter inventory.
+- The separate [Year in Review gallery](year-in-review/screens/) shows 12 iOS 26.4 simulator screens and six browser renders of the email template. These December 19 captures come from local testing during development of the 2027 feature, with simulated dates, players and results. The banner was simulated and the postal address is a placeholder. The [gallery manifest](year-in-review/screens/captures.json) records the original and published file hashes. The main walkthrough count excludes this gallery.
 
-The tour does not verify physical camera recognition, venue attendance, production matchmaking, saved account changes, provider delivery or DUPR uploads. The browser and email examples use local responses or templates. No live invitation or email is required to view the tour.
+The tour does not verify physical camera recognition, venue attendance, production matchmaking, saved account changes, delivery to a real phone or inbox, lock-screen updates or DUPR uploads. The browser and email examples use local responses or templates. No live invitation or email is required to view the tour.
 
 ## Files and older links
 
 The [manifest](current-captures.json) lists each caption title, originating surface, capture time, source revision and hashes for the original, preview and full image. Run `node verify.mjs` to check the published files locally.
 
-The [December 17 gallery](archive-20261217.html), its [manifest](archive-20261217-captures.json) and [capture notes](archive-20261217-evidence.md) remain available. Of 357 previous screen links, 249 keep their identifiers, 80 lead to the corresponding current example and 28 open the earlier gallery. The earlier gallery includes the [tournament alert examples](archive-20261217.html#following).
+The [December 17 gallery](archive-20261217.html), its [manifest](archive-20261217-captures.json) and [capture notes](archive-20261217-evidence.md) remain available. Of the 357 December 17 screen links, 249 keep their identifiers, 80 lead to the corresponding current example and 28 open the earlier gallery. The earlier gallery includes the [tournament alert examples](archive-20261217.html#following).
