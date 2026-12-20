@@ -12,10 +12,6 @@ const html = text('index.html');
 const manifest = json('current-captures.json');
 const assets = json('capture-assets.json');
 const display = JSON.parse(text('capture-assets.js').trim().slice('const CAPTURE_ASSETS = '.length, -1));
-const source = html.match(/const CURRENT_HEAD = '([0-9a-f]{40})'/)?.[1];
-assert.ok(source, 'Missing app commit');
-assert.equal(manifest.refreshSummary.targetSourceHead, source);
-
 // The generator and the browser use the same inline chapter list.
 const inventory = (content, name, end) => {
   const prefix = 'const ' + name + ' = ';
@@ -27,10 +23,17 @@ const inventory = (content, name, end) => {
 const chapters = inventory(html, 'CHAPTERS', '\n];');
 const aliases = inventory(html, 'UPDATED_SHOTS', '\n]);');
 const retired = inventory(html, 'DEC17_SHOTS', '\n]);');
+const refreshed = inventory(html, 'REFRESH_SOURCES', '\n];');
+const source = manifest.refreshSummary.targetSourceHead;
+assert.equal(refreshed[0], source);
+assert.deepEqual(new Set(refreshed), new Set(manifest.screens
+  .filter(row => row.capture.capturedAt.startsWith(manifest.capturedOn))
+  .map(row => row.capture.sourceHead)));
 const ids = new Set();
 const sections = new Set();
 let count = 0;
 let current = 0;
+let updated = 0;
 for (const { id, title, shots } of chapters) {
   assert.ok(shots.length && !sections.has(id), id);
   sections.add(id);
@@ -48,6 +51,7 @@ for (const { id, title, shots } of chapters) {
     assert.equal(entry.sha256, asset.sha256);
     assert.equal(asset.review, 'accepted');
     if (asset.sourceHead === source) current++;
+    if (refreshed.includes(asset.sourceHead)) updated++;
     const { file, thumbnail, sourceHead, profile } = asset;
     assert.deepEqual(display[key], { file, thumbnail, sourceHead, profile }, key);
     const stem = 'img/captures/' + sourceHead.slice(0, 9) + '/' + key + '-' + asset.originalSha256.slice(0, 12);
@@ -115,9 +119,12 @@ for (const file of ['README.md', 'current-evidence.md']) {
     }
   }
 }
-assert.ok(text('current-evidence.md').includes(source), 'Document the app revision used for the refresh');
-assert.ok(text('current-evidence.md').includes(current + ' screens marked **Updated**'), 'Update the capture notes');
-assert.ok(text('README.md').includes('Browse ' + current + ' updated screens'), 'Update the refresh count');
+for (const revision of refreshed) {
+  assert.match(revision, /^[0-9a-f]{40}$/, 'Invalid app revision');
+  assert.ok(text('current-evidence.md').includes(revision), 'Document each app revision used for the refresh');
+}
+assert.ok(text('current-evidence.md').includes(updated + ' screens marked **Updated**'), 'Update the capture notes');
+assert.ok(text('README.md').includes('Browse ' + updated + ' updated screens'), 'Update the refresh count');
 for (const path of ['season.js', 'tour.js']) new Script(text(path), { filename: path });
 for (const [, body] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new Script(body, { filename: 'index.html' });
 const media = html.match(/<video [^>]*src="([^"]+)"/)?.[1];
@@ -194,5 +201,5 @@ assert.equal(examples.close.closeGames, 7);
 assert.equal(examples.close.closeWins, 3);
 assert.equal(examples.league.versions[0].monthly[6], examples.league.versions[0].monthly[7]);
 console.log('Verified six fictional Year in Review examples at both dates.');
-console.log(count, 'screens and previews in', sections.size, 'chapters,', current, 'on', source.slice(0, 9));
+console.log(count, 'screens and previews in', sections.size, 'chapters,', updated, 'updated,', current, 'on', source.slice(0, 9));
 console.log(previous.count, 'previous screens verified,', aliases.size, 'updated links and', retired.size, 'archive links');

@@ -2,12 +2,13 @@
 
 [Open the walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) or [watch matchmaking on iPhone](https://chriswiles.github.io/circuit-league-walkthrough/#finding-a-game).
 
-The walkthrough has 470 screens in 55 chapters. Choose **Browse 228 updated screens** for the December 20 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
+The walkthrough has 473 screens in 55 chapters. Choose **Browse 233 updated screens** for the December 20 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
 
 ## New this week
 
 - **Choose how to play.** [Start with a group](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-first-visit), find players for the week or join an Open Play session.
 - **Join or host Open Play.** [Find a date](https://chriswiles.github.io/circuit-league-walkthrough/#open-play), follow the venue’s signup instructions, [check in](https://chriswiles.github.io/circuit-league-walkthrough/#check-in) and [find your group](https://chriswiles.github.io/circuit-league-walkthrough/#rotations-live). Hosts can [propose a weekly schedule](https://chriswiles.github.io/circuit-league-walkthrough/#host-open-play) and print a reusable sign after approval.
+- **Check arrivals.** Compare the [match roster](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-roster) before and after the fourth check-in. The players can see the time without getting arrival alerts.
 - **Report a game.** [Check the teams and points](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-scores), then see how an opponent confirms or corrects the result. [Session standings](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-results) show everyone’s game record and combined point differential (PD). Tap a name to check their games.
 - **Read a player’s record.** Each bar on the [leaderboard](https://chriswiles.github.io/circuit-league-walkthrough/#leaderboards) is one game. Newest is on the right. [Open the player with a dash](https://chriswiles.github.io/circuit-league-walkthrough/#player-history) to compare two weeks of scores, partners and opponents. The [visibility setting](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-leaderboard-visibility) applies only to the board.
 - **Try it yourself.** In the [interactive leaderboard](https://chriswiles.github.io/circuit-league-walkthrough/?example=board#try-season), select Dan. His record is hidden on the board. His player page shows the score and both teams for every game.
@@ -41,5 +42,7 @@ python3 -m http.server 8093 --bind 127.0.0.1
 ```
 
 The importer checks the original PNG hashes and creates full-size WebP images and smaller previews. The complete records live in `capture-assets.json`. The browser reads the smaller `capture-assets.js` map. Keep archived galleries on their own copies of the map and preserve the image paths they reference.
+
+Keep the app revisions used on the latest capture date in `REFRESH_SOURCES`, newest first. The Updated filter includes all of them. The manifest also counts screens captured from the newest revision separately.
 
 Check the preview on a phone and desktop, including search, video, season examples, named screen links and older bookmarks. A named link uses `#shot-<id>`. Older numbered links open the original gallery. GitHub Pages serves the root of `main`. Confirm the Pages build and check the public URL after merging.

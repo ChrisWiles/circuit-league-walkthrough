@@ -285,9 +285,13 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261220-9cbf5c9b8"></script>
+<script src="capture-assets.js?v=20261220-abd68292c"></script>
 <script>
-const CURRENT_HEAD = '9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40';
+// Newest app revision first. Keep the earlier captures from the same refresh searchable.
+const REFRESH_SOURCES = [
+  'abd68292cf22e6a8ff3dfe381d23707de6211c13',
+  '9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40',
+];
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
   'dec05-challenge-find-a-time',
@@ -618,9 +622,12 @@ const CHAPTERS = [
   ] },
   { id: "booked", title: "Bookings and check-in", shots: [
     ["dec05-next-week-search-on","Keep different weeks straight","Next Wednesday’s booked match is under My matches. The search count at the top shows other searches still running."],
-    ["nov10-checkin-prompt","Check the cancellation cutoff","Find the time you can cancel without a late mark. If singles stopped when you booked, you can look for another match this week."],
+    ["nov10-checkin-prompt","Check the cancellation cutoff","Check the last time you can cancel without a late mark. Below the roster, you can choose match reminders and automatic check-in separately."],
     ["dec18-pause-new-offers-for-the-week","Want another match this week?","Your other searches are still looking. Choose No, one is enough to stop new offers for these dates, including for both partners on a team search. This match stays set."],
-    ["nov10-checkin-off","Choose what this phone does","Under League settings, control calendar updates and automatic check-in for this device."],
+    ["nov10-checkin-off","Choose what this phone does","In League settings, you can leave Automatic check-in off and still play and report scores."],
+    ["dec20-share-time","Share your check-in time","Turn on Automatic check-in and allow precise location while using Circuit. Keep the app open at the venue near match time. Your position stays on your phone."],
+    ["dec20-roster","See who has checked in","Open the match and look under Players. From one hour before the start until one hour after it, each shared check-in time appears beside a name. A missing time doesn’t mean the player is absent."],
+    ["dec20-roster-complete","When the fourth player checks in","Cal’s 12:43 PM check-in now appears on the roster. Check-ins update the list without a push, inbox message or pop-up. Opponents still get score review requests."],
     ["dec18-401-off","If location is off","To check in automatically, allow location access while Circuit is open and return to the match. Check-in is optional."],
     ["dec18-if-only-approximate-location-is-on","If only approximate location is on","Open Settings to allow Precise Location for Circuit, then retry automatic check-in."],
     ["dec18-a-venue-without-a-pin","A venue without a pin","Automatic check-in needs a map pin. You can still play at this venue."],
@@ -1032,6 +1039,7 @@ if (/^#s\d+$/.test(location.hash)) {
 }
 
 const relatedLinks = new Map([
+  ['dec20-roster-complete', ['#shot-dec20-score-alert', 'See a score review request']],
   ['dec20-first-visit', ['#open-play', 'Find an Open Play session']],
   ['dec20-group-entry', ['#play-now', 'Join with a match QR code']],
   ['dec20-story-community', ['#player-history', 'Compare partners by game']],
@@ -1068,7 +1076,7 @@ CHAPTERS.forEach((c, ci) => {
     const idx = all.length;
     const n = String(idx + 1).padStart(2, '0');
     const capture = CAPTURE_ASSETS[file];
-    const updated = capture?.sourceHead === CURRENT_HEAD;
+    const updated = REFRESH_SOURCES.includes(capture?.sourceHead);
     const src = capture?.file ?? 'img/oct26/' + file + '.webp';
     const preview = capture?.thumbnail ?? src;
     const platform = capture?.profile?.startsWith('email-') ? 'Email' : capture?.profile?.includes('web') ? 'Web' : 'iPhone';
