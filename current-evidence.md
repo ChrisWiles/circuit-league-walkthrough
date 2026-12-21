@@ -2,7 +2,7 @@
 
 The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 474 screens in 55 chapters. All 474 screen links from December 20 still work.
 
-The 455 screens marked **Updated** were captured on December 21, 2026. Of those, 447 are iPhone captures from Circuit app revision `a17f88374fb3c9b31776f3db124db95a5dae41e0`. That revision adds a round of League fixes to the app from the same day. Four mobile browser captures and four email previews come from `86f20a1c32f3aaf57ba696c7a9de4899b659c32a`. The remaining 19 screens and the matchmaking video are from December 18–20: the five season story screens and 14 browser pages. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The 455 screens marked **Updated** were captured on December 21, 2026. Of those, 447 are iPhone captures: 421 come from Circuit app revision `a17f88374fb3c9b31776f3db124db95a5dae41e0` and 26 from `db79de0019f66fd8af48a9d4933c77fb3da5f047`, which adds a second round of League fixes from the same day. Four mobile browser captures and one email preview come from `86f20a1c32f3aaf57ba696c7a9de4899b659c32a`. The other three email previews come from `db79de0019f66fd8af48a9d4933c77fb3da5f047`. The remaining 19 screens and the matchmaking video are from December 18–20: the five season story screens and 14 browser pages. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |

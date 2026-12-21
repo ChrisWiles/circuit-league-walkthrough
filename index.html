@@ -285,10 +285,11 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261221-a17f88374"></script>
+<script src="capture-assets.js?v=20261221-db79de001"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  'db79de0019f66fd8af48a9d4933c77fb3da5f047',
   'a17f88374fb3c9b31776f3db124db95a5dae41e0',
   '86f20a1c32f3aaf57ba696c7a9de4899b659c32a',
 ];
@@ -437,7 +438,7 @@ const CHAPTERS = [
     ["dec20-night-log","Enter one game","Check both pairs before entering points. One player reports the game. An opponent can review it while the next group gets ready."],
     ["dec20-night-score","Check the points before sending","Jordan and Alex won 11–8. The three-point difference divided by 19 points gives Jordan +15.8% PD for this game."],
     ["dec20-night-edit","Correct the lineup first","Use Change players or game time if you swapped partners, played a different group or need to record an earlier game."],
-    ["dec20-nightsent","After you send the score","The 11–8 report stays under Pending scores while an opponent reviews it. You can see your next turn separately."],
+    ["dec20-nightsent","After you send the score","The 11–8 report stays under Needs confirmation while an opponent reviews it. You can see your next turn separately."],
     ["dec20-nightreview","Find a score from the other side","The next group can appear before the previous score is settled. Tap Review your score to check the earlier game."],
     ["dec20-confirm-open-play","Confirm as an opponent","Verify the four players and both scores. Confirm if they’re right. For this game the screen shows when it will count if nobody responds."],
     ["dec20-confirmed-game","Check the confirmed result","Under Game history, Jordan and Alex have an 11–8 win. The same game counts as a loss for Ben and Cal. The pending request is gone."],
@@ -864,7 +865,7 @@ const CHAPTERS = [
     ["dec13-area-early-email","When your city is getting started","This example email welcomes one of the first League players in Honolulu and explains why a match may take time."],
     ["dec13-area-early-invite-link","Give friends a way in","The email includes a personal invitation link. Friends can choose their own courts and start times when they join."],
     ["dec13-invite-page","See what friends receive","The invitation page names the person who invited you and explains how nearby players find a match."],
-    ["dec13-area-ready-email","When more players are ready","This example email reports six open singles players at the saved venues. Start matchmaking when you’re ready to play."]
+    ["dec13-area-ready-email","When more players are ready","This example email reports six players in Open singles at the saved venues. Start matchmaking when you’re ready to play."]
   ] },
   { id: "notifications", title: "Notifications", shots: [
     ["dec20-notification-prompt","Allow notifications when you open Circuit","If alerts are off, Circuit can ask once per fresh launch after sign-in. Choose Turn on for alerts or Not now to keep using the app."],
