@@ -1,8 +1,8 @@
-# How the December 20 walkthrough was captured
+# How the December 21 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 474 screens in 55 chapters. All 358 screen links from December 19 still work. We added 116 screens and recaptured 118. Six of those recaptures looked identical to the previous images.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 474 screens in 55 chapters. All 474 screen links from December 20 still work.
 
-The 234 screens marked **Updated** were captured on December 20, 2026. Of those, 222 came from Circuit app revision `9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40`, seven from `abd68292cf22e6a8ff3dfe381d23707de6211c13` after the change to match check-ins and five from `6ba5e79c70c1180584c958316b3a8b12acd1b7e7` for the illustrated season story. Together they include 221 iPhone captures, 12 mobile browser captures and one email preview. The remaining 240 screens and the matchmaking video are from December 18–19. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The 455 screens marked **Updated** were captured on December 21, 2026. Of those, 447 are iPhone captures from Circuit app revision `a17f88374fb3c9b31776f3db124db95a5dae41e0`. That revision adds a round of League fixes to the app from the same day. Four mobile browser captures and four email previews come from `86f20a1c32f3aaf57ba696c7a9de4899b659c32a`. The remaining 19 screens and the matchmaking video are from December 18–20: the five season story screens and 14 browser pages. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
@@ -13,14 +13,14 @@ The 234 screens marked **Updated** were captured on December 20, 2026. Of those,
 
 The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark appearance and Default text. The simulator ran the merged app code in a local preview with fictional data. The examples combine separate journeys. A change in player, date or venue can indicate a different example. A captured confirmation screen alone does not establish that a change was saved on a server.
 
-## League workflows reviewed for December 13–20
+## League workflows reviewed for December 13–21
 
 | What changed | Where to see it |
 | --- | --- |
 | First visit and reminders | [Pick how to play](index.html#shot-dec20-first-visit) or [join a group at the court](index.html#shot-dec20-group-entry). [Try the player tours](index.html#learn), then follow a [reminder through the browser to Your times](index.html#resume). |
 | Finding a game | Check [active searches on Home](index.html#shot-dec20-main-home), [add another search](index.html#shot-dec20-add-search) or check [the skill gap](index.html#shot-dec20-skill-gap) before starting with friends. |
 | Team doubles | Compare [each partner’s start times](index.html#teams) and [answer separate requests from one link](index.html#shot-dec20-partner-requests). The [invited player](index.html#team-link) can finish setup first. |
-| Open Play before arrival | [Choose a date](index.html#open-play) and check the venue’s signup requirements. [Hosting](index.html#host-open-play) covers review, start options, a reusable sign and a link change for one date. |
+| Open Play before arrival | [Choose a date](index.html#open-play) and check the venue’s signup requirements. [Hosting](index.html#host-open-play) covers score reporting, start options, publishing, a reusable sign and a link change for one date. |
 | At the courts | [Check in](index.html#check-in), [fill a missing spot or rejoin](index.html#rotations-live), [report and review a game](index.html#open-play-scores) and [compare final PD and records](index.html#open-play-results). |
 | Match check-ins | Review [optional sharing](index.html#shot-dec20-share-time) and compare the roster [before](index.html#shot-dec20-roster) and [after](index.html#shot-dec20-roster-complete) the fourth check-in. Check-in times appear on the match screen without arrival alerts. |
 | Score requests | [App launch](index.html#notifications) shows permission states simulated on the phone. [Confirm your scores](index.html#shot-dec20-score-alert) is an inbox example. [Review on the other side](index.html#scores) shows a report and the restriction on using the submitting phone. |
