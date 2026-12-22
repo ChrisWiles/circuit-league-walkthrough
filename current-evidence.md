@@ -2,16 +2,16 @@
 
 The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 474 screens in 55 chapters. All 474 screen links from December 20 still work.
 
-The 283 screens marked **Updated** were captured on December 22, 2026. Of those, 264 are iPhone captures from Circuit app revision `b0c5df774c2e8a10dd9b5f82859fcfeef939a1a6`. Another 12 are mobile browser captures from `615a368c148f222951eaef9ef2ffade0e652d1e7`. The last seven come from `af1bc873ce2a47c6455aada80db4f31a273908ca`: four League emails, the friend invitation page, the reloaded times screen and the venue suggestion receipt.
+The 392 screens marked **Updated** were captured on December 22, 2026. The latest 326 come from Circuit app revision `3e81f558f2606b0616bd0b2eea87d328221c38ec`: 324 iPhone captures and two mobile browser captures. They show the current League tab icon, badges and drawings. Another 48 are iPhone captures from `b0c5df774c2e8a10dd9b5f82859fcfeef939a1a6`, and 12 are mobile browser captures from `615a368c148f222951eaef9ef2ffade0e652d1e7`. The last six come from `af1bc873ce2a47c6455aada80db4f31a273908ca`: four League emails, the friend invitation page and the venue suggestion receipt.
 
-The remaining 191 screens are from December 18–21. For 181 of them, a new capture matched the published image, so the earlier image stayed. The other ten show custom artwork and were not retaken: the five season story screens and five browser pages. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The remaining 82 screens are from December 19–21. A new capture of each one matched the published image, so the earlier image stayed. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
-| iPhone app with local navigation | 386 | League routes and controls with simulated account and match data |
-| Individual iPhone views | 66 | Native components in isolation, including hard-to-reach states |
+| iPhone app with local navigation | 391 | League routes and controls with simulated account and match data |
+| Individual iPhone views | 61 | Native components in isolation, including hard-to-reach states |
 | Mobile browser | 18 | Web pages in Chromium at 390 CSS pixels with simulated responses |
 | Email | 4 | Locally rendered Circuit email templates with fictional details |
 
