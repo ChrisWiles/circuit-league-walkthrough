@@ -266,7 +266,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <footer id="about" class="wrap notes">
   <h2>About this tour</h2>
   <p>These examples use fictional players in the iPhone simulator and a mobile browser. The chapters combine separate examples, so names and scores can change. Some screens show a single part of a flow. The iPhone examples use Dark appearance and Default text.</p>
-  <p>Screens marked Updated show the app as of December 20, 2026. The remaining screens and matchmaking video are from December 18–19. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
+  <p>Screens marked Updated show the app as of December 21, 2026. The remaining screens and matchmaking video are from December 18–20. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
   <p>Earlier versions · <a href="archive-20261217.html">December 17 gallery</a> · <a href="archive-before-player-journeys.html">December 14 gallery</a> · <a href="archive-20261110-progress.html">November progress gallery</a> · <a href="archive-20261110-draft.html">Earlier draft</a> · <a href="archive-20261110.html">Original gallery</a></p>
 </footer>
 
@@ -285,13 +285,14 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261220-6ba5e79c7"></script>
+<script src="capture-assets.js?v=20261221-e13427224"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
-  '6ba5e79c70c1180584c958316b3a8b12acd1b7e7',
-  'abd68292cf22e6a8ff3dfe381d23707de6211c13',
-  '9cbf5c9b8ce92371e7f1b4a7bef79fb48554cd40',
+  'e134272247015fd28c9b1d3f5f6b58b2c38ff2e0',
+  'db79de0019f66fd8af48a9d4933c77fb3da5f047',
+  'a17f88374fb3c9b31776f3db124db95a5dae41e0',
+  '86f20a1c32f3aaf57ba696c7a9de4899b659c32a',
 ];
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
@@ -359,23 +360,23 @@ const CHAPTERS = [
     ["dec15-qr-league","Show the match QR","Everyone can scan the same code. If someone needs a link, use Share join link or Copy link."],
     ["dec18-join-with-qr","Join with QR","Choose Join with QR and allow camera access so Circuit can read the host’s match code."],
     ["dec18-allow-camera-access-later","Allow camera access later","If the camera is blocked, open Settings to give Circuit access, then return to the scanner."],
-    ["dec18-my-show","Let the host scan you","Choose Show my QR to join with your personal code. Show it when you’re ready to join."],
-    ["dec18-407-host","Scan a player as the host","Scan players reads each person’s own League code. Scanning adds that player to your match immediately."],
+    ["dec18-my-show","Let the host scan you","Choose “Can’t scan? Show my QR” to join with your personal code. Show it when you’re ready to join."],
+    ["dec18-407-host","Scan a player as the host","Scan a player reads each person’s own League code. Scanning adds that player to your match immediately."],
     ["dec15-four-league","Get ready for doubles","With four players, check whether the host chose a rotation or fixed teams. Here everyone gets a turn with each partner."],
-    ["dec15-start-league","See who plays first","Look below the format for the opening teams. Until the host starts, you can leave from the match plan."],
+    ["dec15-start-league","See your partner for each game","The schedule lists your partner and opponents for each game. Until the host starts, you can leave from the match plan."],
     ["dec15-scan-players","Change the plan","The host can use the menu to change the venue or cancel the plan before starting."]
   ] },
   { id: "my-code", title: "Your personal QR", shots: [
     ["dec18-show-your-own-code","Show your own code","Open My QR code from the League menu. When a host scans it, you join their match right away. Show it only to people you intend to play with."],
     ["dec18-after-the-host-scans-you","After the host scans you","Check the host and venue. View match opens the roster, where you can leave until the host starts."],
-    ["dec18-if-you-opened-a-player-qr-with-camera","If you opened a player QR with Camera","Open Play now with friends and choose Scan players. Use the scanner inside Circuit to add that person."],
+    ["dec18-if-you-opened-a-player-qr-with-camera","If you opened a player QR with Camera","Add Alex to your match puts Alex on the plan you’re hosting or starts one at the nearest venue. Choose Not now to leave without adding anyone."],
     ["dec18-if-you-need-to-finish-signing-up","If you need to finish signing up","Choose Continue setup. Return to My QR code when your profile is ready."],
     ["dec18-if-joining-is-paused","If joining is paused","A conduct pause can prevent you from joining by QR. See conduct status explains the pause."],
     ["dec18-my-unavailable","If your QR is unavailable","Check the message on My QR code. If you think your account should be able to join, use Email support."]
   ] },
   { id: "rotations", title: "Choose teams and rotations", shots: [
-    ["dec16-court-private","Play at an unlisted court","Enter a place name, city and time zone. Only players in this match and Circuit support see the name. The result stays off venue and city boards."],
-    ["dec18-one-rotation","Play three games","Pick Rotate partners and choose your first partner. In one full rotation you play once with each of the other three players."],
+    ["dec16-court-private","Play at an unlisted court","Enter a place name, city and time zone. Only players in this match and Circuit support see the name. The result stays off venue and metro boards."],
+    ["dec18-one-rotation","Play three games","Pick Rotate partners and choose your first partner. The schedule shows one game with each of the other three players."],
     ["dec16-rotation-six","Plan six games","Choose six for two rotations. You can finish early if the group stops playing."],
     ["dec20-skill-room","Check a skill gap before starting","A warning appears above the team choices when one side has a substantial advantage. Tap Learn why before the group decides to play."],
     ["dec20-skill-gap","See why the gap matters","The explanation compares the expected scores. You can still play together. A win by the stronger side may change its rating very little."],
@@ -386,7 +387,7 @@ const CHAPTERS = [
   ] },
   { id: "open-play", title: "Find League Open Play", shots: [
     ["dec20-open-play-directory","Find a session or scan a sign","Open League Open Play from League home. Check which sessions are open for check-in now, or search by venue or city for a later date."],
-    ["dec20-web-dates-mobile","Browse dates in a browser","Check the day, court count, level and whether a linked DUPR account is required before choosing a session."],
+    ["dec20-web-dates-mobile","Browse dates in a browser","Check the day, court count, level and whether scores go to DUPR before choosing a session."],
     ["dec20-web-date-mobile","Check the club’s signup first","Lakeside requires a separate reservation. Use the club link for a spot, then RSVP on Circuit to let the group know you plan to come."],
     ["dec20-nightpreview","Read the plan for Monday","This weekly session has one court. Check how rotations start, where the results go and where the group will meet."],
     ["dec20-night-rsvp","RSVP and choose what to share","Keep your level private or share a skill range. The counts below show the ranges other players chose to share."],
@@ -396,17 +397,17 @@ const CHAPTERS = [
   { id: "host-open-play", title: "Host League Open Play", shots: [
     ["dec20-nighthost","Pick a listed venue","In Hosting, choose Host League Open Play. Search by venue or city. Circuit uses the venue’s local time for your dates."],
     ["dec20-night-host-top","Set the schedule and court count","Choose one date or a weekly session. Enter only the courts set aside for this group, then choose who can start rotations."],
-    ["dec20-host-week","Plan Mondays at Lakeside","The first Monday is December 21. One court lets four people play at once between 6 and 8 PM."],
+    ["dec20-host-week","Plan Mondays at Lakeside","Choose Weekly and set the first date to Monday, December 21, from 6 to 8 PM. Then enter how many courts the group has."],
     ["dec20-host-start-choices","Decide who starts","Let any checked-in player start, reserve the start for the organizer or choose Automatic."],
-    ["dec20-night-host-mid","Choose where scores go","Decide between Circuit only and Circuit + DUPR before approval. Choose whether to list the session publicly and add any separate signup instructions."],
+    ["dec20-night-host-mid","Choose where scores go","Decide whether scores go to DUPR. You can’t change this after publishing. Then choose whether to list the session publicly and add any separate signup instructions."],
     ["dec20-host-requirement","Explain the venue’s requirements","Choose whether the venue has a separate signup and whether that signup is optional or required."],
-    ["dec20-host-finished","Add the club link and meeting point","This venue uses one public schedule for all dates. Add where to meet, then choose Submit for review."],
-    ["dec20-host-received","Wait for approval","The request has reached Circuit. The reusable sign becomes available under Hosting once Circuit approves the session."],
-    ["dec20-night-hosting","Find an approved session","Return to Hosting for the approved schedule and its venue QR code."],
-    ["dec20-night-sign","Print one sign for the venue","Print or share the venue PDF. The same sign works for every approved session here. The code shown is an example."],
+    ["dec20-host-finished","Publish the schedule","Add where to meet if players need directions, then choose Publish session. This example has no separate venue signup."],
+    ["dec20-host-received","Check that it saved","Schedule saved means the session is live. Go back to League Open Play and open Hosting before creating another one."],
+    ["dec20-night-hosting","Find your published session","Hosting lists your schedule. Edit it, end the weekly sessions or open the venue QR code."],
+    ["dec20-night-sign","Print one sign for the venue","Print or share the venue PDF. The same sign opens every upcoming session here. The code shown is an example."],
     ["dec20-nighthostdate","Manage an individual date","Open the date you’re hosting to check its time, rules and signup link."],
     ["dec20-night-host-edit","Replace a signup link for one date","Choose Change link for this date if a club uses a different signup page for one session. Use its public signup link."],
-    ["dec20-night-link-pending","While a new link is under review","The proposed URL appears in Hosting. Edit or withdraw the request here while Circuit reviews it."]
+    ["dec20-night-link-pending","Finish a saved link change","This link was saved but isn’t live yet, so players still see the current one. Choose Edit saved link to finish or Discard draft to keep the old link."]
   ] },
   { id: "check-in", title: "Check in for Open Play", shots: [
     ["dec20-web-check-mobile","Follow the venue sign","Scanning the venue code brings up the current date. Check the session and open Circuit on your phone to check in."],
@@ -438,7 +439,7 @@ const CHAPTERS = [
     ["dec20-night-log","Enter one game","Check both pairs before entering points. One player reports the game. An opponent can review it while the next group gets ready."],
     ["dec20-night-score","Check the points before sending","Jordan and Alex won 11–8. The three-point difference divided by 19 points gives Jordan +15.8% PD for this game."],
     ["dec20-night-edit","Correct the lineup first","Use Change players or game time if you swapped partners, played a different group or need to record an earlier game."],
-    ["dec20-nightsent","After you send the score","The 11–8 report stays under Pending scores while an opponent reviews it. You can see your next turn separately."],
+    ["dec20-nightsent","After you send the score","The 11–8 report stays under Needs confirmation while an opponent reviews it. You can see your next turn separately."],
     ["dec20-nightreview","Find a score from the other side","The next group can appear before the previous score is settled. Tap Review your score to check the earlier game."],
     ["dec20-confirm-open-play","Confirm as an opponent","Verify the four players and both scores. Confirm if they’re right. For this game the screen shows when it will count if nobody responds."],
     ["dec20-confirmed-game","Check the confirmed result","Under Game history, Jordan and Alex have an 11–8 win. The same game counts as a loss for Ben and Cal. The pending request is gone."],
@@ -485,7 +486,7 @@ const CHAPTERS = [
     ["dec15-search-league","Review before starting","Check the formats, partner and local times. Circuit can book automatically at the listed starts. Short-notice offers need your approval."]
   ] },
   { id: "play-again", title: "Play again with the same group", shots: [
-    ["dec15-result-league","Start from a finished match","Jordan won two games out of three. Choose Play again to arrange another match with these players while the chat is open."],
+    ["dec15-result-league","Start from a finished match","Jordan won two games out of three. Scroll past the scores and choose Play again to arrange another match with these players while the chat is open."],
     ["dec15-chat-league","Use the same chat","Check when this chat closes. Agree on a time here, then have one person host a new match when everyone arrives."],
     ["dec15-play-again-league","Suggest a time","A message can get the conversation started. Typing a draft doesn’t send it or book a court."]
   ] },
@@ -530,7 +531,7 @@ const CHAPTERS = [
     ["dec18-77-shared","Open Shared games","You and Alex played as partners once and opponents twice. Check each pairing or choose View match for the full result."],
     ["dec15-together","Show only games together","Together filters this rotation to one game. You and Alex won it 11–8."],
     ["dec18-79-against","See the games against Alex","Against shows both meetings on opposite sides. One win and one loss make the record 1–1."],
-    ["dec18-spot-a-strong-partnership","Spot a strong partnership","Here you’re 4–1 with Alex but 2–3 against Alex. A dash means there are no shared games for that pairing."],
+    ["dec18-spot-a-strong-partnership","Compare playing together and apart","You’re 2–0 against Dana but lost the one game you played together. With Alex you won your game as partners and split the two games against each other."],
     ["dec18-start-a-friends-leaderboard","Start a Friends leaderboard","When you’re the only player, follow someone from a match or leaderboard to start comparing results."]
   ] },
   { id: "first-match", title: "Your first singles match", shots: [
@@ -554,7 +555,7 @@ const CHAPTERS = [
     ["dec14-join-how-open","Choose categories by format","This player also wants rotating doubles. The Women only switch is off for doubles, leaving that search open."],
     ["dec14-join-level","Set a starting level","Link DUPR to use your rating or choose the description that fits your game."],
     ["dec14-join-venue","Find your courts","Search for a venue or sort by distance. Check the surface, lights and access information before choosing where to play."],
-    ["dec11-first-venue","Choose where to play","Play here adds a court to your choices. Here Lakeside Courts is selected as a favorite, while Garden Club charges for access."],
+    ["dec11-first-venue","Choose where to play","Play here adds a court to your choices. Here Lakeside Courts is the favorite and Garden Club is a backup that charges for access."],
     ["dec15-setup-venue-league","Review favorite and backup venues","The Saved tab separates favorite courts from backups. Keep only places where you could accept a match."],
     ["nov10-saved-venues-3c","Expand Backups","Garden Club is saved as a backup. Check the paid venue label before deciding where to play."],
     ["dec15-setup-times-league","Decide when to play","Choose dates now or add times later. Matchmaking stays off until you add times."],
@@ -865,7 +866,7 @@ const CHAPTERS = [
     ["dec13-area-early-email","When your city is getting started","This example email welcomes one of the first League players in Honolulu and explains why a match may take time."],
     ["dec13-area-early-invite-link","Give friends a way in","The email includes a personal invitation link. Friends can choose their own courts and start times when they join."],
     ["dec13-invite-page","See what friends receive","The invitation page names the person who invited you and explains how nearby players find a match."],
-    ["dec13-area-ready-email","When more players are ready","This example email reports six men’s singles players at the saved venues. Start matchmaking when you’re ready to play."]
+    ["dec13-area-ready-email","When more players are ready","This example email reports six players in Open singles at the saved venues. Start matchmaking when you’re ready to play."]
   ] },
   { id: "notifications", title: "Notifications", shots: [
     ["dec20-notification-prompt","Allow notifications when you open Circuit","If alerts are off, Circuit can ask once per fresh launch after sign-in. Choose Turn on for alerts or Not now to keep using the app."],
@@ -902,10 +903,10 @@ const CHAPTERS = [
     ["dec18-if-the-saved-list-may-be-old","If the saved list may be old","Refresh the list when your connection returns. The warning tells you when the names shown may be out of date."],
     ["dec18-confirm-an-unblock","Confirm an unblock","Unblocking lets you be matched again and see each other’s League messages. Choose Keep blocked to leave the block in place."],
     ["dec18-if-no-one-is-blocked","If no one is blocked","You can block a player from a match, their player page or a shared chat."],
-    ["dec18-read-your-conduct-record","Read your conduct record","Check which reports are open to challenge, under review or confirmed. Open a report to see what happened."],
-    ["nov10-faa-conduct-case","Check a late cancellation","Review the match time, time zone and challenge deadline. Open the match to check the details."],
-    ["nov10-faa-conduct-form-draft","Explain what happened","Describe the circumstances before sending a challenge. In this example, the courts were closed for resurfacing."],
-    ["nov10-faa-conduct-review","Check a challenge in review","The report shows the explanation Circuit received and what happens if the finding stands."],
+    ["dec18-read-your-conduct-record","Read your conduct record","Check which reports are open to dispute, under review or confirmed. Open a report to see what happened."],
+    ["nov10-faa-conduct-case","Check a late cancellation","Review the match time, time zone and dispute deadline. Open the match to check the details."],
+    ["nov10-faa-conduct-form-draft","Explain what happened","Describe the circumstances before you send your explanation. In this example, the courts were closed for resurfacing."],
+    ["nov10-faa-conduct-review","Check a dispute in review","The report shows the explanation Circuit received and what happens if the finding stands."],
     ["nov10-faa-conduct-ben-case","Review a disputed absence","This player reported being on court two at the start. Circuit is reviewing the answer."],
     ["dec18-understand-a-matchmaking-pause","Understand a matchmaking pause","Check the end time and the findings that led to the pause. Existing matches, scoring and chat remain available."]
   ] },
@@ -1145,7 +1146,7 @@ CHAPTERS.forEach((c, ci) => {
   }
 });
 document.getElementById('facts').innerHTML =
-  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>Updated Dec 20, 2026</span>`;
+  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>Updated Dec 21, 2026</span>`;
 const updatesButton = document.createElement('button');
 updatesButton.type = 'button';
 updatesButton.id = 'updates';
