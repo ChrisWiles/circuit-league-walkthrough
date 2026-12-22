@@ -11,7 +11,7 @@
     "originalSha256": "4be4d53cea6ab8db2d0245bea0e94f0f711f1910f84be9867e8e88ec1ca8bc9b",
     "sha256": "3bd3c9da78c861728dcc941bb8a8003f17bdce2f09baedebd13bb4d6726ce2a5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-searches": {
     "file": "img/captures/8a0e2a99a/dec15-searches-f8b7c7b49c0c.webp",
@@ -25,7 +25,7 @@
     "originalSha256": "f8b7c7b49c0c1c9a463c979dfba5d808acbf62ae456841ef9cc1f09caee8c637",
     "sha256": "5c1752d92877f90f246ceb31e482e914b9955a887dcc11fc2bab1b619d931853",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-one-search": {
     "file": "img/captures/8a0e2a99a/dec15-one-search-725ae634439f.webp",
@@ -39,7 +39,7 @@
     "originalSha256": "725ae634439fb4c666b6f4ab8c468d9f26b2a34db6a073207e73535036366224",
     "sha256": "d981adc63a7eb3ddd96940c5ce2f94d1cfacd372f983f9038aeffe937f503306",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-finding": {
     "file": "img/captures/3e81f558f/dec15-finding-88b4ac3f622d.webp",
@@ -67,7 +67,7 @@
     "originalSha256": "57fbc2d708e580151f8b06e2ba88ae508d647e62e58b0c2337dd8778ca4bad5d",
     "sha256": "649a35a6d4f54fa14b574fa5c467ee11bcb1cdab6247ca603e629470d0f49f74",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-off-league": {
     "file": "img/captures/8a0e2a99a/dec15-off-league-ff02f11ae010.webp",
@@ -81,7 +81,7 @@
     "originalSha256": "ff02f11ae0106dccdeb8696980ce5e306fe7d794a4ce246caac8e9d723d1249c",
     "sha256": "848dba7bf023f6dd778f40b5aa88d7fb1fa935a88ca7eaf05f0783b8605c1302",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-rotation-home": {
     "file": "img/captures/8a0e2a99a/dec16-rotation-home-04d100640794.webp",
@@ -95,7 +95,7 @@
     "originalSha256": "04d100640794eebae70719a6845ef0a0b99bf3f6b985153f9e68bd6be25d40e6",
     "sha256": "882d1c8d574e8b28565b8cbb74a86edab09a061d5216152e30925d01130c5e17",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-zero-active": {
     "file": "img/captures/8a0e2a99a/dec18-zero-active-1ede6eeae292.webp",
@@ -109,7 +109,7 @@
     "originalSha256": "1ede6eeae292b30e817ad6e3a2959e259daa9b95675e2cfc1d13269a5331bc23",
     "sha256": "f49ab790d921b44e217ab2153c8eb6ed2f1953fabd2cd9659ed8d9d84600e33c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec11-first-waiting": {
     "file": "img/captures/8a0e2a99a/dec11-first-waiting-2f59602eab3b.webp",
@@ -123,7 +123,7 @@
     "originalSha256": "2f59602eab3be71395d16274189e3c0edacec9d244c825137c179fec61f0217e",
     "sha256": "2157dffbcc28a761e0151469f4eda7b24c394d8b839f1ec55ecd03940145fff5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-host-league": {
     "file": "img/captures/8a0e2a99a/dec15-host-league-e652e0340ec8.webp",
@@ -137,7 +137,7 @@
     "originalSha256": "e652e0340ec812b189a34c4819d95e8e9d5ab8ac7019273b42173c1598181497",
     "sha256": "73163257295f9ca9e752b913af06c3859ce0715696fc2c5f14e768fa20350140",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-qr-league": {
     "file": "img/captures/8a0e2a99a/dec15-qr-league-0d68075bda01.webp",
@@ -151,7 +151,7 @@
     "originalSha256": "0d68075bda019fe094ead02244d95c9dcc6ccd788bbff2c082e861ebaec66b85",
     "sha256": "975e7a112e8a2ecdb1c14d1fb92fc0e93bab67c740514d1fcf33d90adbb4a165",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-join-with-qr": {
     "file": "img/captures/8a0e2a99a/dec18-join-with-qr-db5aebe0beb7.webp",
@@ -165,7 +165,7 @@
     "originalSha256": "db5aebe0beb7de8b7466b58b7b42a3191a6db7c561307983980f7b38d54a19bd",
     "sha256": "07c3af8d14cf5bbc372b42ba0305ddbb31a8567baaad7a0af2fe71870a49539c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-allow-camera-access-later": {
     "file": "img/captures/8a0e2a99a/dec18-allow-camera-access-later-80749490dbad.webp",
@@ -179,7 +179,7 @@
     "originalSha256": "80749490dbadc32801c960758f6aeb36bcb3c40f6b894f7d44c9df16279e95f3",
     "sha256": "21265bca3f74ad6173a46e326d51f52aa887b7de920711fb89bb42e197b17672",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-my-show": {
     "file": "img/captures/8a0e2a99a/dec18-my-show-966eaaa21892.webp",
@@ -193,7 +193,7 @@
     "originalSha256": "966eaaa21892995dbb7d537cce64b1f1901b08fdcf1b08ba645435d8d30ad6a8",
     "sha256": "f51d39e1b4ccc26cd1e39499ee8a5c100483114943b8347a1ee94a8d76dd8728",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-407-host": {
     "file": "img/captures/8a0e2a99a/dec18-407-host-2cf515b3c1b3.webp",
@@ -207,7 +207,7 @@
     "originalSha256": "2cf515b3c1b3432dab76e289fe0fee0ffaff6365221e9bed31b17f13078a03e0",
     "sha256": "973ef60e4464dcbac6e5ceba9161cd43324b9e0808d73aa8d5b34dbae3c24598",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-four-league": {
     "file": "img/captures/8a0e2a99a/dec15-four-league-24fe471d5cdc.webp",
@@ -221,7 +221,7 @@
     "originalSha256": "24fe471d5cdc65cd581d499d7af11e6c059f999e90fc44218969e853997803f5",
     "sha256": "2679a0e1a94a902c582af6e7fcda9c67c3487a798b22b6aae3bb5264221a38a1",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-start-league": {
     "file": "img/captures/8a0e2a99a/dec15-start-league-6332a499d079.webp",
@@ -235,7 +235,7 @@
     "originalSha256": "6332a499d079eac965d6e9f88bba5ddc14cc2402c5c2208040aff79d95338961",
     "sha256": "02e77c68f33f4310896f1b0c8ff7822d923693399408d5df21d1add711b0c379",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-scan-players": {
     "file": "img/captures/8a0e2a99a/dec15-scan-players-ac7ba765a587.webp",
@@ -249,7 +249,7 @@
     "originalSha256": "ac7ba765a587d298bdb7b265ccb5eac461ac74882e0497efe3e964a429075b8a",
     "sha256": "6d6acec6bea0ad1ed7a69783a2837cc4e8c5d169bffc4cdc7d7dd7892fc07cfe",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-show-your-own-code": {
     "file": "img/captures/3e81f558f/dec18-show-your-own-code-c7761a919fea.webp",
@@ -347,7 +347,7 @@
     "originalSha256": "754862b45d2d50a3f83469fdf8a56848502208428f804f4f5b11761cfb494d5e",
     "sha256": "2662f69cd4904b950468c0339886a7200509af7e0fc7359166a829af8460b428",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-one-rotation": {
     "file": "img/captures/8a0e2a99a/dec18-one-rotation-129ce25cce55.webp",
@@ -361,7 +361,7 @@
     "originalSha256": "129ce25cce55caccf2a19bdf10f73d6d5f099922bab4c3e11ddfa18248a31cfe",
     "sha256": "7d8046908acfc047e28d48b5ecdb7c7b7832386509a42dc2a2040dcd365a2a6d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-rotation-six": {
     "file": "img/captures/8a0e2a99a/dec16-rotation-six-7d8416b02133.webp",
@@ -375,7 +375,7 @@
     "originalSha256": "7d8416b02133305b9b51d65852c08ae40fe961fafd7532fad7fc3d043143f12f",
     "sha256": "decda88192079b5807b2940b1be01b4cde79059275dc1c7e82a98d5d020d83bc",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-rotation-nine": {
     "file": "img/captures/8a0e2a99a/dec16-rotation-nine-d33073deeded.webp",
@@ -389,7 +389,7 @@
     "originalSha256": "d33073deededed329872ef5ba91c213cd92dc511c9c5cdd821eb5b4c21d37091",
     "sha256": "b388be22a0ba6732fb95a97ff5c32c5940eeea3caddaf276f5ddab24aa67cea4",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-fixed-teams": {
     "file": "img/captures/8a0e2a99a/dec16-fixed-teams-e917d1d075d9.webp",
@@ -403,7 +403,7 @@
     "originalSha256": "e917d1d075d92a5ff4e3fc65617f4d9fc5896ddeee061ad8b247c137227109f5",
     "sha256": "323a111eb1ca458a016d61fe257250a3f3201d3ac09f86c4eeb6c223d7c2122f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "play-team": {
     "file": "img/captures/8a0e2a99a/play-team-356d01abd9e0.webp",
@@ -417,7 +417,7 @@
     "originalSha256": "356d01abd9e076ab3453de764718e0c4aeeed88ccf02e216b30ab633c8e46d50",
     "sha256": "6f67dca52b0ba8cf4e753ade0cf2c4669862df4d9b2207f269fbddd5a31311f7",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-rotation-start": {
     "file": "img/captures/8a0e2a99a/dec16-rotation-start-36a554ec5601.webp",
@@ -431,7 +431,7 @@
     "originalSha256": "36a554ec5601aeec7069dc34ed02ac2f46953fcb2cc59f8c8c3b268afc6d71f8",
     "sha256": "03f9e26951a484a5b144a14acff624a0752afe1473c999e33783345955044d8b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec17-saved-week": {
     "file": "img/captures/8a0e2a99a/dec17-saved-week-1d545d87d15c.webp",
@@ -445,7 +445,7 @@
     "originalSha256": "1d545d87d15cf7a3f12462cf52687a75ca39d7d7d45e61560fe318cf47f2337e",
     "sha256": "230adc1a17cd645e3a7c7714c61ef0a2b149f11bce7091820d44e5270e517141",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec17-this-week": {
     "file": "img/captures/8a0e2a99a/dec17-this-week-94fa567194b8.webp",
@@ -459,7 +459,7 @@
     "originalSha256": "94fa567194b8d3fd5bec492bd090ab3566f480ab4b42b6bc1a5ea10b9d750f60",
     "sha256": "e6901614589ea952638db4e16facd48bf393c8a933756e676d69d07d23428408",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec17-friday": {
     "file": "img/captures/8a0e2a99a/dec17-friday-a05cacf919c3.webp",
@@ -473,7 +473,7 @@
     "originalSha256": "a05cacf919c3ed83bcc40d2d36bc150d19c059aedbde0d230905ca1f110806d0",
     "sha256": "9dcce196e96fa1239f5d99b3261a81893d9415d84a8c39e425447e6ba84ccd41",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-calendar-league": {
     "file": "img/captures/8a0e2a99a/dec15-calendar-league-919be4e0ce04.webp",
@@ -487,7 +487,7 @@
     "originalSha256": "919be4e0ce0471ba867b2d25a6a739b149a0029f223d41be64fc89d952ad730d",
     "sha256": "22257f9a41b7249c54d83556f336b180be9c297331542c960ddde79036ea02f8",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-week-league": {
     "file": "img/captures/8a0e2a99a/dec15-week-league-b1da042192a2.webp",
@@ -501,7 +501,7 @@
     "originalSha256": "b1da042192a2fe14bfe977d37e36fa067a43cf112b14cc361eaa5bbb77138a3e",
     "sha256": "e50ce66a33ca9c9b555ba8a4a6c1b592944420e9884f1e880d99ce1b0109f737",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-weekdays-league": {
     "file": "img/captures/8a0e2a99a/dec15-weekdays-league-5e617cdc14a3.webp",
@@ -515,7 +515,7 @@
     "originalSha256": "5e617cdc14a3d38385ba96bfe1a72cebe2323ef063a65b5a0e908fff5fcb1f38",
     "sha256": "c4f61e8decfea1a2ed9de036c5b915b861c0088912051d2e14228d17a2730ff8",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-first-start-league": {
     "file": "img/captures/8a0e2a99a/dec15-first-start-league-d9d0004dbf03.webp",
@@ -529,7 +529,7 @@
     "originalSha256": "d9d0004dbf03fe3eaced237874b30ddbe46aa105537125b833c8952a06bb5ade",
     "sha256": "9e17d201b005ff00929eadd4f9f6a5ce4968c06c86d24482a33a97631509c967",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "quarter-latest": {
     "file": "img/captures/8a0e2a99a/quarter-latest-3a25d1417b28.webp",
@@ -543,7 +543,7 @@
     "originalSha256": "3a25d1417b2881eb40fddb0650bc31760282cdaf87aefa179585a8883645fe3c",
     "sha256": "ee6f1ff9bf698029e854bc5f2f9d4027b9265f6247a52fe1815b1e532f1d45e5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "quarter-overlap": {
     "file": "img/captures/8a0e2a99a/quarter-overlap-9b3292a9a143.webp",
@@ -557,7 +557,7 @@
     "originalSha256": "9b3292a9a1439def807b3a166f3ecc5ea001ecfb15d425c6e97ebb95f498761d",
     "sha256": "ff3f390b8e131c634f020287bb013ab746acd891ee91fc3de78e21287d11c01f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "quarter-web": {
     "file": "img/captures/615a368c1/quarter-web-0e17a7ba1492.webp",
@@ -585,7 +585,7 @@
     "originalSha256": "01a15cbf07398b744e14631890d054d96b3305dfcfc968f0d61868e45ceec191",
     "sha256": "8c0d8a1e64a6d34c2f2ba859c68a62cf36df4c34355aa38a06afb055f2a15fe1",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-second-range-league": {
     "file": "img/captures/8a0e2a99a/dec15-second-range-league-9c6228213c18.webp",
@@ -599,7 +599,7 @@
     "originalSha256": "9c6228213c18d969eb0beef92ac94d0990ea964f4c64f7702adba7b9b4d266aa",
     "sha256": "662da1ee37567e5fee1220b01b58c0bef2d99a2bd31f9da70794ced5487c0a0d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-split-league": {
     "file": "img/captures/8a0e2a99a/dec15-split-league-d27297fddb7d.webp",
@@ -613,7 +613,7 @@
     "originalSha256": "d27297fddb7d8de9a2b153b0c98f442dc10bf2ee3b977c18a6b6025c47ee62ed",
     "sha256": "f5dcdb40a36f7c11e2504a3657ee33f97c98cf28358e9ad82f9b6f015dbfdd78",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-adjust-league": {
     "file": "img/captures/a17f88374/dec15-adjust-league-6200d640f9cd.webp",
@@ -669,7 +669,7 @@
     "originalSha256": "005691d0ca55a74cb23ddf134dcad15a80229c23d7074afac9131a995b0c9c1d",
     "sha256": "96dadea61566a31b0bf94fecc27893e58b91b9eeabe38c245eaf72cb042eda6b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-date-detail-league": {
     "file": "img/captures/a17f88374/dec15-date-detail-league-64e7e5c5aba7.webp",
@@ -697,7 +697,7 @@
     "originalSha256": "a75fe9f163923ced520ca61de5fe9f51cef5401c2284492f8e45bae84869c8ca",
     "sha256": "0a9fb6ee4dccbb4fe5cddf3f2dcff6e5ebcb727115e371079bdcc810ca850769",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-exact-league": {
     "file": "img/captures/8a0e2a99a/dec15-exact-league-5b0bf86fe4d6.webp",
@@ -711,7 +711,7 @@
     "originalSha256": "5b0bf86fe4d6505b799cc2bbc7e593dd26120877969d79c1347d39694f43ae56",
     "sha256": "84f77f35a351b7e207ddb88cf844abb96315f93de0898c26685d0de3e8eccc5c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-date-saved-league": {
     "file": "img/captures/3e81f558f/dec15-date-saved-league-2ff8eda781e6.webp",
@@ -767,7 +767,7 @@
     "originalSha256": "f97c8ac83cac2de1b607343fee6ab51041c6a6f2f5d1ba7ec9dc721a405c208a",
     "sha256": "1f37d678164021e4bfcd4e6a97b79d6c7fa149cf11bbb96fac608914c42bbfbf",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-play-again-league": {
     "file": "img/captures/8a0e2a99a/dec15-play-again-league-a60c61015ac3.webp",
@@ -781,7 +781,7 @@
     "originalSha256": "a60c61015ac3f9d1638f18c972c77177c50e6485019d70ccf5d8d081c1c16b93",
     "sha256": "d62d1b7f0ce174bbd7298815c34678e93fde2e8489084c71a44f267c45c75c98",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-match-details": {
     "file": "img/captures/b0c5df774/dec15-match-details-5aa6bf476027.webp",
@@ -809,7 +809,7 @@
     "originalSha256": "ea8eb27aee38688ca271f15ecc3591d31ff42068208a89cae7fc1305ba89daa8",
     "sha256": "197483b9710331598d509f8907f22c34f846a464442446a158c1da98f7e724cc",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-scores": {
     "file": "img/captures/3e81f558f/dec15-scores-81769fe4aba7.webp",
@@ -826,74 +826,74 @@
     "review": "accepted"
   },
   "dec15-next-game": {
-    "file": "img/captures/8a0e2a99a/dec15-next-game-73c5ac223f98.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec15-next-game-73c5ac223f98-516.webp",
-    "thumbnailSha256": "6b8adc52ad23821d8ea8748e512061783ba15413acfc3323eaba4f82c740614e",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec15-next-game-671e42f6f78d.webp",
+    "thumbnail": "img/captures/3e81f558f/dec15-next-game-671e42f6f78d-516.webp",
+    "thumbnailSha256": "be08db56e996a771687b0802549ac5a7dbba28d0c6682b300bb7ced9b29909c6",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Score a rotation",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:35:16.000Z",
+    "capturedAt": "2026-12-22T19:18:20.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "73c5ac223f98c014f9b81636f679aaa51fe5ad71f30bf37319533f4d9408e78e",
-    "sha256": "e26297fa1a227d5daed0ab138b563f2f3c996245201784e75cc5d5ad49bce724",
+    "originalSha256": "671e42f6f78da07eee3650b0d275006d117420eb377ee49a1b2476849131ec80",
+    "sha256": "949cc8b14af046ec87285d8973187929780f29220d9f115608388f63a4eab426",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-send": {
-    "file": "img/captures/8a0e2a99a/dec15-send-072b303fe2ff.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec15-send-072b303fe2ff-516.webp",
-    "thumbnailSha256": "8c37981d67bd09025bba8eab3fdcf40345c2207dc627c3075183632473ced0d2",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec15-send-884abca4a7d5.webp",
+    "thumbnail": "img/captures/3e81f558f/dec15-send-884abca4a7d5-516.webp",
+    "thumbnailSha256": "bc5ce6ebd17cb1ef038a1753c7202c61420cd56e57d4d8d351fc013b1f8fda7c",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Score a rotation",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:35:18.000Z",
+    "capturedAt": "2026-12-22T19:18:36.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "072b303fe2ff0a529fda16690f367a4ac7bcce639d00c9524b29ece7f9379da3",
-    "sha256": "e0c393dc37825b24d16922bf24cf76f1aa73a95f9e5097957dca5c9c750ea12b",
+    "originalSha256": "884abca4a7d5eb39767a78e26a755a70f996a074ceac1af7e2a156d339cac233",
+    "sha256": "b44843601c497f4b4cda509592d8ce38b3be436ebe87a74c012e62237b9a5a98",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-sent": {
-    "file": "img/captures/8a0e2a99a/dec15-sent-072b303fe2ff.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec15-sent-072b303fe2ff-516.webp",
-    "thumbnailSha256": "8c37981d67bd09025bba8eab3fdcf40345c2207dc627c3075183632473ced0d2",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec15-sent-cb6f1e2aa4b0.webp",
+    "thumbnail": "img/captures/3e81f558f/dec15-sent-cb6f1e2aa4b0-516.webp",
+    "thumbnailSha256": "f91b987f807c7500a1269c161ddd76ca9b89e07f90986544bdbe104adf5b0e38",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Score a rotation",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:35:20.000Z",
+    "capturedAt": "2026-12-22T19:18:38.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "072b303fe2ff0a529fda16690f367a4ac7bcce639d00c9524b29ece7f9379da3",
-    "sha256": "e0c393dc37825b24d16922bf24cf76f1aa73a95f9e5097957dca5c9c750ea12b",
+    "originalSha256": "cb6f1e2aa4b03451b5acf2a8474c51417a5e5c6fb0383c41c9491aad28950244",
+    "sha256": "bb655ce5fbd6e19acf96b1b12ae986f662ab81964a405466b602c51d3f5b37fe",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-193-ending": {
-    "file": "img/captures/8a0e2a99a/dec18-193-ending-072b303fe2ff.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec18-193-ending-072b303fe2ff-516.webp",
-    "thumbnailSha256": "8c37981d67bd09025bba8eab3fdcf40345c2207dc627c3075183632473ced0d2",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec18-193-ending-8f5a545cbbba.webp",
+    "thumbnail": "img/captures/3e81f558f/dec18-193-ending-8f5a545cbbba-516.webp",
+    "thumbnailSha256": "84d7053ea286762b9418ee0b36e0224b5ff053642e1feda2cf09fd8c7f129c7a",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Score a rotation",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:35:25.000Z",
+    "capturedAt": "2026-12-22T19:21:19.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "072b303fe2ff0a529fda16690f367a4ac7bcce639d00c9524b29ece7f9379da3",
-    "sha256": "e0c393dc37825b24d16922bf24cf76f1aa73a95f9e5097957dca5c9c750ea12b",
+    "originalSha256": "8f5a545cbbba6136374605b1d9eff9c76bd2c33e16db63d0783f746c29f742c0",
+    "sha256": "6caea5bc47e3a2825a7a75168dfca188198b75e62c64dd69d24dd94a9dd1d0e6",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-193-stopped": {
-    "file": "img/captures/8a0e2a99a/dec18-193-stopped-072b303fe2ff.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec18-193-stopped-072b303fe2ff-516.webp",
-    "thumbnailSha256": "8c37981d67bd09025bba8eab3fdcf40345c2207dc627c3075183632473ced0d2",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec18-193-stopped-4170f1e0cf43.webp",
+    "thumbnail": "img/captures/3e81f558f/dec18-193-stopped-4170f1e0cf43-516.webp",
+    "thumbnailSha256": "c56b29b6c2761018da497f6a817e000fe930842854dd2e0adfeaa814f49db9f0",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Score a rotation",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:35:27.000Z",
+    "capturedAt": "2026-12-22T19:21:21.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "072b303fe2ff0a529fda16690f367a4ac7bcce639d00c9524b29ece7f9379da3",
-    "sha256": "e0c393dc37825b24d16922bf24cf76f1aa73a95f9e5097957dca5c9c750ea12b",
+    "originalSha256": "4170f1e0cf43fcf3818b3f532e4aab0e9a587b31326b84e01fdb816edb417860",
+    "sha256": "50bccc9f839244c3a19ca11a01e259d7e6deca0cca3c68ce8954c10e7c00d5bb",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-pending": {
     "file": "img/captures/8a0e2a99a/dec15-pending-5e2ea52b101e.webp",
@@ -907,21 +907,21 @@
     "originalSha256": "5e2ea52b101eac7fa158592e0eb24e6579e3189212715769edaf02f1f94588d3",
     "sha256": "a579effba922ac49ccf246004ff663e958e902585ae3b27b3799efe3a4a6a242",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-score-sent": {
-    "file": "img/captures/8a0e2a99a/dec15-score-sent-fe03ceddb120.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec15-score-sent-fe03ceddb120-516.webp",
-    "thumbnailSha256": "6d61aadc42ac05dc5703b9e46078b61bb72362ddac87507db071379f08e4d163",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec15-score-sent-b8e1d1d27c83.webp",
+    "thumbnail": "img/captures/3e81f558f/dec15-score-sent-b8e1d1d27c83-516.webp",
+    "thumbnailSha256": "f7f02d2be71acf57e44568811eb4f813b808d2e0cd788a69e72eda34a9877c21",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "My matches",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:35:34.000Z",
+    "capturedAt": "2026-12-22T19:28:22.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "fe03ceddb120e4ce693334e1b040e1805fd1495cd9a70f91fb7aa6ea2a9e4118",
-    "sha256": "2ad31ad2f80254949e7e7857543fab27beb7a2e1f5c1a557995a9b45352fb6a6",
+    "originalSha256": "b8e1d1d27c839b490588f15142cb148720a2fd966149fa3f80f099d089de41ed",
+    "sha256": "d57502e689f8fbf3e5d3e0f1302e065fdd100f60dbe66de81bda3a5b5a9b7d73",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-singles-next-game": {
     "file": "img/captures/8a0e2a99a/nov10-singles-next-game-18687d15b2e1.webp",
@@ -935,7 +935,7 @@
     "originalSha256": "18687d15b2e18bc6a46be20c6cafc1f21d2a75b136ea4132288653ff72b06fbd",
     "sha256": "dde168fc38f4ee11d6d9f6006a6ea589ee53426edcc125ac4d9be40d4b0f2747",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-197-players": {
     "file": "img/captures/8a0e2a99a/dec18-197-players-c47a01fd3641.webp",
@@ -949,7 +949,7 @@
     "originalSha256": "c47a01fd3641e99a4c62f42938df59343eda21f8b335cb18287002ebc3ba949b",
     "sha256": "5951098f937ca62a8363230400be51236641064b690a8d00900f90087a4b5e1e",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-share-history": {
     "file": "img/captures/8a0e2a99a/dec15-share-history-9a3dc6497863.webp",
@@ -963,7 +963,7 @@
     "originalSha256": "9a3dc6497863b1ea88cc9bab9214f50a23376f72e3cbc5a3198266f7f9e990fd",
     "sha256": "6cbb29b879586256a8a492626fdb61cdd0b71217f13a013384b3cdc786395763",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-public-history": {
     "file": "img/captures/615a368c1/dec15-public-history-49297272ef02.webp",
@@ -991,7 +991,7 @@
     "originalSha256": "fa10398f4c6a59942102da7c7461fd3f1aa861b25890399d4847cfde0dddfa34",
     "sha256": "7879a488a36f58ce0f424d3a7a2060aa41f3b8d73ed07de496529891a3370867",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-profile-options": {
     "file": "img/captures/8a0e2a99a/dec15-profile-options-96765e39db5e.webp",
@@ -1005,7 +1005,7 @@
     "originalSha256": "96765e39db5e13f1826ebecd13af055e32dbec54452dc78882f06db8e659903c",
     "sha256": "6f6203ac1cf505d2d90b6ed5083c3e0fba42261945bb75362845fab456f25930",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-history-player": {
     "file": "img/captures/8a0e2a99a/dec18-history-player-c347830e71bd.webp",
@@ -1019,7 +1019,7 @@
     "originalSha256": "c347830e71bdf0d1a078397537b5ef5ee808f58307fa913f56f5a1f66f782b0c",
     "sha256": "a5ea6dcc09d461e890efa00417b14bd95292821fc14761937d119ae63ec2fc09",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-share-stats": {
     "file": "img/captures/8a0e2a99a/dec15-share-stats-3a1bea4c2bc4.webp",
@@ -1033,7 +1033,7 @@
     "originalSha256": "3a1bea4c2bc4e431b7fc4869df776eea76e2d4d1bebdcdb791a1b0c16ad1a71c",
     "sha256": "5123ff660d0f7403b63cafcc178998392aab405bc8f7b9fef5e259ea61e7721d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-jamie-history": {
     "file": "img/captures/8a0e2a99a/dec15-jamie-history-cee90e678fac.webp",
@@ -1047,7 +1047,7 @@
     "originalSha256": "cee90e678facbd8db7cc5e8ec061f8aafd3c37a2a02ff26b66dca4ff061fdf38",
     "sha256": "7b373563f3fb967f9db696d0ac9ede85b429833f766a93c3ef6ef3e810a497de",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-share-pending": {
     "file": "img/captures/8a0e2a99a/dec15-share-pending-fe03ceddb120.webp",
@@ -1061,7 +1061,7 @@
     "originalSha256": "fe03ceddb120e4ce693334e1b040e1805fd1495cd9a70f91fb7aa6ea2a9e4118",
     "sha256": "2ad31ad2f80254949e7e7857543fab27beb7a2e1f5c1a557995a9b45352fb6a6",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-public-pending": {
     "file": "img/captures/615a368c1/dec15-public-pending-1776c6400123.webp",
@@ -1117,21 +1117,21 @@
     "originalSha256": "b77ae04111881534ff241f00465eb7310ca65fab0fcb8704a4a5a0f3abfc2d03",
     "sha256": "394b36073d00624053373529126cc24ac0a0162bb525b46062b8920ca84d3519",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-venue": {
-    "file": "img/captures/8a0e2a99a/dec15-venue-15af7dc9c2d4.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec15-venue-15af7dc9c2d4-516.webp",
-    "thumbnailSha256": "56f70dc9ef690d0216f8d4d7aade043806cba01083f4693316564c5e446ffcbc",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec15-venue-05ce5f399c57.webp",
+    "thumbnail": "img/captures/3e81f558f/dec15-venue-05ce5f399c57-516.webp",
+    "thumbnailSha256": "e8bb72e2f304aaddead329f97fe619184e3daef0e2117904c82623f05906d2b0",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Club and Friends standings",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:36:09.000Z",
+    "capturedAt": "2026-12-22T19:17:33.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "15af7dc9c2d482b1406e1cd9c92df1dc40b45e600086c6f56b215ced660ecb08",
-    "sha256": "3cca3438417561372deff026863997acb39d40c6808f799aaa1e7c58cb21a5f0",
+    "originalSha256": "05ce5f399c57601e5a16bee324a5f0c7c9b8b31d1b6bdb3652933392b0c41e7d",
+    "sha256": "417f0e50bf8ef38e809f69211b189b58b9673e6c57f70d67cdf0a1b9917d46ce",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-season-games": {
     "file": "img/captures/8a0e2a99a/dec15-season-games-9cc31c95be1e.webp",
@@ -1145,7 +1145,7 @@
     "originalSha256": "9cc31c95be1e629990779b6d09b5ccdd32c3a9757c960b34f14464d9727d53d6",
     "sha256": "8c8f6e74b57bbb9049325663c03db3030df967bc0e4eb2385c5245d528bf69c8",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-75-route-math": {
     "file": "img/captures/8a0e2a99a/dec18-75-route-math-66b3e8dddf5e.webp",
@@ -1159,7 +1159,7 @@
     "originalSha256": "66b3e8dddf5ea99c3e0358aa02f41edb77317b12de27d545eef5df12edcd8736",
     "sha256": "abb5da8adcd1d77bbd73ccf69ffc87a12dad89cce8d5d849bab1c40b8551a9d6",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-friends": {
     "file": "img/captures/3e81f558f/dec15-friends-12ae9bd8c899.webp",
@@ -1257,7 +1257,7 @@
     "originalSha256": "e8784c9e88c6183ebdc89155cdcfe0edfff39860e6e05b1e5913bead80f46768",
     "sha256": "836598fd962d7b60089b5593e2c15e14592d9986bcbd3a63881fff96f7765f6a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec11-first-match": {
     "file": "img/captures/8a0e2a99a/dec11-first-match-262d05f6ad5d.webp",
@@ -1271,7 +1271,7 @@
     "originalSha256": "262d05f6ad5dc27499944602a708df4dfa587099f27674e03a704d2801f76750",
     "sha256": "88ca28d180826929475b773ce0d7762f43e9c6b568de4555919e7aba79697039",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec11-first-plan": {
     "file": "img/captures/8a0e2a99a/dec11-first-plan-f86b89f677d4.webp",
@@ -1285,7 +1285,7 @@
     "originalSha256": "f86b89f677d4e0acea676816ad4acda03041a6c937c9a9b080a0054eccafd796",
     "sha256": "85a77c3bdcb73a8ad3212f11557bec16ede50668ce2d1cb6250fd9d851c11445",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec11-first-chat": {
     "file": "img/captures/a17f88374/dec11-first-chat-928b8189cd7e.webp",
@@ -1313,7 +1313,7 @@
     "originalSha256": "79a8b8cdc20a9ac2bab5e2a9e289aa0f39e81f41d5e1d9e0f6ce0ca4584bf6db",
     "sha256": "04e6e424911daed0e4155cec49f3cbfd5de9bf412f36c03ef07c3d3f63b6469b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec11-first-sent": {
     "file": "img/captures/8a0e2a99a/dec11-first-sent-8e5c350fc826.webp",
@@ -1327,7 +1327,7 @@
     "originalSha256": "8e5c350fc8261bdf932b8b0c07356635ee9383ee8bc0fe170b298e37452fcfed",
     "sha256": "0c0590f43d917db4ab941606fda1c3f6e1c6c08ee34f33efff7b55a28e87acde",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-celebration": {
     "file": "img/captures/3e81f558f/dec15-celebration-df0d260c7e6a.webp",
@@ -1355,7 +1355,7 @@
     "originalSha256": "32259c7ce4ce890b66fcdb6ff47afa2b1b930b249b11f6c5fcd142749989c977",
     "sha256": "f80525f613b0c65cff74cec450e98f902a44c25b6dc17dc4ee0dc08746f2b250",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-open-a-league-invitation": {
     "file": "img/captures/8a0e2a99a/dec18-open-a-league-invitation-e5e8221770a8.webp",
@@ -1369,7 +1369,7 @@
     "originalSha256": "e5e8221770a8c2b86a2eccf0fa60e4604c52a0376da47c410ee73ad79b46fd45",
     "sha256": "8a0f2b05039a7f6f8f984c62c0fe47b6d21483631f70268a9329dbae306685ed",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-replace-an-expired-invitation": {
     "file": "img/captures/8a0e2a99a/dec18-replace-an-expired-invitation-a9802b9a2730.webp",
@@ -1383,7 +1383,7 @@
     "originalSha256": "a9802b9a2730e94bc523fca9243aab409f91be4f3f6d8b9d23a5535ed0c8976c",
     "sha256": "5367d4773a0510482ee396f45d49a24715b4d73be28926622e9d41213dee4188",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-already-in-the-league": {
     "file": "img/captures/a17f88374/dec18-already-in-the-league-b0eec0519cd3.webp",
@@ -1512,18 +1512,18 @@
     "review": "accepted"
   },
   "dec15-setup-times-league": {
-    "file": "img/captures/8a0e2a99a/dec15-setup-times-league-2b2bd08af7df.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec15-setup-times-league-2b2bd08af7df-516.webp",
-    "thumbnailSha256": "dc285946412d09783d0e745213418cb91fb78dbb17c0db4c376700866621bb46",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/b0c5df774/dec15-setup-times-league-ad9f8235f4bd.webp",
+    "thumbnail": "img/captures/b0c5df774/dec15-setup-times-league-ad9f8235f4bd-516.webp",
+    "thumbnailSha256": "9705a951cf01e00876e46453aad549a193f6ecfe36b0fbf022f5638236ffeab7",
+    "sourceHead": "b0c5df774c2e8a10dd9b5f82859fcfeef939a1a6",
     "stage": "Join Circuit League",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:37:49.000Z",
+    "capturedAt": "2026-12-22T08:57:09.000-06:00",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "2b2bd08af7df74aa1090045535105021b09237bba802e256306495855931bcd4",
-    "sha256": "2f739b3bda04ed871fb19dedb3dfd991541999c45b12085cdbe6dcb6994b632b",
+    "originalSha256": "ad9f8235f4bd09575c3ff498dfa34cd781c450a39049625f752e193e89eb7d95",
+    "sha256": "5550ccdd55a7d78c8d03579e4c138dbf3703bd5d8c405b8574e0ba9acb405613",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-setup-days-league": {
     "file": "img/captures/a17f88374/dec15-setup-days-league-3df4fe463bcb.webp",
@@ -1551,7 +1551,7 @@
     "originalSha256": "6dbcc6e24d761f0ceb8c0cf64decf47f83a0f129ffefbbea7f5a3379c5b4e365",
     "sha256": "18250dfab5232d8a5d5f5eca944b54fd25580f73aabbebdea337618a3f8d0a89",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-release-league": {
     "file": "img/captures/8a0e2a99a/dec15-release-league-4dbdab2082bc.webp",
@@ -1565,7 +1565,7 @@
     "originalSha256": "4dbdab2082bc856ddca0851219b41a52a9a7fcac2bda0277b40889fe2927dca0",
     "sha256": "cfbcc11c2be94df4a20606e675807a612240a1b82c220a4a5a5f5a36172b78d4",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-joined-league": {
     "file": "img/captures/8a0e2a99a/dec15-joined-league-44f447556d06.webp",
@@ -1579,7 +1579,7 @@
     "originalSha256": "44f447556d060da387cdac3d0fdf415acc661da56755a9dd185f4174cec5eebb",
     "sha256": "92d8d6f44f2a2b3e485e51aac4eda79340fb396f38a2537046b8c39d075633f9",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-repeating-league": {
     "file": "img/captures/8a0e2a99a/dec15-repeating-league-03f9fefc8ce0.webp",
@@ -1593,7 +1593,7 @@
     "originalSha256": "03f9fefc8ce0ad3554818795c9e2bb15529e2223742289cef768f6b8a3ae6111",
     "sha256": "c96fac96266598c8f034360cd7fbfd6ec2e7cc11b2e18847edcfee45bfc19db3",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-saved-times": {
     "file": "img/captures/8a0e2a99a/dec15-saved-times-7bb4dfdce685.webp",
@@ -1607,7 +1607,7 @@
     "originalSha256": "7bb4dfdce685e05703891e202b856b2fab690e3e103702cb74bbee42a56cb48a",
     "sha256": "90f14817e6cd0884b1b10744b31930faeae50a738bbba424bace7a771b519381",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-tuesday-hours": {
     "file": "img/captures/8a0e2a99a/dec15-tuesday-hours-0891a6687c0a.webp",
@@ -1621,7 +1621,7 @@
     "originalSha256": "0891a6687c0aa9f81b8286a699d77d314d93405c6793a755cb2594af682cb6fb",
     "sha256": "aa969a33f1287623a280ea205ea67bfbf3e65f40e5a3cac5a16d805ecb918a36",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-add-time-on-one-date": {
     "file": "img/captures/a17f88374/dec18-add-time-on-one-date-21cbfe400cee.webp",
@@ -1663,7 +1663,7 @@
     "originalSha256": "b86fabc3eef851a9c07b95f49e23c26cd3b5873848ee72960b0816671de53cfb",
     "sha256": "b1d8e80d88b7f456549a4217a5c45e777d1b0db3f31bdf1e51d1b74a4385c658",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov17-search-details-lower": {
     "file": "img/captures/b0c5df774/nov17-search-details-lower-507b42a48e9b.webp",
@@ -1691,7 +1691,7 @@
     "originalSha256": "f58a8c9fe9ee85f5bf0900cd157fcd0dcbac9515271942bbfd68f2a93cf3ec87",
     "sha256": "867544fc6cedc0c828f486d62b248560248baef56183828816d04ae8bcc10622",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec13-dupr-this-week": {
     "file": "img/captures/8a0e2a99a/dec13-dupr-this-week-b4108cbc34f0.webp",
@@ -1705,21 +1705,21 @@
     "originalSha256": "b4108cbc34f0fbbaf5b0e670ea7933e303476ad6c068cd4875a1158bd9379471",
     "sha256": "4ccf17676955bf5b96f633988c1e706057cfd2cce8e87c6b8b40093e4b92aa7f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec05-widen-needs-you": {
-    "file": "img/captures/8a0e2a99a/dec05-widen-needs-you-3e9e72a53d89.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec05-widen-needs-you-3e9e72a53d89-516.webp",
-    "thumbnailSha256": "4044cf29f534f291c82d0d34f442be3c91ab67cbf2ecd4560b3e38c63cee3e55",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec05-widen-needs-you-3b10958b5e47.webp",
+    "thumbnail": "img/captures/3e81f558f/dec05-widen-needs-you-3b10958b5e47-516.webp",
+    "thumbnailSha256": "31d02f829d584348fc6e154e6f75a7e751c5d781e88536e8d1ea0f6bf9dff44b",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Manage matchmaking",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:38:31.000Z",
+    "capturedAt": "2026-12-22T18:59:32.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "3e9e72a53d895e5225fc71d61904c07a2ca8b6a88c83af48e73019589af6b533",
-    "sha256": "3edba2ae1daf43ba75c33adbfbba90b9041842182cba5afdb223135f02c44eaf",
+    "originalSha256": "3b10958b5e478eaafe3013e81033e325041d5feabf6ddf2765fa58ecd41b16dc",
+    "sha256": "3695317a47fe151a4f0745e92a1c792556668affbcf91b5321ba5651c0d5a6f8",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec05-widen-sheet": {
     "file": "img/captures/8a0e2a99a/dec05-widen-sheet-7c958930079a.webp",
@@ -1733,21 +1733,21 @@
     "originalSha256": "7c958930079aea7b220a0fe724bdf90e67decaadba6b555cde9990dbb8918d63",
     "sha256": "8ce1d3a5075de1df4d6733f6061d418a0cf9ea66a483095c79d12630d08aa9a9",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec13-dupr-needs-you": {
-    "file": "img/captures/8a0e2a99a/dec13-dupr-needs-you-729bd6669585.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec13-dupr-needs-you-729bd6669585-516.webp",
-    "thumbnailSha256": "169d527fdf1924d44e27a13ab837a100d96e3946b057b5daebf44d9dd9373c82",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec13-dupr-needs-you-f2ce6656908e.webp",
+    "thumbnail": "img/captures/3e81f558f/dec13-dupr-needs-you-f2ce6656908e-516.webp",
+    "thumbnailSha256": "d90400a175ef5cb688fb7dd04c5e29695788babcdb253442d25ed9f7e84ccea8",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Manage matchmaking",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:38:35.000Z",
+    "capturedAt": "2026-12-22T18:59:36.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "729bd666958553c6e9ed59ee4cf7e44aeeb24cf2dcf1e3401d68d452e0492dad",
-    "sha256": "3286a388609da4631c40b9a7190fa0d9bc371c543f9360a7050d8e95ae6ab747",
+    "originalSha256": "f2ce6656908eae80695ab561f3016c6aa95affd3740f22cb459178e5c474ac7d",
+    "sha256": "3efa9f2d2415ee6a52930cd0dba54b98f6ca8387766335f8915ba207939ae32b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec13-dupr-offer-sheet": {
     "file": "img/captures/8a0e2a99a/dec13-dupr-offer-sheet-09b7f970d69d.webp",
@@ -1761,7 +1761,7 @@
     "originalSha256": "09b7f970d69d9405f5ac18a1af21c426cd8b6577cfba736a4a91cc464c138257",
     "sha256": "8fbe2c04a558274fd9ff712d62d92b842574746b3685f80382864fe89b8f6743",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-notification-recovery": {
     "file": "img/captures/8a0e2a99a/nov10-notification-recovery-455b9e51d5b2.webp",
@@ -1775,7 +1775,7 @@
     "originalSha256": "455b9e51d5b219b48cfc635f924d0b6fe7a067b194930a568565da6d2b457e17",
     "sha256": "8e6e5a8d32e5c03fc112c4dcd8cdf349eedf788bb5ce69e97412eec067155f00",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-current-jade-search-restarted": {
     "file": "img/captures/8a0e2a99a/nov09-current-jade-search-restarted-cd7bc3feaa23.webp",
@@ -1789,7 +1789,7 @@
     "originalSha256": "cd7bc3feaa2363641a967c9660965bba37247b96d1a9f91b95385a1a3cb7378e",
     "sha256": "3f9fd7d2510b1ef82ccc51e9e8b2defc9bdcb7610ad3d01754dfb08e275bd923",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-one-week-suggestion": {
     "file": "img/captures/8a0e2a99a/nov10-one-week-suggestion-464cde6c8468.webp",
@@ -1803,7 +1803,7 @@
     "originalSha256": "464cde6c846866564f38cdc2cbe718d6844b76672ebe1cf42db287553281fc5b",
     "sha256": "322fd6068aeee3b7abf18cbb01bb71318433e70b163cbfa363c07ebf3cd7d77a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-casey-popular-times": {
     "file": "img/captures/3e81f558f/nov09-casey-popular-times-94a52b4cc3cc.webp",
@@ -1845,7 +1845,7 @@
     "originalSha256": "93b273e014153c605834d91dab8d60642265783371f7f1b2030ac4073a042632",
     "sha256": "5e1a7421508e13da042d93341fefbfb9c8ba67f3cffc741f2cdd9a54efd936f3",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-change-every-saturday": {
     "file": "img/captures/8a0e2a99a/dec18-change-every-saturday-d53551303b76.webp",
@@ -1859,7 +1859,7 @@
     "originalSha256": "d53551303b76131ee44c141c23b28a75ebbaf370a220c87b3a124f0c88f67faf",
     "sha256": "1cb52631b3170750933fb888b65c8386cde1c03d5d318a0483640a5bf241a42f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-know-when-usual-hours-return": {
     "file": "img/captures/8a0e2a99a/dec18-know-when-usual-hours-return-ddfe96373d00.webp",
@@ -1873,7 +1873,7 @@
     "originalSha256": "ddfe96373d00077cc2aaea7319fe496fffa729e04f91f32db7220a4235113574",
     "sha256": "7e87707450e96b1faa80c021c912355668ab01490e1b3db7135d79e75b1aba0d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-when-saved-times-change": {
     "file": "img/captures/a17f88374/dec18-when-saved-times-change-53f2ca71c466.webp",
@@ -1904,18 +1904,18 @@
     "review": "accepted"
   },
   "dec18-360-fail": {
-    "file": "img/captures/8a0e2a99a/dec18-360-fail-24a33d2f053b.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec18-360-fail-24a33d2f053b-516.webp",
-    "thumbnailSha256": "5c87cb36f25b9c98088f2f9363e8d6e75f99f698c384f1e4b7bc6f9c58ec9266",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec18-360-fail-4a76a349163e.webp",
+    "thumbnail": "img/captures/3e81f558f/dec18-360-fail-4a76a349163e-516.webp",
+    "thumbnailSha256": "834efd62dcf81a55cb0684499a5765c3d9171e09cf791fd736e67652c94ab192",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Change or reload starts",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:39:54.000Z",
+    "capturedAt": "2026-12-22T19:24:17.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Native component shown in isolation with simulated data.",
-    "originalSha256": "24a33d2f053beca5f83b2f0670b9582aca88cf8fe1ec36950b86beb4e631cca4",
-    "sha256": "8c785753ca132e41a050505a329af9b1ea453e46e608f975fbd6c5d8f151aae7",
+    "originalSha256": "4a76a349163e32b39fb941211869c967656aa2450a0c5c9409b71c1a044505b3",
+    "sha256": "4830347ba70991b85081fd8fcdc8840dfdc8f23ce23542d4958f34bd7af37d64",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-360-retry": {
     "file": "img/captures/8a0e2a99a/dec18-360-retry-24a33d2f053b.webp",
@@ -1929,7 +1929,7 @@
     "originalSha256": "24a33d2f053beca5f83b2f0670b9582aca88cf8fe1ec36950b86beb4e631cca4",
     "sha256": "8c785753ca132e41a050505a329af9b1ea453e46e608f975fbd6c5d8f151aae7",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-venue-list": {
     "file": "img/captures/3e81f558f/dec18-venue-list-4cb8aaa23d15.webp",
@@ -1957,7 +1957,7 @@
     "originalSha256": "83263ad0f1827ead54d9cc3b55eec0d63599715105caa1d7ab0a97bf2ed45681",
     "sha256": "9e13e16aa59a2dc8d6caee843686630372a781d6eff0c3f5b1c27f2ec3ffbaae",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-venue-3c-popular": {
     "file": "img/captures/8a0e2a99a/nov10-venue-3c-popular-6ca3b21d8663.webp",
@@ -1971,7 +1971,7 @@
     "originalSha256": "6ca3b21d86637cba15af902052000db30aeb2ce7a4585d64a0d884d861f23ab0",
     "sha256": "cc592fbfacc3728adf861936442afcdf0e960322cec5d584ac1e8e0840ba9f10",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-choose-where-circuit-can-book": {
     "file": "img/captures/8a0e2a99a/dec18-choose-where-circuit-can-book-367a754d7fbb.webp",
@@ -1985,7 +1985,7 @@
     "originalSha256": "367a754d7fbbc9a377432b42b66ff3b0302f7dd5ae17945f0e284c5d621f38c5",
     "sha256": "80e0cfea9fcb73d5510c2d2a5e6accbac16bd1f00c8f1ac777caf1b249cb5590",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-review-nearby-suggestions": {
     "file": "img/captures/8a0e2a99a/dec18-review-nearby-suggestions-d37aa5d9afd4.webp",
@@ -1999,7 +1999,7 @@
     "originalSha256": "d37aa5d9afd482ec743e752e666d84ae8bb8a000079d4c678b25e3b73b128224",
     "sha256": "23ccb6e711e04b87e2b0dcb98148796f3ad84c56e34c3cd3a214a7ce8cce3a4d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-replace-the-last-playable-venue": {
     "file": "img/captures/3e81f558f/dec18-replace-the-last-playable-venue-37d00dccc2e4.webp",
@@ -2058,18 +2058,18 @@
     "review": "accepted"
   },
   "dec05-venue-suggest": {
-    "file": "img/captures/8a0e2a99a/dec05-venue-suggest-a82ef9a3c834.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec05-venue-suggest-a82ef9a3c834-516.webp",
-    "thumbnailSha256": "34a818a2ebe163f1d075ba4cfa61118e1400f4aecc9e808987a9093958f76765",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec05-venue-suggest-7a2bdf229392.webp",
+    "thumbnail": "img/captures/3e81f558f/dec05-venue-suggest-7a2bdf229392-516.webp",
+    "thumbnailSha256": "066c15c782d78d9e86cd926661171ef3e00ef9422f2f641f45fc2919e54fc5a3",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Courts and activity",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:40:51.000Z",
+    "capturedAt": "2026-12-22T19:27:55.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Native component shown in isolation with simulated data.",
-    "originalSha256": "a82ef9a3c8349446f9a500852fed917ac3b699d3028f899d37a0bf4d51abce0a",
-    "sha256": "7f2d6ae1d991033ca06299d86239d3ce9bb98ab352daebecc43517bbb4804f49",
+    "originalSha256": "7a2bdf2293924562065ead091d7196d1388dd1e5ec160a3ad22dcffeeb2a5b98",
+    "sha256": "dde192c30381b53036ffef71cd8eca876376c8b0265913baf1f7efe664a14b2a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec05-venue-suggested": {
     "file": "img/captures/8a0e2a99a/dec05-venue-suggested-3a0e38cb262a.webp",
@@ -2083,7 +2083,7 @@
     "originalSha256": "3a0e38cb262a95309110304baf6acc14c54f137b0e3f33e0904826d2e4c95969",
     "sha256": "2ca38f25ee3a5fba6873a14dffe06e8fff552865de73f6e6a41fa82011327a7f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-riley-offer": {
     "file": "img/captures/8a0e2a99a/nov09-riley-offer-a5ee7a79102a.webp",
@@ -2097,21 +2097,21 @@
     "originalSha256": "a5ee7a79102aba55720479a4676fd00761704ba5a09e0b933c6dce376b508460",
     "sha256": "61637bc4c00a59afd13e14fa8f0879f865c97122dbf0a04d53945c899d2c206c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-riley-offer-players": {
-    "file": "img/captures/8a0e2a99a/nov09-riley-offer-players-5076fc84c28b.webp",
-    "thumbnail": "img/captures/8a0e2a99a/nov09-riley-offer-players-5076fc84c28b-516.webp",
-    "thumbnailSha256": "ab1e12d33654ab8c4251b5060a068f4b25b7454bf138687f99f45e8b8eb6b663",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/nov09-riley-offer-players-24007200e61a.webp",
+    "thumbnail": "img/captures/3e81f558f/nov09-riley-offer-players-24007200e61a-516.webp",
+    "thumbnailSha256": "6436f161774c87291530446c8c2fffd46b34002f22ca333d19e2b0d8312fec9c",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Match offers",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:41:25.000Z",
+    "capturedAt": "2026-12-22T19:17:46.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "5076fc84c28b33c7f7f4a7bceb25e5438951a4c532c970e83bcae7c85c5e6354",
-    "sha256": "29d49daf18997873f72e167b7d93b9d188414b1ca8b421057385fac499fa1d5e",
+    "originalSha256": "24007200e61a1861a7a0145cb3c8c5a31a09af663371eda46f2a44d389fb2d0c",
+    "sha256": "2e223068c03fd5decb6e168e19be8837dd98fae4889390e00723a9a48d1aca81",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-151-explain": {
     "file": "img/captures/8a0e2a99a/dec18-151-explain-d7b286791140.webp",
@@ -2125,7 +2125,7 @@
     "originalSha256": "d7b286791140f49494ca21d63b71b2c7313fc7b74a8320509a30208fd7d7f46c",
     "sha256": "0563fa2e75cbfda787c40f03a01fb0fbd513a4b9e6bb7405ce657003842d8a24",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-riley-offer-decline": {
     "file": "img/captures/8a0e2a99a/nov09-riley-offer-decline-f4ad26634f9f.webp",
@@ -2139,7 +2139,7 @@
     "originalSha256": "f4ad26634f9f3ffbce857d3fb8e9533d86ee2638220b7ee4bf054789c5a2f622",
     "sha256": "21cef7f4590cf03eaaf01df8dd19fa43fd98efde344cf9e1c5a353a2c28778a4",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "17-offer-accepted": {
     "file": "img/captures/8a0e2a99a/17-offer-accepted-1ed3ee4e66cf.webp",
@@ -2153,7 +2153,7 @@
     "originalSha256": "1ed3ee4e66cfee86c2349ddf74497bb27f742a7d711b97103853773cd30ed970",
     "sha256": "8b2a570fc78f72fa276ea7bff5fa920c930082ace039c58cc8be56e91bd3192f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-team-offer": {
     "file": "img/captures/8a0e2a99a/nov10-team-offer-32e4838c1fa4.webp",
@@ -2167,7 +2167,7 @@
     "originalSha256": "32e4838c1fa495302800a8ec93a7aeb7c149c8aec2bb39a584c66d1cac37202e",
     "sha256": "6e78614f3b5a97fbfbdd1655bacd6c442591d40515be81591144010c9a6075dc",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-team-offer-waiting": {
     "file": "img/captures/8a0e2a99a/nov10-team-offer-waiting-e3f9023d8702.webp",
@@ -2181,7 +2181,7 @@
     "originalSha256": "e3f9023d8702919090ac288a95da8db00e5af928f719dd6d69183b9129c0dfed",
     "sha256": "4c5a4c06835c147b84cf6022b37b7e7020b26b5e904a71292bf27a417ef28604",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec05-next-week-search-on": {
     "file": "img/captures/8a0e2a99a/dec05-next-week-search-on-a02c69b83422.webp",
@@ -2195,7 +2195,7 @@
     "originalSha256": "a02c69b83422c401f28fa247da4d28b4aee62f692a0ae6e199b9e6ae944416a0",
     "sha256": "62608298fbd2144dc6658fe53ce14c063abd19caccb5f07db9dc7fb08bfccabf",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-checkin-prompt": {
     "file": "img/captures/8a0e2a99a/nov10-checkin-prompt-ffdeb9a5e92b.webp",
@@ -2209,7 +2209,7 @@
     "originalSha256": "ffdeb9a5e92be52126f0ea9f1393d6348b3ecdc98fee505db022ce5985cd1f35",
     "sha256": "bb30030f1918dab78330ee38df642ff07b92be8ec4147883c283e23ebf85e78b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-pause-new-offers-for-the-week": {
     "file": "img/captures/8a0e2a99a/dec18-pause-new-offers-for-the-week-0a60c1bb3a2f.webp",
@@ -2223,7 +2223,7 @@
     "originalSha256": "0a60c1bb3a2f918bdb7f18be6bbd540315f4c58d8ed87d5c7fa643b109cfe71b",
     "sha256": "74861abf80db8a3a60a04bce3a818b26f81bfcc1bfc0d42a979f9ec944aa31d1",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-checkin-off": {
     "file": "img/captures/8a0e2a99a/nov10-checkin-off-a881fe9dc3f8.webp",
@@ -2237,7 +2237,7 @@
     "originalSha256": "a881fe9dc3f832abd29f0c2f9556532cbe05546e18e2cd383e875f5c3cbf10b2",
     "sha256": "b2f94e12a777c65a08c449d0088c213fe399076c9e7e73244b32a840c0a61f46",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-401-off": {
     "file": "img/captures/8a0e2a99a/dec18-401-off-5d8bca6f90f5.webp",
@@ -2251,7 +2251,7 @@
     "originalSha256": "5d8bca6f90f57af2e08db5477b70dd0f2c169178c17b5bb60884179721be547c",
     "sha256": "65d4060c47af6f3cdcd98968915b2f08239b986a300233b4b6604d0152bf640e",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-if-only-approximate-location-is-on": {
     "file": "img/captures/8a0e2a99a/dec18-if-only-approximate-location-is-on-358792363958.webp",
@@ -2265,7 +2265,7 @@
     "originalSha256": "358792363958bc92b9cb3948451ee937baed6e1c52db122ada3b0e60f37afde8",
     "sha256": "b9a3e899d1d5cc240132fe4d1eb7ff0f70e7baab3ad1c527056672bd6d077911",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-a-venue-without-a-pin": {
     "file": "img/captures/8a0e2a99a/dec18-a-venue-without-a-pin-7f7fa96c6e5c.webp",
@@ -2279,7 +2279,7 @@
     "originalSha256": "7f7fa96c6e5cea9c970f0c5af00402d6dc2b9467e05f748582eadec235d3eb2b",
     "sha256": "8145cc747c908ffe33186d745a181e38083688eb9ef42809e737c947eb098c38",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-wait-for-arrival-detection": {
     "file": "img/captures/8a0e2a99a/dec18-wait-for-arrival-detection-dbdbbae7296f.webp",
@@ -2293,7 +2293,7 @@
     "originalSha256": "dbdbbae7296f1b80934059f7fbb0e4fb75d712e6282b8e02082c73e0d266cd4c",
     "sha256": "c7ddf4d684f1e6635420726e71547554615af71a599f0205ed861c97873958fd",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-403-retry": {
     "file": "img/captures/8a0e2a99a/dec18-403-retry-1799078025dd.webp",
@@ -2307,7 +2307,7 @@
     "originalSha256": "1799078025ddd45d1e2bb75e92eb071a464007a52844fadb55d9c815608a16b1",
     "sha256": "ff61a68fe0d029475040bc622f8cebb6047f1a7ef345cb28ac94d81938655bc0",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-rotating-plan": {
     "file": "img/captures/8a0e2a99a/nov10-faa-rotating-plan-3dd241782f98.webp",
@@ -2321,7 +2321,7 @@
     "originalSha256": "3dd241782f9802ddd14f3b33598cb5a2278d65eb60c7f1453616c568a8c7ac32",
     "sha256": "d3378c2b422b64231503b0c195cf492fdb555d5e69ecf21ea86115333dac82b5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-rotating-lineups": {
     "file": "img/captures/8a0e2a99a/nov10-faa-rotating-lineups-98b0b1b7a4c3.webp",
@@ -2335,7 +2335,7 @@
     "originalSha256": "98b0b1b7a4c3beeb5df9362e8b971433fc56bd3be42711cff8088a4b4a8a4fb4",
     "sha256": "2d1898d98f24773d1dd2a0a37419ece8f8e6cc68bcde01370447cabc06e5ab32",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-match-menu-probe": {
     "file": "img/captures/8a0e2a99a/nov10-faa-match-menu-probe-04ff38abc19d.webp",
@@ -2349,7 +2349,7 @@
     "originalSha256": "04ff38abc19d9df07d78558575237698a0744f5917ae75ae3fe1b23a99f34bea",
     "sha256": "4168304823a6bb62f450a9c31d6384ac4ca49eadfaa6614c4602f6c74c6e7f99",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec05-lighting-warning": {
     "file": "img/captures/8a0e2a99a/dec05-lighting-warning-1f15ff99c425.webp",
@@ -2363,7 +2363,7 @@
     "originalSha256": "1f15ff99c4251425b7fcca07eb5361a9d45e25d5dcb2b863cda97ef1f0f9b608",
     "sha256": "d7e73159b7c9894cce858724d496d040b117059449df4a5ad24df97d69ab23da",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-check-the-light-before-you-play": {
     "file": "img/captures/8a0e2a99a/dec18-check-the-light-before-you-play-da85963d1aff.webp",
@@ -2377,7 +2377,7 @@
     "originalSha256": "da85963d1aff931ca1471b620753cde78a3c0acecc3d22e17f96a61745f115a8",
     "sha256": "fa52fb213648d59535b51a399b3cd2815423f3ac243058726d273416480e0b05",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-chat-recovered-draft": {
     "file": "img/captures/a17f88374/nov09-chat-recovered-draft-ca73a8ac28ba.webp",
@@ -2405,7 +2405,7 @@
     "originalSha256": "110dc6be01b03da3d977e1562f88f1aa1811df7c34f2a37989410b6d7e16912d",
     "sha256": "56f264df7aacf5727c5c504702eadf787fec00089bd98dbb97285f4a8ec94ce5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-current-chat-options": {
     "file": "img/captures/8a0e2a99a/nov09-current-chat-options-67faeaf08eb9.webp",
@@ -2419,7 +2419,7 @@
     "originalSha256": "67faeaf08eb99674137a930403a6fd10e33d714c9015fa65262b1f0821adda6e",
     "sha256": "b3832a38a87a2aeaa6ab2fc791495e5b6eb3f54ce663f6a93a1552b6b0738dfe",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-current-chat-reactions": {
     "file": "img/captures/8a0e2a99a/nov09-current-chat-reactions-b1cfe5115425.webp",
@@ -2433,7 +2433,7 @@
     "originalSha256": "b1cfe511542543332c4b22d99ce61ad1009e08215ac17bb56f03ec50a8bc87af",
     "sha256": "6a072937275a6ae58906296239bbb5be28b045e429a59d24f644f3204f951606",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-current-chat-reply": {
     "file": "img/captures/8a0e2a99a/nov09-current-chat-reply-775c6684d816.webp",
@@ -2447,7 +2447,7 @@
     "originalSha256": "775c6684d816b9220117b89fb5da9c93c4bf3b1293b27cdb43b4167ebf0b6cfa",
     "sha256": "05923af1f46cf24d02e01dcdb118d8a99a7aab6f6297b6542cb102a592362b69",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-current-chat-people": {
     "file": "img/captures/8a0e2a99a/nov09-current-chat-people-15ab4a1efd06.webp",
@@ -2461,7 +2461,7 @@
     "originalSha256": "15ab4a1efd062ae47344c74effad7f714b2cc8d93d361bf2305756c850339567",
     "sha256": "93cd7d376e1b102e1b5e2fe34b69fa2ac70822344a656af155579258f71e174e",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-current-chat-report": {
     "file": "img/captures/8a0e2a99a/nov09-current-chat-report-345bdb37cf66.webp",
@@ -2475,7 +2475,7 @@
     "originalSha256": "345bdb37cf66f7677b64ec569ba03bc491ce6e7276ccefd8f6db868b5a27c5ed",
     "sha256": "85d6f5a826f1193cc2348390806684b4007a37fe1fe57bee182a4f53cfc0ac28",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-172-selected": {
     "file": "img/captures/8a0e2a99a/dec18-172-selected-e6231b8e096e.webp",
@@ -2489,7 +2489,7 @@
     "originalSha256": "e6231b8e096e8d0e1636716dcde46acfb89a842ab3195c23682f9c1b15cd1b03",
     "sha256": "d1155ab5b114740435370b7b39de5a86adfca86ede38ed9b77f17f6ac1d89327",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-cancel-preview": {
     "file": "img/captures/8a0e2a99a/nov10-faa-cancel-preview-e5ac31d87e3c.webp",
@@ -2503,7 +2503,7 @@
     "originalSha256": "e5ac31d87e3c2cbaf12911526633db5209bc2fdf08f05bfddb732028f66b04ab",
     "sha256": "c36e2b158e163e412faa8445f4c312b861dc4321bcf27d931f7dba6b6bb42eb2",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-cancel-own": {
     "file": "img/captures/8a0e2a99a/nov10-faa-cancel-own-d31f5e75c35b.webp",
@@ -2517,7 +2517,7 @@
     "originalSha256": "d31f5e75c35b6f9e93341e77985398f46434303103c398211aeb353346d55ce8",
     "sha256": "9da145ae24f463c9e90f95801d0df05761cb9b7b939286dd74940cca7983873c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-cancel-result": {
     "file": "img/captures/8a0e2a99a/nov10-faa-cancel-result-9ed29726c042.webp",
@@ -2531,7 +2531,7 @@
     "originalSha256": "9ed29726c04261fdaa2d2c895a19f961072e0525c57a0bf9939f8145353d8ebc",
     "sha256": "089c3e667d1187b1b2f238eae96e4925014391daac2f20a72a3d8a0cd328c98d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-cancel-late-sheet": {
     "file": "img/captures/8a0e2a99a/nov10-cancel-late-sheet-cb6a0859ea3c.webp",
@@ -2545,7 +2545,7 @@
     "originalSha256": "cb6a0859ea3cec62f29ab00300993838ec5c29d9a4585ff154e16b74f214124b",
     "sha256": "dd67a1a7acefbc31c14ddfde295b9a506fd2771a82ec86898d7df8f0157742c6",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-check-whose-agreement-you-need": {
     "file": "img/captures/8a0e2a99a/dec18-check-whose-agreement-you-need-379e18b445aa.webp",
@@ -2559,7 +2559,7 @@
     "originalSha256": "379e18b445aa0b81ebebb75add345351b4fc37e431175d8fd6a3e96eb458e9d5",
     "sha256": "d24394b2fe16afdec2f197fc7dad418f926d4954a973271bfd6cd6ab58fec454",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-cancel-together-pending": {
     "file": "img/captures/8a0e2a99a/nov10-cancel-together-pending-33338479e171.webp",
@@ -2573,7 +2573,7 @@
     "originalSha256": "33338479e17182d63088dc4e3a4cc722ac133e873e878c4526efe19321ffa55a",
     "sha256": "55a018d8bb80f4cab60ec3f5f663aecfbcd3963c26546cf8ea37d13d9b55a8f2",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-cancel-together-other": {
     "file": "img/captures/8a0e2a99a/nov10-cancel-together-other-9e426d6cb1d3.webp",
@@ -2587,7 +2587,7 @@
     "originalSha256": "9e426d6cb1d3f6b0ddfd54ffbf086fda5cca755f2d2f8cee948cde92e83e3294",
     "sha256": "1b5d4a74afa30af1cf1de9bd8dd618a576973d068e2ef4c4b642e8b67a14a5b6",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-say-whether-you-played": {
     "file": "img/captures/8a0e2a99a/dec18-say-whether-you-played-efa980b36fab.webp",
@@ -2601,7 +2601,7 @@
     "originalSha256": "efa980b36fab33ab95f009d190df32974e8cb3e7579eb6cec7ee2e46ae348fd8",
     "sha256": "87aa7fe3cd8ff303e96a69797e37c79e38dfad90153f0ee76ea054eee3dafc9b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-see-whose-reply-is-missing": {
     "file": "img/captures/8a0e2a99a/dec18-see-whose-reply-is-missing-db20ad76b6b2.webp",
@@ -2615,7 +2615,7 @@
     "originalSha256": "db20ad76b6b2d55a60a348e57551e231c1f82868e1609f21fd16274a79c071f4",
     "sha256": "cd9f451fe4f806a82fc37bd93e2fe93ff237ff4fa467a1b1f122db9858d37b3b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-374-voted": {
     "file": "img/captures/8a0e2a99a/dec18-374-voted-5861ebb2c785.webp",
@@ -2629,7 +2629,7 @@
     "originalSha256": "5861ebb2c78577e895fcc08ed5e451918ebfd0a832ec64e9132dbd2dc5bf75c0",
     "sha256": "c18ef55c8944b03ce38588eb8348ec83ff1c08d152d45c5f0df2941ab11c88fd",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-when-the-match-stays-on": {
     "file": "img/captures/8a0e2a99a/dec18-when-the-match-stays-on-13cd3e0d057c.webp",
@@ -2643,7 +2643,7 @@
     "originalSha256": "13cd3e0d057c6dada1564beb9864083f80cda0c4d4218ea85d2fda2ede3f00fa",
     "sha256": "f0b0f2e2eb7d1120ecf3817d60f5151dc76fad61b995beafc7600e56932c7f38",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-calloff-final": {
     "file": "img/captures/8a0e2a99a/nov10-faa-calloff-final-c8d9a7835c00.webp",
@@ -2657,7 +2657,7 @@
     "originalSha256": "c8d9a7835c00e277b9cd2a313976674d8adfde45e460b72fb3303891363a3b36",
     "sha256": "84d8130b22122aff177d61f1e13f494a8fa15366c26db273afd8e812192d4db9",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-team-cancel-preview": {
     "file": "img/captures/8a0e2a99a/nov10-team-cancel-preview-22b0bf727661.webp",
@@ -2671,7 +2671,7 @@
     "originalSha256": "22b0bf72766151fb321d1a9d5fc093d934b1b10a7795f26229e0ff8ed9bed54a",
     "sha256": "609603ce2e87c3af2e7c16c6b3963841a26a83049e51875ab79aa184e83b2b05",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-partner-cancelled": {
     "file": "img/captures/8a0e2a99a/nov10-partner-cancelled-1a428e6d2a33.webp",
@@ -2685,7 +2685,7 @@
     "originalSha256": "1a428e6d2a3303759b32486fad76ea214ac8cdd969f1b660c3371e790dcdd0b2",
     "sha256": "77950782714a592671438152c8bb12daf76a235eb5a09aa1c43087f980b551e5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "cancelled-roster-player-menu": {
     "file": "img/captures/8a0e2a99a/cancelled-roster-player-menu-8a65dce4c885.webp",
@@ -2699,7 +2699,7 @@
     "originalSha256": "8a65dce4c885f91c8d9080941544a1d06cefde3404cb9060b8842e65e770d00a",
     "sha256": "556e9b9ec925a41eb40d391e346bcd05121205581baafa6b29f2d5216ca06742",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-absence-sheet": {
     "file": "img/captures/8a0e2a99a/nov10-absence-sheet-a9fde22ee7ff.webp",
@@ -2713,7 +2713,7 @@
     "originalSha256": "a9fde22ee7ff85a8667385942db233cf7711e55f19eddf430b82cd340248721d",
     "sha256": "0416ee71d251914cfea6ad88fd377a0a86854371b51abf0fee565a52ce0a550d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-rotating-absence-preview": {
     "file": "img/captures/8a0e2a99a/nov10-rotating-absence-preview-faf3731f5b17.webp",
@@ -2727,7 +2727,7 @@
     "originalSha256": "faf3731f5b1700777a6c0e0b091649fbc66437208b49776b31cc5882850b00bc",
     "sha256": "4a602185c573b5a6d1c7af8caaa09e1bfcd627dd1aaa6cb32605b53c4e7b9d06",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-absence-final": {
     "file": "img/captures/8a0e2a99a/nov10-faa-absence-final-72ad9a65be37.webp",
@@ -2741,7 +2741,7 @@
     "originalSha256": "72ad9a65be37c4473c39acb7cfe65e981d84a22396efa719b674311408e7f68b",
     "sha256": "2a2f0b6615d62a89605d29a4165f094396ae55dbf0944a4f6a2196dcea0c2d73",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-absence-opponent": {
     "file": "img/captures/8a0e2a99a/nov10-absence-opponent-30fc32672627.webp",
@@ -2755,7 +2755,7 @@
     "originalSha256": "30fc326726275fd84804da6856113a1a0425b744a954da32234b50cf5b7826ab",
     "sha256": "7943794a690fb4cafa0a2b95f3aef91087fb94582022e2f9c2f3acfe59e453e5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-absence-answer": {
     "file": "img/captures/8a0e2a99a/nov10-absence-answer-9ead7d7f0997.webp",
@@ -2769,7 +2769,7 @@
     "originalSha256": "9ead7d7f09975db3e00263899b419c3dda11932391152ac9e6f7a39a2aa83bf2",
     "sha256": "cbb931d1d94d0f821f611c089f8781198976707c4c511bac2efd97b41d568e7f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-priya-score-due-home": {
     "file": "img/captures/8a0e2a99a/nov09-priya-score-due-home-fbe0188abb5c.webp",
@@ -2783,7 +2783,7 @@
     "originalSha256": "fbe0188abb5c74096b0b22731a41037397bd6dea7e8fde5b07c95e7040cb0028",
     "sha256": "49f96433d5f3b3d94fef5a46219dfde82a6c53f9553986088f46e89a72658780",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-current-jade-matcher-home": {
     "file": "img/captures/8a0e2a99a/nov09-current-jade-matcher-home-3e22e17c8113.webp",
@@ -2797,7 +2797,7 @@
     "originalSha256": "3e22e17c8113aba527cca4e5f103b3e802549e62f93461377ebbdfa11f81a932",
     "sha256": "8056a8f64c45de833a704447f126ee833e77f54696bc74d239fe28f3ce3649c0",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-singles-score-due": {
     "file": "img/captures/8a0e2a99a/nov10-singles-score-due-1cd1958a8d26.webp",
@@ -2811,7 +2811,7 @@
     "originalSha256": "1cd1958a8d260d6909f5cf95d0d8914a9292d43eeec2243130aee98d94b5908e",
     "sha256": "3dd89041b1bf6d6a162385f08ad985ae805b8938461e901bb469fc8589b76e48",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-rotating-score-first": {
     "file": "img/captures/8a0e2a99a/nov10-faa-rotating-score-first-a82d4e9877d3.webp",
@@ -2825,21 +2825,21 @@
     "originalSha256": "a82d4e9877d3a6b636660abb5fb621aa1456881b261218d675ffa6dcaedc5c18",
     "sha256": "fcf29aad4d57397c719fb61f7a5a0e2574c43474c89ffe18d6d3002026e7ada5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-singles-score-draft": {
-    "file": "img/captures/8a0e2a99a/nov10-singles-score-draft-e236368a4541.webp",
-    "thumbnail": "img/captures/8a0e2a99a/nov10-singles-score-draft-e236368a4541-516.webp",
-    "thumbnailSha256": "86eac1ef63d06b44ddde00dcc768e179ee0e23c826931fd2d9951a1586603b6c",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/nov10-singles-score-draft-30fec36bc483.webp",
+    "thumbnail": "img/captures/3e81f558f/nov10-singles-score-draft-30fec36bc483-516.webp",
+    "thumbnailSha256": "b41237563fe48cc82d9201426fb44e7c2d4173555971d97c5b2ffced38854669",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Report and review scores",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:44:33.000Z",
+    "capturedAt": "2026-12-22T19:17:55.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "e236368a454183ac347cabebcf1072391f5d9517f2e0f4eb13532ac585009b32",
-    "sha256": "f10298e5318f97ad9e29e2376e549d00ce5911c389a6da50a40047f7c1691259",
+    "originalSha256": "30fec36bc483a21daeefa7624fe713106e044ce72f9aeb71d228c8265b4ca2df",
+    "sha256": "709335cffcb78be53444b21693ddb11e313fc21e91ceb3296c606abb6b0a78b7",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-rotating-review": {
     "file": "img/captures/3e81f558f/nov10-faa-rotating-review-0c6e42824c68.webp",
@@ -2881,7 +2881,7 @@
     "originalSha256": "5e3cca0716b633f013d9d54cadde8de823ea56ed7cb445ccae7089c42d8a6b27",
     "sha256": "5ec7436072286ffd0c222729e3a7ac5fd11879af9701dad11031329d1314406e",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-singles-correction-pending": {
     "file": "img/captures/8a0e2a99a/nov10-singles-correction-pending-95db7a570f20.webp",
@@ -2895,7 +2895,7 @@
     "originalSha256": "95db7a570f201c0faec2bbc564754bb2c2d26f30a812dbd7a07856d260501121",
     "sha256": "02afdb4e4342d8d0fac4d8b50e201c3d247f00a2914df8ae3aada37ce730ef5e",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-singles-correction-draft": {
     "file": "img/captures/b0c5df774/nov10-singles-correction-draft-9afb34f62169.webp",
@@ -2923,21 +2923,21 @@
     "originalSha256": "942aba499a0f952c2bca0fbf468b5e0eb89ba44cc499cd9eb5051b12c1a81d36",
     "sha256": "b23e7522b9fd7796a812ee2263ffdfda2113264f99afd01c4de6cc497e6bed36",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-dispute-propose": {
-    "file": "img/captures/8a0e2a99a/nov10-dispute-propose-c5f6595de9bf.webp",
-    "thumbnail": "img/captures/8a0e2a99a/nov10-dispute-propose-c5f6595de9bf-516.webp",
-    "thumbnailSha256": "7fc8b0cb5b32d37f0fde921d080b1657e4faacd695cb12f133e55a59c8de4828",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/nov10-dispute-propose-6fa6a070ebec.webp",
+    "thumbnail": "img/captures/3e81f558f/nov10-dispute-propose-6fa6a070ebec-516.webp",
+    "thumbnailSha256": "88ef58e3495f48237554fa2d4c3c5e63c2863aa8a5ad1ea664f34a2c7a97b4c4",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Correct or dispute a score",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:44:51.000Z",
+    "capturedAt": "2026-12-22T19:28:05.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "c5f6595de9bf521890dd9614f8e1624d8492f34f673a4dfaefa719dcce57de3d",
-    "sha256": "b10be52aa12b68deb973f7991f66ac2433373c4a02e8d7d953772a13c456d363",
+    "originalSha256": "6fa6a070ebec6f1065e127ba7e6ab62fc6d1be73eda0de12688df415b29351dd",
+    "sha256": "169167bbbb653e394deefff2aebdebb7d894e61dce30c7d55bb45c4cbb3dcaef",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-dispute-receipt": {
     "file": "img/captures/3e81f558f/nov10-dispute-receipt-dc8f49f83bd5.webp",
@@ -2979,7 +2979,7 @@
     "originalSha256": "4b19886001e23a830336a88ca8240861f29eda0d56cf71df19ab318e34800188",
     "sha256": "7f0aa8f9d8747443ef20fc73764c06034b2a0556184119e64fa6389958e6947d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-singles-correction-review": {
     "file": "img/captures/3e81f558f/nov10-singles-correction-review-dfefc407fa13.webp",
@@ -3007,7 +3007,7 @@
     "originalSha256": "d030faa7e3e4cbfd62871bc34e90348f61ba09ce504346436eb51c17bb769c53",
     "sha256": "08155ed4be10fd876081fa4ca5175dc8a71c231e6ecd64e228e125e423f1d4cc",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-correct-menu": {
     "file": "img/captures/8a0e2a99a/dec18-correct-menu-54b1e6e82f40.webp",
@@ -3021,7 +3021,7 @@
     "originalSha256": "54b1e6e82f4020f0e9b6df29ecbd5b6ab351cef100e9c0ef79d6bb7f0e842b47",
     "sha256": "30e1388ac2bfdfdb3e5a4cd4074de8b7311c9466f0073fb6ffb186e2a9d5ce2a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-final-correction-draft": {
     "file": "img/captures/8a0e2a99a/nov10-final-correction-draft-ebc48750d8d9.webp",
@@ -3035,7 +3035,7 @@
     "originalSha256": "ebc48750d8d960413ac19a5270af8a995b81a10816259cb669f36656c66a36d8",
     "sha256": "504840fec545fd6edfda3a0fda52c2f3fdc87180f1b4793cce384b76ba9dc75d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-213-filled": {
     "file": "img/captures/8a0e2a99a/dec18-213-filled-8249bb60a349.webp",
@@ -3049,7 +3049,7 @@
     "originalSha256": "8249bb60a3491350f170475b2701b22f8bae5171c07e1bacfa14e37650d652e0",
     "sha256": "a922b146e106eabac48025142868239c998d440c51bd27a5cc81ef059540aba0",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-final-correction-pending": {
     "file": "img/captures/8a0e2a99a/nov10-faa-final-correction-pending-7a537d9e5dbd.webp",
@@ -3063,7 +3063,7 @@
     "originalSha256": "7a537d9e5dbd8d43704cff9da0311524c419ee7a3b02a8715f2436d6c430e058",
     "sha256": "2ea424a10bad490c2e55ecb6b59ed731ca8bfb996418a1bff99e516a28cf5414",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-open-the-season-summary": {
     "file": "img/captures/3e81f558f/dec18-open-the-season-summary-f84645843108.webp",
@@ -3091,7 +3091,7 @@
     "originalSha256": "f09a6e35eead902784f570ab7005372d3cf7a6b7b1eba910727ccbfef6b23d28",
     "sha256": "eb9640d20a8c178815952936f4f515182e6916919876f28ac0e366b7d5a2b731",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-391-summary": {
     "file": "img/captures/8a0e2a99a/dec18-391-summary-26c21b64b976.webp",
@@ -3105,7 +3105,7 @@
     "originalSha256": "26c21b64b97677b44c74e7bf400e8b589bfebe115cbb6587f114a35d8433d981",
     "sha256": "1130317ada39af7ca7090059d45c852518a1c627315d6be96ccc42bd76ef58c0",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-while-standings-update": {
     "file": "img/captures/8a0e2a99a/dec18-while-standings-update-12c866f8d616.webp",
@@ -3119,7 +3119,7 @@
     "originalSha256": "12c866f8d616e670cb9445191a3d38c85cbe1919d2d1fe5bf23c4ed1d95eba24",
     "sha256": "f4a8d498691cc5b68c9dbfa2d88be71b62d23da45ce566c6cd00833bf3719f46",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-understand-point-differential": {
     "file": "img/captures/8a0e2a99a/dec18-understand-point-differential-fa06a77e78d6.webp",
@@ -3133,35 +3133,35 @@
     "originalSha256": "fa06a77e78d6c77467944ed18a28752257f54485804cced16053d10486a87d5c",
     "sha256": "44e3cd2291af318e7cf2e2374cae19569f9af315e8dcbac323333f35786663a7",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-latest-season-home": {
-    "file": "img/captures/8a0e2a99a/nov09-latest-season-home-51ce78b3418f.webp",
-    "thumbnail": "img/captures/8a0e2a99a/nov09-latest-season-home-51ce78b3418f-516.webp",
-    "thumbnailSha256": "e739796349b270440eb2b95920a1d7c7418e0b8428941f7835ac459dce8f7908",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/nov09-latest-season-home-05d342326a90.webp",
+    "thumbnail": "img/captures/3e81f558f/nov09-latest-season-home-05d342326a90-516.webp",
+    "thumbnailSha256": "6ee4908b26de95837d5cd18e11c8d6cda86d781a2183fa2968d6a8d6b807fe69",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:45:45.000Z",
+    "capturedAt": "2026-12-22T19:17:59.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "51ce78b3418fa6da6101361dff0baf91ce9ce5268f23bf4fb6030903a07e4ccb",
-    "sha256": "4aed04b710b894dc465d9ea07c83b0ee39322193a0de0f7217700f234bee015f",
+    "originalSha256": "05d342326a907da1615b28e25cc9328d4a1f24ae4cc27b746492cc990d8aeea4",
+    "sha256": "ba64906c147e3c4609676e5a93447937fc8b124436d9ea82ea5d5a8422bbdd0d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-even-record": {
-    "file": "img/captures/8a0e2a99a/dec18-even-record-877c40d47030.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec18-even-record-877c40d47030-516.webp",
-    "thumbnailSha256": "12183ee1fc0d0b4ee1b746baf479e45089832d56e4b26179df995800eb3b0cf4",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec18-even-record-02aaa11fd91e.webp",
+    "thumbnail": "img/captures/3e81f558f/dec18-even-record-02aaa11fd91e-516.webp",
+    "thumbnailSha256": "51a254da85f42481c79c696b9cdbccfdbbcc68e797010c3ddace682307825934",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:45:47.000Z",
+    "capturedAt": "2026-12-22T19:18:03.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "877c40d47030df86ae37f36005845af70d4a9a7f276c80e3f2287c14af8fc623",
-    "sha256": "9f0862f606997740524f70885be8a3ca801c07354902ca873c96034856099eea",
+    "originalSha256": "02aaa11fd91ee1050bc847f409a5ad9bf689eafde332c3af5ddb1f8213759e90",
+    "sha256": "65cfbece0877a7a8ca1444dc9e3ba80ad99dae89bd991b7eec916b8cb0f25cfa",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-see-who-you-faced": {
     "file": "img/captures/8a0e2a99a/dec18-see-who-you-faced-d96259a4337f.webp",
@@ -3175,7 +3175,7 @@
     "originalSha256": "d96259a4337f729b5ff4e469f28b1320e0078751d67168966178c9ef3bddef06",
     "sha256": "36b3f05f7fea36b394782e820d385ca38cd51b5668728c41d454a56cdad5b244",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-check-provisional-progress": {
     "file": "img/captures/3e81f558f/dec18-check-provisional-progress-1213e4223e38.webp",
@@ -3217,7 +3217,7 @@
     "originalSha256": "fd01802c04571bf1c2fb157d38f057d114b12fb63cee1576a4de191c1d8bf5f0",
     "sha256": "46a0cb60d3b497f811231a404ba488dd44d8b161d40c6237542cc61bd3d372ad",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-team-result-wip": {
     "file": "img/captures/8a0e2a99a/nov10-team-result-wip-c1590413be19.webp",
@@ -3231,49 +3231,49 @@
     "originalSha256": "c1590413be1960e86159ecd2441ada0c3308b7c0dccb109b9b3a0736120b5545",
     "sha256": "fe0271e0d85e58bbc02bdb5d2b5b730d0aea4fb3ece56ed1ec7ef29aef91db6f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-75-route-team-results": {
-    "file": "img/captures/8a0e2a99a/dec18-75-route-team-results-beed5bfbfd0c.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec18-75-route-team-results-beed5bfbfd0c-516.webp",
-    "thumbnailSha256": "da32bd55ecbe0fc2a36f984fb137cc3db88217d4b79e62ed90ed0905fce4c003",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec18-75-route-team-results-052896d05b42.webp",
+    "thumbnail": "img/captures/3e81f558f/dec18-75-route-team-results-052896d05b42-516.webp",
+    "thumbnailSha256": "fcc6bad512219c25c1b0dd843388a91141224027e62605f3ff2ed8723ed552ce",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:46:13.000Z",
+    "capturedAt": "2026-12-22T19:28:31.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "beed5bfbfd0cdea1ab2d9a675065264b5f742ca05427a9429c8f5a7f7febc4a6",
-    "sha256": "46a0cb60d3b497f811231a404ba488dd44d8b161d40c6237542cc61bd3d372ad",
+    "originalSha256": "052896d05b427ca8ede90bca2dddefb5b929acd681e8fde92b6c83a5f1ef0985",
+    "sha256": "6d29e6836114feae62aef03d4736cbca63f1e8f609d0a6f913644aa44ba903d7",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-75-route-history": {
-    "file": "img/captures/8a0e2a99a/dec18-75-route-history-8cad50d007e5.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec18-75-route-history-8cad50d007e5-516.webp",
-    "thumbnailSha256": "82fbc6da5d10529d504198215e705129ab5b0a40391eb0219132c99e2f72a53b",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec18-75-route-history-17b857944321.webp",
+    "thumbnail": "img/captures/3e81f558f/dec18-75-route-history-17b857944321-516.webp",
+    "thumbnailSha256": "2f2e221f6c88a7a5f7c266b5bf7c30ca1030d16b40fbf96fcfd333d46e8eb88a",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:46:17.000Z",
+    "capturedAt": "2026-12-22T19:20:42.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "8cad50d007e5bd8f3c68477dd8915020a1f5d1f283768bdecce3a378eb84be6b",
-    "sha256": "15e0214e728ada59ce90279933570c9a8096d2284a680ccd73ce53393662df90",
+    "originalSha256": "17b857944321f9a9d6dbc472d231755a50ae2b2c5c0b7c070ddf5e173b5f2848",
+    "sha256": "e16c151c015ddd378ea891ad036fd93c50b4965369bf42dd8653ddfe5316c72c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-week-record": {
-    "file": "img/captures/8a0e2a99a/dec18-week-record-23b3e910402b.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec18-week-record-23b3e910402b-516.webp",
-    "thumbnailSha256": "7c94682b6fdf00af039b436a7831d621ed26acd254182fd87320e50b3fb75c9b",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec18-week-record-3021fc7b48ce.webp",
+    "thumbnail": "img/captures/3e81f558f/dec18-week-record-3021fc7b48ce-516.webp",
+    "thumbnailSha256": "a1279a4b457400bc657956936919db01b123edcf2a0019508ad32d9cc5e9d736",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:46:22.000Z",
+    "capturedAt": "2026-12-22T19:23:42.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "23b3e910402be22fc48161087d8b183662d062ded6e1b62c05c9aefead0259ee",
-    "sha256": "a1e462c41cba268d3634082bf3c07c6feb9963155f290ba17a47fd8b3d8061cc",
+    "originalSha256": "3021fc7b48cee35aa93f00e23822d6c77c00e5914340a256eec06bbf8b5ea705",
+    "sha256": "bdd5f83359bde7a304e57f88bf5bb4daaca7ef898b43bfaa1b8ba71f82e0b951",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-bell-boardafter": {
     "file": "img/captures/3e81f558f/dec16-bell-boardafter-5357f804409e.webp",
@@ -3301,7 +3301,7 @@
     "originalSha256": "14b218f4b13a1a373f8509432fb66f092951f4223484667adbafc5a37bbbfa52",
     "sha256": "6e9bfcfe288e704807b534067239b064ae8e2efb4f349e41e26f1eef459b0f79",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-board-current-about": {
     "file": "img/captures/b0c5df774/nov10-board-current-about-86f0d899e1f3.webp",
@@ -3399,7 +3399,7 @@
     "originalSha256": "26e110c4eff0113cffa4a839d9153b1aa76a8a8fdbcd2e30c4797ea3b1792430",
     "sha256": "82374c47ee350e7e17499fcd8c99a2d3481963a54baecc701ec7be5f104b247a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-board-favorite-confirmed": {
     "file": "img/captures/b0c5df774/nov10-board-favorite-confirmed-766fecb5fd76.webp",
@@ -3441,7 +3441,7 @@
     "originalSha256": "04e44536ffff4167cbaafd085cb07ad3d0b65a86b6effa3ac2e9324d893a58c8",
     "sha256": "d78e71f328d03a21797d025464b35a913f85ddd05d0875cc608bdc55f8810ecb",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-alex-results": {
     "file": "img/captures/8a0e2a99a/dec18-alex-results-05ebe193505d.webp",
@@ -3455,7 +3455,7 @@
     "originalSha256": "05ebe193505dd563cf554ed2e178aabe79896fd885fc65cb513b00b2ab2bbf8e",
     "sha256": "a755dbdc14201f53ba99e6ea973bb80c3dba30fcfd572a5e3993338a27e00d01",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-alex-loss": {
     "file": "img/captures/8a0e2a99a/dec18-alex-loss-6d63618aeeb5.webp",
@@ -3469,7 +3469,7 @@
     "originalSha256": "6d63618aeeb594c50c082462870cda562729cfc7df47a48d2627799ba9b671b3",
     "sha256": "4824fa53ae1be4ccd2d5c8f3918b5a88db60d20269cb9f073d9c442d11307827",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-own-history-current": {
     "file": "img/captures/8a0e2a99a/nov10-own-history-current-2e3c293831a0.webp",
@@ -3483,7 +3483,7 @@
     "originalSha256": "2e3c293831a09197c032d7b8f38fb7d177ca98b2f0befd683ece913b6320bb93",
     "sha256": "bbd5a8b05cfdbdfe6f5cbfdc0f42f63e0d633010a44dcc7e52dcca45cdd6c863",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-founder-current": {
     "file": "img/captures/8a0e2a99a/nov10-founder-current-0f2fed73a7cd.webp",
@@ -3497,35 +3497,35 @@
     "originalSha256": "0f2fed73a7cddc210624a548647e0a5c883fe0b33a3e2b55b73b3350036669c3",
     "sha256": "76a407771f17d0c580e9f44417daa4ffc9ec8523449825f9e414a7c4e54d06cc",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-explorer-current": {
-    "file": "img/captures/8a0e2a99a/nov10-explorer-current-504a0fe6b317.webp",
-    "thumbnail": "img/captures/8a0e2a99a/nov10-explorer-current-504a0fe6b317-516.webp",
-    "thumbnailSha256": "27de7425ab9c344840b39b203fb0aa1c82b6ffd8d960b7cc43d4223cac0afdef",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/nov10-explorer-current-37da82a871f4.webp",
+    "thumbnail": "img/captures/3e81f558f/nov10-explorer-current-37da82a871f4-516.webp",
+    "thumbnailSha256": "2b551772f8153d068642bb4cab9b2f9b166d1aed1b70b0113186fb46546f9572",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Player records and recent form",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:49:09.000Z",
+    "capturedAt": "2026-12-22T19:25:33.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "504a0fe6b3178e8405d01853f250d16d9ad4f483d52f50f88d63b48cfe818208",
-    "sha256": "3262509cc810ed070aecd5b83e57340c5f5406b8d9d29fd0cd510295ed2689cf",
+    "originalSha256": "37da82a871f4ac5b36ec2d13e6ee70163a40c4d658b8c4c3ca0f12d89fab2f8f",
+    "sha256": "1c946fdd080558c151fd6c37b6ebef6e61875789b140673878a794b388fdf133",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-venue-founder-current": {
-    "file": "img/captures/8a0e2a99a/nov10-venue-founder-current-504a0fe6b317.webp",
-    "thumbnail": "img/captures/8a0e2a99a/nov10-venue-founder-current-504a0fe6b317-516.webp",
-    "thumbnailSha256": "27de7425ab9c344840b39b203fb0aa1c82b6ffd8d960b7cc43d4223cac0afdef",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/nov10-venue-founder-current-ed6d5a7b372e.webp",
+    "thumbnail": "img/captures/3e81f558f/nov10-venue-founder-current-ed6d5a7b372e-516.webp",
+    "thumbnailSha256": "d8f18131d883ee30635ece56da4b36cf5d6951c472c1a024a9211df104ecbcd5",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Player records and recent form",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:49:15.000Z",
+    "capturedAt": "2026-12-22T19:10:18.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "504a0fe6b3178e8405d01853f250d16d9ad4f483d52f50f88d63b48cfe818208",
-    "sha256": "3262509cc810ed070aecd5b83e57340c5f5406b8d9d29fd0cd510295ed2689cf",
+    "originalSha256": "ed6d5a7b372ef98e76cde8d246742f8a6d5c3655cfd86fa680d7b462239c1ae4",
+    "sha256": "6e26cdd1e8a8ea04f842054bf15e1763578eaf29262d9bfe0456d2f5becf9998",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-recap-story": {
     "file": "img/captures/b0c5df774/nov10-recap-story-2087ac7a27b5.webp",
@@ -3581,7 +3581,7 @@
     "originalSha256": "86d43711ff9a0fcc5329cf14254575c15bd26c7fa35d28d25609d08e8efc336f",
     "sha256": "bde623e31018029fe3f0a490001a41430c6160d7c394024466a1f133a5ea0988",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-week-finish": {
     "file": "img/captures/8a0e2a99a/dec18-week-finish-700fe8bfcdf8.webp",
@@ -3595,7 +3595,7 @@
     "originalSha256": "700fe8bfcdf8e38fe04fac41648e6fa9d6cd6cff377eccae276cefdda373fa57",
     "sha256": "92b0f251154b68463a2b7b206620bde624ae984dfce9217b3c4f3cc47de37903",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-recap-summary": {
     "file": "img/captures/8a0e2a99a/nov10-recap-summary-8c6c30846636.webp",
@@ -3609,7 +3609,7 @@
     "originalSha256": "8c6c30846636057d184a54737a5d439bf05ec9544a048355b49d5174b2abd6c0",
     "sha256": "d8245fe82c237be8513084cbd9db4179cf2919bdb1e939bcd16ba2bc1e388b6a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-open-an-earlier-week": {
     "file": "img/captures/8a0e2a99a/dec18-open-an-earlier-week-634316836403.webp",
@@ -3623,7 +3623,7 @@
     "originalSha256": "634316836403cc932c1a7019030f24fd90faacfb1d6466a8f8cd27aa655663f1",
     "sha256": "fc3989f108dd4bfa24d91342498215aba0ae65ed64dc4446499c3529963e3ffd",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-team-invite-compose": {
     "file": "img/captures/3e81f558f/nov09-team-invite-compose-22ea263f728b.webp",
@@ -3651,7 +3651,7 @@
     "originalSha256": "8133628317e00c9173e9efe94667cd8e9fb28a268fcce8bc36ea5918ea7e5975",
     "sha256": "c5912089c792ff05346e70aa111e50bb281945609fd44e73a8db1c8f8e4876b1",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-team-invite-menu": {
     "file": "img/captures/8a0e2a99a/dec18-team-invite-menu-52f0d971087a.webp",
@@ -3665,7 +3665,7 @@
     "originalSha256": "52f0d971087a233b07a4a948968248133b7a49d7820f332592efa29d84f757a7",
     "sha256": "bf76f6d3ea5071217fe5eeb0ed0cc712f492e9b65fde62ef3e961e0275b22b78",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-883-several-teams": {
     "file": "img/captures/8a0e2a99a/nov09-883-several-teams-b89a648ab11d.webp",
@@ -3679,7 +3679,7 @@
     "originalSha256": "b89a648ab11d3c4dc2454452ccb43f932d0ee1f4b0b40a02c9199b9b56c25050",
     "sha256": "f87192d8fc7e47e6a15099196dc1640392e734d5a7324a9a0bcd750607a04666",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-team-3c-shared-availability": {
     "file": "img/captures/8a0e2a99a/nov10-team-3c-shared-availability-7aef12da82d7.webp",
@@ -3693,7 +3693,7 @@
     "originalSha256": "7aef12da82d759d60e70652550c84a6aa68f2066e522f9fc6ac51f95e07b46f1",
     "sha256": "4ae36b3db698a67cfa2447b1557bf44c24a1df96a854e4b2ed3d6e8684199a8f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-team-offer-roster": {
     "file": "img/captures/3e81f558f/nov10-team-offer-roster-9c5946899aba.webp",
@@ -3721,7 +3721,7 @@
     "originalSha256": "8e26a8e5ab24b85914a5144d78d4fa51f3a920c4578144f3f9dc137db00d7dc7",
     "sha256": "d926ac6342ea19a69f386226786e21a6881ece0a68e2024e3556668053b8104f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-agree-on-a-venue": {
     "file": "img/captures/8a0e2a99a/dec18-agree-on-a-venue-0ea9dc09aaaa.webp",
@@ -3735,7 +3735,7 @@
     "originalSha256": "0ea9dc09aaaab7d18c4e8ae0f6aeacee8caf9f88d9e11853eedb375b3084b5fc",
     "sha256": "324272b6a2da9454383dea08054b4ed693586fd83b969a0a06c2362d7eb477a8",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-find-a-common-start": {
     "file": "img/captures/8a0e2a99a/dec18-find-a-common-start-3aec6490c3bd.webp",
@@ -3749,7 +3749,7 @@
     "originalSha256": "3aec6490c3bdd56c4c93dd2617bac1dc237ce003b896fb8348fd68f70f7ad26c",
     "sha256": "2ca3b52d9a02f0cb99192aa135b686b6e976cf5f32c8525b41a4fdff25c5d60b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-agree-on-time-and-place": {
     "file": "img/captures/8a0e2a99a/dec18-agree-on-time-and-place-83e70e8c370d.webp",
@@ -3763,7 +3763,7 @@
     "originalSha256": "83e70e8c370d9a9a96ef1b0eefb0a1b6038876cdc3b55b261528d248bc77eb2f",
     "sha256": "01e581f036f5a5510b23e1ecbd15a6e5cf4b087e8c354d39508b8a3cdb877a67",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-team-more": {
     "file": "img/captures/8a0e2a99a/dec18-team-more-8d7be0338140.webp",
@@ -3777,7 +3777,7 @@
     "originalSha256": "8d7be03381400453962c6dcdc314c4888a5375ac41dc582923d345f625e17f75",
     "sha256": "e62e2e092d1ae3baa04c35de43d977ddf8db82cc6cc5a560a3caabd0d182e189",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-team-ended-3c": {
     "file": "img/captures/3e81f558f/nov10-team-ended-3c-faa06f5f91d7.webp",
@@ -3805,7 +3805,7 @@
     "originalSha256": "5a6af132cfa0dc03b6e91f489ff427cb6c7dbda88849e885b87d88c048593c20",
     "sha256": "9638de470473af43a17745b43151d988df3bbf5e3540844bdc1347da6fc17e3a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-team-link-how": {
     "file": "img/captures/a17f88374/nov10-team-link-how-f039ef9c0146.webp",
@@ -3833,7 +3833,7 @@
     "originalSha256": "12b4e62ca896a693323d07a07d9c69bd9a0fa9fa30407d646b60bb8eed7e23ac",
     "sha256": "315cb5731c9337af55933f90f4eddfd053159fcfb39724bb15c4fffe6048527f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-883-blake-team-waiting": {
     "file": "img/captures/8a0e2a99a/nov09-883-blake-team-waiting-3bbbcc2136ee.webp",
@@ -3847,7 +3847,7 @@
     "originalSha256": "3bbbcc2136eeb4b9e31757f964c60917ca3c6bbd90d45593eb0d2ec36b7f14e8",
     "sha256": "28800354fb1373de8a1d45c1ef273144ca54b0bf3e716e08980ac80ade852f8b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov09-team-jade-formed": {
     "file": "img/captures/8a0e2a99a/nov09-team-jade-formed-a289da873cae.webp",
@@ -3861,7 +3861,7 @@
     "originalSha256": "a289da873caebb11d34f7aab1d4b48f3f8ea1421b1115b017ea2388353dd79a5",
     "sha256": "340b32277807087226d3d7fa1d7ec5140673b015cee58411dda8d6b04f8c86e5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "play-copy": {
     "file": "img/captures/8a0e2a99a/play-copy-9e9e37ce6f71.webp",
@@ -3875,7 +3875,7 @@
     "originalSha256": "9e9e37ce6f717bd9ba227381bfb13fd52ed185c140052d6df967a650eaaa9b7e",
     "sha256": "ce1e5b88f1e172b3f87867e53533b87eb1b84bacc70bb621bbdc574573484454",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-tell-friends-when-to-join": {
     "file": "img/captures/3e81f558f/dec18-tell-friends-when-to-join-97d98eef05bb.webp",
@@ -3917,7 +3917,7 @@
     "originalSha256": "adf814922661c02e5f56c92e3d6c33bae16e2e375a9b893b5cee8b7e9437d734",
     "sha256": "b928704beab01c501eca26400156ed9dc4bcd8c9f8da2e889678c922d5c000ba",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "play-direct": {
     "file": "img/captures/3e81f558f/play-direct-3ae33ece7b2b.webp",
@@ -4001,7 +4001,7 @@
     "originalSha256": "6946f7b17e3d319c2051859a9f98fe09de7c0d51840e479690ac081d796a035b",
     "sha256": "91e393a0e0f042f1ac37035db6e5cf03a3df2ca5b940b199049f3c6f3ae60025",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "play-newseat": {
     "file": "img/captures/8a0e2a99a/play-newseat-66f435daaa4f.webp",
@@ -4015,7 +4015,7 @@
     "originalSha256": "66f435daaa4f87fe83387a26a7077058081cd7e8053d937746ff74b31b031ca5",
     "sha256": "3102126833b172e49166bef28350b648df8c5feaf89fc90524430600ce2f4f00",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-when-scores-also-go-to-dupr": {
     "file": "img/captures/3e81f558f/dec18-when-scores-also-go-to-dupr-26108bc9271d.webp",
@@ -4155,7 +4155,7 @@
     "originalSha256": "e840adf371e5e0f3f87153a25e1473f7ecba0451ec0146fa3c2d8a38b603c160",
     "sha256": "bb3d11c1ed5da9b2014728d7e178cccfb774e344ac6a9c8f484a48f87cc5810c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "play-sent": {
     "file": "img/captures/8a0e2a99a/play-sent-1c3aa8c2fa06.webp",
@@ -4169,7 +4169,7 @@
     "originalSha256": "1c3aa8c2fa06db01a418c71af24274b08a78ded0571f3db4715c6afb6434d44e",
     "sha256": "27b7191782430c67db8f75c164fc57e2c6129e28dddfcb72d73849d69c6e0e8a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "play-partners": {
     "file": "img/captures/b0c5df774/play-partners-6fafa5be4295.webp",
@@ -4186,18 +4186,18 @@
     "review": "accepted"
   },
   "play-keep": {
-    "file": "img/captures/8a0e2a99a/play-keep-6fafa5be4295.webp",
-    "thumbnail": "img/captures/8a0e2a99a/play-keep-6fafa5be4295-516.webp",
-    "thumbnailSha256": "eff21e463501edc245e1b94f574db50f0d5414716f7c86027866846725ddcb8f",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/play-keep-1d06ec327a6d.webp",
+    "thumbnail": "img/captures/3e81f558f/play-keep-1d06ec327a6d-516.webp",
+    "thumbnailSha256": "cdd547755fa939feebca8749a8b30de01e33a59a3c2503f610d6deae5489f393",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Add games with friends",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:51:41.000Z",
+    "capturedAt": "2026-12-22T19:19:37.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "6fafa5be429581c98a27d43147e53bfdcefe167339dc9d45502f0ac6dc114a8e",
-    "sha256": "56e3c386e23a60155591040888e0b518b2346b94487d0a1adb10c49aac158d77",
+    "originalSha256": "1d06ec327a6d07d964062558417034b14406155d060d68c1aa4cedea3929c914",
+    "sha256": "d31a3e4481ed920afbad7d5c6b745448865f81023d4797a10af6d0915cdb3d30",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "play-four": {
     "file": "img/captures/8a0e2a99a/play-four-404dc3b3a6e8.webp",
@@ -4211,7 +4211,7 @@
     "originalSha256": "404dc3b3a6e8f956de16d50764e62efc3829b4cc41dec448400551e5c9e44e6f",
     "sha256": "57e61a292bec032630c56e526513c39b2a50ba3c240a9aa79ce75913b257130e",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-280-bottom": {
     "file": "img/captures/3e81f558f/dec18-280-bottom-df7f9cc728d3.webp",
@@ -4228,18 +4228,18 @@
     "review": "accepted"
   },
   "play-ten": {
-    "file": "img/captures/8a0e2a99a/play-ten-a5ab71265b89.webp",
-    "thumbnail": "img/captures/8a0e2a99a/play-ten-a5ab71265b89-516.webp",
-    "thumbnailSha256": "eb9e893cf62117c8cee28e2ac89628845185e4f768c5dc642e923bde85fb3d5a",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/play-ten-d87a83490027.webp",
+    "thumbnail": "img/captures/3e81f558f/play-ten-d87a83490027-516.webp",
+    "thumbnailSha256": "18e2edc0741bf19c584c7c365ecd839d71ee8060d6f19424400e94193eac650a",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Add games with friends",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:51:55.000Z",
+    "capturedAt": "2026-12-22T19:19:48.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "a5ab71265b89ca97031a2097e6707696d2c99477874cbc3beedfca7ada572eee",
-    "sha256": "2f13a236955ca37df6bcdc8a5c70b84eb89d5984091a3153f79d636ae3ce5359",
+    "originalSha256": "d87a83490027aa07782fe36edf75ca13fa37c1ce1257d56d476b4ee7efac4e9f",
+    "sha256": "73e99052469be8edc559312692e0d40e191892708fb64e67760f39613c1b6b26",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-accept-league": {
     "file": "img/captures/8a0e2a99a/dec15-accept-league-a1a7f30f1668.webp",
@@ -4253,7 +4253,7 @@
     "originalSha256": "a1a7f30f1668c2f7a69240517437f0e5254373d8edf592b9338363a1c7bf6ef7",
     "sha256": "4488d0443123a9676e5177fc074586d1320f03158ee48fabb2774660d21966dc",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec15-challenge": {
     "file": "img/captures/3e81f558f/dec15-challenge-c325072b54f0.webp",
@@ -4281,7 +4281,7 @@
     "originalSha256": "dffbfd8620a20fb1a28155e7bec3680104b0174414c77edb103ec8b2cf989a65",
     "sha256": "8ff49a33715ce87b80f789d1f507e560cae5fabdef4a5df6d6c4297c68759ae8",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-challenge-all-accepted": {
     "file": "img/captures/3e81f558f/nov10-challenge-all-accepted-cda09f87c0d7.webp",
@@ -4309,7 +4309,7 @@
     "originalSha256": "1af9902d2f15e4827b06578923fb8a21301221096c4f57ebd9aa3db6ae9811f5",
     "sha256": "c77c14ee67d30c66d6a34c82f0c62142fd51d1a9c38ff629749f7f7e3e09805b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-bell-intro": {
     "file": "img/captures/8a0e2a99a/dec16-bell-intro-4a024599eebb.webp",
@@ -4323,7 +4323,7 @@
     "originalSha256": "4a024599eebb92fb11b3ea2007b4786fd7f311d7f0c2d0d3518f2435afe1956d",
     "sha256": "17c315caeea7c19fbd8c5518cd4145fb6b6f1cf073c66ad74855d479ee14b5db",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-bell-after": {
     "file": "img/captures/8a0e2a99a/dec16-bell-after-c4bcd91f08ef.webp",
@@ -4337,7 +4337,7 @@
     "originalSha256": "c4bcd91f08ef6da5cc60b55a4798e19c01949ed60e5cace24f311b13eda9e74a",
     "sha256": "d2ed56179607f61ab85f26e14a4f578b2af11b8c48a4369d7c8f4042a86c07a2",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-bell-second": {
     "file": "img/captures/8a0e2a99a/dec16-bell-second-9743923eea3b.webp",
@@ -4351,7 +4351,7 @@
     "originalSha256": "9743923eea3b1bbdb7838c4f0bf32d752e1de057ed8ec3018de263e9c2e5f42f",
     "sha256": "aaee35326b15112c8a8f93fb6bc532af7b04d7a30e07f723cab117eb0cff68a8",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec16-bell-three": {
     "file": "img/captures/3e81f558f/dec16-bell-three-3d9773aeb8e8.webp",
@@ -4435,7 +4435,7 @@
     "originalSha256": "d7feddc6553ff5491b5e501529db64c8c7f4d24c701d3db6cf4c1c136b111466",
     "sha256": "caa616a19984a2bacf639a96dac3bde9306890c08dda3f96a4caa3bbecf66f63",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-friends-intro": {
     "file": "img/captures/3e81f558f/dec18-friends-intro-a24a84b7b7aa.webp",
@@ -4463,7 +4463,7 @@
     "originalSha256": "e408c13c7671512724daa97fb9622a487220a00dca2b73b7810ef3422d58f367",
     "sha256": "70b3689050ab7e89da1a457e7a4d5011847de8d32725898113d9eb13cdb6e4f7",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-friends-invite": {
     "file": "img/captures/8a0e2a99a/dec18-friends-invite-3955c5daac4a.webp",
@@ -4477,7 +4477,7 @@
     "originalSha256": "3955c5daac4acf617b353e3bbeb8dea4988aeec56a396f19137cfd0081be07b3",
     "sha256": "6b7c11c79a2de312d0cbb7612afe3a02b195a6de05d4ff86b79964aa94ac5071",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec13-area-early-email": {
     "file": "img/captures/af1bc873c/dec13-area-early-email-9183d54a0572.webp",
@@ -4547,7 +4547,7 @@
     "originalSha256": "ae9bcd10e10af0ae99eacc456b06400743a3c411e6a61b2419a6599fc04ddc25",
     "sha256": "e3832369277803242d5236c292755b2daddb345d8ef56efa1f5e6b9f438fdd07",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-notifications-top": {
     "file": "img/captures/8a0e2a99a/nov10-faa-notifications-top-25d491e7a8e1.webp",
@@ -4561,7 +4561,7 @@
     "originalSha256": "25d491e7a8e116aa48b0f84cdbf3482795ac9b216820672f9a86aedfa6558e82",
     "sha256": "4afbc537d96be1b62eed85f5e34ad2aebd5dc32d3b29cea7c05c680403f372e9",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-notifications-lower": {
     "file": "img/captures/8a0e2a99a/nov10-faa-notifications-lower-9a6ba2ca47d3.webp",
@@ -4575,7 +4575,7 @@
     "originalSha256": "9a6ba2ca47d324ff726bca62e401b25f867202f296b4ea1f2aa220cf1372997f",
     "sha256": "443a906829bee74d25c6ca352756f2e57b8e59f65df08cf3d6132f224521caa3",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-settings-3c-top": {
     "file": "img/captures/3e81f558f/nov10-settings-3c-top-9b4702352cf9.webp",
@@ -4617,7 +4617,7 @@
     "originalSha256": "8100939f5d10c3261f8c8df6ad7ff7d104ad7db57e3b152921f99b2e973c3f6b",
     "sha256": "48e3d39fbec982d5ef74ff0fc507e0412aff634716e6331abc5cf19d68ce93d1",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-replace-a-personal-qr": {
     "file": "img/captures/a17f88374/dec18-replace-a-personal-qr-ac456337014d.webp",
@@ -4645,7 +4645,7 @@
     "originalSha256": "03d16480a3607ba8e84963adb0f1d5b1a973fcde1e7d8cc831dfcf73f59b04df",
     "sha256": "cf4308862126a422af0c300bfe42c7653bb10d4978105f3ebd4020f512f8a04e",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-pause-choice": {
     "file": "img/captures/a17f88374/nov10-pause-choice-7b387d786e3e.webp",
@@ -4673,7 +4673,7 @@
     "originalSha256": "851ca3dd59d377c3f441fe61c6049b67108fe9f01b1151f09bdae4870a2d2c72",
     "sha256": "9df89cbe83cb0afeb7beff019701089ffdf31ebd40fcce1bea3fdb8e7dd6ecaa",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-pause-ended": {
     "file": "img/captures/8a0e2a99a/nov10-pause-ended-276f854bf6d4.webp",
@@ -4687,7 +4687,7 @@
     "originalSha256": "276f854bf6d4262c3bbdfe96887fd0a108090592da13b9534127984509885c65",
     "sha256": "2740774cf009b6a6a1433debf236130b88fe4c0a7f5bb7123c22e18e09d8bf7c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-inactivity-paused": {
     "file": "img/captures/8a0e2a99a/nov10-inactivity-paused-046d39b538aa.webp",
@@ -4701,7 +4701,7 @@
     "originalSha256": "046d39b538aaf71a0debca9d659e8a1c82a83ecbc29cd21b4ef303512874e9c1",
     "sha256": "921ce3675bf40e33f8f8d7336119fc289f071448a154e30d3428c057eb905faf",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec13-settings-open": {
     "file": "img/captures/a17f88374/dec13-settings-open-308008a91131.webp",
@@ -4757,7 +4757,7 @@
     "originalSha256": "383f3f93fe94e3e8f09f374adfd3ce26ffb57cceea3bc1b0c22c136ed5dfbe6c",
     "sha256": "7190655b1e91b3597bde5ba5f42b3340d7b543455a1792cfda44773bcf62adcf",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-check-affected-matches": {
     "file": "img/captures/8a0e2a99a/dec18-check-affected-matches-95bac5214884.webp",
@@ -4771,7 +4771,7 @@
     "originalSha256": "95bac5214884b7160f49c39152970243573f3be0580a3a38f02da24d1b76a1fa",
     "sha256": "b248b61af71a7bd58a3579d66cf1366c3939e1a5f11ccc9e017f97f3b2958605",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-when-your-block-list-is-full": {
     "file": "img/captures/b0c5df774/dec18-when-your-block-list-is-full-d0d81239cb4d.webp",
@@ -4799,7 +4799,7 @@
     "originalSha256": "1241b221eb7c76dd72b00b593f1a5bdd06d1b31f846102d54ae814960ab143c7",
     "sha256": "e582df2a170b1a9b88cd25bc23a6cc8f8b28d3db95a0e91be7206301eb0f8d84",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-if-the-saved-list-may-be-old": {
     "file": "img/captures/3e81f558f/dec18-if-the-saved-list-may-be-old-8bfcda424f4c.webp",
@@ -4827,7 +4827,7 @@
     "originalSha256": "643aa2d8043c201721355dc1c70f57035bc3d7f161d2838c01d445b774bb5e12",
     "sha256": "b15770eed6ff4d2796696190e21bcc8a1a6ec01e88a9c13c1a3e1098cceb63f1",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-if-no-one-is-blocked": {
     "file": "img/captures/3e81f558f/dec18-if-no-one-is-blocked-b6347b108273.webp",
@@ -4855,7 +4855,7 @@
     "originalSha256": "17e571e0ea3f392c71a620728edd3ee56f2269861a936e12a4065e94483e3ec9",
     "sha256": "396123df783a908bb425c5c691f3588323cd4c871f05d7c48ebc5e66deeb0a49",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-conduct-case": {
     "file": "img/captures/8a0e2a99a/nov10-faa-conduct-case-2ad6eab7bbf1.webp",
@@ -4869,7 +4869,7 @@
     "originalSha256": "2ad6eab7bbf14ff0ab1af7aafe9e55f0145e32e1b31a0cd7e9dcb22ee2f0d58c",
     "sha256": "0639178e13df1781f875923da1153f29dccaa9e18e4e920c0f33b52bc33fdb1a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-conduct-form-draft": {
     "file": "img/captures/8a0e2a99a/nov10-faa-conduct-form-draft-93097bd79f99.webp",
@@ -4883,7 +4883,7 @@
     "originalSha256": "93097bd79f99d29fa1f4649c44dc251af36286875eb75266edc92a86708b842d",
     "sha256": "a80613b1a22338a53086941ea727554be7af989c9435f704ddf47b59d7d08cc1",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-conduct-review": {
     "file": "img/captures/8a0e2a99a/nov10-faa-conduct-review-302db5923a45.webp",
@@ -4897,7 +4897,7 @@
     "originalSha256": "302db5923a45762cea738b3718a7bc82592fab57dc159048c1104821b37f7f7f",
     "sha256": "0f8e23cc2af4c50e492d61a75b7fb9afc40a4950d1086087cf84436467787cbe",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "nov10-faa-conduct-ben-case": {
     "file": "img/captures/8a0e2a99a/nov10-faa-conduct-ben-case-e4a20cf6d447.webp",
@@ -4911,7 +4911,7 @@
     "originalSha256": "e4a20cf6d447d69f6a507144fc84f8eb98bceac3e5474b5fb73134d300b17e88",
     "sha256": "a5ec7e0df0915b5f26302869a40750ff055585cfdabc579e6b72a6a235ef4ab4",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec18-understand-a-matchmaking-pause": {
     "file": "img/captures/8a0e2a99a/dec18-understand-a-matchmaking-pause-efdd490f0470.webp",
@@ -4925,7 +4925,7 @@
     "originalSha256": "efdd490f0470fad4b1e5308696a08201540d99d45471f83583aeb6e3daec5834",
     "sha256": "45e88ca985f17ce31e73b5a5f8eb2a4d369d38079440d8575059accbf348bd97",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec07-settings-error": {
     "file": "img/captures/3e81f558f/dec07-settings-error-aa1bc440955a.webp",
@@ -4981,7 +4981,7 @@
     "originalSha256": "3dbb975311269483a3e9922a865ca65618b40466301b0708a51b9df590a734ae",
     "sha256": "0c3110fa5a7ce6938fb73dcb4a64816faa2e214a267bfdad7114ee8b5cb75e17",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec07-chat-unavailable": {
     "file": "img/captures/8a0e2a99a/dec07-chat-unavailable-405046394c73.webp",
@@ -4995,7 +4995,7 @@
     "originalSha256": "405046394c737782f0986992623ae734c27af0b142f08e75cdbacbfe524a3499",
     "sha256": "a1c4c50844ab5cc77618b4d171a635fd71623cf48b7aafaa33c7a7137c00b4cb",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec07-match-unavailable": {
     "file": "img/captures/3e81f558f/dec07-match-unavailable-53288222e878.webp",
@@ -5149,7 +5149,7 @@
     "originalSha256": "db9312e7c02c8bfa2dcee5096968008e4dd33e1768f5ed652b40b1f2d73d6efd",
     "sha256": "dded5f392367da3e8f02be7e1dc6cd02096d00dc6d78cdf878b73a635b93f1a6",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-main-home": {
     "file": "img/captures/8a0e2a99a/dec20-main-home-6c050174f5ae.webp",
@@ -5163,7 +5163,7 @@
     "originalSha256": "6c050174f5aeb39dbc82efc12be01262490a5eb60501550d060d657edd7bfae3",
     "sha256": "3aabc58915f4b1e34a94d1fd1b960de37310d0fa633bab31723d867a6c78bc47",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-main-searches": {
     "file": "img/captures/8a0e2a99a/dec20-main-searches-866bfcf03229.webp",
@@ -5177,7 +5177,7 @@
     "originalSha256": "866bfcf03229aa058193fd504ec48ba2daa618ef2a483cf2f9cec2c2a11bbd5f",
     "sha256": "e3dae683a2128e9d30e83e7208480154bbe494e0ca24a29f07cd17d665ebaee1",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-learn": {
     "file": "img/captures/a17f88374/dec20-learn-3e7ce66498a4.webp",
@@ -5261,7 +5261,7 @@
     "originalSha256": "7d8416b02133305b9b51d65852c08ae40fe961fafd7532fad7fc3d043143f12f",
     "sha256": "decda88192079b5807b2940b1be01b4cde79059275dc1c7e82a98d5d020d83bc",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-skill-gap": {
     "file": "img/captures/8a0e2a99a/dec20-skill-gap-290bc61ac96f.webp",
@@ -5275,7 +5275,7 @@
     "originalSha256": "290bc61ac96f32c79a21e8218374056670f52123582de80ee5e04c5491c79b71",
     "sha256": "b36d9fd69bc329e54db62d4b8b54a152095dddc37a4a5b0d7d53ebddb383e6dc",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-open-play-directory": {
     "file": "img/captures/8a0e2a99a/dec20-open-play-directory-bbb1ff8b0e53.webp",
@@ -5289,7 +5289,7 @@
     "originalSha256": "bbb1ff8b0e5308252d279cfbf48d54c668e61f928a69bab94cd0e98959b4d58e",
     "sha256": "a8aecca02e3f6c783c581eeb61f8280e44860b048d83d66de9bd255784fee5d9",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightpreview": {
     "file": "img/captures/8a0e2a99a/dec20-nightpreview-538dc8dfe60b.webp",
@@ -5303,7 +5303,7 @@
     "originalSha256": "538dc8dfe60b1cb148afb5f39709c04b0334b3787a86a023c7849cd71d1defb5",
     "sha256": "049eaaacae875f7796b30112e3486ae1808369441e1fb8681159ed482d5e6df0",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-night-rsvp": {
     "file": "img/captures/3e81f558f/dec20-night-rsvp-9aa2e2566592.webp",
@@ -5345,7 +5345,7 @@
     "originalSha256": "bb00a3c8dd50a591f7e0e809360ed9c6e4d13f2bfc00793c651f55d2ff3d4d49",
     "sha256": "ccc02cd07848acdcc2a9ea5976bd252b8842327b989cd5ca10abbc9593dcbd2a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nighthost": {
     "file": "img/captures/3e81f558f/dec20-nighthost-2da81de082d7.webp",
@@ -5387,7 +5387,7 @@
     "originalSha256": "4d11c8f13afc0af1296dcf1ae17c143479f7059456c8e47716f3516f30b9217a",
     "sha256": "9815740d44c44ae08dcb42160913d03bf2785411abfb8a9024d7842474b7fcd0",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-night-hosting": {
     "file": "img/captures/3e81f558f/dec20-night-hosting-91d7ba21ddaa.webp",
@@ -5429,7 +5429,7 @@
     "originalSha256": "73c0d4cbc4d997e74c4ddc4a932fc5cf8f206310030ca507fdae0ed5bb03307f",
     "sha256": "f28d972c0cc2370bd75d67c6f9b9d8bee6fc6d486d9d6687eee98f5d74602e5b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-night-host-edit": {
     "file": "img/captures/8a0e2a99a/dec20-night-host-edit-fd83e5aaba77.webp",
@@ -5443,7 +5443,7 @@
     "originalSha256": "fd83e5aaba77f7276cabe16d18490eebf631504ef33a3abbdfe7d4b3b4ad1bd6",
     "sha256": "4d43c72101dbae41be76c915f47678cc0fedc0042f2447d6e5ed2245b48d4c4d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightguest": {
     "file": "img/captures/8a0e2a99a/dec20-nightguest-339de318e411.webp",
@@ -5457,7 +5457,7 @@
     "originalSha256": "339de318e411ce115c9a31c0f93209c4f1a8251f2b91b841a90a8909161a139e",
     "sha256": "fb1f6d8bace5777410d345ca816ede0e4b76c735238a6e59e0c6f1c823a82848",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightjoin": {
     "file": "img/captures/8a0e2a99a/dec20-nightjoin-5afe402a1a39.webp",
@@ -5471,7 +5471,7 @@
     "originalSha256": "5afe402a1a39f8f5a2f4cbccbb0129cd6c8638e496613679b0a14775cebba67e",
     "sha256": "5d82fade1b5bfcbc41735e001da91253fa56fad4d8731ad5b99bdfd2a75bd693",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightcheck": {
     "file": "img/captures/8a0e2a99a/dec20-nightcheck-24226031e08a.webp",
@@ -5485,7 +5485,7 @@
     "originalSha256": "24226031e08aadbc1a3632508025cb386883a2d5bdba06e95b32fac04a9de0c9",
     "sha256": "b3e7c22b1626c428aa6f201bd7eeb19cb932c0b892a3de8ff2dc26f3143b3bfb",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightearly": {
     "file": "img/captures/8a0e2a99a/dec20-nightearly-95dc28c4a9ca.webp",
@@ -5499,7 +5499,7 @@
     "originalSha256": "95dc28c4a9ca482a30c6e8ba0e60e181cbc43583cce81b26a3586c01f0df0171",
     "sha256": "782eb1511612fdf01e0ea4ff1d973bd8df87b9c5b5bd831a0ea5b061bb7345d3",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightshort": {
     "file": "img/captures/8a0e2a99a/dec20-nightshort-b81223ff2c2f.webp",
@@ -5513,7 +5513,7 @@
     "originalSha256": "b81223ff2c2f1bbb36db8cb6ba1c338cae8f97f5970117edee240bdec1a9d68c",
     "sha256": "7430079583b2602cc0bc0681bc3e8d08cb2f8a0dbbae8d8b73a96be2d0870f8c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightready": {
     "file": "img/captures/8a0e2a99a/dec20-nightready-a98558261a75.webp",
@@ -5527,7 +5527,7 @@
     "originalSha256": "a98558261a753e80a22c11ef2c3ddf9d1cf31c7e36fb5caf1f47dfbf9722499f",
     "sha256": "90a22ea1c42019f3228be57e1093df23baacdecc26ea52ee898805aed9fc8580",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-night-begin": {
     "file": "img/captures/8a0e2a99a/dec20-night-begin-48b1f5239241.webp",
@@ -5541,7 +5541,7 @@
     "originalSha256": "48b1f5239241f301fbeaf9da4707818b96d9ac8bfa58c7cf610a021ca66eef85",
     "sha256": "5bdaf3ad4afe2f45f9e317cbb2bc1ba6631fa7532db1c04ff5cf2ebfe7e70983",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nighthoststart": {
     "file": "img/captures/8a0e2a99a/dec20-nighthoststart-7dd637657538.webp",
@@ -5555,7 +5555,7 @@
     "originalSha256": "7dd637657538c2b529512f7b110ae235151f7c7beca0d89413c18f17cde4f2e4",
     "sha256": "dbac98e7de428b2d5ac10edab51b350e9e9b200a971c8c7b9dacda0478fd8cff",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightauto": {
     "file": "img/captures/8a0e2a99a/dec20-nightauto-85ce0317ca12.webp",
@@ -5569,7 +5569,7 @@
     "originalSha256": "85ce0317ca12786dece0c53ab0595cc61620bc536ac8180efc0bc53d23b866cd",
     "sha256": "47ec100663befa84495112d0cc6c32401cc5e4925793a5b125b41d94f0d5a352",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-overviewnight": {
     "file": "img/captures/8a0e2a99a/dec20-overviewnight-091a15b3f864.webp",
@@ -5583,7 +5583,7 @@
     "originalSha256": "091a15b3f864d2ae71dfb0b2a16d94def6b7a2c7f7cb3a36068120c5c5c52853",
     "sha256": "ddec425093c35373cc444cd19bb0b42ce4337004530dacb8ed5d3ffc670a2915",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightlive": {
     "file": "img/captures/3e81f558f/dec20-nightlive-8b3264aa586f.webp",
@@ -5709,7 +5709,7 @@
     "originalSha256": "718264bde1ec4aa0cfb242e13a8d545db39e064022a46c2c3b2eef76597b3ecc",
     "sha256": "badf0547183f6040f96b7526bbb63bfc471caf131f467ef720cf0a579ac26fe3",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-nightreturn": {
     "file": "img/captures/3e81f558f/dec20-nightreturn-18cf24b78d16.webp",
@@ -5737,21 +5737,21 @@
     "originalSha256": "7905032bd0a3eea784f8fdc19d642870a548d19f9f20921ed077c226711b88b4",
     "sha256": "5e4ebbf4a512fccdd8821f26e9621688d8f739d00331f11d38c02891d9a42ac1",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-night-score": {
-    "file": "img/captures/8a0e2a99a/dec20-night-score-a7446a2a7103.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-night-score-a7446a2a7103-516.webp",
-    "thumbnailSha256": "6a1a3bab940b0461855345bb92b7723a4d7953c740a9d7702ac7199cd5f84dcb",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-night-score-9c93e9ba56c1.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-night-score-9c93e9ba56c1-516.webp",
+    "thumbnailSha256": "46de2652a7b4849624f7a92dd708a8e416f9fa5769852498e5f1d47be53ddbff",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Log and review Open Play scores",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:32:46.000Z",
+    "capturedAt": "2026-12-22T19:26:54.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "a7446a2a71039ef9adde9e1ea55765a1e9dd9c0b02a8199c794e73df4ac915a7",
-    "sha256": "9cf0106e7ef76af63f008886f35004044e21c29e106936d7da1f69a0d795a5c2",
+    "originalSha256": "9c93e9ba56c1a7c5f3a30053416bea909a903a49ee16ad6d05201672d14719df",
+    "sha256": "b6cea6560481a40cfb06bb921da36eea8c5f12d03a82778d1146b6b412a2e43e",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-night-edit": {
     "file": "img/captures/3e81f558f/dec20-night-edit-88cd678b525f.webp",
@@ -5905,7 +5905,7 @@
     "originalSha256": "d97c45a0ea25d4b4094fcbe22c2b0d704890c0d3efcb7ba1817d16ecc2a9276b",
     "sha256": "e61940dab1448a7b2c90222b85281d04afc128f15b66f47921096ae1cf44ba60",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-session-standings": {
     "file": "img/captures/8a0e2a99a/dec20-session-standings-908e01e12141.webp",
@@ -5919,7 +5919,7 @@
     "originalSha256": "908e01e121419a97359eea703e915c5b32861a660fbe0c3cffcf541d2a9ce7d1",
     "sha256": "9f272cba7065056c34f06af396f37423e465a8e1b22a07cc00ade899f0ab00b2",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-night-personal": {
     "file": "img/captures/a17f88374/dec20-night-personal-b61ad0299576.webp",
@@ -5950,18 +5950,18 @@
     "review": "accepted"
   },
   "dec20-resume-times": {
-    "file": "img/captures/8a0e2a99a/dec20-resume-times-963a0fd508a4.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-resume-times-963a0fd508a4-516.webp",
-    "thumbnailSha256": "dc285946412d09783d0e745213418cb91fb78dbb17c0db4c376700866621bb46",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/b0c5df774/dec20-resume-times-ad9f8235f4bd.webp",
+    "thumbnail": "img/captures/b0c5df774/dec20-resume-times-ad9f8235f4bd-516.webp",
+    "thumbnailSha256": "9705a951cf01e00876e46453aad549a193f6ecfe36b0fbf022f5638236ffeab7",
+    "sourceHead": "b0c5df774c2e8a10dd9b5f82859fcfeef939a1a6",
     "stage": "Resume League setup",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:38:00.000Z",
+    "capturedAt": "2026-12-22T08:57:21.000-06:00",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "963a0fd508a4dd057a81a84af49d236aae3cbc01fddfaf338810789cb493bfb2",
-    "sha256": "2f739b3bda04ed871fb19dedb3dfd991541999c45b12085cdbe6dcb6994b632b",
+    "originalSha256": "ad9f8235f4bd09575c3ff498dfa34cd781c450a39049625f752e193e89eb7d95",
+    "sha256": "5550ccdd55a7d78c8d03579e4c138dbf3703bd5d8c405b8574e0ba9acb405613",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-rotation-totals": {
     "file": "img/captures/3e81f558f/dec20-rotation-totals-c515b9efeb73.webp",
@@ -5989,7 +5989,7 @@
     "originalSha256": "ddd0a44be5bab747609fa7b3d233e72e180ff4346213279fadbbef70dd017713",
     "sha256": "8d03cf02395a86ac23c29315485c59c6e9999257599510768841558c0b8f0223",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-short-board": {
     "file": "img/captures/8a0e2a99a/dec20-short-board-0d7a9f5075c7.webp",
@@ -6003,7 +6003,7 @@
     "originalSha256": "0d7a9f5075c702acbc2468d7b119734fada9d506be0c7e3972c649990b27316f",
     "sha256": "4d28e7e9f72f29e5444a9adf45dab5fd10054eabf5551d62efd34a0026d0f7b7",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-board-why": {
     "file": "img/captures/b0c5df774/dec20-board-why-af50a77a5afa.webp",
@@ -6031,7 +6031,7 @@
     "originalSha256": "9f2985687d0be4494ca1125dcd3af9c123323c47f02eb6f1a4fe2c456e71f5c5",
     "sha256": "4fed503e3d3a9deb7a703fbab7d3ae1536e64a8053d9045c77b190f1447c73fc",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-board-math": {
     "file": "img/captures/8a0e2a99a/dec20-board-math-cfcd1196fbf8.webp",
@@ -6045,7 +6045,7 @@
     "originalSha256": "cfcd1196fbf8e7d5ebd5b5d1c10dac27a1b57a1765ec1971f72e6d902d190d94",
     "sha256": "bac08648d3e887d4956a607156ed9d57fdd27eb8d2e4d70692e732d7168d9de7",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-board-math2": {
     "file": "img/captures/b0c5df774/dec20-board-math2-fc3551bdfc51.webp",
@@ -6073,7 +6073,7 @@
     "originalSha256": "ae0e758eb6e42b758918e3379cbd3dec6eb3196170bd1fb9a165b0968733f708",
     "sha256": "29ffb6db2c1d71c3f1228055ce033f19027ecbe8bf3ffe400353aacd811d6be4",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-player-record": {
     "file": "img/captures/3e81f558f/dec20-player-record-1395a1c4144b.webp",
@@ -6157,7 +6157,7 @@
     "originalSha256": "9fa8625f08b1656e82da6d8c4a655e5d0508e7eb54ae84af0b297e69bfa8f786",
     "sha256": "39c7a9b562e38652b9aed8c19cfe34603b586b890efcded347ce4972099cb152",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-recap-more": {
     "file": "img/captures/8a0e2a99a/dec20-recap-more-c00f56b0f0ff.webp",
@@ -6171,7 +6171,7 @@
     "originalSha256": "c00f56b0f0ff2f1932701a362a3782643e16c1aa345327b1165f1ba8a427550a",
     "sha256": "66ec5f84b0e3a9bb88219f66b93246acf14994d4af2b4bca573ecaf6c2e6e0d0",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-partner-requests": {
     "file": "img/captures/8a0e2a99a/dec20-partner-requests-5b4d65ae1406.webp",
@@ -6185,7 +6185,7 @@
     "originalSha256": "5b4d65ae14060ea55b7ce080eb2124f196165f4a705a15e22495e4db58df1897",
     "sha256": "4aa504fab3225c717e9a7e3c55d65c5cac2e2cc1f5ea50e4486590154fb2719f",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-askone": {
     "file": "img/captures/8a0e2a99a/dec20-askone-dd58aa854a31.webp",
@@ -6199,7 +6199,7 @@
     "originalSha256": "dd58aa854a316300b941ce001c9a51a2a8cf478e287ede01a8310284b3943443",
     "sha256": "e598bf7bde5d5128a0ae460daeafcda622c2fc87602c3e4d212933804c45c5b5",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-add-one-open": {
     "file": "img/captures/b0c5df774/dec20-add-one-open-f7253fbd42d3.webp",
@@ -6230,46 +6230,46 @@
     "review": "accepted"
   },
   "dec20-capten": {
-    "file": "img/captures/8a0e2a99a/dec20-capten-1ce3bb92b21c.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-capten-1ce3bb92b21c-516.webp",
-    "thumbnailSha256": "6193893c696f8667e7ba42541939203224f0bda025c1cc2ac348310029230219",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-capten-7683a399141b.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-capten-7683a399141b-516.webp",
+    "thumbnailSha256": "79434da7c148bbc939872e421f016a9c719cfbb0c33bf0b307b38e14633d6269",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Add games with friends",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:51:53.000Z",
+    "capturedAt": "2026-12-22T19:19:45.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "1ce3bb92b21c9d9d075caae5c414e3f1d1e13cdf2c4ce1a820d97c1320190d5f",
-    "sha256": "9134fee8a31f85d835a7971508cc7e7f334314ff849067e4ff83e1deaa559535",
+    "originalSha256": "7683a399141b763dd3bd1162657cae2d2127810d0e98bc8758716e434473739a",
+    "sha256": "7c5352949d3ee293bf37341d22915689ee0c10c177c22ac23f8474a2b2816509",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-notification-prompt": {
-    "file": "img/captures/8a0e2a99a/dec20-notification-prompt-c5da57e3c5a5.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-notification-prompt-c5da57e3c5a5-516.webp",
-    "thumbnailSha256": "bb4929d6c4b3e49a9ce5932b19dd1a7741d8c035dcda6c894b1d450a6dc62c7a",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-notification-prompt-847dceeff19f.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-notification-prompt-847dceeff19f-516.webp",
+    "thumbnailSha256": "079034c5a30a31c5320aa6753bca587fed102c405334815a09ff46924594d94d",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Notifications",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:52:58.000Z",
+    "capturedAt": "2026-12-22T19:19:53.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "c5da57e3c5a5b0bfbc60725e2d77a9b9bc64518e3caeaa4b247f84aeb1a5ca56",
-    "sha256": "38cd78d137b5c0e731fb1815282108306f3a7e9e0ce23b258a3da5b69b67d18c",
+    "originalSha256": "847dceeff19f41ec2c7742b90d9465c320f51ef0549ea6697de671b84c611e05",
+    "sha256": "d89354c065871f70024374a8c839942cba2a523a262c1c0b59f6915ca2dadf77",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-notification-settings": {
-    "file": "img/captures/8a0e2a99a/dec20-notification-settings-48447927db8f.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-notification-settings-48447927db8f-516.webp",
-    "thumbnailSha256": "f9614983ad9600e8b8b9c13eade26412d78fa01aa75076043fc409472d921892",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-notification-settings-5c73dece0492.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-notification-settings-5c73dece0492-516.webp",
+    "thumbnailSha256": "d5e7ede2e851c2b944c4cb9372aa013766c44bc40228d1e8e5a432fa11682b27",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Notifications",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:53:00.000Z",
+    "capturedAt": "2026-12-22T19:23:32.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "48447927db8f719e55944280cdf80171c9614e9e936a5b531227882cf9886923",
-    "sha256": "f9fd288aacba777981c1eb03df67e572f0792c4b645e09ac29d1332272844f02",
+    "originalSha256": "5c73dece049205398b3a25635b688ad62f0bfa6eb2f6a602f1d3156dc2350277",
+    "sha256": "e5e15c85bf9cd4c629a652b002a03fb89470f766936020a1e7a89bb56b33d637",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-score-alert": {
     "file": "img/captures/8a0e2a99a/dec20-score-alert-1116e94c26dc.webp",
@@ -6283,7 +6283,7 @@
     "originalSha256": "1116e94c26dcf783c8760ef356b130ef168987288c0e11f5411f1069a4e2cc82",
     "sha256": "530a8b3bda6163d0e784368d8aa38c1e347fa6b38dc6a669a6185dd052bf2320",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-leaderboard-visibility": {
     "file": "img/captures/8a0e2a99a/dec20-leaderboard-visibility-e08e90a9176f.webp",
@@ -6297,77 +6297,77 @@
     "originalSha256": "e08e90a9176fb46277f2d4a59623b811984e213c7d3633f1e30ce068ce8dc484",
     "sha256": "a552d1c114fc5204c94ad68efc2ea839b18679178aa04d8ab4c095777d5d595b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-host-week": {
-    "file": "img/captures/8a0e2a99a/dec20-host-week-25228eefb3b1.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-host-week-25228eefb3b1-516.webp",
-    "thumbnailSha256": "fe3ba8d29b842dc85a98b1a7a92f422f69adad33eedb8deadc3071bf11ee4eb5",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-host-week-72aec855d01c.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-host-week-72aec855d01c-516.webp",
+    "thumbnailSha256": "197ea1ea2f6f33bdcfc019682dfd8599d5ce7fb73c139beaf6ff76a374dcd4e1",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Host League Open Play",
     "actor": "Session host",
-    "capturedAt": "2026-12-22T22:31:09.000Z",
+    "capturedAt": "2026-12-22T19:16:15.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "25228eefb3b1944bb7058075516f5689fb07c6afaf8cdf95bd31559a4f5371de",
-    "sha256": "90b7905e1ebe76a2c51fd8dc3de52b22e524ed15e66b5ede40ebeb78d47782e8",
+    "originalSha256": "72aec855d01ce5b831d3ee91c76918d842f2be0ebd57a1a6157f17c95827eedd",
+    "sha256": "47ab481fd62c45e22260c9ce6170755c94a0c1bfd9534eb9057619ca5a04b0da",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-host-start-choices": {
-    "file": "img/captures/8a0e2a99a/dec20-host-start-choices-25228eefb3b1.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-host-start-choices-25228eefb3b1-516.webp",
-    "thumbnailSha256": "fe3ba8d29b842dc85a98b1a7a92f422f69adad33eedb8deadc3071bf11ee4eb5",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-host-start-choices-f7d4904ddde9.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-host-start-choices-f7d4904ddde9-516.webp",
+    "thumbnailSha256": "51682c36f0bf3684016450295df0c7bfbc25c0b0e12d83e51f099ddae4f12bd5",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Host League Open Play",
     "actor": "Session host",
-    "capturedAt": "2026-12-22T22:31:11.000Z",
+    "capturedAt": "2026-12-22T19:16:23.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "25228eefb3b1944bb7058075516f5689fb07c6afaf8cdf95bd31559a4f5371de",
-    "sha256": "90b7905e1ebe76a2c51fd8dc3de52b22e524ed15e66b5ede40ebeb78d47782e8",
+    "originalSha256": "f7d4904ddde90c00a0dee6e4baa64b1c178918c0ee74b87462c00d4e2ce55738",
+    "sha256": "b628e33726efbb4694bf545b28ebb459d6aa7f3e01ee94d9d4079017c16fae5b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-host-requirement": {
-    "file": "img/captures/8a0e2a99a/dec20-host-requirement-25228eefb3b1.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-host-requirement-25228eefb3b1-516.webp",
-    "thumbnailSha256": "fe3ba8d29b842dc85a98b1a7a92f422f69adad33eedb8deadc3071bf11ee4eb5",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-host-requirement-ce021380db34.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-host-requirement-ce021380db34-516.webp",
+    "thumbnailSha256": "4798ab9405c75484c4bf2c780ab5725be475d72ccacd208e3d9956ea2abbab2a",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Host League Open Play",
     "actor": "Session host",
-    "capturedAt": "2026-12-22T22:31:19.000Z",
+    "capturedAt": "2026-12-22T19:16:30.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "25228eefb3b1944bb7058075516f5689fb07c6afaf8cdf95bd31559a4f5371de",
-    "sha256": "90b7905e1ebe76a2c51fd8dc3de52b22e524ed15e66b5ede40ebeb78d47782e8",
+    "originalSha256": "ce021380db3475770823b1e97ed4750a0da39f57e1abe015dfa3a3867a379bf8",
+    "sha256": "789ce14bbd80378c6fea69858b962b0e8bfb2f1ab9a1dcf0491a55f842fa8837",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-host-finished": {
-    "file": "img/captures/8a0e2a99a/dec20-host-finished-d53cc928f64d.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-host-finished-d53cc928f64d-516.webp",
-    "thumbnailSha256": "e7bf58f996f70a07f6fdb9728e6223e35444f9acde35e859bef839b02d336fe2",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-host-finished-135ccb5991fa.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-host-finished-135ccb5991fa-516.webp",
+    "thumbnailSha256": "5c7e2a85ac8bf29fbf19e06fda07f5912d583921331a55c442a2304a237ef335",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Host League Open Play",
     "actor": "Session host",
-    "capturedAt": "2026-12-22T22:31:24.000Z",
+    "capturedAt": "2026-12-22T19:16:57.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "d53cc928f64d72da12e7b52cf35922bd3932b0400d50d80b2e8fd2819b34b09f",
-    "sha256": "7774ec3faedae4f1175eccbe32ec57265f5bb42d49891019adb6a86bfcb25989",
+    "originalSha256": "135ccb5991fae1d00434fc907747618d923d8d8b258056df75e9860872d5e4b2",
+    "sha256": "9a98bd9bd94dafb371a134a0a4d91caa629e712bd1e806cfe2916238d55b43ca",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-host-received": {
-    "file": "img/captures/8a0e2a99a/dec20-host-received-25228eefb3b1.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-host-received-25228eefb3b1-516.webp",
-    "thumbnailSha256": "fe3ba8d29b842dc85a98b1a7a92f422f69adad33eedb8deadc3071bf11ee4eb5",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-host-received-8d17e4d3b042.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-host-received-8d17e4d3b042-516.webp",
+    "thumbnailSha256": "a256ddb44d55494ca78ac7ab4b4de9c66472d3ccd7c3b25ff8494095a88ebcb9",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Host League Open Play",
     "actor": "Session host",
-    "capturedAt": "2026-12-22T22:31:27.000Z",
+    "capturedAt": "2026-12-22T19:17:00.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "25228eefb3b1944bb7058075516f5689fb07c6afaf8cdf95bd31559a4f5371de",
-    "sha256": "90b7905e1ebe76a2c51fd8dc3de52b22e524ed15e66b5ede40ebeb78d47782e8",
+    "originalSha256": "8d17e4d3b042fc4dab0ae74047aa0b315647329542e3744da90f83381b4d4e18",
+    "sha256": "bb462ffd71f27c577e465e6dd36942d9a03576f3428f66f1b49e1448b5f4561c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-night-link-pending": {
     "file": "img/captures/8a0e2a99a/dec20-night-link-pending-7e1ea31bc553.webp",
@@ -6381,21 +6381,21 @@
     "originalSha256": "7e1ea31bc553390306970a017555f7a03cd2acb7aeeda54995499198c29b58f5",
     "sha256": "0f6af975cfb284984424c777adc3c243ba183392a701ad28f2359cc7aa302e89",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-night-courts-select": {
-    "file": "img/captures/8a0e2a99a/dec20-night-courts-select-2e15627bf9bd.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-night-courts-select-2e15627bf9bd-516.webp",
-    "thumbnailSha256": "8c52afa8f8a360094910b6761b50135732bda5028a675ed10e92a9a884c29df8",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3e81f558f/dec20-night-courts-select-11d107f01424.webp",
+    "thumbnail": "img/captures/3e81f558f/dec20-night-courts-select-11d107f01424-516.webp",
+    "thumbnailSha256": "5eee5e7717bd4ac8e206c94c0201404c1e0653fbff9eb2a69b13986b03d6e9f9",
+    "sourceHead": "3e81f558f2606b0616bd0b2eea87d328221c38ec",
     "stage": "Play an Open Play rotation",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:32:24.000Z",
+    "capturedAt": "2026-12-22T19:26:43.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "2e15627bf9bd5f1d44b26a6391df8d93c60221f05877a29efb78033982dca833",
-    "sha256": "45dcc143c1029a6a958ef327811ec2488c5b0b26743110370e7301299c390322",
+    "originalSha256": "11d107f01424c416c80b2f90686dfc1b0111976cbdf82643c5a62f3d8632b6de",
+    "sha256": "004fca91e7c7ffeb6fdeb026d81a511812ddb6f3050998418f49089ec4299b00",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-open-play-recap": {
     "file": "img/captures/8a0e2a99a/dec20-open-play-recap-8393e27e2e9b.webp",
@@ -6409,7 +6409,7 @@
     "originalSha256": "8393e27e2e9bf20c9a16bd24eb923f5923320bd7fe213f16fc0698736e99a912",
     "sha256": "d979d0641b363eb50adedb1200da80e1dca7831969c3a6634f9da5ae9bb32090",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-stop-history": {
     "file": "img/captures/8a0e2a99a/dec20-stop-history-ebe1303f615b.webp",
@@ -6423,7 +6423,7 @@
     "originalSha256": "ebe1303f615b45f37383af33f19799c2b42974759f7e81044e242cf4142af259",
     "sha256": "88295d80e9addb28d0a5e99d590f27ce715fc5d7ea9ad632dda5b52647a23480",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-confirmed-game": {
     "file": "img/captures/3e81f558f/dec20-confirmed-game-ff7e7d467b8d.webp",
@@ -6451,7 +6451,7 @@
     "originalSha256": "88be7e80d59cd0cd214f11d984a825e57ff2d3be40f253fc33b3a36bb562a673",
     "sha256": "04cf768fcd9991b25c108179fa8a33708272dbc22601d01adc4dc706ca9f566c",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-group-entry": {
     "file": "img/captures/3e81f558f/dec20-group-entry-8d2ab3c36c48.webp",
@@ -6479,7 +6479,7 @@
     "originalSha256": "a8854bc764a485a03ee1ba42d23b0068bdb1bc9fc173f7afb220112f0afe5cc5",
     "sha256": "69ea085b24af3095d863a5ea6d0cd3d0f4a42a0d69df364d4cb292f6c2cbc120",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-story-count": {
     "file": "img/captures/3e81f558f/dec20-story-count-faab2d4ec6ce.webp",
@@ -6549,7 +6549,7 @@
     "originalSha256": "ab32e478a98c7572a5e408463269cb4e1604f5d4aac411c48db722b6a6809b40",
     "sha256": "81385a577ac1863bd10f7962539fa51fc223d0b53e289343ed56139cab44d73d",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-declined-change": {
     "file": "img/captures/8a0e2a99a/dec20-declined-change-f0cefa69de6c.webp",
@@ -6563,7 +6563,7 @@
     "originalSha256": "f0cefa69de6c11979e27c290cf207241c142d18b0ee9c5ee9c83db3830e7433a",
     "sha256": "2d52ae25c766227f23d5eef7a9b09faf0a84de757dced0a9d4050284743ef61a",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-dupr-correction": {
     "file": "img/captures/8a0e2a99a/dec20-dupr-correction-a1e573ddc1b1.webp",
@@ -6577,7 +6577,7 @@
     "originalSha256": "a1e573ddc1b1dd504f1cc1afacd7c61f79eb451869c78975593cb075c49af961",
     "sha256": "10fe1f4ea2edf0a5d6de9eaaed36d6afb045d79af61f846eafcee191184248ce",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-share-time": {
     "file": "img/captures/8a0e2a99a/dec20-share-time-1191ca80923f.webp",
@@ -6591,7 +6591,7 @@
     "originalSha256": "1191ca80923f898ac23aaf9a8dc07645f312ca8b4f4874badd84e876a117a42a",
     "sha256": "81f7b1f1e514fcffcb706a0294db25f49de88e61cbc13971d7805b033aab49de",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-roster": {
     "file": "img/captures/8a0e2a99a/dec20-roster-0d2c41685ccb.webp",
@@ -6605,7 +6605,7 @@
     "originalSha256": "0d2c41685ccbef32b18473eb253b13446ae7dd158f29ce7e6f1eb5368bb8cf1f",
     "sha256": "271410afa91b9c4a759690bfbfbda74d287a50c90f8ffd37e93c1a5a2d521194",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-roster-complete": {
     "file": "img/captures/8a0e2a99a/dec20-roster-complete-929e4bf676a6.webp",
@@ -6619,7 +6619,7 @@
     "originalSha256": "929e4bf676a6d7b0b266ca90fa02dbdaee2f2d9c3ddd81d464b23102cedb36e2",
     "sha256": "edb1805ab6e41557a8fe1c0f42816c102c11a2db6f003dc458b8e95b73d2944b",
     "profile": "ios-dark-default",
-    "review": "pending"
+    "review": "accepted"
   },
   "dec20-story-intro": {
     "file": "img/captures/3e81f558f/dec20-story-intro-4dada5def246.webp",
