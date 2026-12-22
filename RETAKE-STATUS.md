@@ -2,22 +2,21 @@
 
 App version: 8a0e2a99a6. Temporary file, remove before publishing.
 
-## Done
-None. No image on this branch has been replaced yet.
+## On this branch, awaiting review (295)
+Nobody has looked at these images yet. They are marked `"review": "pending"` in capture-assets.json, so `node verify.mjs` fails until each is reviewed and set to `accepted`.
 
-## Running
-Scripted captures of 447 screens started on Dec 22, 4:30 PM Central. They stay on the capture Mac until each is compared with the published image.
+1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 18, 19, 20, 21, 22, 23, 24, 25, 26, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 45, 48, 51, 52, 53, 54, 55, 56, 59, 60, 61, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 78, 82, 84, 85, 97, 98, 99, 102, 103, 104, 105, 106, 107, 108, 109, 110, 112, 113, 114, 118, 120, 121, 125, 126, 128, 130, 131, 132, 134, 135, 136, 137, 138, 139, 140, 142, 143, 144, 145, 146, 147, 151, 152, 153, 154, 161, 162, 163, 165, 166, 168, 169, 171, 172, 182, 184, 185, 186, 189, 190, 191, 192, 195, 197, 198, 199, 200, 201, 202, 203, 204, 205, 208, 209, 210, 213, 214, 216, 217, 218, 219, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 285, 286, 288, 289, 292, 294, 295, 296, 297, 298, 299, 300, 301, 303, 304, 305, 306, 307, 308, 309, 312, 318, 319, 320, 321, 322, 323, 325, 326, 329, 330, 337, 340, 348, 349, 350, 353, 354, 355, 356, 357, 358, 362, 363, 364, 365, 366, 368, 369, 370, 371, 372, 373, 375, 376, 377, 378, 379, 381, 383, 384, 385, 386, 389, 395, 396, 406, 407, 410, 412, 414, 415, 416, 418, 420, 421, 422, 423, 429, 431, 432, 437, 438, 439, 440, 441, 442, 445, 446, 448, 450, 451, 452, 456, 457, 459, 461, 463, 464, 465, 466, 467, 468, 472, 473
 
-## Still to take
-- Every changed screen: compare, then replace only real changes.
-- No capture script: 187, 188, 313-317, 391-394, 433-436.
-- 111 was not retaken last time either.
+## Still to take (30)
+- Capture script failed: 5, 81, 86, 129, 175, 176, 177, 178, 179, 180, 181, 183, 382, 444.
+- No capture script, or not retaken last time: 111, 187, 188, 313, 314, 315, 316, 317, 391, 392, 393, 394, 433, 434, 435, 436.
+
+## Skipped
+- Web or email screens, not taken on the phone: none.
+- Scripted screens at or below the change threshold were left as published.
 
 ## Needs a second shot
 To list after review. The wording audit is not merged yet.
-
-## No longer exist
-To list after review.
 
 ## Check
 - 3: the plus sign on "Add another search" looked like a minus in a small preview.
