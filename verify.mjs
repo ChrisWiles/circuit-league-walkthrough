@@ -20,6 +20,7 @@ const inventory = (content, name, end) => {
   assert.ok(start >= 0 && stop > start, name);
   return runInNewContext(content.slice(start + prefix.length, stop + end.length), {}, { timeout: 1000 });
 };
+const EMPTY_FILE = createHash('sha256').update('').digest('hex');
 const chapters = inventory(html, 'CHAPTERS', '\n];');
 const aliases = inventory(html, 'UPDATED_SHOTS', '\n]);');
 const retired = inventory(html, 'DEC17_SHOTS', '\n]);');
@@ -59,6 +60,7 @@ for (const { id, title, shots } of chapters) {
     assert.equal(thumbnail, stem + '-516.webp');
     assert.equal(digest(file), asset.sha256, file);
     assert.equal(digest(thumbnail), asset.thumbnailSha256, thumbnail);
+    assert.ok(![asset.sha256, asset.thumbnailSha256].includes(EMPTY_FILE), 'Empty image: ' + key);
   }
 }
 assert.equal(sections.size, manifest.chapterCount);
