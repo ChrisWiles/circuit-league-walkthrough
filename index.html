@@ -141,6 +141,10 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   .shot p { font-size: 0.88rem; }
 }
 @media (prefers-reduced-motion: reduce) { .shot button.img { transition: none; } }
+.guides { display: flex; flex-wrap: wrap; gap: 6px; }
+.guides a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 600; }
+.guides a:hover { border-color: var(--volt); }
+.guides a[aria-current] { background: var(--volt-fill); border-color: var(--volt-fill); color: var(--volt-ink); }
 </style>
 <link rel="stylesheet" href="season.css?v=20261220">
 <link rel="stylesheet" href="tour.css?v=20261220">
@@ -148,6 +152,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <body>
 <header class="wrap top">
   <div class="intro">
+    <nav class="guides" aria-label="Walkthroughs"><a href="./" aria-current="page">Circuit League</a><a href="tournaments/">Tournaments</a></nav>
     <span class="eyebrow">Circuit Pickleball · iPhone and web tour</span>
     <h1>Circuit League</h1>
     <p class="lede">Find a game, join League Open Play or bring your own group. Follow a score from the court to each player’s record.</p>
