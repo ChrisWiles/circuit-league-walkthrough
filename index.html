@@ -285,14 +285,15 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261223-453251eee-5"></script>
+<script src="capture-assets.js?v=20261223-5c6de559d-6"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
-  '91cd0fb89277f090f1a969966889576c27d465ba',
+  '5c6de559d7323db81b2033271517be7ca730b24b',
   'a88eb41a7065459d6d848c852675e4d8f364215a',
   '081a80f439ab2293bd2a6241cbda75889d467af3',
   '453251eee9676780b4c6e7ad6d6693c85c8c07d3',
+  '91cd0fb89277f090f1a969966889576c27d465ba',
 ];
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
@@ -375,14 +376,14 @@ const CHAPTERS = [
     ["dec18-my-unavailable","If your QR is unavailable","Check the message on My QR code. If you think your account should be able to join, use Email support."]
   ] },
   { id: "rotations", title: "Choose teams and rotations", shots: [
-    ["dec16-court-private","Play at an unlisted court","Enter a place name, city and time zone. Only players in this match and Circuit support see the name. The result stays off venue and metro boards."],
+    ["dec16-court-private","Play at an unlisted court","Enter a place name, city and time zone. Only players in this match see the place name."],
     ["dec18-one-rotation","Play three games","Pick Rotate partners and choose your first partner. The schedule shows one game with each of the other three players."],
     ["dec16-rotation-six","Plan six games","Choose six for two rotations. You can finish early if the group stops playing."],
     ["dec20-skill-room","Check a skill gap before starting","A warning appears above the team choices when one side has a substantial advantage. Tap Learn why before the group decides to play."],
     ["dec20-skill-gap","See why the gap matters","The explanation compares the expected scores. You can still play together. A win by the stronger side may change its rating very little."],
     ["dec16-rotation-nine","Start with Alex and play nine","Three rotations give each pair three games together. Check the first lineup before starting."],
     ["dec16-fixed-teams","Keep the same partner","Choose Fixed teams and select your partner. Here Jordan and Cal play against Alex and Ben every game."],
-    ["play-team","Check who’s on the roster","Review all four players and the DUPR status before starting. The start button tells you when the games will stay in Circuit."],
+    ["play-team","Check who’s on the roster","Review all four players, the game count and your first partner before starting."],
     ["dec16-rotation-start","Record game one","At Garden Court the plan calls for nine games. Record the first when it ends or enter several together later."]
   ] },
   { id: "open-play", title: "Find League Open Play", shots: [
@@ -440,7 +441,7 @@ const CHAPTERS = [
     ["dec20-night-score","Check the points before sending","Jordan and Alex won 11–8. The three-point difference divided by 19 points gives Jordan +15.8% point diff for this game."],
     ["dec20-night-edit","Correct the lineup first","Use Change players or game time if you swapped partners, played a different group or need to record an earlier game."],
     ["dec20-nightsent","After you send the score","The 11–8 report stays under Needs confirmation while an opponent reviews it. You can see your next turn separately."],
-    ["dec20-nightreview","Find a score from the other side","The next group can appear before the previous score is settled. Tap Review your score to check the earlier game."],
+    ["dec20-nightreview","Find a score from the other side","The next group can appear before the previous score is settled. Tap Score to check to review the earlier game."],
     ["dec20-confirm-open-play","Confirm as an opponent","Verify the four players and both scores. Confirm if they’re right. For this game the screen shows when it will count if nobody responds."],
     ["dec20-confirmed-game","Check the confirmed result","Under Game history, Jordan and Alex have an 11–8 win. The same game counts as a loss for Ben and Cal. The pending request is gone."],
     ["dec20-night-issue","If the teams are wrong","Choose Wrong players or teams to flag the lineup for Circuit. The game won’t count while it’s disputed."],
@@ -551,7 +552,7 @@ const CHAPTERS = [
     ["dec18-replace-an-expired-invitation","Replace an expired invitation","Ask your friend for a new link to join through their invitation, or continue without it."],
     ["dec18-already-in-the-league","Already in the League?","A League invitation is for membership. To join a particular match, ask its host for the match QR or link."],
     ["dec18-check-membership-again","Check membership again","If the membership check fails, reconnect and try the same invitation again."],
-    ["dec14-join-how","Choose how you play","Pick the formats you want. In this example, Singles is on and the player wants women-only matches."],
+    ["dec14-join-how","Find a game","Choose singles or rotating doubles, then set your venues and start times. In this example, Singles is selected."],
     ["dec14-join-how-open","Choose categories by format","This player also wants rotating doubles. The Women only switch is off for doubles, leaving that search open."],
     ["dec14-join-level","Set a starting level","Link DUPR to use your rating or choose the description that fits your game."],
     ["dec14-join-venue","Find your courts","Search for a venue or sort by distance. Check the surface, lights and access information before choosing where to play."],
@@ -615,7 +616,7 @@ const CHAPTERS = [
   ] },
   { id: "offers", title: "Match offers", shots: [
     ["nov09-riley-offer","Check the reply deadline","The banner shows how long you have to answer. Here, cancelling after accepting would count as late because the match starts within 12 hours."],
-    ["nov09-riley-offer-players","Check who can see your information","Review the player details and privacy note before answering. Your phone number and email aren’t shared with the other player."],
+    ["nov09-riley-offer-players","Check who can see your information","Read the privacy note before answering. Your phone number and email aren’t shared with the other player."],
     ["dec18-151-explain","Understand Close match","Tap the matchup explanation to see what the label means. Here the ratings on both sides are close."],
     ["nov09-riley-offer-decline","Pass on one offer","Not this time passes without a penalty. The other option also avoids this player for seven days."],
     ["17-offer-accepted","Wait for the remaining replies","Jordan has accepted. The match becomes a booking when everyone accepts, so check whether Alex has answered."],
