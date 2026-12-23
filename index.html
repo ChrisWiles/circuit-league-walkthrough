@@ -285,12 +285,14 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261223-081a80f43-4"></script>
+<script src="capture-assets.js?v=20261223-453251eee-5"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  '91cd0fb89277f090f1a969966889576c27d465ba',
   'a88eb41a7065459d6d848c852675e4d8f364215a',
   '081a80f439ab2293bd2a6241cbda75889d467af3',
+  '453251eee9676780b4c6e7ad6d6693c85c8c07d3',
 ];
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
@@ -525,7 +527,7 @@ const CHAPTERS = [
     ["dec15-venue","Start at a club","Tap one of your courts on the rank card to see your place and game record there. Leaderboards opens the full board."],
     ["dec15-season-games","See what one rotation counts for","Three games count as one match. This 2–1 game record has a positive point differential of 10.7%."],
     ["dec18-75-route-math","Work out the percentage","Subtract 25 points conceded from 31 scored. Divide the six-point difference by all 56 points to get +10.7%."],
-    ["dec15-friends","Compare games with friends","Open Leaderboards and choose Friends. The two columns count wins and losses against each player and with that player as a partner. Tap People you follow to change the format or category."],
+    ["dec15-friends","Compare games with friends","Open Leaderboards and choose Friends. See each player’s point diff, then your wins and losses against them and with them as partners. Tap People you follow to change the format or category."],
     ["dec18-77-shared","Open Shared games","You and Alex played as partners once and opponents twice. Check each pairing or choose View match for the full result."],
     ["dec15-together","Show only games together","Together filters this rotation to one game. You and Alex won it 11–8."],
     ["dec18-79-against","See the games against Alex","Against shows both meetings on opposite sides. One win and one loss make the record 1–1."],
@@ -806,13 +808,13 @@ const CHAPTERS = [
     ["play-manage","Check the roster after managing a link","Players already on the roster keep their spots. The link controls only who can join next."]
   ] },
   { id: "scanned", title: "Join a match from a message", shots: [
-    ["play-direct","Check the host and match","Alex invited you to a rated match. Confirmed games count toward your League record and rating. Here the host hasn’t chosen whether to send scores to DUPR."],
+    ["play-direct","Check the host and match","Alex invited you to a rated match. Confirmed games count toward your League record and rating. If you linked DUPR, the host may send scores there too."],
     ["play-preview","Open the invitation in a browser","You can read what counts before signing in. Use the account you’ll use in the Circuit app."],
     ["dec15-verify","If sign-in opened a different tab","Go back to the tab with the invitation. If you closed it, open the host’s original link again."],
     ["play-accept","Continue with the right account","Review the invitation again after signing in. Follow the prompt to continue in Circuit."],
     ["play-saved","Finish joining in the app","Sign in with the same account in Circuit. Complete any missing League details and check that your name is on the roster."],
     ["dec18-267-joined","Check for your name","Jordan is now on Alex’s roster. The host starts the match once the group is ready."],
-    ["play-newseat","Wait for the host","In this singles example Lee is hosting. Both players have joined, and the roster explains why these results stay in Circuit."],
+    ["play-newseat","Wait for the host","In this singles example Lee is hosting. Both players have joined and are waiting for Lee to start."],
     ["dec18-when-scores-also-go-to-dupr","When scores also go to DUPR","The invitation says scores also go to DUPR. Check that choice before tapping Join rated match."],
     ["dec18-no-dupr","When scores stay in Circuit","The invitation says scores won’t go to DUPR. Confirmed games still count toward your League record and rating."],
     ["dec18-retry-an-invitation-check","Retry an invitation check","If Circuit couldn’t check the invitation, retry to see whether it’s still open."],
