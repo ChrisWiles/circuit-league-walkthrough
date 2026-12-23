@@ -1,10 +1,10 @@
 # How the December 22 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 470 screens in 53 chapters. All 474 screen links from December 20 still work. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 469 screens in 53 chapters. Of the 474 screen links from December 20, 473 still work. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
 The 349 screens marked **Updated** were captured between December 22 and 23, 2026 from Circuit app revision `dbe7fc4eeac6d6791e230359c0979b5743c0aea2` and `cb05ae51537432e38589063b8ea8c0519cbce0f8` and `1e15219d38f394164552e76415967533cdeb1bea` and `a88eb41a7065459d6d848c852675e4d8f364215a` and `081a80f439ab2293bd2a6241cbda75889d467af3` and `453251eee9676780b4c6e7ad6d6693c85c8c07d3` and `5c6de559d7323db81b2033271517be7ca730b24b` and `91cd0fb89277f090f1a969966889576c27d465ba`. They show the navy cards, the new rank card and the shorter wording.
 
-The remaining 121 screens are from December 19–22 and keep their earlier image until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The remaining 120 screens are from December 19–22 and keep their earlier image until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
@@ -22,7 +22,7 @@ The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark ap
 | What changed | Where to see it |
 | --- | --- |
 | First visit and reminders | [Pick how to play](index.html#shot-dec20-first-visit) or [join a group at the court](index.html#shot-dec20-group-entry). [Try the player tours](index.html#learn), then follow a [reminder through the browser to Your times](index.html#resume). |
-| Finding a game | Check [active searches on Home](index.html#shot-dec20-main-home), [add another search](index.html#shot-dec20-add-search) or check [the skill gap](index.html#shot-dec20-skill-gap) before starting with friends. |
+| Finding a game | Check [active searches on Home](index.html#shot-dec20-main-home) or [add another search](index.html#shot-dec20-add-search). |
 | Team doubles | Compare [each partner’s start times](index.html#teams) and [answer separate requests from one link](index.html#shot-dec20-partner-requests). The [invited player](index.html#team-link) can finish setup first. |
 | Open Play before arrival | [Choose a date](index.html#open-play) and check the venue’s signup requirements. [Hosting](index.html#host-open-play) covers score reporting, start options, publishing, a reusable sign and a link change for one date. |
 | At the courts | [Check in](index.html#check-in), [fill a missing spot or rejoin](index.html#rotations-live), [report and review a game](index.html#open-play-scores) and [compare final PD and records](index.html#open-play-results). |

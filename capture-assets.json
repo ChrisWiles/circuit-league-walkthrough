@@ -5207,20 +5207,6 @@
     "profile": "ios-dark-default",
     "review": "accepted"
   },
-  "dec20-skill-gap": {
-    "file": "img/captures/8a0e2a99a/dec20-skill-gap-290bc61ac96f.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec20-skill-gap-290bc61ac96f-516.webp",
-    "thumbnailSha256": "8600518e6b31c5309db350fc81bd396ca917bb4ccf72f580c11bbb4ccd11e802",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
-    "stage": "Choose teams and rotations",
-    "actor": "League player",
-    "capturedAt": "2026-12-22T22:30:34.000Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "290bc61ac96f32c79a21e8218374056670f52123582de80ee5e04c5491c79b71",
-    "sha256": "b36d9fd69bc329e54db62d4b8b54a152095dddc37a4a5b0d7d53ebddb383e6dc",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-  },
   "dec20-open-play-directory": {
     "file": "img/captures/081a80f43/dec20-open-play-directory-1d72adaba163.webp",
     "thumbnail": "img/captures/081a80f43/dec20-open-play-directory-1d72adaba163-516.webp",
