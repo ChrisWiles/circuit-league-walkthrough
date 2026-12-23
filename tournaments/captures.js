@@ -282,7 +282,7 @@ const CAPTURES = {
  "spec-cons": {"file": "img/spec-cons-d299fb320369.webp", "thumbnail": "img/spec-cons-d299fb320369-516.webp", "view": "phone", "width": 1206, "height": 2622},
  "spec-cons-desk": {"file": "img/spec-cons-desk-9b3656d262d7.webp", "thumbnail": "img/spec-cons-desk-9b3656d262d7-880.webp", "view": "desk", "width": 2560, "height": 1600},
  "spec-gold": {"file": "img/spec-gold-046b1d80edbc.webp", "thumbnail": "img/spec-gold-046b1d80edbc-516.webp", "view": "phone", "width": 1206, "height": 2622},
- "spec-finals": {"file": "img/spec-finals-d84fd2fcc0a6.webp", "thumbnail": "img/spec-finals-d84fd2fcc0a6-516.webp", "view": "phone", "width": 1206, "height": 2622},
+ "spec-finals": {"file": "img/spec-finals-e1ce748f7d14.webp", "thumbnail": "img/spec-finals-e1ce748f7d14-516.webp", "view": "phone", "width": 1206, "height": 2622},
  "spec-finals-table": {"file": "img/spec-finals-table-959f4a8ea4b4.webp", "thumbnail": "img/spec-finals-table-959f4a8ea4b4-516.webp", "view": "phone", "width": 1206, "height": 2622},
  "spec-soon": {"file": "img/spec-soon-2386240bfae1.webp", "thumbnail": "img/spec-soon-2386240bfae1-516.webp", "view": "phone", "width": 1206, "height": 2622},
  "spec-champions": {"file": "img/spec-champions-59f2b0c82d13.webp", "thumbnail": "img/spec-champions-59f2b0c82d13-516.webp", "view": "phone", "width": 1206, "height": 2622},
