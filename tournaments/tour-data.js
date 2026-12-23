@@ -358,6 +358,7 @@ const TOUR = {
         ['play-payments', 'Payments', 'What you paid for each entry.'],
         ['play-history', 'History', 'Every tournament you have finished.'],
         ['play-badges', 'Badges', 'Earned by playing and winning. Anyone can see them. Choose up to three to show by your name.'],
+        ['play-badge-open', 'Open a badge', 'See how you earned it and what the next level takes. Swipe to see the next badge.'],
         ['play-name-badges', 'Badges by your name', 'The first one also shows before your League matches.'],
         ['play-inbox', 'Notifications', 'Court calls, scores and results.'],
         ['play-withdraw', 'Withdraw', 'Shows how much you get back before you confirm. You can’t undo it.'],
