@@ -1,29 +1,30 @@
 # How the December 22 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 475 screens in 54 chapters. All 474 screen links from December 20 still work. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 504 screens in 57 chapters. Of the 474 screen links from December 20, 473 still work. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
-The 357 screens marked **Updated** were captured between December 22 and 23, 2026 from Circuit app revision `81a1ddfb20b7d32487a68f21edb500dba842b164` and `dbe7fc4eeac6d6791e230359c0979b5743c0aea2` and `cb05ae51537432e38589063b8ea8c0519cbce0f8` and `1e15219d38f394164552e76415967533cdeb1bea` and `a88eb41a7065459d6d848c852675e4d8f364215a` and `081a80f439ab2293bd2a6241cbda75889d467af3` and `453251eee9676780b4c6e7ad6d6693c85c8c07d3` and `5c6de559d7323db81b2033271517be7ca730b24b` and `91cd0fb89277f090f1a969966889576c27d465ba`. They show the navy cards, the new rank card and the shorter wording.
+The 390 screens marked **Updated** were captured between December 22 and 23, 2026 from Circuit app revision `a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d` and `81a1ddfb20b7d32487a68f21edb500dba842b164` and `dbe7fc4eeac6d6791e230359c0979b5743c0aea2` and `cb05ae51537432e38589063b8ea8c0519cbce0f8` and `1e15219d38f394164552e76415967533cdeb1bea` and `a88eb41a7065459d6d848c852675e4d8f364215a` and `081a80f439ab2293bd2a6241cbda75889d467af3` and `453251eee9676780b4c6e7ad6d6693c85c8c07d3` and `5c6de559d7323db81b2033271517be7ca730b24b` and `91cd0fb89277f090f1a969966889576c27d465ba`. They show the navy cards, the new rank card and the shorter wording.
 
-The remaining 118 screens are from December 19–22 and keep their earlier image until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The remaining 114 screens are from December 19–22 and keep their earlier image until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
-| iPhone app with local navigation | 391 | League routes and controls with simulated account and match data |
+| iPhone app with local navigation | 416 | League routes and controls with simulated account and match data |
 | Individual iPhone views | 61 | Native components in isolation, including hard-to-reach states |
 | Mobile browser | 23 | Web pages in Chromium at 390 CSS pixels with simulated responses |
 | Email | 4 | Locally rendered Circuit email templates with fictional details |
 
 The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark appearance and Default text. The simulator ran the merged app code in a local preview with fictional data. The examples combine separate journeys. A change in player, date or venue can indicate a different example. A captured confirmation screen alone does not establish that a change was saved on a server.
 
-## League workflows reviewed for December 13–22
+## League workflows reviewed for December 13–23
 
 | What changed | Where to see it |
 | --- | --- |
+| Rivals, crowns and badges | Open a [rivalry](index.html#rivals) to compare games with and against one player. See how a [court crown](index.html#crowns) is won and kept, and [choose badges](index.html#badges) to show by your name. |
 | First visit and reminders | [Pick how to play](index.html#shot-dec20-first-visit) or [join a group at the court](index.html#shot-dec20-group-entry). [Try the player tours](index.html#learn), then follow a [reminder through the browser to Your times](index.html#resume). |
 | City pages on the website | [Check if League is open near you](index.html#shot-dec23-city-finder), open [an area’s page](index.html#shot-dec23-city-page) and see its [tournaments](index.html#shot-dec23-city-tournaments). The venues come from the public directory. The tournaments are made up. |
-| Finding a game | Check [active searches on Home](index.html#shot-dec20-main-home), [add another search](index.html#shot-dec20-add-search) or check [the skill gap](index.html#shot-dec20-skill-gap) before starting with friends. |
+| Finding a game | Check [active searches on Home](index.html#shot-dec20-main-home) or [add another search](index.html#shot-dec20-add-search). |
 | Team doubles | Compare [each partner’s start times](index.html#teams) and [answer separate requests from one link](index.html#shot-dec20-partner-requests). The [invited player](index.html#team-link) can finish setup first. |
 | Open Play before arrival | [Choose a date](index.html#open-play) and check the venue’s signup requirements. [Hosting](index.html#host-open-play) covers score reporting, start options, publishing, a reusable sign and a link change for one date. |
 | At the courts | [Check in](index.html#check-in), [fill a missing spot or rejoin](index.html#rotations-live), [report and review a game](index.html#open-play-scores) and [compare final PD and records](index.html#open-play-results). |

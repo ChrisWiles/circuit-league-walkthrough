@@ -2,10 +2,14 @@
 
 [Open the walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) or [watch matchmaking on iPhone](https://chriswiles.github.io/circuit-league-walkthrough/#finding-a-game).
 
-The walkthrough has 475 screens in 54 chapters. Choose **Browse 357 updated screens** for the December 22–23 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
+The walkthrough has 504 screens in 57 chapters. Choose **Browse 390 updated screens** for the December 22–23 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
 
 ## New this week
 
+- **Follow your rivals.** [Open a rivalry](https://chriswiles.github.io/circuit-league-walkthrough/#rivals) to see your record, point difference and every game with or against one player.
+- **Win a court crown.** [Beat the player who holds it](https://chriswiles.github.io/circuit-league-walkthrough/#crowns), then play at that venue often enough to keep it.
+- **Show your badges.** [Choose up to three](https://chriswiles.github.io/circuit-league-walkthrough/#badges) to appear by your name, and tap anyone’s badge to see how it was earned.
+- **Check a score before it goes.** [Confirm score](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec23-confirm-open-play) shows the teams and points once more.
 - **Check your place from League home.** The [rank card](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec18-open-the-season-summary) shows your place and game record, with links to Leaderboards, Friends and Your season.
 - **Choose how to play.** [Start with a group](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-first-visit), find players for the week or join an Open Play session.
 - **Join or host Open Play.** [Find a date](https://chriswiles.github.io/circuit-league-walkthrough/#open-play), follow the venue’s signup instructions, [check in](https://chriswiles.github.io/circuit-league-walkthrough/#check-in) and [find your group](https://chriswiles.github.io/circuit-league-walkthrough/#rotations-live). Hosts can [publish a weekly schedule](https://chriswiles.github.io/circuit-league-walkthrough/#host-open-play) and print a reusable sign.

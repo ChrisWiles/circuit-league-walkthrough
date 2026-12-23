@@ -290,10 +290,11 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261223-81a1ddfb2-1"></script>
+<script src="capture-assets.js?v=20261223-a743b9047-3"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  'a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d',
   '81a1ddfb20b7d32487a68f21edb500dba842b164',
   'dbe7fc4eeac6d6791e230359c0979b5743c0aea2',
   'cb05ae51537432e38589063b8ea8c0519cbce0f8',
@@ -351,6 +352,8 @@ const CHAPTERS = [
     ["dec15-one-search","Keep just one search on","Turn off singles to keep looking for rotating doubles. Matches you already booked stay on your calendar."],
     ["dec15-finding","When few players are nearby","Circuit keeps looking after you close the app. Under Play sooner, host Open Play at your courts or start a match with friends."],
     ["dec15-home-active","An offer and a booked match","Answer today’s offer before the deadline in Needs you. Tomorrow’s confirmed match has its own place under Next match."],
+    ["dec23-match-day","On match day","Today’s match moves to the top of League home with its time and court. Tap Open match for the plan, chat and check-in."],
+    ["dec23-match-day-offer","An offer on match day","A new offer sits above today’s match because it has a deadline. Answer by Friday at 2 PM for Sunday’s game."],
     ["dec15-off-league","Choose how to play","Tap Add times to finish setting up matchmaking for a future game. To play sooner, tap Play."],
     ["dec16-rotation-home","When you’ve matched this week","The Find a game panel says when Circuit will look again. Open Matchmaking if you want to check your searches."],
     ["dec18-zero-active","When no venue is saved","Choose a court where you can play before turning on matchmaking. You can still play with friends at the court."],
@@ -360,6 +363,7 @@ const CHAPTERS = [
   ] },
   { id: "learn", title: "Try the player tours", shots: [
     ["dec20-learn","Choose what you want to try","Pick Circuit League for matchmaking and games with friends. Pick League Open Play to see how a session at a venue works."],
+    ["dec23-paste-invite","Paste a friend’s invite","If you copied an invite link before installing Circuit, tap Paste. Circuit opens the invite, so you don’t need to find the message again."],
     ["dec20-learn-league","Try a different partner each game","Tap Rotating or Fixed to compare the lineups. Tap Next or swipe to move through the lessons."],
     ["dec20-learn-2","Choose a court you know","In this example, Circuit looks for players at one venue. Add more courts only if you can get to them."],
     ["dec20-learn-3","Read a start window","A 6–8 PM window includes starts as late as 8. Use the lesson list to revisit a topic or skip the rest of the tour."],
@@ -389,7 +393,6 @@ const CHAPTERS = [
     ["dec18-one-rotation","Play three games","Pick Rotate partners and choose your first partner. The schedule shows one game with each of the other three players."],
     ["dec16-rotation-six","Plan six games","Choose six for two rotations. You can finish early if the group stops playing."],
     ["dec20-skill-room","Choose teams before starting","Pick Free play, Rotate or Fixed teams, then set your games and first partner. Tap Start doubles when ready."],
-    ["dec20-skill-gap","See why the gap matters","The explanation compares the expected scores. You can still play together. A win by the stronger side may change its rating very little."],
     ["dec16-rotation-nine","Start with Alex and play nine","Three rotations give each pair three games together. Check the first lineup before starting."],
     ["dec16-fixed-teams","Keep the same partner","Choose Fixed teams and select your partner. Here Jordan and Cal play against Alex and Ben every game."],
     ["play-team","Check who’s on the roster","Review all four players, the game count and your first partner before starting."],
@@ -448,6 +451,7 @@ const CHAPTERS = [
   { id: "open-play-scores", title: "Log and review Open Play scores", shots: [
     ["dec20-night-log","Enter one game","Check both pairs, then tap the side that won or type the scores. One player reports the game. An opponent can review it while the next group gets ready."],
     ["dec20-night-score","Check the points before sending","Jordan and Alex won 11–8. The three-point difference divided by 19 points gives Jordan +15.8% point diff for this game."],
+    ["dec23-confirm-open-play","Check the score once more","Confirm score shows both pairs and the final points. Tap Send score if it’s right, or Edit to go back."],
     ["dec20-night-edit","Correct the lineup first","Use Change players or game time if you swapped partners, played a different group or need to record an earlier game."],
     ["dec20-nightsent","After you send the score","The 11–8 report stays under Needs confirmation while an opponent reviews it. You can see your next turn separately."],
     ["dec20-nightreview","Find a score from the other side","The next group can appear before the previous score is settled. Tap Score to check to review the earlier game."],
@@ -504,6 +508,7 @@ const CHAPTERS = [
     ["dec15-match-details","Check the first teams","Before entering a score, make sure the partners match the game you played. Pick a different name under Your partner if needed."],
     ["dec15-change-plans","See the full rotation","Expand See rotation to check all three pairings. Jordan plays with Alex first, then Ben, then Cal."],
     ["dec15-scores","Check each game as you go","Jordan and Alex won 11–8. The first game shows +15.8% point diff. Send it if you stopped there, or choose Next game."],
+    ["dec23-confirm-rotation","Confirm the first game","Jordan and Alex won 11–8. Read the partners and both scores before tapping Send score."],
     ["dec15-next-game","Switch partners","The 11–8 win stays above the new lineup. Jordan now plays with Ben against Alex and Cal."],
     ["dec15-send","Check the whole rotation","Jordan’s three games show +15.8%, −10% and +29.4%. The footer shows 2–1 and +10.7% point diff from the combined points."],
     ["dec15-sent","Wait for confirmation","Check the scores under Awaiting confirmation. You can finish here or play another rotation with this group."],
@@ -630,6 +635,11 @@ const CHAPTERS = [
     ["dec05-venue-suggest","Check the address","Check the city and state. Add a street address or a public map or venue link if you have one, then choose Send for review."],
     ["dec05-venue-suggested","After the suggestion arrives","Circuit reviews the suggestion. If the venue is approved, you can decide whether to save it."]
   ] },
+  { id: "crowns", title: "Win a court crown", shots: [
+    ["dec23-crown","You took the crown","Beat the player who holds the crown at a venue and it’s yours. Share it, or tap Done."],
+    ["dec23-crown-match","Find it on the match","The result shows Took the crown and Beat the #1 at Lakeside Courts under the scores."],
+    ["dec23-crown-venue","See who holds the crown","Each venue has its own crowns. You hold this one for singles, with two defenses. Play here at least every 14 days to keep it."]
+  ] },
   { id: "offers", title: "Match offers", shots: [
     ["nov09-riley-offer","Check the reply deadline","The banner shows how long you have to answer. Here, cancelling after accepting would count as late because the match starts within 12 hours."],
     ["nov09-riley-offer-players","Check who can see your information","Read the privacy note before answering. Your phone number and email aren’t shared with the other player."],
@@ -660,6 +670,7 @@ const CHAPTERS = [
     ["dec05-lighting-warning","Plan an evening match","Check the match time and the venue information before heading out. Use the chat to confirm court access."],
     ["dec18-check-the-light-before-you-play","Check the light before you play","This match could finish after sunset. Confirm that the courts have suitable lighting."],
     ["nov09-chat-recovered-draft","Draft a message quickly","Tap a suggested reply to put it in the message field. Read it and make changes before sending."],
+    ["dec23-match-day-chat","Send a quick update","On match day, tap I’m here, Which court? or 5 min late to start a message. The line at the top shows that Alex has checked in."],
     ["nov09-current-chat-result","Check a message from the group","Open Match chat to see when the other player wrote and which match the conversation belongs to."],
     ["nov09-current-chat-options","Respond to a message","Press and hold a message to react, reply, copy or report it. The sender’s options are in the same sheet."],
     ["nov09-current-chat-reactions","Choose another reaction","More reactions opens the full selection for this message, including the paddle."],
@@ -707,6 +718,7 @@ const CHAPTERS = [
     ["nov10-singles-correction-draft","Check the original report","If you received an incorrect report, review the date, venue and each player’s points. Only change the entries that are wrong."],
     ["dec18-close-score","Check partners in doubles","Read each team from top to bottom. Check the selected partner before changing the points."],
     ["nov10-dispute-propose","Change one game","Jordan changes game two from 9–11 to 7–11. The overall point diff updates to +7.4%. Sending also confirms games one and three."],
+    ["dec23-confirm-correction","Confirm a corrected score","Game two now reads 7–11. Sending the change also confirms games one and three, which Jordan agreed with."],
     ["nov10-dispute-receipt","See what’s under review","Compare Alex’s original report with your proposal. The highlighted 7 is the only change. Games one and three already count. Choose Change your score to correct your proposal."],
     ["nov10-dispute-review","When the other player proposes a change","Check the reported and proposed scores side by side. Read the reply deadline and what happens if you don’t answer."],
     ["nov10-singles-correction-sent","Separate confirmed and pending games","Games one and three have been confirmed. Only game two, 7–11, is waiting for an answer."],
@@ -743,6 +755,15 @@ const CHAPTERS = [
     ["dec18-75-route-history","Find this week’s totals","On the Overview tab, scroll past the rank history for this week’s results. A new season may have results before the first weekly rank is published."],
     ["dec18-week-record","Read each win and loss","Open Game record this week. The green wins were 11–8 and 11–6. The red loss was 9–11. Select the match for the full scorecard."],
     ["dec20-season-expanded","Look inside a rotation","On the Matches tab, expand the match to see the players on each side of every game. Open match takes you to the original scorecard."]
+  ] },
+  { id: "rivals", title: "Your rivals", shots: [
+    ["dec23-rivals","Find your rivals","Your season lists the players you face most. Here you lead Alex 5–3 after eight singles matches. Tap a name to open the rivalry."],
+    ["dec23-rivalry","Read a singles rivalry","You lead Alex by two matches. Against Alex you’ve won 11 of 18 games and 174 of 329 points, for a +5.8% point diff."],
+    ["dec23-rivalry-diff","What point diff means","Tap Point diff for the explanation. An 11–9 win is +10%, because you won two more points than you lost out of 20."],
+    ["dec23-rivalry-matches","Scroll through every match","Each row shows who won, every game score and your point diff. Your winning scores are green and your losses are red."],
+    ["dec23-rivalry-doubles","With and against the same player","In doubles, Ben can be your partner one day and your opponent the next. You’re at +20.8% playing with Ben and +5.7% against Ben."],
+    ["dec23-rivalry-with","See the games you played together","Switch Matches to With for the games where Ben was your partner. You won five of the six."],
+    ["dec23-rivalry-share","Share a rivalry","Tap Share to make a picture of the record. Save it or send it to your rival."]
   ] },
   { id: "leaderboards", title: "Leaderboards", shots: [
     ["dec16-bell-boardafter","Read one bar per game","The newest game is on the right. Wins rise in green and losses drop in red. A longer bar means a bigger margin. Hold a row’s bars to see the scores. Game W–L covers the full board period."],
@@ -785,6 +806,18 @@ const CHAPTERS = [
     ["nov10-explorer-current","Check the completion threshold","This Season complete badge recognizes at least eight League matches or six rotating doubles matches in the season."],
     ["nov10-venue-founder-current","Check the Founding Member number","This player completed a match in Season 1. The number reflects the order of first completed matches."]
   ] },
+  { id: "badges", title: "Earn and show badges", shots: [
+    ["dec23-badges-season","Find your badges","Badges sit under your record in Your season. Swipe the row to see the rest, then tap one to learn how it was earned."],
+    ["dec23-badge-first","Reach #1","This player finished a week at the top of the Austin area. The board needs at least 10 listed competitors. Use the arrows to see the next badge."],
+    ["dec23-badge-king","Hold #1","King of the hill counts the weeks in a row someone stays at #1 on one leaderboard. This player held it for four."],
+    ["dec23-badge-original","Be one of the first in your city","The first 20 players with a League result in Austin earn the Austin Original badge."],
+    ["dec23-originals-home","See how many spots are left","League home counts down the first 20 in a new city. Eight spots are left in Austin. Invite friends while there’s room."],
+    ["dec23-badge-picker","Choose the badges by your name","Pick up to three. The first shows beside your name before League matches, and all three show on your player page."],
+    ["dec23-badge-change","Change your three badges","The numbers show the order. Take one out to add another. Tournament badges can go here too."],
+    ["dec23-badge-match","See a badge before you play","Alex chose Big pickle, so it appears beside the name on your match."],
+    ["dec23-badge-tap","Tap a badge to see what it’s for","Big pickle means Alex won a League game 15–0."],
+    ["dec23-badge-player","Look at another player’s badges","Alex’s League stats show the three chosen badges at the top and the full set below."]
+  ] },
   { id: "recaps", title: "Weekly recap", shots: [
     ["nov10-recap-story","Read your weekly result","One match brought two wins, one loss and a +10.7% point differential. This is the second week in a row with play."],
     ["nov10-recap-standings","Compare two standings","This player was first of six both in the Austin area and at Lakeside Courts. Select a row for that leaderboard."],
@@ -797,6 +830,8 @@ const CHAPTERS = [
   ] },
   { id: "teams", title: "Team doubles", shots: [
     ["nov09-team-invite-compose","Invite a regular partner","Create one invite link and send it to as many players as you like. Each player you confirm forms a separate team with you, and you have seven days to answer each request."],
+    ["dec23-ask-friend","Ask a friend to team up","Tap Ask beside a friend to send the invitation in Circuit. Dana has already been asked. Use Share a link instead for someone who isn’t listed."],
+    ["dec23-asked","When a friend asks you","Alex wants to play team doubles with you. Accept to form the team, or tap Not now. You have until the date shown to answer."],
     ["nov10-team-invite-waiting","Find an invitation you’ve already made","Check the reply deadline under Waiting for a partner. Use Share invite link to pass the same invitation along."],
     ["dec18-team-invite-menu","Withdraw an invitation","Open the menu beside the invite link for Cancel invite. Check the format before withdrawing it."],
     ["dec20-partner-requests","Review each request separately","Jamie and Cal used the same invite link. Both requests appear under Needs you. Open each one to decide which teams to form."],
@@ -852,7 +887,8 @@ const CHAPTERS = [
     ["play-four","Continue a rotation","Here four games have been recorded. Alex and Jordan won the fourth 12–10. Check the earlier pairings by scrolling up."],
     ["dec18-280-bottom","Add the next game","Use Add games for more games from this session or open Match chat to reach the other players."],
     ["dec20-capten","Send game ten","The scorecard shows point diff for the last game and for the session. Check the game number before tapping Send game 10."],
-    ["play-ten","When you reach ten games","Review all ten recorded games. To keep playing, start a new match and invite the players again."]
+    ["play-ten","When you reach ten games","Review all ten recorded games. To keep playing, start a new match and invite the players again."],
+    ["dec23-confirm-added","Confirm the games you add","Games two and three are listed together. The first game was already submitted, so it isn’t sent again."]
   ] },
   { id: "league-follow", title: "Follow a League player", shots: [
     ["dec16-bell-before","Start from the match page","Find the player under Players and open the three dots beside their name. Follow is the first option."],
