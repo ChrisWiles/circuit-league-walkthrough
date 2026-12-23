@@ -2,9 +2,9 @@
 
 The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 470 screens in 53 chapters. All 474 screen links from December 20 still work. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
-The 432 screens marked **Updated** were captured on December 22, 2026. The latest 258 are iPhone captures from Circuit app revision `8a0e2a99a6fa807d53e10f4298d87136e8c9e810`. They show the current League Home, match cards, choice buttons and drawings; other screens whose capture did not reach the intended state keep their earlier image. Another 136 come from `3e81f558f2606b0616bd0b2eea87d328221c38ec` (134 iPhone and two mobile browser captures), 21 are iPhone captures from `b0c5df774c2e8a10dd9b5f82859fcfeef939a1a6`, and 12 are mobile browser captures from `615a368c148f222951eaef9ef2ffade0e652d1e7`. The last five come from `af1bc873ce2a47c6455aada80db4f31a273908ca`: four League emails and the friend invitation page.
+The 16 screens marked **Updated** were captured on the evening of December 22, 2026 (December 23 UTC) from Circuit app revision `a88eb41a7065459d6d848c852675e4d8f364215a`. They show the navy cards, the new rank card and the shorter wording.
 
-The remaining 38 screens are from December 19–21. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The remaining 454 screens are from December 19–22 and keep their earlier image until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
