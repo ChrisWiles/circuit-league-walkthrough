@@ -39,7 +39,7 @@ const TOUR = {
         ['spec-final-standings', 'Final standings', 'Winners first, then every team with its record.'],
       ] },
       { id: 'quick', title: 'Quick tournaments', lede: 'A Quick tournament has one division, so everything is on one page.', shots: [
-        ['spec-quick', 'What is next', 'Rotating partners means every round has new teams. Upcoming shows who plays together and where.'],
+        ['spec-quick', 'On court now', 'With rotating partners, every round has new teams. Live shows who is playing together this round.'],
         ['spec-quick-matches', 'Matches by round', 'Pick a round to see its pairings and scores.'],
         ['spec-quick-standings', 'Player standings', 'Players are ranked one by one because partners change each round.'],
       ] },
