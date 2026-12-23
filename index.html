@@ -266,7 +266,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <footer id="about" class="wrap notes">
   <h2>About this tour</h2>
   <p>These examples use fictional players in the iPhone simulator and a mobile browser. The chapters combine separate examples, so names and scores can change. Some screens show a single part of a flow. The iPhone examples use Dark appearance and Default text.</p>
-  <p>Screens marked Updated were retaken on December 22, 2026. The remaining screens and matchmaking video are from December 18–21. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
+  <p>Screens marked Updated were retaken on the evening of December 22, 2026, from the latest app version. The remaining screens and matchmaking video are from December 18–22. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
   <p>Earlier versions · <a href="archive-20261217.html">December 17 gallery</a> · <a href="archive-before-player-journeys.html">December 14 gallery</a> · <a href="archive-20261110-progress.html">November progress gallery</a> · <a href="archive-20261110-draft.html">Earlier draft</a> · <a href="archive-20261110.html">Original gallery</a></p>
 </footer>
 
@@ -285,15 +285,11 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261222-af1bc873c"></script>
+<script src="capture-assets.js?v=20261223-a88eb41a7-1"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
-  '8a0e2a99a6fa807d53e10f4298d87136e8c9e810',
-  '3e81f558f2606b0616bd0b2eea87d328221c38ec',
-  'af1bc873ce2a47c6455aada80db4f31a273908ca',
-  'b0c5df774c2e8a10dd9b5f82859fcfeef939a1a6',
-  '615a368c148f222951eaef9ef2ffade0e652d1e7',
+  'a88eb41a7065459d6d848c852675e4d8f364215a',
 ];
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
@@ -337,10 +333,10 @@ const BEFORE_CALENDAR = new Set([
 const CHAPTERS = [
   { id: "home", title: "League home", shots: [
     ["dec15-home-league","Finding a game","The moving radar means Circuit is looking for a game. Here, singles and rotating doubles are both on at Lakeside Courts."],
-    ["dec15-searches","Check both searches","Tap Manage searches to see which formats are on. The line under the heading shows the one-time start times are for December 19 only."],
+    ["dec15-searches","Check both searches","Tap Matchmaking on at the top to see which formats are on. The line under the heading shows the one-time start times are for December 19 only."],
     ["dec20-add-search","Add another search","Choose Manage matchmaking, then Add another search. Both individual searches are on here, so the next option is to invite a partner for team doubles."],
     ["dec15-one-search","Keep just one search on","Turn off singles to keep looking for rotating doubles. Matches you already booked stay on your calendar."],
-    ["dec15-finding","When few players are nearby","Circuit keeps looking after you close the app. Host Open Play at your courts, or invite friends who play there to join the League."],
+    ["dec15-finding","When few players are nearby","Circuit keeps looking after you close the app. Under Play sooner, host Open Play at your courts or start a match with friends."],
     ["dec15-home-active","An offer and a booked match","Answer today’s offer before the deadline in Needs you. Tomorrow’s confirmed match has its own place under Next match."],
     ["dec15-off-league","Choose how to play","Set up matchmaking for a future game. Under Play today, With friends starts your own group and Open Play finds a session at the courts."],
     ["dec16-rotation-home","When you’ve matched this week","The Find a game panel says when Circuit will look again. Open Matchmaking if you want to check your searches."],
