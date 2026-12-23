@@ -221,6 +221,62 @@ const TOUR = {
         ['orgt-forfeit', 'Team can’t play', 'Finished games keep their scores.'],
         ] },
       ] },
+    // iphone:start
+      { title: 'In the iPhone app', lede: 'The same tools on your phone.', chapters: [
+        { id: 'ios-org-setup', title: 'Set it up', lede: 'Open the Organize tab. Drafts you start here also open on the website.', shots: [
+        ['ios-org-dashboard', 'Organize', 'Today’s tournaments come first. Quick and Organized start a new one.'],
+        ['ios-org-choice', 'Choose a type', 'Quick is one free division. Organized adds paid entry, a waitlist and staff.'],
+        ['ios-org-create', 'Name and date', 'Set a registration deadline here, or leave it open until each division starts.'],
+        ['ios-org-draft-overview', 'Your draft', 'Review registration lists what is left before players can sign up.'],
+        ['ios-org-division-setup', 'Division plan', 'Each row opens one setting. Lock the plan when it’s final.'],
+        ['ios-org-division-format3', 'Scoring, schedule and templates', 'Save a plan as a template to use it again.'],
+        ['ios-org-courts', 'Courts', 'Untick a court you aren’t using. Close to new calls lets its match finish.'],
+        ['ios-org-staff', 'Staff', 'Resend an invite, change a role or make a scorer link.'],
+        ] },
+        { id: 'ios-org-entries', title: 'Entries and messages', lede: 'Change an entry from the team’s card.', shots: [
+        ['ios-org-open-overview', 'Entries so far', 'How many players have entered, and anything that needs you.'],
+        ['ios-org-registration', 'Teams', 'Move, Substitute and Unpair are on each team.'],
+        ['ios-org-waitlist', 'Waitlist', 'Circuit offers places in join order. You can offer one to a different team.'],
+        ['ios-org-message-new', 'Message players', 'Pick a starter, then everyone or one division. Phones get it as an alert.'],
+        ['ios-org-pause', 'Pause for weather', 'Players see your reason, so you don’t need to message them too.'],
+        ] },
+        { id: 'ios-org-day', title: 'Tournament day', lede: 'Run every division from the Run tab.', shots: [
+        ['ios-org-day-overview', 'The day so far', 'Check-ins and courts across every division.'],
+        ['ios-org-checkin-missing', 'Who isn’t here', 'Call a missing player, or check them in yourself.'],
+        ['ios-org-seedings', 'Seeding', 'Use the arrows to change the order before play starts.'],
+        ['ios-org-run', 'Run', 'Every court, with its match and how long ago it was called.'],
+        ['ios-org-find-player', 'Find a player', 'Search a name to see their court.'],
+        ['ios-org-pools', 'Pools', 'Who goes through, and how much is left to play.'],
+        ['ios-org-dispute', 'Settle a dispute', 'Compare both reports, then enter the final score.'],
+        ['ios-org-forfeit', 'Record a forfeit', 'Choose who forfeits and why.'],
+        ['ios-staff-desk', 'Desk volunteer', 'The desk sees check-in, courts and scores, not setup or money.'],
+        ] },
+        { id: 'ios-org-formats', title: 'Other formats', lede: 'Several divisions, each with its own format.', shots: [
+        ['ios-org-more-dash', 'Six divisions at once', 'Each one shows its format, its round and what is left.'],
+        ['ios-org-fmt-rr', 'Round robin', 'Matrix shows who beat whom.'],
+        ['ios-org-fmt-swiss', 'Swiss', 'Finish the round before you make the next one.'],
+        ['ios-org-fmt-cons', 'Bronze consolation', 'Losing teams move to a second bracket that plays for bronze.'],
+        ['ios-orgt-matchup', 'Team Match', 'Lineups, every game and the DreamBreaker for one matchup.'],
+        ] },
+        { id: 'ios-org-finish', title: 'Playoffs and results', lede: 'Check who goes through, then finish each division.', shots: [
+        ['ios-a-org-run-done', 'Pool play is done', 'Run shows when a division is ready for its playoff.'],
+        ['ios-a-org-finalize', 'Make the playoff', 'Remove a team that can’t play before you finalize.'],
+        ['ios-b-org-run', 'Playoff courts', 'Playoff matches share the courts with your other divisions.'],
+        ['ios-org-final', 'Final results', 'Share the results or open a division.'],
+        ['ios-org-final-standings', 'Places', 'The medals, then every team.'],
+        ['ios-org-duplicate', 'Run it again', 'Copies the setup with a new date. Players and payments stay behind.'],
+        ] },
+        { id: 'ios-orgq', title: 'Quick tournament', lede: 'One division, from start to finish on your phone.', shots: [
+        ['ios-orgq-create', 'Create it', 'Choose rotating or fixed partners.'],
+        ['ios-orgq-open', 'Share the code', 'Players join with the code, link or QR code.'],
+        ['ios-orgq-run', 'Run it', 'Enter scores and Circuit calls the next match.'],
+        ['ios-orgq-score', 'Enter a score', 'Tap who won, or type both scores.'],
+        ['ios-orgq-late', 'Add a late player', 'They scan this code and join the next open round. It works once, for 15 minutes.'],
+        ['ios-orgq-bracket', 'Fixed-partner bracket', 'Each round can have its own scoring.'],
+        ['ios-orgq-results', 'Results', 'The medals and links to every match.'],
+        ] },
+      ] },
+    // iphone:end
     ],
   },
   player: {
@@ -342,6 +398,42 @@ const TOUR = {
         ['playt-order', 'DreamBreaker order', 'Both orders stay hidden until both captains lock them.'],
         ] },
       ] },
+    // iphone:start
+      { title: 'In the iPhone app', lede: 'Sign up, check in and report scores from your phone.', chapters: [
+        { id: 'ios-play-signup', title: 'Find it and sign up', lede: 'Search, or enter the code from the organizer.', shots: [
+        ['ios-play-tournaments', 'Your tournaments', 'My tournaments jumps to the divisions you’re in.'],
+        ['ios-play-open', 'Tournament page', 'Every division with its price and places left.'],
+        ['ios-play-reg-divisions', 'Choose a division', 'Then say whether you have a partner.'],
+        ['ios-play-reg-chosen', 'Partner picked', 'Pay for yourself, or for both of you.'],
+        ['ios-play-reg-review', 'Review and pay', 'The refund policy is above the button.'],
+        ['ios-play-looking', 'Find a partner', 'Players who need a partner are listed in the division.'],
+        ['ios-play-withdraw', 'Withdraw', 'See your refund before you confirm.'],
+        ] },
+        { id: 'ios-play-wait', title: 'Get off the waitlist', lede: 'A place is held for you until the offer expires.', shots: [
+        ['ios-play-wait-home', 'A spot opened', 'Home shows the offer first.'],
+        ['ios-play-wait-claim', 'Accept and pay', 'If the time runs out, the place goes to the next team.'],
+        ] },
+        { id: 'ios-play-day', title: 'Check in and play', lede: 'Home puts whatever needs you first.', shots: [
+        ['ios-play-home', 'Home', 'Court calls, scores to report and check-ins are at the top.'],
+        ['ios-play-checkin', 'Check in', 'One tap covers every division that is open.'],
+        ['ios-play-check-partner', 'Check in your partner', 'Only if they’re with you.'],
+        ['ios-play-checked-in', 'Checked in', 'You can see whether your partner is in yet.'],
+        ['ios-play-called', 'Called to a court', 'Report the score from here when you finish.'],
+        ] },
+        { id: 'ios-play-results', title: 'Playoffs and results', lede: 'Follow your division to the end.', shots: [
+        ['ios-play-standings', 'Pool standings', 'Your row is marked.'],
+        ['ios-b-play-playoff', 'Playoff match', 'Your court and opponents, as before.'],
+        ['ios-b-play-bracket', 'Playoff bracket', 'See who you could meet next.'],
+        ['ios-c-play-done', 'Every score', 'Your record and margins for the division.'],
+        ['ios-play-payments', 'Payments', 'A receipt for each place you paid for, and your refunds.'],
+        ] },
+        { id: 'ios-play-quick', title: 'Quick and Team Match', lede: 'Join with a code, or play for a team.', shots: [
+        ['ios-playq-code', 'Enter the code', 'You can also scan the QR code.'],
+        ['ios-play-quick-standings', 'Your finish', 'Share your result as a picture.'],
+        ['ios-playt-matchup', 'Team matchup', 'Which games you play, and every score.'],
+        ] },
+      ] },
+    // iphone:end
     ],
   },
   spectator: {
@@ -413,6 +505,27 @@ const TOUR = {
         ['spect-playoff', 'Playoff', 'Semifinals and the championship.'],
         ['spect-teams', 'Rosters', 'Everyone on each team, with the captain marked.'],
         ] },
-    ] }],
+    ] },
+    // iphone:start
+      { title: 'In the iPhone app', lede: 'You don’t need an account to watch.', chapters: [
+        { id: 'ios-spec-live', title: 'Find it and watch', lede: 'Live scores update as they come in.', shots: [
+        ['ios-spec-find', 'Search', 'Live shows what is being played now.'],
+        ['ios-spec-home', 'Tournament page', 'Matches on court come first.'],
+        ['ios-spec-live-courts', 'Live board', 'Each match with its court and how long ago it was called.'],
+        ['ios-spec-player', 'Player page', 'Their match now, the next one and their results.'],
+        ['ios-spec-follow', 'Players you follow', 'Sign in to follow someone and get alerts.'],
+        ] },
+        { id: 'ios-spec-draws', title: 'Pools, brackets and results', lede: 'Pick a division at the top of the page.', shots: [
+        ['ios-spec-pools', 'Pools', 'How many teams go through, and the table for each pool.'],
+        ['ios-spec-bracket', 'Bracket', 'List view fits a phone. Tap Bracket for the full draw.'],
+        ['ios-spec-formats-rr', 'Round robin', 'Everyone plays everyone.'],
+        ['ios-spec-formats-swiss', 'Swiss', 'You meet teams with a record like yours.'],
+        ['ios-spec-formats-cons', 'Bronze consolation', 'Losing teams can still play for bronze.'],
+        ['ios-spec-team', 'Team Match', 'Team standings, then the playoff.'],
+        ['ios-spec-final-standings', 'Final places', 'The medals, then every team.'],
+        ] },
+      ] },
+    // iphone:end
+    ],
   },
 };
