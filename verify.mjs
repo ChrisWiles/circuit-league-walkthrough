@@ -80,7 +80,10 @@ const previous = json('archive-20261217-captures.json');
 const oldChapters = inventory(text('archive-20261217.html'), 'CHAPTERS', '\n];');
 const oldIds = new Set(oldChapters.flatMap(section => section.shots.map(row => row[0])));
 const frozen = JSON.parse(text('archive-assets-20261217.js').trim().slice('const CAPTURE_ASSETS = '.length, -1));
-for (const chapter of oldChapters) assert.ok(sections.has(chapter.id), chapter.id);
+// A removed feature's chapter may go once every one of its screens is retired.
+for (const chapter of oldChapters) {
+  assert.ok(sections.has(chapter.id) || chapter.shots.every(row => retired.has(row[0])), chapter.id);
+}
 for (const [old, target] of aliases) {
   assert.ok(oldIds.has(old) && !ids.has(old) && ids.has(target), old);
 }
