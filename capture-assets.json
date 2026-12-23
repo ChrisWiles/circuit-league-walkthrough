@@ -4452,16 +4452,16 @@
     "review": "accepted"
   },
   "dec13-invite-page": {
-    "file": "img/captures/af1bc873c/dec13-invite-page-a8984cf371d8.webp",
-    "thumbnail": "img/captures/af1bc873c/dec13-invite-page-a8984cf371d8-516.webp",
-    "thumbnailSha256": "ba3c388adb06661a3831b2107916e7b0968e5e893c9dcc395bbaf0ae940babc2",
-    "sourceHead": "af1bc873ce2a47c6455aada80db4f31a273908ca",
+    "file": "img/captures/cb05ae515/dec13-invite-page-dd5897ab0e63.webp",
+    "thumbnail": "img/captures/cb05ae515/dec13-invite-page-dd5897ab0e63-516.webp",
+    "thumbnailSha256": "dcde7c8b886a9a8cc1fb7a73c4fb55a7ef6b3e274eb48c9bc01edc7589d62274",
+    "sourceHead": "cb05ae51537432e38589063b8ea8c0519cbce0f8",
     "stage": "Grow your local League",
     "actor": "Visitor",
-    "capturedAt": "2026-12-22T17:40:39.000Z",
+    "capturedAt": "2026-12-23T14:25:42.000Z",
     "evidenceLevel": "Chromium, 390 CSS pixels wide. Web app with simulated data and account state.",
-    "originalSha256": "a8984cf371d88870142ba8fba501db3f1c9830295ee766ceef57201159d31951",
-    "sha256": "52b918c2cefd8bd737821840e1bad18b778743951e04a0da6861e4f921ed7572",
+    "originalSha256": "dd5897ab0e639a9a77faf34131dcbd566cc0577dd563b096da42a1e6b0800574",
+    "sha256": "05f9a19afef564a3c88129173c1011dc76f576cf817d286488575abf484e8546",
     "profile": "web-390",
     "review": "accepted"
   },
