@@ -838,14 +838,6 @@ const CHAPTERS = [
     ["dec20-capten","Send game ten","The scorecard shows PD for the last game and for the session. Check the game number before tapping Send game 10."],
     ["play-ten","When you reach ten games","Review all ten recorded games. To keep playing, start a new match and invite the players again."]
   ] },
-  { id: "challenges", title: "Earlier challenges", shots: [
-    ["dec15-accept-league","Answer an existing challenge","Check the court, who has accepted and when your answer is due. This singles challenge still needs one reply."],
-    ["dec15-challenge","If there are no open challenges","To play with the same group again, choose a past result in My matches and use Play again while its chat is open."]
-  ] },
-  { id: "existing-invitations", title: "Earlier scheduled invitations", shots: [
-    ["dec05-challenge-confirm-time","Confirm a suggested time","Both players accepted this invitation, but the proposed Saturday time still needs confirmation before the start."],
-    ["nov10-challenge-all-accepted","Find a team invitation","Look under Needs you. Check the other three players and the venue before answering the team invitation."]
-  ] },
   { id: "league-follow", title: "Follow a League player", shots: [
     ["dec16-bell-before","Start from the match page","Find the player under Players and open the three dots beside their name. Follow is the first option."],
     ["dec16-bell-intro","Review what following does","Follow a player to get alerts and compare shared games. The other player sees a follower count without your name."],
@@ -987,10 +979,6 @@ const UPDATED_SHOTS = new Map([
   ["play-host","dec15-host-league"],
   ["play-newuser","dec14-join-level"],
   ["play-checked","dec18-after-quick-sign-up"],
-  ["dec15-sent-league","dec15-accept-league"],
-  ["dec15-received-league","dec15-accept-league"],
-  ["dec05-challenge-agree-time","nov10-challenge-all-accepted"],
-  ["dec05-challenge-needs-you-confirm","dec05-challenge-confirm-time"],
   ["dec16-bell-board","dec16-bell-boardafter"],
   ["dec16-bell-statsafter","dec16-bell-stats"],
   ["nov09-current-invite-regulars","dec15-city-league"],
@@ -1005,6 +993,14 @@ const UPDATED_SHOTS = new Map([
   ["nov10-faa-conduct-saved","nov10-faa-conduct-review"],
 ]);
 const DEC17_SHOTS = new Set([
+  "dec15-accept-league",
+  "dec15-challenge",
+  "dec05-challenge-confirm-time",
+  "nov10-challenge-all-accepted",
+  "dec15-sent-league",
+  "dec15-received-league",
+  "dec05-challenge-needs-you-confirm",
+  "dec05-challenge-agree-time",
   "dec14-welcome",
   "dec14-create-account",
   "dec14-join-before",
