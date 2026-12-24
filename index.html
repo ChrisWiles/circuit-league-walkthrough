@@ -303,6 +303,10 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  '9645e0b84abe36cf42bf5d9f883adb26b0dee22a',
+  'b46814bff70b47e2ce8a4fb98e99f8ff2674b748',
+  'e4d10e67325ce0936e57b32b1d3deb7dabcdb26c',
+  '8d05cd69757e4c52afaa493e54d15da441bdc238',
   '8391ec1011d38cb438b612f57b81fcb867fb0ee8',
   '7777c14c18c558cb2f7d3cbebb63d55f5588224c',
   'dacc5ded3cd5a34985c26e8197fd8b2062974682',
@@ -859,6 +863,40 @@ const CHAPTERS = [
     ["dec24-slide-share","Send it to friends","Save the picture or send it from the share sheet."],
     ["dec24-slide-next","What’s next","Spring has started and three friends are playing. Find a match, watch again, or tap Done."],
     ["dec24-season-summary","Read the written recap","Close the story to read the same season as a page. Tap Your Winter to play it again."]
+  ] },
+  { id: "crews", title: "Your crew", shots: [
+    ["dec24-crews-friends","Find your crews","Your crews sit at the top of Friends and following, with your place and the next crew night."],
+    ["dec24-crews-list","Two crews","Each crew shows its size and your place. Start a crew is at the bottom."],
+    ["dec24-crew-start","Start a crew","Name it, then send the link to the people you play with. A crew takes 3 to 128 people."],
+    ["dec24-crew-first-steps","A new crew","Share the link, set a crew night or play now to get the first game in."],
+    ["dec24-crew-link-signed-out","Invite for a new player","Someone new to the League joins it first and comes back here after setup."],
+    ["dec24-crew-link-outside","Join from the link","The page says what the crew can see before you join."],
+    ["dec24-crew-link-member","Already in the crew","Opening the link again takes you to the crew."],
+    ["dec24-crew-web-inv-m","Invite on a phone","Without the app, the link opens this page with the App Store button."],
+    ["dec24-crew-web-inv-d","Invite on a computer","On a computer, scan the code with your phone."],
+    ["dec24-crew-home-card","Your crew on League home","The card shows your place and the newest badge in the crew."],
+    ["dec24-crew-board-tip","The crew board","Only the crew sees it. Each bar is a game, and a tip explains the board the first time."],
+    ["dec24-crew-joined","Just joined","The next crew night is at the top, with one tap to say you’re in."],
+    ["dec24-crew-badges","Crew badges","See this week’s new badges and everyone’s badges."],
+    ["dec24-recap-crew-line","Your crew in the weekly recap","The recap adds your crew place, who won the week and who had the biggest jump."],
+    ["dec24-season-crew-slide","Your crew in the season story","See who won the season and where you finished."],
+    ["dec24-boards-picker","Open a crew from Leaderboards","Your crews are listed above your boards."]
+  ] },
+  { id: "crew-night", title: "Crew night and settings", shots: [
+    ["dec24-crew-night-set","Choose the venue","Set a crew night from the crew page. Arrange courts with the venue yourself."],
+    ["dec24-crew-night-set-2","Pick the time","Choose one date or every week, with the start, end and courts."],
+    ["dec24-crew-night-done","Crew night is set","Everyone in the crew can now say if they’re in."],
+    ["dec24-crew-home-question","Are you in tomorrow?","The question waits under Needs you with who’s already coming."],
+    ["dec24-crew-night","Who’s coming","The night lists everyone who is in. You can still change your answer."],
+    ["dec24-crew-settings","Run your crew","Change the reminder, invite people, rename the crew or reset its link."],
+    ["dec24-crew-settings-member","Settings for members","Members can invite, report the crew’s name or leave."],
+    ["dec24-crew-members","Members","Whoever runs the crew can remove people."],
+    ["dec24-crew-remove","Remove someone","They aren’t told, and the link changes so the old one won’t let them back in."],
+    ["dec24-crew-rename","Rename the crew","Only the person who runs the crew can change its name."],
+    ["dec24-crew-leave","Leave a crew","Games you played still count for the others."],
+    ["dec24-crew-report-name","Report a crew name","Only Circuit sees the report."],
+    ["dec24-crew-web-help-m","Crews help on a phone","The Help page starts with how to start a crew."],
+    ["dec24-crew-web-help-d","Crews help on a computer","The same Help page on a computer."]
   ] },
   { id: "teams", title: "Team doubles", shots: [
     ["nov09-team-invite-compose","Invite a regular partner","Create one invite link and send it to as many players as you like. Each player you confirm forms a separate team with you, and you have seven days to answer each request."],
