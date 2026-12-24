@@ -28,6 +28,7 @@ const medalSeason = {
   divisions: 8,
   tournamentWins: 24,
   tournamentLosses: 12,
+  tournamentGameWins: 29,
   podiums: 3,
 };
 const closeGames = {
@@ -37,6 +38,7 @@ const closeGames = {
   divisions: 4,
   tournamentWins: 5,
   tournamentLosses: 8,
+  tournamentGameWins: 7,
 };
 const firstGame = {
   tournamentByMonth: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
@@ -57,6 +59,7 @@ const decemberTournament = {
   divisions: 9,
   tournamentWins: 27,
   tournamentLosses: 14,
+  tournamentGameWins: 32,
 };
 function periods(early, changes) {
   const base = {
@@ -69,6 +72,7 @@ function periods(early, changes) {
     divisions: 0,
     tournamentWins: null,
     tournamentLosses: null,
+    tournamentGameWins: 0,
     podiums: 0,
     ...early,
   };
@@ -134,7 +138,7 @@ const examples = {
     closeGames: 7,
     closeWins: 3,
     explanation:
-      'A player without a podium gets a highlight based on final scores. Wins and losses stay in the private breakdown.',
+      'A player without a podium gets a highlight based on final scores. Wins and losses stay off the share card.',
     change:
       'No late results in this example. A full year still shows 18 games, with four divisions in three tournaments.',
     versions: periods(closeGames, {}),
@@ -186,3 +190,44 @@ for (const profile of Object.values(examples)) {
   const first = profile.versions[0];
   profile.eligible = first.games >= 5 || (first.games > 0 && first.podiums > 0);
 }
+
+// Every score behind the totals above, as [own points, other points, won], so the bars add up to the same record.
+function everyScore(profile) {
+  let seed = 2027;
+  const random = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
+  const pick = (values) => values[Math.floor(random() * values.length)];
+  const game = (won, close) => {
+    const [high, low] = close
+      ? pick([[11, 9], [11, 9], [12, 10], [13, 11]])
+      : [11, pick([2, 3, 4, 5, 6, 6, 7, 7, 7, 8, 8])];
+    return won ? [high, low, true] : [low, high, false];
+  };
+  const wins = (version) => version.leagueWins + version.tournamentGameWins;
+  const shuffle = (values) => {
+    for (let i = values.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      [values[i], values[j]] = [values[j], values[i]];
+    }
+    return values;
+  };
+  const [early, full] = profile.versions;
+  const lost = early.games - wins(early);
+  const closeLosses = profile.closeGames - profile.closeWins;
+  const played = shuffle([
+    [11, 1, true],
+    ...Array.from({ length: wins(early) - 1 }, (_, i) => game(true, i < profile.closeWins)),
+    ...Array.from({ length: lost }, (_, i) => game(false, i < closeLosses)),
+  ]);
+  const byMonth = early.monthly.map((n) => played.splice(0, n));
+  const more = full.games - early.games;
+  const late = shuffle(
+    Array.from({ length: more }, (_, i) => game(i < wins(full) - wins(early), false)),
+  );
+  const list = (months) =>
+    months
+      .map((games, i) => ({ month: '2027-' + String(i + 1).padStart(2, '0'), games }))
+      .filter((month) => month.games.length);
+  early.everyGame = list(byMonth);
+  full.everyGame = list(byMonth.map((games, i) => (i === 11 ? [...games, ...late] : games)));
+}
+for (const profile of Object.values(examples)) if (profile.versions[0].games > 1) everyScore(profile);

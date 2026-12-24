@@ -32,6 +32,20 @@
   const host = document.getElementById('chapters');
   const toc = document.getElementById('toc');
   const all = [];
+  // Screens that move in the app play once, then stay on their last frame.
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const play = video => { video.currentTime = 0; video.play().catch(() => {}); };
+  const stop = video => { video.pause(); video.classList.remove('on'); };
+  const inView = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) (isIntersecting && !calm.matches ? play : stop)(target.querySelector('video'));
+  }, { threshold: 0.6 });
+  const addMotion = (screen, frame) => {
+    if (!MOTION[screen.key]) return;
+    const video = make('video', { className: 'motion', muted: true, playsInline: true, preload: 'none', width: screen.width, height: screen.height, src: base + MOTION[screen.key] });
+    video.setAttribute('aria-hidden', 'true');
+    video.addEventListener('playing', () => video.classList.add('on'));
+    frame.append(video);
+  };
   const PLATFORM = { desk: 'Website, computer', phone: 'Website, phone', iphone: 'iPhone app' };
   let number = 0;
   for (const part of guide.parts) {
@@ -63,8 +77,10 @@
           make('img', { loading: index < 2 ? 'eager' : 'lazy', decoding: 'async', alt: '', width: capture.width, height: capture.height, src: base + capture.thumbnail }));
         button.setAttribute('aria-label', `Open screen ${n}, ${title}`);
         button.addEventListener('click', () => open(index));
+        addMotion(all[index], button);
+        if (MOTION[key]) inView.observe(button);
         strip.el.append(make('article', { className: 'shot', id: 'shot-' + key }, button,
-          make('span', { className: 'num', textContent: n + ' · ' + platform }),
+          make('span', { className: 'num', textContent: n + ' · ' + platform + (MOTION[key] ? ' · Plays' : '') }),
           make('h3', { textContent: title }), make('p', { textContent: caption })));
       }
       host.append(section);
@@ -102,16 +118,33 @@
     const image = make('img', { width: screen.width, height: screen.height, decoding: 'async', alt: `${screen.title}. ${screen.caption}` });
     const slide = make('div', { className: 'lb-slide' }, make('div', { className: 'lb-frame ' + screen.view }, image));
     slide.setAttribute('aria-hidden', 'true');
+    addMotion(screen, slide.firstChild);
     track.append(slide);
     return image;
   });
   const loaded = new Set();
   let current = 0, pending = null;
+  // Play the open screen's motion, then offer it again once it rests.
+  const replay = $('replay');
+  let motion = null;
+  function setMotion(video) {
+    if (motion === video) return;
+    if (motion) stop(motion);
+    motion = video;
+    replay.hidden = !video || !calm.matches;
+    if (video && !calm.matches) play(video);
+  }
+  for (const video of track.querySelectorAll('video')) {
+    video.addEventListener('playing', () => { replay.hidden = true; });
+    video.addEventListener('ended', () => { if (video === motion) replay.hidden = false; });
+  }
+  replay.addEventListener('click', () => { play(motion); track.focus({ preventScroll: true }); });
   function show(index) {
     track.children[current].setAttribute('aria-hidden', 'true');
     current = index;
     track.children[current].removeAttribute('aria-hidden');
     const screen = all[current];
+    setMotion(images[current].parentElement.querySelector('video'));
     $('lbcount').textContent = `${screen.n} / ${all.length}`;
     $('lbchap').textContent = ` · ${screen.chapter}`;
     $('lbtitle').textContent = screen.title;
@@ -122,7 +155,6 @@
     history.replaceState(null, '', '#shot-' + screen.key);
   }
   const left = index => track.children[index].offsetLeft;
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
   function go(index, smooth) {
     const target = (index + all.length) % all.length;
     const behavior = smooth && Math.abs(target - current) === 1 && !calm.matches ? 'smooth' : 'instant';
@@ -133,6 +165,7 @@
   function open(index) { if (!lb.open) lb.showModal(); go(index, false); }
   lb.addEventListener('close', () => {
     if (lb.open) return;
+    setMotion(null);
     toggle.setAttribute('aria-expanded', 'false');
     for (const j of loaded) images[j].removeAttribute('src');
     loaded.clear();

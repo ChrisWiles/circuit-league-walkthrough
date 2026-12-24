@@ -1,4 +1,9 @@
 // Guides, chapters and captions. Each screen is [key, title, caption]; its image is in captures.js under the same key.
+// Screens that play their animation.
+const MOTION = {
+  'ios-play-medal': 'media/ios-play-medal-30bc602a8.mp4',
+};
+
 const TOUR = {
   organizer: {
     title: 'Run a tournament',
@@ -460,6 +465,7 @@ const TOUR = {
         ['ios-b-play-playoff', 'Playoff match', 'Your court and opponents, as before.'],
         ['ios-b-play-bracket', 'Playoff bracket', 'See who you could meet next.'],
         ['ios-c-play-done', 'Every score', 'Your record and margins for the division.'],
+        ['ios-play-medal', 'Win a medal', 'Confetti marks your place. Share my result makes a picture of it.'],
         ['ios-play-payments', 'Payments', 'A receipt for each place you paid for, and your refunds.'],
         ] },
         { id: 'ios-play-quick', title: 'Quick and Team Match', lede: 'Join with a code, or play for a team.', shots: [

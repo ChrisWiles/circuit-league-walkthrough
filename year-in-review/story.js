@@ -16,6 +16,7 @@ const current = () => examples[key],
   record = () => current().versions[period];
 const storyList = () => [
   'opening',
+  'games',
   'calendar',
   ...(record().leagueGames ? ['league'] : []),
   ...(record().tournamentGames ? ['events'] : []),
@@ -29,6 +30,7 @@ const unbreak = (body) =>
 const count = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
 const names = {
   opening: 'Year in Review',
+  games: 'Every game',
   calendar: 'Your calendar',
   league: 'Circuit League',
   events: 'Tournaments',
@@ -261,6 +263,24 @@ function renderScene() {
       unbreak(v.body) +
       '</p>' +
       scores(facts, facts.length === 3 ? 'open-three' : '');
+  } else if (scene === 'games') {
+    const { bars, months: rows, biggest, spoken } = everyGameRules.yearReviewEveryGame(s);
+    content =
+      '<p class="sr">' +
+      spoken +
+      '</p><div class="every-game" aria-hidden="true"><strong class="total"></strong><span>games</span>' +
+      '<div class="tallies"><p class="won"><b></b> won</p><p class="lost"><b></b> lost</p></div>' +
+      '<div class="rows" style="height:' +
+      rows.length * ROW +
+      'px"><div>' +
+      rows.map((row) => '<i>' + row.label + '</i>').join('') +
+      '</div><svg data-bars="' +
+      bars.length +
+      '"><path class="lost" /><path class="won" /><path class="biggest" /></svg><div>' +
+      rows.map(() => '<b></b>').join('') +
+      '</div></div><p class="biggest">' +
+      (biggest ? biggest.caption : '') +
+      '</p></div>';
   } else if (scene === 'calendar') {
     const peak = s.monthly.indexOf(Math.max(...s.monthly));
     const best =
@@ -360,6 +380,73 @@ function renderScene() {
     '</div>'
   );
 }
+const ROW = 25;
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+let frame = 0;
+// One bar per game, month by month, then the biggest win lights up. Reduced motion shows the finished picture.
+function playGames() {
+  cancelAnimationFrame(frame);
+  const host = $('player').querySelector('.every-game');
+  if (!host) return;
+  const { yearReviewEveryGame, everyGameTally, everyGameTiming, everyGameRects } = everyGameRules;
+  const year = yearReviewEveryGame(record());
+  const { bars, biggest } = year;
+  const timing = everyGameTiming(bars.length);
+  const rows = host.querySelector('.rows');
+  const chart = rows.querySelector('svg');
+  const rects = everyGameRects(year, chart.clientWidth, ROW);
+  const pill = (x, middle, width, height) => {
+    const r = Math.min(width, height) / 2,
+      straight = height - r * 2;
+    return `M${x} ${middle - straight / 2}a${width / 2} ${r} 0 0 1 ${width} 0v${straight}a${width / 2} ${r} 0 0 1 ${-width} 0z`;
+  };
+  const draw = (now) => {
+    const lines = { won: '', lost: '' };
+    let landed = 0;
+    for (const [i, rect] of rects.entries()) {
+      const t = Math.min(1, (now - timing.starts[i]) / timing.growMs);
+      if (t < 0) break;
+      landed++;
+      const back = t - 1,
+        height = rect.height * (1 + 3.4 * back ** 3 + 2.4 * back ** 2);
+      if (height > 0)
+        lines[bars[i].won ? 'won' : 'lost'] += pill(rect.x, rect.middle, rect.width, height);
+    }
+    chart.querySelector('.won').setAttribute('d', lines.won);
+    chart.querySelector('.lost').setAttribute('d', lines.lost);
+    const t = (now - timing.biggestAt) / timing.biggestMs,
+      best = biggest && rects[biggest.bar];
+    if (best) {
+      const pulse = t > 0 && t < 1 ? Math.sin(t * Math.PI) : 0,
+        width = Math.max(best.width, 2.5) * (1 + 0.4 * pulse);
+      chart
+        .querySelector('.biggest')
+        .setAttribute(
+          'd',
+          t < 0
+            ? ''
+            : pill(best.x + best.width / 2 - width / 2, best.middle, width, best.height * (1 + 0.22 * pulse)),
+        );
+    }
+    host.querySelector('p.biggest').classList.toggle('on', t >= 0);
+    const tally = everyGameTally(bars, landed);
+    host.querySelector('.total').textContent = tally.games;
+    host.querySelector('p.won b').textContent = tally.won;
+    host.querySelector('p.lost b').textContent = tally.lost;
+    rows.firstChild.childNodes.forEach((label, i) => label.classList.toggle('on', tally.months.has(i)));
+    rows.lastChild.childNodes.forEach((cell, i) => (cell.textContent = tally.months.get(i) ?? ''));
+  };
+  if (calm.matches) return draw(timing.endMs);
+  draw(-1);
+  const began = performance.now() + 350;
+  const tick = () => {
+    if (!host.isConnected) return;
+    const now = performance.now() - began;
+    draw(Math.min(now, timing.endMs));
+    if (now < timing.endMs) frame = requestAnimationFrame(tick);
+  };
+  frame = requestAnimationFrame(tick);
+}
 function updatePhone(dir = 1) {
   const story = storyList(),
     s = record(),
@@ -421,6 +508,7 @@ function updatePhone(dir = 1) {
     (footer ? '<div class="app-footer">' + footer + '</div>' : '') +
     '<div class="homebar"></div>';
   if (dir < 0) $('player').querySelector('.scene').classList.add('backward');
+  playGames();
   $('prev').disabled = !hasStory || chapter === 0;
   $('next').disabled = !hasStory || chapter === story.length - 1;
   $('chapter-label').textContent = hasStory
@@ -484,7 +572,7 @@ $('phone-viewer').addEventListener('close', () => {
     if (target.getClientRects().length) target.focus({ preventScroll: true });
   }
   launcher = null;
-  if (location.hash === '#mobile')
+  if (['#mobile', '#every-game'].includes(location.hash))
     history.replaceState(null, '', location.pathname + location.search);
 });
 $('phone-viewer').addEventListener('click', (e) => {
@@ -910,9 +998,10 @@ async function drawCard() {
 }
 
 function openHash() {
-  if (location.hash === '#mobile')
+  if (['#mobile', '#every-game'].includes(location.hash)) {
     openStory('preview', document.querySelector('[data-open=preview]'));
-  else if ($('phone-viewer').open) $('phone-viewer').close();
+    if (location.hash === '#every-game') jump(storyList().indexOf('games'), true);
+  } else if ($('phone-viewer').open) $('phone-viewer').close();
 }
 window.addEventListener('hashchange', openHash);
 loadCase('both');

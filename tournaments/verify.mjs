@@ -23,6 +23,7 @@ for (const [id, guide] of Object.entries(tour)) {
   }
 }
 assert.deepEqual(new Set(Object.keys(captures)), used);
+for (const [key, video] of Object.entries(load('tour-data.js', 'MOTION'))) assert.ok(used.has(key) && existsSync(path(video)), video);
 const files = new Set();
 for (const [key, { file, thumbnail, view, width, height }] of Object.entries(captures)) {
   assert.ok(['desk', 'phone', 'iphone'].includes(view) && width && height, key);

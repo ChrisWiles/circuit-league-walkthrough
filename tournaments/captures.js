@@ -344,6 +344,7 @@ const CAPTURES = {
  "ios-b-play-playoff": {"file": "img/ios-b-play-playoff-942e5f82fe55.webp", "thumbnail": "img/ios-b-play-playoff-942e5f82fe55-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-b-play-bracket": {"file": "img/ios-b-play-bracket-7624a2a2aa4b.webp", "thumbnail": "img/ios-b-play-bracket-7624a2a2aa4b-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-c-play-done": {"file": "img/ios-c-play-done-d980614db847.webp", "thumbnail": "img/ios-c-play-done-d980614db847-516.webp", "view": "iphone", "width": 1206, "height": 2622},
+ "ios-play-medal": {"file": "img/ios-play-medal-a79747303b54.webp", "thumbnail": "img/ios-play-medal-a79747303b54-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-play-payments": {"file": "img/ios-play-payments-0b7800eef661.webp", "thumbnail": "img/ios-play-payments-0b7800eef661-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-playq-code": {"file": "img/ios-playq-code-4a181e01323c.webp", "thumbnail": "img/ios-playq-code-4a181e01323c-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-playq-done": {"file": "img/ios-playq-done-8b1df3490f77.webp", "thumbnail": "img/ios-playq-done-8b1df3490f77-516.webp", "view": "iphone", "width": 1206, "height": 2622},
