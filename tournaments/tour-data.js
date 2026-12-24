@@ -299,7 +299,7 @@ const TOUR = {
         ['play-profile', 'Profile details', 'Add a photo so opponents can find you, and an emergency contact for the organizer.'],
         ['play-dupr', 'DUPR rating', 'Link it if you enter divisions with a rating limit.'],
         ['play-alerts', 'Alerts', 'Choose what you hear about on tournament day.'],
-        ['play-privacy', 'Privacy', 'Show only the first letter of your last name, or stop people from following you.'],
+        ['play-privacy', 'Privacy', 'Stop people from following you, and see who you follow.'],
         ] },
         { id: 'play-sign-up', title: 'Find it and sign up', lede: 'Open the link from the organizer, or search for tournaments near you.', shots: [
         ['play-tournaments', 'Your tournaments', 'What you are playing now and what is coming up.'],
