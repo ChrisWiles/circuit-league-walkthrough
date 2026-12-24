@@ -149,7 +149,7 @@ const { examples, photos } = runInNewContext(
   {},
   { timeout: 1000 },
 );
-for (const name of [...Object.values(photos), 'story.css', 'story.js', 'circuit.png']) {
+for (const name of [...Object.values(photos), 'story.css', 'story.js', 'every-game.js', 'circuit.png']) {
   assert.ok(read('year-in-review/' + name).length, name);
 }
 assert.ok(text('tour.js').includes("id: 'year-in-review'") && html.includes('id="year-in-review"'));
@@ -209,6 +209,15 @@ assert.deepEqual(
   [6, 11, 9, 13, 18, 6, 14, 9, 25, 9, 16, 6],
 );
 assert.equal(examples.both.versions[1].monthly[11], 14);
+// The month by month bars draw single scores, which must add up to each example's own totals.
+for (const { versions, closeGames, closeWins } of Object.values(examples)) for (const state of versions) {
+  if (state.games < 2) continue;
+  const games = state.everyGame.flatMap(month => Array.from(month.games));
+  const close = games.filter(([own, other]) => Math.abs(own - other) < 3);
+  assert.deepEqual(state.everyGame.map(month => month.games.length).join(), state.monthly.filter(Boolean).join());
+  assert.equal(games.filter(game => game[2]).length, state.leagueWins + state.tournamentGameWins);
+  assert.deepEqual([close.length, close.filter(game => game[2]).length], [closeGames, closeWins]);
+}
 assert.equal(examples.close.closeGames, 7);
 assert.equal(examples.close.closeWins, 3);
 assert.equal(examples.league.versions[0].monthly[6], examples.league.versions[0].monthly[7]);

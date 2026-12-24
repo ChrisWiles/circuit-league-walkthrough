@@ -1925,3 +1925,82 @@ dialog p {
     font-size: 48px;
   }
 }
+
+.scene-games {
+  padding-top: 0;
+}
+.every-game {
+  display: grid;
+  justify-items: center;
+  font-variant-numeric: tabular-nums;
+}
+.every-game .total {
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 1;
+}
+.every-game .tallies {
+  display: flex;
+  gap: 32px;
+  margin: 2px 0 8px;
+}
+.every-game .tallies p {
+  margin: 0;
+}
+.every-game .tallies b {
+  font-size: 26px;
+}
+.every-game p.won b {
+  color: #ccff48;
+}
+.every-game p.lost b {
+  color: #ff6257;
+}
+.every-game .rows {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  width: 100%;
+  font-size: 12px;
+  font-weight: 600;
+}
+.every-game .rows > div {
+  display: grid;
+  grid-auto-rows: 25px;
+  align-items: center;
+}
+.every-game .rows i {
+  font-style: normal;
+  opacity: 0.6;
+}
+.every-game .rows i.on {
+  opacity: 1;
+}
+.every-game .rows b {
+  min-width: 2ch;
+  text-align: right;
+}
+.every-game svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.every-game path.won {
+  fill: #ccff48;
+}
+.every-game path.lost {
+  fill: #ff6257;
+}
+.every-game path.biggest {
+  fill: #fff;
+  filter: drop-shadow(0 0 5px #ccff48);
+}
+.every-game p.biggest {
+  margin: 8px 0 0;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.35s;
+}
+.every-game p.biggest.on {
+  opacity: 1;
+}

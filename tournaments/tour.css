@@ -79,6 +79,13 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 .lb-slide { flex: 0 0 100%; position: relative; scroll-snap-align: center; scroll-snap-stop: always; }
 .lb-frame { position: absolute; inset: 0 72px; pointer-events: none; }
 .lb-frame img { position: absolute; inset: 0; margin: auto; height: 100%; width: auto; max-width: 100%; object-fit: contain; border-radius: 22px; background: #000; pointer-events: auto; }
+button.img { position: relative; }
+video.motion { position: absolute; inset: 0; margin: auto; width: 100%; height: 100%; object-fit: contain; background: #000; pointer-events: none; opacity: 0; transition: opacity 0.2s; }
+video.motion.on { opacity: 1; }
+#lb video.motion { width: auto; max-width: 100%; border-radius: 22px; }
+.lb-replay { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); z-index: 1; }
+.lb-replay[hidden] { display: none; }
+@media (min-width: 900px) { .lb-stage { container-type: size; } .lb-replay { left: calc(50% + 23cqh + 24px); bottom: 24px; transform: none; } }
 .lb-side { position: absolute; top: 50%; transform: translateY(-50%); z-index: 1; }
 .lb-side.prev { left: 16px; } .lb-side.next { right: 16px; }
 .lb-bottom { padding: 12px 16px max(14px, env(safe-area-inset-bottom)); display: grid; gap: 4px; justify-items: center; text-align: center; }
@@ -103,7 +110,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   #lb:has(#notes-toggle[aria-expanded="true"]) .lb-bottom { display: grid; max-height: 34dvh; overflow-y: auto; padding-bottom: 14px; }
   #notes-toggle[aria-expanded="true"] { color: var(--volt-fill); border-color: currentColor; }
   .lb-frame { inset: 0; }
-  .lb-frame img { border-radius: 0; }
+  .lb-frame img, #lb video.motion { border-radius: 0; }
 }
 /* A caption below a landscape phone can leave almost no height for the image. */
 @media (orientation: landscape) {
