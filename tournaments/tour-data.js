@@ -1,7 +1,7 @@
 // Guides, chapters and captions. Each screen is [key, title, caption]; its image is in captures.js under the same key.
 // Screens that play their animation.
 const MOTION = {
-  'ios-play-medal': 'media/ios-play-medal-30bc602a8.mp4',
+  'ios-play-medal': 'media/ios-play-medal-8391ec101.mp4',
 };
 
 const TOUR = {
