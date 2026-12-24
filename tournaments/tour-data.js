@@ -326,7 +326,7 @@ const TOUR = {
         { id: 'play-waitlist', title: 'Waitlist and replacements', lede: 'For when the division is full or a player has to drop out.', shots: [
         ['play-wait-join', 'Join the waitlist', 'It costs nothing to join.'],
         ['play-wait-in', 'Your place in line', 'You see your number. Your partner must accept before you can be offered a place.'],
-        ['play-wait-home', 'A place opens', 'Home shows it first.'],
+        ['play-wait-home', 'A place opens', 'It shows under Action needed on Home.'],
         ['play-wait-claim', 'Claim it', 'Pay before the deadline or the place goes to the next team.'],
         ['play-sub', 'Replace a player', 'The organizer sends you a link. You see the partner, date and rules before you accept.'],
         ] },
@@ -334,12 +334,12 @@ const TOUR = {
         ['play-home', 'Home on the day', 'What needs you now comes first.'],
         ['play-today', 'Today', 'Your check-ins and matches across every division.'],
         ['play-checkin', 'Check in', 'One tap checks you in for every division that is open.'],
-        ['play-check-partner', 'Partner here too?', 'Check them in if they are with you.'],
+        ['play-check-partner', 'Partner here too?', 'If they are with you, check them in with one tap.'],
         ['play-checked-in', 'You are checked in', 'Shows if your partner still has to check in.'],
         ['play-waiting', 'Before your division starts', 'Your matches appear here once the organizer starts it.'],
         ] },
         { id: 'play-matches-scores', title: 'Play and report scores', lede: 'Either team can report. The other team confirms.', shots: [
-        ['play-called', 'Go to your court', 'Your court stays at the top of every tournament page until you have played.'],
+        ['play-called', 'Go to your court', 'The court, your opponents and the score form are on one card.'],
         ['play-score', 'Enter the score', 'Tap who won, then type both scores.'],
         ['play-score-check', 'Check it', 'Make sure it is right before it goes to the other team.'],
         ['play-score-sent', 'Waiting for the other team', 'If they don’t answer in time, the score confirms by itself.'],
