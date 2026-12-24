@@ -3822,16 +3822,16 @@
     "review": "accepted"
   },
   "nov09-team-jade-receives": {
-    "file": "img/captures/8ebf52fa6/nov09-team-jade-receives-15d1e8b43f9a.webp",
-    "thumbnail": "img/captures/8ebf52fa6/nov09-team-jade-receives-15d1e8b43f9a-516.webp",
-    "thumbnailSha256": "520f704a5f303e2684783375092268e2527ead4594b069ad580d18c6f1946334",
-    "sourceHead": "8ebf52fa68581448060e354ce90afb935c9478e9",
+    "file": "img/captures/1a0ce3f2b/nov09-team-jade-receives-d3aaf475eb47.webp",
+    "thumbnail": "img/captures/1a0ce3f2b/nov09-team-jade-receives-d3aaf475eb47-516.webp",
+    "thumbnailSha256": "74e36d8599275f464a0c763865d91613d1a83ae7331584d98eee29e071b4d862",
+    "sourceHead": "1a0ce3f2bf98583ac94a8878e791d081684332c7",
     "stage": "Join from a team link",
     "actor": "League player",
-    "capturedAt": "2026-12-24T05:12:06.000Z",
+    "capturedAt": "2026-12-24T05:36:11.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "15d1e8b43f9ad0ff323f33bb5c4a4239d15f0998c2f55f7ce0bda7d516c946e6",
-    "sha256": "99d84aee8256129b70f2ca483d1168e4fef58491ba3d7ec51373e8277ccb5e36",
+    "originalSha256": "d3aaf475eb470326ac7d7b140e7b5ce928a5bd2ea108abe971b67e464175ca0a",
+    "sha256": "d29a7d25b8dcd401c7dd53115ce5aae461a4c8fe99ae50a4e6fc4fd421197f73",
     "profile": "ios-dark-default",
     "review": "accepted"
   },
@@ -7346,6 +7346,34 @@
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
     "originalSha256": "1c09ed9b32e21c3e7dc8b39852232dc7bee94021e686c578e1c05347a99844ff",
     "sha256": "82bc3148ca03616949e43623ccd44bbc760562fb1a7ec6996d5a69ef1c44cd56",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec24-usual-friends": {
+    "file": "img/captures/1a0ce3f2b/dec24-usual-friends-fc7f0727f8c2.webp",
+    "thumbnail": "img/captures/1a0ce3f2b/dec24-usual-friends-fc7f0727f8c2-516.webp",
+    "thumbnailSha256": "2cbacbcf058e6c6de58263e88268c3915a00916d094422a50c6ebebafd1d5212",
+    "sourceHead": "1a0ce3f2bf98583ac94a8878e791d081684332c7",
+    "stage": "If you only play with friends",
+    "actor": "League player",
+    "capturedAt": "2026-12-24T05:36:38.000Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "fc7f0727f8c20cad5f028d9f02281b2e671aede0e061f1958922bed26b8e21b5",
+    "sha256": "304b86a5edf414ce9f8a4456153c0680334dcdd257720ecbf9a81bd37f4cf266",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec24-usual-friends-setup": {
+    "file": "img/captures/1a0ce3f2b/dec24-usual-friends-setup-ad0f0c230729.webp",
+    "thumbnail": "img/captures/1a0ce3f2b/dec24-usual-friends-setup-ad0f0c230729-516.webp",
+    "thumbnailSha256": "312f21a10ef289fd5ebddd7ca3a8bf0a7a7fe293985aca18661644b050316b5f",
+    "sourceHead": "1a0ce3f2bf98583ac94a8878e791d081684332c7",
+    "stage": "Set up matchmaking later",
+    "actor": "League player",
+    "capturedAt": "2026-12-24T05:36:20.000Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "ad0f0c23072919634b690caa6526aa8022d8e3938cdcd2948a2161d766a80471",
+    "sha256": "d528e4984260cb558ab820c1411c405caadd1337efdb3d3cbf668990bbab2f60",
     "profile": "ios-dark-default",
     "review": "accepted"
   }
