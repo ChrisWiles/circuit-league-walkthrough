@@ -1,8 +1,8 @@
 # How the December 23 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 559 screens in 60 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 560 screens in 60 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
-The 559 screens marked **Updated** are the whole tour. Of the 502 iPhone screens, 479 were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
+The 560 screens marked **Updated** are the whole tour. Of the 502 iPhone screens before crews were added, 479 were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
 The two friends-only screens, one team invite, and the 27 website pages and emails were captured later that night from revision `1a0ce3f2bf98583ac94a8878e791d081684332c7`. The 13 screens for joining the League, with their new “Join the League” title, are from December 24 and revision `e4eb0b5f07cb62ba4478ad3f13afcd551b6fbb22`. The three screens with the new court crown are from later that day and revision `dacc5ded3cd5a34985c26e8197fd8b2062974682`. The #1 moment and the two Austin Original screens followed from revision `7777c14c18c558cb2f7d3cbebb63d55f5588224c`, and the season story’s month by month slide from `8391ec1011d38cb438b612f57b81fcb867fb0ee8`. Public League pages show a first name and last initial, so names there are shorter than in the app. The matchmaking video was recorded on December 24 from revision `eb92fcefb2f002bc028e3d2fd22da782a052cdb6`. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
@@ -57,6 +57,6 @@ The [December 17 gallery](archive-20261217.html), its [manifest](archive-2026121
 
 ## Crews, December 24
 
-App revisions: 9645e0b84abe36cf42bf5d9f883adb26b0dee22a, b46814bff70b47e2ce8a4fb98e99f8ff2674b748, e4d10e67325ce0936e57b32b1d3deb7dabcdb26c and 8d05cd69757e4c52afaa493e54d15da441bdc238.
+App revisions: ec55f2edfd10b93b0f4b9e27abba823f725f97d0, 9645e0b84abe36cf42bf5d9f883adb26b0dee22a, b46814bff70b47e2ce8a4fb98e99f8ff2674b748, e4d10e67325ce0936e57b32b1d3deb7dabcdb26c and 8d05cd69757e4c52afaa493e54d15da441bdc238.
 
 The crew screens come from an iPhone simulator with a local database and made-up players. Some were taken with a temporary local database fix for a badge bug that has since been fixed in the app. The invite and Help pictures come from a local website build.

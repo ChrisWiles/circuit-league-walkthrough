@@ -7824,5 +7824,19 @@
     "sha256": "91505b60dcaf80dee2b86a590ba749e39a914467bd2faa6471822fcfa8c61f16",
     "profile": "ios-dark-default",
     "review": "accepted"
+  },
+  "dec24-crew-stats": {
+    "file": "img/captures/ec55f2edf/dec24-crew-stats-8d66cded14e0.webp",
+    "thumbnail": "img/captures/ec55f2edf/dec24-crew-stats-8d66cded14e0-516.webp",
+    "thumbnailSha256": "dcc0a6bc0f9de6dd8a1c0de3667e99c02f9100edd01ce917bbaf61fa43a8b263",
+    "sourceHead": "ec55f2edfd10b93b0f4b9e27abba823f725f97d0",
+    "stage": "Your crew",
+    "actor": "League player",
+    "capturedAt": "2026-12-24T20:25:52.000Z",
+    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
+    "originalSha256": "8d66cded14e0a3efd6ac4cac4d4fb582a5ad1bc5454a0312277ded6d067ff542",
+    "sha256": "b661b5263ccd63540417f1918f7c73400ab53a9b8052c9eb944578a6a2b4696a",
+    "profile": "ios-dark-default",
+    "review": "accepted"
   }
 }
