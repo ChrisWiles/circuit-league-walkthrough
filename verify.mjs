@@ -137,6 +137,10 @@ for (const path of ['season.js', 'tour.js', 'badges/badges.js']) new Script(text
 for (const [, body] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new Script(body, { filename: 'index.html' });
 const media = html.match(/<video [^>]*src="([^"]+)"/)?.[1];
 assert.ok(media && text('current-evidence.md').includes(digest(media)), 'Check video path and hash');
+// Every screen that plays needs its own video, listed with its hash in the capture notes.
+for (const [id, file] of inventory(html, 'MOTION', '\n]);')) {
+  assert.ok(ids.has(id) && text('current-evidence.md').includes(digest(file)), id + ' video');
+}
 
 // These local examples belong to the interactive demo, outside the screenshot inventory.
 const demo = text('year-in-review/index.html');

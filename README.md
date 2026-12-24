@@ -10,7 +10,7 @@ The walkthrough has 527 screens in 58 chapters. Choose **Browse 527 updated scre
 - **Get matches when you already play.** Circuit [notices your usual time](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-usual-time) and offers to look for games then.
 - **See the Club Regular.** [Each venue’s board](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-club-regular) shows who plays there most.
 - **Follow your rivals.** [Open a rivalry](https://chriswiles.github.io/circuit-league-walkthrough/#rivals) to see your record, point difference and every game with or against one player.
-- **Win a court crown.** [Beat the player who holds it](https://chriswiles.github.io/circuit-league-walkthrough/#crowns), then play at that venue often enough to keep it.
+- **Win a court crown.** [Watch it land](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec23-crown) after you [beat the player who holds it](https://chriswiles.github.io/circuit-league-walkthrough/#crowns), then play at that venue often enough to keep it.
 - **See every badge.** [Tap any of them](https://chriswiles.github.io/circuit-league-walkthrough/badges/) to watch it play and see how it’s earned.
 - **Show your badges.** [Choose up to three](https://chriswiles.github.io/circuit-league-walkthrough/#badges) to appear by your name, and tap anyone’s badge to see how it was earned.
 - **Check a score before it goes.** [Confirm score](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec23-confirm-open-play) shows the teams and points once more.
