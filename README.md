@@ -2,10 +2,13 @@
 
 [Open the walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) or [watch matchmaking on iPhone](https://chriswiles.github.io/circuit-league-walkthrough/#finding-a-game).
 
-The walkthrough has 505 screens in 57 chapters. Choose **Browse 392 updated screens** for the December 22–23 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
+The walkthrough has 525 screens in 58 chapters. Choose **Browse 498 updated screens** for the December 23 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
 
 ## New this week
 
+- **Play your season.** [Watch your season as a story](https://chriswiles.github.io/circuit-league-walkthrough/#season-story), then share the card.
+- **Get matches when you already play.** Circuit [notices your usual time](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-usual-time) and offers to look for games then.
+- **See the Club Regular.** [Each venue’s board](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-club-regular) shows who plays there most.
 - **Follow your rivals.** [Open a rivalry](https://chriswiles.github.io/circuit-league-walkthrough/#rivals) to see your record, point difference and every game with or against one player.
 - **Win a court crown.** [Beat the player who holds it](https://chriswiles.github.io/circuit-league-walkthrough/#crowns), then play at that venue often enough to keep it.
 - **Show your badges.** [Choose up to three](https://chriswiles.github.io/circuit-league-walkthrough/#badges) to appear by your name, and tap anyone’s badge to see how it was earned.
@@ -17,7 +20,7 @@ The walkthrough has 505 screens in 57 chapters. Choose **Browse 392 updated scre
 - **Report a game.** [Check the teams and points](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-scores), then see how an opponent confirms or corrects the result. [Session standings](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-results) show everyone’s game record and combined point differential (PD). Tap a name to check their games.
 - **Read a player’s record.** Each bar on the [leaderboard](https://chriswiles.github.io/circuit-league-walkthrough/#leaderboards) is one game. Wins rise, losses drop, and a longer bar means a bigger margin. Newest is on the right. Hold a row’s bars to see the scores. [Open the player with a dash](https://chriswiles.github.io/circuit-league-walkthrough/#player-history) to compare two weeks of scores, partners and opponents. The [visibility setting](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-leaderboard-visibility) applies only to the board.
 - **Try it yourself.** In the [interactive leaderboard](https://chriswiles.github.io/circuit-league-walkthrough/?example=board#try-season), select Dan. His record is hidden on the board. His player page shows the score and both teams for every game.
-- **Replay your season.** After three confirmed matches, [tap Play on Your season so far](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-play-season) and [watch your story](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-story-intro). Check your game record, rank and number of different opponents, then [preview the card](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-story-card) before sharing.
+- **Replay your season.** After three confirmed matches, [tap Play on your season’s card](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-play-season) and [watch your story](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-slide-title). See your matches, rank, partner and rival, then [preview the card](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-slide-card) before sharing.
 - **Pick up where you left off.** Follow a [setup reminder](https://chriswiles.github.io/circuit-league-walkthrough/#resume), review [partner requests](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec20-partner-requests) individually or see the [notification prompt and score alert](https://chriswiles.github.io/circuit-league-walkthrough/#notifications).
 
 ## More ways to play
