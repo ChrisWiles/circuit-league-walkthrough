@@ -298,10 +298,11 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261224-dacc5ded3-1"></script>
+<script src="capture-assets.js?v=20261224-7777c14c1-1"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  '7777c14c18c558cb2f7d3cbebb63d55f5588224c',
   'dacc5ded3cd5a34985c26e8197fd8b2062974682',
   'e4eb0b5f07cb62ba4478ad3f13afcd551b6fbb22',
   '1a0ce3f2bf98583ac94a8878e791d081684332c7',
@@ -780,6 +781,7 @@ const CHAPTERS = [
     ["dec20-board-weight","Use the ranking example","Open How does the League algorithm work? to compare the score Circuit expected with the points actually won. Even a win can move a rating down."],
     ["dec20-board-math","See how repeat games count","In rotating doubles, the second rated match with the same four players within 30 days gets half the weight. All the games still appear in history."],
     ["dec20-board-math2","From rating to rank","The board orders players by rating. Players can share a rank. A game record alone doesn’t determine the order."],
+    ["dec24-number-one","Take the #1 spot","When a confirmed win moves you up, League shows the climb the next time you open it. Reach #1 and your bar turns gold. Your result card comes next, ready to share."],
     ["dec13-board-open-empty","When there aren’t enough players","A leaderboard opens once enough players have ranked matches there. Here, bringing three friends and playing three matches together opens it. Tap Invite friends to share a link."],
     ["nov10-board-search-alex","Find a player","Tap Search players and enter part of a name. The search applies to the selected leaderboard."],
     ["dec18-226-found","Check a search result","Alex Park is the one match for this name. The rank and record still refer to the entire board."],
@@ -818,8 +820,8 @@ const CHAPTERS = [
     ["dec23-badges-season","Find your badges","Badges sit under your record in Your season. Swipe the row to see the rest, then tap one to learn how it was earned."],
     ["dec23-badge-first","Reach #1","This player finished a week at the top of the Austin area. The board needs at least 10 listed competitors. Use the arrows to see the next badge."],
     ["dec23-badge-king","Hold #1","King of the hill counts the weeks in a row someone stays at #1 on one leaderboard. This player held it for four."],
-    ["dec23-badge-original","Be one of the first in your city","The first 20 players with a League result in Austin earn the Austin Original badge."],
-    ["dec23-originals-home","See how many spots are left","League home counts down the first 20 in a new city. Eight spots are left in Austin. Invite friends while there’s room."],
+    ["dec23-badge-original","Be one of the first in your city","The first 100 players with a League result in Austin earn the Austin Original badge."],
+    ["dec23-originals-home","See how many spots are left","League home counts down the first 100 in Austin. Here 88 spots are left. Invite friends while there’s room."],
     ["dec23-badge-picker","Choose the badges by your name","Pick up to three. The first shows beside your name before League matches, and all three show on your player page."],
     ["dec23-badge-change","Change your three badges","The numbers show the order. Take one out to add another. Tournament badges can go here too."],
     ["dec23-badge-match","See a badge before you play","Alex chose Big pickle, so it appears beside the name on your match."],
@@ -1118,8 +1120,21 @@ const DEC17_SHOTS = new Set([
 // Screens that move in the app play here once, then stay on their last frame.
 const MOTION = new Map([
   ['dec23-crown', 'media/crown-8db32b7b2.mp4'],
+  ['dec24-number-one', 'media/number-one-7777c14c1.mp4'],
+  ['dec23-badges-season', 'media/badges-row-7777c14c1.mp4'],
   ['dec23-badge-first', 'media/badge-first-dacc5ded3.mp4'],
   ['dec23-badge-king', 'media/badge-king-dacc5ded3.mp4'],
+  ['dec24-slide-matches', 'media/slide-matches-7777c14c1.mp4'],
+  ['dec24-slide-weeks', 'media/slide-weeks-7777c14c1.mp4'],
+  ['dec24-slide-rank', 'media/slide-rank-7777c14c1.mp4'],
+  ['dec24-slide-closest', 'media/slide-closest-7777c14c1.mp4'],
+  ['dec24-slide-people', 'media/slide-people-7777c14c1.mp4'],
+  ['dec24-slide-partner', 'media/slide-partner-7777c14c1.mp4'],
+  ['dec24-slide-rival', 'media/slide-rival-7777c14c1.mp4'],
+  ['dec24-slide-club', 'media/slide-club-7777c14c1.mp4'],
+  ['dec24-slide-invited', 'media/slide-invited-7777c14c1.mp4'],
+  ['dec24-slide-badges', 'media/slide-badges-7777c14c1.mp4'],
+  ['dec24-slide-place', 'media/slide-place-7777c14c1.mp4'],
 ]);
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 function addMotion(file, frame) {
