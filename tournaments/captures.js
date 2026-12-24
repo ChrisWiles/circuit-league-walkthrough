@@ -206,7 +206,7 @@ const CAPTURES = {
  "ios-c-org-complete": {"file": "img/ios-c-org-complete-5be26cdd69de.webp", "thumbnail": "img/ios-c-org-complete-5be26cdd69de-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-org-final": {"file": "img/ios-org-final-02ac3f173316.webp", "thumbnail": "img/ios-org-final-02ac3f173316-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-org-final-standings": {"file": "img/ios-org-final-standings-c6c67eeb9d82.webp", "thumbnail": "img/ios-org-final-standings-c6c67eeb9d82-516.webp", "view": "iphone", "width": 1206, "height": 2622},
- "ios-org-duplicate": {"file": "img/ios-org-duplicate-867e60ef8a0b.webp", "thumbnail": "img/ios-org-duplicate-867e60ef8a0b-516.webp", "view": "iphone", "width": 1206, "height": 2622},
+ "ios-org-duplicate": {"file": "img/ios-org-duplicate-9c6fcb83918f.webp", "thumbnail": "img/ios-org-duplicate-9c6fcb83918f-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-orgq-create": {"file": "img/ios-orgq-create-42037243f31c.webp", "thumbnail": "img/ios-orgq-create-42037243f31c-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-orgq-open": {"file": "img/ios-orgq-open-5fef2c780104.webp", "thumbnail": "img/ios-orgq-open-5fef2c780104-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-orgq-run": {"file": "img/ios-orgq-run-8bba6c91971e.webp", "thumbnail": "img/ios-orgq-run-8bba6c91971e-516.webp", "view": "iphone", "width": 1206, "height": 2622},
