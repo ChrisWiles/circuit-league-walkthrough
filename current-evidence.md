@@ -2,15 +2,15 @@
 
 The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 525 screens in 58 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
-The 498 screens marked **Updated** were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
-The remaining 27 screens are website pages and emails from December 22–23. Some of them still show shortened names until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The 525 screens marked **Updated** are the whole tour. The 498 iPhone screens were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
+The 27 website pages and emails were captured later that night from revision `1a0ce3f2bf98583ac94a8878e791d081684332c7`. Public League pages show a first name and last initial, so names there are shorter than in the app. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
-| iPhone app with local navigation | 417 | League routes and controls with simulated account and match data |
-| Individual iPhone views | 61 | Native components in isolation, including hard-to-reach states |
+| iPhone app with local navigation | 439 | League routes and controls with simulated account and match data |
+| Individual iPhone views | 59 | Native components in isolation, including hard-to-reach states |
 | Mobile browser | 23 | Web pages in Chromium at 390 CSS pixels with simulated responses |
 | Email | 4 | Locally rendered Circuit email templates with fictional details |
 
