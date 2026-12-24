@@ -2,10 +2,11 @@
 
 [Open the walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) or [watch matchmaking on iPhone](https://chriswiles.github.io/circuit-league-walkthrough/#finding-a-game).
 
-The walkthrough has 529 screens in 58 chapters. Choose **Browse 529 updated screens** for the December 23 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
+The walkthrough has 559 screens in 60 chapters. Choose **Browse 559 updated screens** for the December 24 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
 
 ## New this week
 
+- **Start a crew.** [A private leaderboard](https://chriswiles.github.io/circuit-league-walkthrough/#crews) for the people you play with, with [a weekly crew night](https://chriswiles.github.io/circuit-league-walkthrough/#crew-night).
 - **Play your season.** [Watch your season as a story](https://chriswiles.github.io/circuit-league-walkthrough/#season-story), then share the card.
 - **Get matches when you already play.** Circuit [notices your usual time](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-usual-time) and offers to look for games then.
 - **See the Club Regular.** [Each venue’s board](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-club-regular) shows who plays there most.
