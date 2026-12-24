@@ -1,0 +1,15 @@
+/* Column widths match the two screens' shapes, so both pictures share one height. */
+.poses { display: grid; grid-template-columns: minmax(0, 1.422fr) minmax(0, 0.688fr); gap: 28px; padding-block: 18px 12px; }
+.poses figure { margin: 0; position: relative; }
+.poses a { display: block; border-radius: 22px; overflow: hidden; background: var(--phone); cursor: zoom-in;
+  box-shadow: 0 0 0 1px var(--line), 0 18px 44px -24px rgba(0, 0, 0, 0.55); }
+.poses img { display: block; width: 100%; height: auto; }
+.poses figcaption { padding-top: 14px; color: var(--muted); font-size: 0.92rem; }
+h1 { text-transform: none; }
+/* Where the phone folds */
+.poses .open::before { content: ''; position: absolute; left: 50%; top: -12px; width: 2px; height: 8px; background: var(--muted); }
+.poses .open figcaption::before { content: ''; position: absolute; left: 50%; margin-top: -10px; width: 2px; height: 8px; background: var(--muted); }
+@media (max-width: 640px) {
+  .poses { grid-template-columns: minmax(0, 1fr); }
+  .poses .closed { width: 62%; margin-inline: auto; }
+}
