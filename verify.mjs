@@ -133,7 +133,7 @@ for (const revision of refreshed) {
 }
 assert.ok(text('current-evidence.md').includes(updated + ' screens marked **Updated**'), 'Update the capture notes');
 assert.ok(text('README.md').includes('Browse ' + updated + ' updated screens'), 'Update the refresh count');
-for (const path of ['season.js', 'tour.js']) new Script(text(path), { filename: path });
+for (const path of ['season.js', 'tour.js', 'badges/badges.js']) new Script(text(path), { filename: path });
 for (const [, body] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new Script(body, { filename: 'index.html' });
 const media = html.match(/<video [^>]*src="([^"]+)"/)?.[1];
 assert.ok(media && text('current-evidence.md').includes(digest(media)), 'Check video path and hash');

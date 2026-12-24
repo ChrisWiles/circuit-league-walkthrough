@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Circuit badges</title>
+<meta name="description" content="Every badge players and organizers can earn in Circuit League and at tournaments. Tap one to play it.">
+<link rel="canonical" href="https://chriswiles.github.io/circuit-league-walkthrough/badges/">
+<link rel="icon" sizes="32x32" type="image/png" href="../favicon-32x32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../tournaments/tour.css">
+<link rel="stylesheet" href="badges.css">
+</head>
+<body>
+<header class="wrap top">
+  <nav class="guides" aria-label="Walkthroughs"><a href="../">Circuit League</a><a href="../tournaments/">Tournaments</a><a href="./" aria-current="page">Badges</a></nav>
+  <span class="eyebrow">Circuit Pickleball</span>
+  <h1>Badges</h1>
+  <p class="lede">Every badge in League and at tournaments. Tap one to see it play.</p>
+  <div class="facts" id="facts"></div>
+</header>
+<nav class="toc" aria-label="Badge groups"><div class="wrap"><ol id="toc"></ol></div></nav>
+<main class="wrap" id="groups"></main>
+<noscript><p class="wrap">Enable JavaScript to see the badges.</p></noscript>
+<footer id="about" class="wrap notes">
+  <h2>About this page</h2>
+  <p>The badges and their movement are drawn by the same code as the iPhone app, in its Dark colors.</p>
+</footer>
+<dialog id="open-badge" aria-labelledby="badge-title">
+  <div class="bar"><span id="badge-count"></span><button class="lb-btn" id="close" type="button">Close</button></div>
+  <div class="frame"><div id="stage" aria-hidden="true"></div></div>
+  <div class="words" aria-live="polite"><h2 id="badge-title"></h2><p id="badge-text"></p></div>
+  <div class="controls">
+    <button class="lb-btn" id="prev" type="button" aria-label="Previous badge">‹</button>
+    <button class="lb-btn" id="again" type="button">Play again</button>
+    <button class="lb-btn" id="next" type="button" aria-label="Next badge">›</button>
+  </div>
+</dialog>
+<script src="badges.js"></script>
+</body>
+</html>

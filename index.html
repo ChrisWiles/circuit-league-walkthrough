@@ -152,7 +152,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <body>
 <header class="wrap top">
   <div class="intro">
-    <nav class="guides" aria-label="Walkthroughs"><a href="./" aria-current="page">Circuit League</a><a href="tournaments/">Tournaments</a></nav>
+    <nav class="guides" aria-label="Walkthroughs"><a href="./" aria-current="page">Circuit League</a><a href="tournaments/">Tournaments</a><a href="badges/">Badges</a></nav>
     <span class="eyebrow">Circuit Pickleball · iPhone and web tour</span>
     <h1>Circuit League</h1>
     <p class="lede">Find a game, join League Open Play or bring your own group. Follow a score from the court to each player’s record.</p>
@@ -1195,6 +1195,12 @@ CHAPTERS.forEach((c, ci) => {
     archive.href = 'archive-20261217.html#following';
     archive.textContent = 'See tournament alert examples in the December 17 gallery';
     sec.append(archive);
+  }
+  if (c.id === 'badges') {
+    const every = document.createElement('a');
+    every.href = 'badges/';
+    every.textContent = 'See every badge, and watch each one play';
+    sec.append(every);
   }
   if (c.id === 'season-progress') host.append(document.getElementById('try-season'));
   host.appendChild(sec);
