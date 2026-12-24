@@ -1,10 +1,9 @@
-# How the December 22 walkthrough was captured
+# How the December 23 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 505 screens in 57 chapters. Of the 474 screen links from December 20, 473 still work. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 525 screens in 58 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
-The 392 screens marked **Updated** were captured between December 22 and 23, 2026 from Circuit app revision `3edebaae6b29b52fec8b28beac061e19d0593be0` and `a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d` and `81a1ddfb20b7d32487a68f21edb500dba842b164` and `dbe7fc4eeac6d6791e230359c0979b5743c0aea2` and `cb05ae51537432e38589063b8ea8c0519cbce0f8` and `1e15219d38f394164552e76415967533cdeb1bea` and `a88eb41a7065459d6d848c852675e4d8f364215a` and `081a80f439ab2293bd2a6241cbda75889d467af3` and `453251eee9676780b4c6e7ad6d6693c85c8c07d3` and `5c6de559d7323db81b2033271517be7ca730b24b` and `91cd0fb89277f090f1a969966889576c27d465ba`. They show the navy cards, the new rank card and the shorter wording.
-
-The remaining 113 screens are from December 19–22 and keep their earlier image until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The 498 screens marked **Updated** were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
+The remaining 27 screens are website pages and emails from December 22–23. Some of them still show shortened names until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
@@ -32,7 +31,7 @@ The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark ap
 | Score requests | [App launch](index.html#notifications) shows permission states simulated on the phone. [Confirm your scores](index.html#shot-dec20-score-alert) is an inbox example. [Review on the other side](index.html#scores) shows a report and the restriction on using the submitting phone. |
 | Rotating partners | [Enter three games](index.html#rotation-scores), [check submitted games](index.html#shot-dec20-submitted-games) and [compare session totals](index.html#shot-dec20-rotation-totals). Session PD divides the difference in points by the combined points for both sides before rounding. |
 | Corrected games | Compare [a game left out](index.html#shot-dec20-excluded-game), [a declined change](index.html#shot-dec20-declined-change) and [a stopped game that comes off DUPR](index.html#shot-dec20-dupr-correction). |
-| Your season | [Tap Play on Your season so far](index.html#shot-dec20-play-season) after three confirmed matches. The five views from the [opening](index.html#shot-dec20-story-intro) through the [share card](index.html#shot-dec20-story-card) come from one replay of the native story in isolation. |
+| Your season | [Tap Play on your season’s card](index.html#shot-dec20-play-season) after three confirmed matches. The views from the [opening](index.html#shot-dec24-slide-title) through the [share card](index.html#shot-dec24-slide-card) come from one replay of the native story in isolation. |
 | Game history | [My matches](index.html#timeline), [head-to-head](index.html#shot-dec20-head-to-head), [weekly recaps](index.html#recaps) and [shared results](index.html#share-match) distinguish individual games from matches. The [stopped game](index.html#shot-dec20-stop-history) shows why the recorded winner can have fewer points. |
 | Leaderboards and player records | Compare [the rating example](index.html#shot-dec20-board-weight) with [the visibility setting](index.html#shot-dec20-leaderboard-visibility). Follow [Ben’s record](index.html#player-history) across two dates on the app and web. Hiding a board record leaves individual results available. |
 

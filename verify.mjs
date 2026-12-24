@@ -28,7 +28,7 @@ const refreshed = inventory(html, 'REFRESH_SOURCES', '\n];');
 const source = manifest.refreshSummary.targetSourceHead;
 assert.equal(refreshed[0], source);
 // This refresh ran past midnight UTC, so it covers every capture since its first day.
-const REFRESH_FROM = '2026-12-23';
+const REFRESH_FROM = '2026-12-24';
 assert.deepEqual(new Set(refreshed), new Set(manifest.screens
   .filter(row => row.capture.capturedAt.slice(0, 10) >= REFRESH_FROM)
   .map(row => row.capture.sourceHead)));
@@ -87,7 +87,8 @@ for (const chapter of oldChapters) {
   assert.ok(sections.has(chapter.id) || chapter.shots.every(row => retired.has(row[0])), chapter.id);
 }
 for (const [old, target] of aliases) {
-  assert.ok(oldIds.has(old) && !ids.has(old) && ids.has(target), old);
+  // The December 20 season story was replaced after the archive, so its links map to the new slides.
+  assert.ok((oldIds.has(old) || old.startsWith('dec20-story-')) && !ids.has(old) && ids.has(target), old);
 }
 for (const id of retired) assert.ok(oldIds.has(id) && !ids.has(id) && !aliases.has(id), id);
 for (const entry of previous.screens) {
