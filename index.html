@@ -294,7 +294,8 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
-  '8ebf52fa68581448060e354ce90afb935c9478e9'
+  '8ebf52fa68581448060e354ce90afb935c9478e9',
+  '1a0ce3f2bf98583ac94a8878e791d081684332c7'
 ];
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
@@ -515,7 +516,7 @@ const CHAPTERS = [
   ] },
   { id: "sharing", title: "Share profiles and match history", shots: [
     ["dec15-share-history","Check what the link reveals","Anyone with a history link can see the record, lineups and scores, including pending scores. Chat and match locations stay private."],
-    ["dec15-public-history","Read a history in a browser","Alex’s score comes first. The December 15 result is still pending. The confirmed games below it have individual W and L labels."],
+    ["dec15-public-history","Read a history in a browser","Alex’s score comes first. The December 15 result is still pending. The confirmed games below it have individual W and L labels. Public web pages show a first name and last initial."],
     ["dec15-public-profile","See what counts so far","Alex has five game wins and one loss. Full match history includes the result still waiting for confirmation."],
     ["dec15-profile-options","Choose a profile link","Open the profile menu to share the profile or copy its link. A profile includes more than a single match."],
     ["dec18-history-player","Inspect earlier matches","Open Full match history. On December 12, Alex won the first and third games against Jamie. The red 9–11 was a loss in the middle."],
@@ -1214,7 +1215,7 @@ CHAPTERS.forEach((c, ci) => {
   }
 });
 document.getElementById('facts').innerHTML =
-  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>Updated Dec 22, 2026</span>`;
+  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>Updated Dec 24, 2026</span>`;
 const updatesButton = document.createElement('button');
 updatesButton.type = 'button';
 updatesButton.id = 'updates';
