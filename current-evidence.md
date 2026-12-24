@@ -3,7 +3,7 @@
 The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 527 screens in 58 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
 The 527 screens marked **Updated** are the whole tour. Of the 500 iPhone screens, 497 were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
-The two friends-only screens, one team invite, and the 27 website pages and emails were captured later that night from revision `1a0ce3f2bf98583ac94a8878e791d081684332c7`. Public League pages show a first name and last initial, so names there are shorter than in the app. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The two friends-only screens, one team invite, and the 27 website pages and emails were captured later that night from revision `1a0ce3f2bf98583ac94a8878e791d081684332c7`. Public League pages show a first name and last initial, so names there are shorter than in the app. The matchmaking video was recorded on December 24 from revision `eb92fcefb2f002bc028e3d2fd22da782a052cdb6`. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
@@ -38,7 +38,7 @@ The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark ap
 ## Other examples
 
 - [Venue search](index.html#shot-dec05-venue-no-match), [a pending suggestion](index.html#shot-dec05-venue-suggested), [a player search](index.html#shot-nov10-board-current-empty) and [a confirmed team](index.html#shot-nov09-team-jade-formed) show how the illustrations change with the outcome.
-- [Finding a game](index.html#finding-a-game) shows the radar sweep, both active searches and the return to League home. The [silent iPhone recording](media/finding-a-game-58612435a.mp4) is 10.87 seconds long. Its SHA-256 is `bde1e296a75d6f69b4d9f1e2d18223dc42afd92b38ad8a6f6e59910170b1a58d`.
+- [Finding a game](index.html#finding-a-game) shows the radar sweep, both active searches and the return to League home. The [silent iPhone recording](media/finding-a-game-eb92fcefb.mp4) is 11.27 seconds long. Its SHA-256 is `5590225e82aa174f9e88902a06f756aa8df28eb9be9777ac9be2a460ecf53aed`.
 - [Play now with friends](index.html#play-now), [personal QR](index.html#my-code) and [invitation links](index.html#scanned) show League credit and the separate DUPR choices. The codes use sample values.
 - [Availability](index.html#matching-times) shows quarter-hour starts, split ranges and an exception on Wednesday. [Reloading](index.html#times) includes a simulated conflict, failed reload and successful retry.
 - [Review](index.html#scores) and [correction](index.html#fix-score) show partner changes, singles score columns, game counts and the status of unchanged results.
