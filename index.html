@@ -299,10 +299,11 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261224-7777c14c1-1"></script>
+<script src="capture-assets.js?v=20261224-8391ec101-1"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  '8391ec1011d38cb438b612f57b81fcb867fb0ee8',
   '7777c14c18c558cb2f7d3cbebb63d55f5588224c',
   'dacc5ded3cd5a34985c26e8197fd8b2062974682',
   'e4eb0b5f07cb62ba4478ad3f13afcd551b6fbb22',
@@ -843,6 +844,7 @@ const CHAPTERS = [
     ["dec24-story-card","Play your season","Your season has a card that plays your story so far. After the final standings, the season recap opens it for you."],
     ["dec24-slide-title","Your season begins","Tap the right side for the next slide or the left side to go back. Slides also move on by themselves."],
     ["dec24-slide-matches","Your matches","Fourteen matches, 37 games and 352 points, at four venues with six partners."],
+    ["dec24-slide-months","Every game, month by month","Green is a win and red is a loss. A taller bar means a more one-sided game. Your biggest win lights up last."],
     ["dec24-slide-weeks","Your weeks","Each column is a week and each block is a match. The bright weeks are your longest run."],
     ["dec24-slide-rank","Your rank","You finished #12 of 84 in Austin area Doubles, up 19 places from #31."],
     ["dec24-slide-closest","Your closest win","You and Alex beat Ben and Cal 15–13 at Lakeside Courts."],
@@ -1121,11 +1123,12 @@ const DEC17_SHOTS = new Set([
 // Screens that move in the app play here once, then stay on their last frame.
 const MOTION = new Map([
   ['dec23-crown', 'media/crown-8db32b7b2.mp4'],
-  ['dec24-number-one', 'media/number-one-7777c14c1.mp4'],
+  ['dec24-number-one', 'media/number-one-666a244d9.mp4'],
   ['dec23-badges-season', 'media/badges-row-7777c14c1.mp4'],
   ['dec23-badge-first', 'media/badge-first-dacc5ded3.mp4'],
   ['dec23-badge-king', 'media/badge-king-dacc5ded3.mp4'],
   ['dec24-slide-matches', 'media/slide-matches-7777c14c1.mp4'],
+  ['dec24-slide-months', 'media/slide-months-8391ec101.mp4'],
   ['dec24-slide-weeks', 'media/slide-weeks-7777c14c1.mp4'],
   ['dec24-slide-rank', 'media/slide-rank-7777c14c1.mp4'],
   ['dec24-slide-closest', 'media/slide-closest-7777c14c1.mp4'],

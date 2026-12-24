@@ -7390,5 +7390,19 @@
     "sha256": "8fb5ea38c2e1af35ae11a2f4d08c8ffae65c344a589a07fa782204b004c560f3",
     "profile": "ios-dark-default",
     "review": "accepted"
+  },
+  "dec24-slide-months": {
+    "file": "img/captures/8391ec101/dec24-slide-months-f463e8696abb.webp",
+    "thumbnail": "img/captures/8391ec101/dec24-slide-months-f463e8696abb-516.webp",
+    "thumbnailSha256": "97132e59ee6d57289b92d89dde52861f1c35a7546e836574767a3ee1d9fa55e0",
+    "sourceHead": "8391ec1011d38cb438b612f57b81fcb867fb0ee8",
+    "stage": "Every game, month by month",
+    "actor": "League player",
+    "capturedAt": "2026-12-24T16:47:14.000Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "f463e8696abb512ff28d435fdb04d875f843ac5d2ce397114e6c6e1f2125b3c8",
+    "sha256": "5daaaaff22fd358e0c629dd90824104a433559c7b74251cb74037941d33e86a5",
+    "profile": "ios-dark-default",
+    "review": "accepted"
   }
 }
