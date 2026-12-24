@@ -57,6 +57,6 @@ The [December 17 gallery](archive-20261217.html), its [manifest](archive-2026121
 
 ## Crews, December 24
 
-App revisions: d1f10c8d2ca481b4addd1f0200d4dc8040323ae7, 9645e0b84abe36cf42bf5d9f883adb26b0dee22a, b46814bff70b47e2ce8a4fb98e99f8ff2674b748, e4d10e67325ce0936e57b32b1d3deb7dabcdb26c and 8d05cd69757e4c52afaa493e54d15da441bdc238.
+App revisions: b28605d5624a2a355e16f212d342ce429431f3e6, d1f10c8d2ca481b4addd1f0200d4dc8040323ae7, 9645e0b84abe36cf42bf5d9f883adb26b0dee22a, b46814bff70b47e2ce8a4fb98e99f8ff2674b748, e4d10e67325ce0936e57b32b1d3deb7dabcdb26c and 8d05cd69757e4c52afaa493e54d15da441bdc238.
 
-The crew screens come from an iPhone simulator with a local database and made-up players. Some were taken with a temporary local database fix for a badge bug that has since been fixed in the app. The invite and Help pictures come from a local website build. The crew card, board, stats, badges and settings were taken again on the evening of December 24, together with the crew chat and team chat pictures, from revision `d1f10c8d2ca481b4addd1f0200d4dc8040323ae7`.
+The crew screens come from an iPhone simulator with a local database and made-up players. Some were taken with a temporary local database fix for a badge bug that has since been fixed in the app. The invite and Help pictures come from a local website build. The crew card, settings, crew chat and team chat pictures are from the evening of December 24 and revision `d1f10c8d2ca481b4addd1f0200d4dc8040323ae7`. The board, stats, badges and new crew pictures are from later that evening and revision `b28605d5624a2a355e16f212d342ce429431f3e6`.
