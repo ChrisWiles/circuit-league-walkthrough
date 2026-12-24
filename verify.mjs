@@ -27,8 +27,10 @@ const retired = inventory(html, 'DEC17_SHOTS', '\n]);');
 const refreshed = inventory(html, 'REFRESH_SOURCES', '\n];');
 const source = manifest.refreshSummary.targetSourceHead;
 assert.equal(refreshed[0], source);
+// This refresh ran past midnight UTC, so it covers every capture since its first day.
+const REFRESH_FROM = '2026-12-23';
 assert.deepEqual(new Set(refreshed), new Set(manifest.screens
-  .filter(row => row.capture.capturedAt.startsWith(manifest.capturedOn))
+  .filter(row => row.capture.capturedAt.slice(0, 10) >= REFRESH_FROM)
   .map(row => row.capture.sourceHead)));
 const ids = new Set();
 const sections = new Set();

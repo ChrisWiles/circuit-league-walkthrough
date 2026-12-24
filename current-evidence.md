@@ -1,16 +1,16 @@
 # How the December 22 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 504 screens in 57 chapters. Of the 474 screen links from December 20, 473 still work. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 505 screens in 57 chapters. Of the 474 screen links from December 20, 473 still work. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
-The 390 screens marked **Updated** were captured between December 22 and 23, 2026 from Circuit app revision `a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d` and `81a1ddfb20b7d32487a68f21edb500dba842b164` and `dbe7fc4eeac6d6791e230359c0979b5743c0aea2` and `cb05ae51537432e38589063b8ea8c0519cbce0f8` and `1e15219d38f394164552e76415967533cdeb1bea` and `a88eb41a7065459d6d848c852675e4d8f364215a` and `081a80f439ab2293bd2a6241cbda75889d467af3` and `453251eee9676780b4c6e7ad6d6693c85c8c07d3` and `5c6de559d7323db81b2033271517be7ca730b24b` and `91cd0fb89277f090f1a969966889576c27d465ba`. They show the navy cards, the new rank card and the shorter wording.
+The 392 screens marked **Updated** were captured between December 22 and 23, 2026 from Circuit app revision `3edebaae6b29b52fec8b28beac061e19d0593be0` and `a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d` and `81a1ddfb20b7d32487a68f21edb500dba842b164` and `dbe7fc4eeac6d6791e230359c0979b5743c0aea2` and `cb05ae51537432e38589063b8ea8c0519cbce0f8` and `1e15219d38f394164552e76415967533cdeb1bea` and `a88eb41a7065459d6d848c852675e4d8f364215a` and `081a80f439ab2293bd2a6241cbda75889d467af3` and `453251eee9676780b4c6e7ad6d6693c85c8c07d3` and `5c6de559d7323db81b2033271517be7ca730b24b` and `91cd0fb89277f090f1a969966889576c27d465ba`. They show the navy cards, the new rank card and the shorter wording.
 
-The remaining 114 screens are from December 19–22 and keep their earlier image until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The remaining 113 screens are from December 19–22 and keep their earlier image until they are retaken. The matchmaking video is from December 18–20. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
-| iPhone app with local navigation | 416 | League routes and controls with simulated account and match data |
+| iPhone app with local navigation | 417 | League routes and controls with simulated account and match data |
 | Individual iPhone views | 61 | Native components in isolation, including hard-to-reach states |
 | Mobile browser | 23 | Web pages in Chromium at 390 CSS pixels with simulated responses |
 | Email | 4 | Locally rendered Circuit email templates with fictional details |

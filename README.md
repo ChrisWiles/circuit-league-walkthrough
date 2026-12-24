@@ -2,7 +2,7 @@
 
 [Open the walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) or [watch matchmaking on iPhone](https://chriswiles.github.io/circuit-league-walkthrough/#finding-a-game).
 
-The walkthrough has 504 screens in 57 chapters. Choose **Browse 390 updated screens** for the December 22–23 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
+The walkthrough has 505 screens in 57 chapters. Choose **Browse 392 updated screens** for the December 22–23 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
 
 ## New this week
 
@@ -48,6 +48,6 @@ python3 -m http.server 8093 --bind 127.0.0.1
 
 The importer checks the original PNG hashes and creates full-size WebP images and smaller previews. The complete records live in `capture-assets.json`. The browser reads the smaller `capture-assets.js` map. Keep archived galleries on their own copies of the map and preserve the image paths they reference.
 
-Keep the app revisions used on the latest capture date in `REFRESH_SOURCES`, newest first. The Updated filter includes all of them. The manifest also counts screens captured from the newest revision separately.
+Keep the app revisions used in the latest refresh in `REFRESH_SOURCES`, newest first, and set `REFRESH_FROM` in `verify.mjs` to its first day (UTC). The Updated filter includes all of them. The manifest also counts screens captured from the newest revision separately.
 
 Check the preview on a phone and desktop, including search, video, season examples, named screen links and older bookmarks. A named link uses `#shot-<id>`. Older numbered links open the original gallery. GitHub Pages serves the root of `main`. Confirm the Pages build and check the public URL after merging.

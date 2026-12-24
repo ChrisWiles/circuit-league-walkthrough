@@ -158,48 +158,48 @@
    "chapter": "League home",
    "person": "League player",
    "title": "On match day",
-   "file": "img/captures/a743b9047/dec23-match-day-4a905975fd46.webp",
+   "file": "img/captures/3edebaae6/dec23-match-day-fdad02e3f1ee.webp",
    "source": "dec23-match-day.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-match-day-4a905975fd46.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-match-day-4a905975fd46-516.webp",
-    "thumbnailSha256": "d960f1c8770a18db9f96825e77fc1500b2e6c73349edd5786982caa2eb60660e",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec23-match-day-fdad02e3f1ee.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-match-day-fdad02e3f1ee-516.webp",
+    "thumbnailSha256": "834d4646a6a1204a80ddca06039ea77f3036025aaa9884a4f1116277dfbed479",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "On match day",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:21:37.000Z",
+    "capturedAt": "2026-12-24T00:21:00.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "4a905975fd467dce8749dd7db1dbc59d5711e472094da7eea6695f4cbcd7d572",
-    "sha256": "b20c915236a99ebfb396047ebb5a9078af428b65e217369394bfad8f9f227620",
+    "originalSha256": "fdad02e3f1ee9f2c3c6adce38feacb2b97d41bcb95d5a80099376ee01fb1b730",
+    "sha256": "933ebd6753ce96939d297e45469f5a7daa94f8115440ebe96f3c559c071b6cbc",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "b20c915236a99ebfb396047ebb5a9078af428b65e217369394bfad8f9f227620"
+   "sha256": "933ebd6753ce96939d297e45469f5a7daa94f8115440ebe96f3c559c071b6cbc"
   },
   {
    "n": 8,
    "chapter": "League home",
    "person": "League player",
    "title": "An offer on match day",
-   "file": "img/captures/a743b9047/dec23-match-day-offer-d07b97666d7b.webp",
+   "file": "img/captures/3edebaae6/dec23-match-day-offer-ccc644d33cd3.webp",
    "source": "dec23-match-day-offer.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-match-day-offer-d07b97666d7b.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-match-day-offer-d07b97666d7b-516.webp",
-    "thumbnailSha256": "41968189b23ab4406ddb4e7a10d8367758415ef699913dedd02fda8952a00a08",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec23-match-day-offer-ccc644d33cd3.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-match-day-offer-ccc644d33cd3-516.webp",
+    "thumbnailSha256": "ea28f906548d57c0d765e483a1e8655b786a3e66df65cdaedaae23500be84a5f",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "An offer on match day",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:21:41.000Z",
+    "capturedAt": "2026-12-24T00:21:04.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "d07b97666d7b46cb118daf0e2bbfbc6af58b6dcbb4545268fcf30cb6565e3c71",
-    "sha256": "a3ab48d56e2f975952267dd715b28d2cceae1c21b7b156fcc88bbfc3d3b0998c",
+    "originalSha256": "ccc644d33cd3dab605cf84f7b48850b8018b04b654466072db2128633926debe",
+    "sha256": "d72909a07697fe4086f6eb47fc1c8971ad2d52b8dbbba5dbed8378e23a2a1415",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "a3ab48d56e2f975952267dd715b28d2cceae1c21b7b156fcc88bbfc3d3b0998c"
+   "sha256": "d72909a07697fe4086f6eb47fc1c8971ad2d52b8dbbba5dbed8378e23a2a1415"
   },
   {
    "n": 9,
@@ -374,17 +374,17 @@
    "chapter": "Try the player tours",
    "person": "League player",
    "title": "Paste a friend’s invite",
-   "file": "img/captures/a743b9047/dec23-paste-invite-cf8fce5a4551.webp",
+   "file": "img/captures/3edebaae6/dec23-paste-invite-cf8fce5a4551.webp",
    "source": "dec23-paste-invite.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-paste-invite-cf8fce5a4551.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-paste-invite-cf8fce5a4551-516.webp",
+    "file": "img/captures/3edebaae6/dec23-paste-invite-cf8fce5a4551.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-paste-invite-cf8fce5a4551-516.webp",
     "thumbnailSha256": "c001c53ff0d1a8d89e2cc8c31aede95f853445893c0bb7e6312fa551dee40b3e",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Paste a friend’s invite",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:17.000Z",
+    "capturedAt": "2026-12-24T00:23:50.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
     "originalSha256": "cf8fce5a4551bea9194449e417bd643e49fbd12a0c21bc858e79655c2d0eeee9",
     "sha256": "a7d66973b9c9b3d2f669c5d60336a7bc24b7388b449ae5c07397a2c0c84f84f7",
@@ -1766,24 +1766,24 @@
    "chapter": "Play an Open Play rotation",
    "person": "League player",
    "title": "Get back to your session",
-   "file": "img/captures/1e15219d3/dec20-overviewnight-8627312442bd.webp",
+   "file": "img/captures/3edebaae6/dec20-overviewnight-bce920a130e0.webp",
    "source": "dec20-overviewnight.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/dec20-overviewnight-8627312442bd.webp",
-    "thumbnail": "img/captures/1e15219d3/dec20-overviewnight-8627312442bd-516.webp",
-    "thumbnailSha256": "1c4677a29e13763ff0ce6e16032e7683eeac2bad4f261c5191da536b5b0b8b34",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/dec20-overviewnight-bce920a130e0.webp",
+    "thumbnail": "img/captures/3edebaae6/dec20-overviewnight-bce920a130e0-516.webp",
+    "thumbnailSha256": "0cf6e6252ae1fdcb6ee2c28c6e83b0f8da32facc8a807ae4e083b8aed63f4d93",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Play an Open Play rotation",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:33:01.000Z",
+    "capturedAt": "2026-12-24T00:12:34.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "8627312442bdbd7ebdb5f1fd0385855235ddde95d4366a351d2b8ba660aebb00",
-    "sha256": "1b173d969b0a90ee35e57cc41076007fd678e2532e77c5cdbf9d26f0cfda4de4",
+    "originalSha256": "bce920a130e00e5e0e0922abd2bbee12a4908f9c8fc52f53e1a71c6a5f9507bf",
+    "sha256": "c5a2cd1945171435f0b82fc1af40626eaa61521be6352849d7b79da8b128528a",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "1b173d969b0a90ee35e57cc41076007fd678e2532e77c5cdbf9d26f0cfda4de4"
+   "sha256": "c5a2cd1945171435f0b82fc1af40626eaa61521be6352849d7b79da8b128528a"
   },
   {
    "n": 75,
@@ -2030,24 +2030,24 @@
    "chapter": "Play an Open Play rotation",
    "person": "League player",
    "title": "Restore your place",
-   "file": "img/captures/5c6de559d/dec20-nightreturn-50028abb59e6.webp",
+   "file": "img/captures/3edebaae6/dec20-nightreturn-401ed06a53a6.webp",
    "source": "dec20-nightreturn.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/5c6de559d/dec20-nightreturn-50028abb59e6.webp",
-    "thumbnail": "img/captures/5c6de559d/dec20-nightreturn-50028abb59e6-516.webp",
-    "thumbnailSha256": "37d2ca017fc520b4358d4566191b81b51f99f78605e9df4d62266596359528f0",
-    "sourceHead": "5c6de559d7323db81b2033271517be7ca730b24b",
+    "file": "img/captures/3edebaae6/dec20-nightreturn-401ed06a53a6.webp",
+    "thumbnail": "img/captures/3edebaae6/dec20-nightreturn-401ed06a53a6-516.webp",
+    "thumbnailSha256": "67a6265ce3a481d5345eacd4a1935751edc08cdc847e738da4d7cf7dda24ce70",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Play an Open Play rotation",
     "actor": "League player",
-    "capturedAt": "2026-12-23T03:20:06.000Z",
+    "capturedAt": "2026-12-24T00:12:37.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "50028abb59e68a5b0be245b30f7030e83e0b9871c02968562b2e9077b01f0497",
-    "sha256": "415114a80e228ec928fdb2f4fcf099696b88025cb7b8d63f8218008ae171f2d4",
+    "originalSha256": "401ed06a53a610a91bac45b3e49b499c798d3de539f1848d9c27e76fe8d2f956",
+    "sha256": "ddf03b5f3eb28fe1affde8c4a17e97ac29f8c1e187c3462e5541a31ad89ab71b",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "415114a80e228ec928fdb2f4fcf099696b88025cb7b8d63f8218008ae171f2d4"
+   "sha256": "ddf03b5f3eb28fe1affde8c4a17e97ac29f8c1e187c3462e5541a31ad89ab71b"
   },
   {
    "n": 86,
@@ -2102,17 +2102,17 @@
    "chapter": "Log and review Open Play scores",
    "person": "League player",
    "title": "Check the score once more",
-   "file": "img/captures/a743b9047/dec23-confirm-open-play-66c4201aef97.webp",
+   "file": "img/captures/3edebaae6/dec23-confirm-open-play-66c4201aef97.webp",
    "source": "dec23-confirm-open-play.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-confirm-open-play-66c4201aef97.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-confirm-open-play-66c4201aef97-516.webp",
+    "file": "img/captures/3edebaae6/dec23-confirm-open-play-66c4201aef97.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-confirm-open-play-66c4201aef97-516.webp",
     "thumbnailSha256": "500c0a8f1aaea161d172fd2dd66ce491db016fe4cdfb3d0ddce59948405b70a0",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Check the score once more",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:22:46.000Z",
+    "capturedAt": "2026-12-24T00:22:07.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
     "originalSha256": "66c4201aef97bf3eaa82eeeb18b9f9eea427d78a8f121647f6f5391f1d7abe31",
     "sha256": "8b29ed90889f879c099f73d2f0bf901743fd1297af2b8322374beb7c70c7a43a",
@@ -3182,24 +3182,24 @@
    "chapter": "Score a rotation",
    "person": "League player",
    "title": "Confirm the first game",
-   "file": "img/captures/a743b9047/dec23-confirm-rotation-d07942c6401b.webp",
+   "file": "img/captures/3edebaae6/dec23-confirm-rotation-980f5c52dc24.webp",
    "source": "dec23-confirm-rotation.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-confirm-rotation-d07942c6401b.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-confirm-rotation-d07942c6401b-516.webp",
-    "thumbnailSha256": "0f60f28a2f46fd12b6004187a5601395a6a43b682549d0cb2cad8f4a6549b002",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec23-confirm-rotation-980f5c52dc24.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-confirm-rotation-980f5c52dc24-516.webp",
+    "thumbnailSha256": "47f053ad7e4f5a7dd608841de32638682d327b0b033f37cffb0b0d650252a9c3",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Confirm the first game",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:22:01.000Z",
+    "capturedAt": "2026-12-24T00:21:24.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "d07942c6401b30f70b44213731e3cdde753e3545f5662c9e0ab7014d75099a7d",
-    "sha256": "3b4c36fb2fc8085d83e798d74753d6637d7397ed71dd38396ac3cf5d06b1fdfd",
+    "originalSha256": "980f5c52dc2402379e4fa780929d60b2ce1a653b8996c0bba85dc42b9b8c6590",
+    "sha256": "83d9c0db737dc2b76f23afbbe4f023931d8e05f5b96c8a9b330a4f6c19bf8122",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "3b4c36fb2fc8085d83e798d74753d6637d7397ed71dd38396ac3cf5d06b1fdfd"
+   "sha256": "83d9c0db737dc2b76f23afbbe4f023931d8e05f5b96c8a9b330a4f6c19bf8122"
   },
   {
    "n": 134,
@@ -3758,48 +3758,48 @@
    "chapter": "Club and Friends standings",
    "person": "League player",
    "title": "See what one rotation counts for",
-   "file": "img/captures/a88eb41a7/dec15-season-games-a01a6db13ace.webp",
+   "file": "img/captures/3edebaae6/dec15-season-games-f4b97f75dd4b.webp",
    "source": "dec15-season-games.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a88eb41a7/dec15-season-games-a01a6db13ace.webp",
-    "thumbnail": "img/captures/a88eb41a7/dec15-season-games-a01a6db13ace-516.webp",
-    "thumbnailSha256": "033b0b9c3112a92292cc0332af527ba229cf167a5761f22e08da15dde4a10567",
-    "sourceHead": "a88eb41a7065459d6d848c852675e4d8f364215a",
+    "file": "img/captures/3edebaae6/dec15-season-games-f4b97f75dd4b.webp",
+    "thumbnail": "img/captures/3edebaae6/dec15-season-games-f4b97f75dd4b-516.webp",
+    "thumbnailSha256": "5124da82b3228b8b4dbe78b92b6798107350746c0d0cd8dea8ca28e5848e8c81",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Club and Friends standings",
     "actor": "League player",
-    "capturedAt": "2026-12-23T01:52:14.000Z",
+    "capturedAt": "2026-12-24T00:13:47.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "a01a6db13aced684f0d4861f2324c2dd92c0411abec84cb465a29d4dd2f63f31",
-    "sha256": "f48d9f090332cc146b6c81810ce4b32e7bddd76b7bedb3e2afbb31a2f0e637fe",
+    "originalSha256": "f4b97f75dd4b956434afa364d32b6a85beaf58b3a0df0568b30ee0061aca3702",
+    "sha256": "488333bc08fd1734374ecaaadd84c47986c55691e0703d8923687182a9b8ae22",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "f48d9f090332cc146b6c81810ce4b32e7bddd76b7bedb3e2afbb31a2f0e637fe"
+   "sha256": "488333bc08fd1734374ecaaadd84c47986c55691e0703d8923687182a9b8ae22"
   },
   {
    "n": 158,
    "chapter": "Club and Friends standings",
    "person": "League player",
    "title": "Work out the percentage",
-   "file": "img/captures/a88eb41a7/dec18-75-route-math-195c9d82d95d.webp",
+   "file": "img/captures/3edebaae6/dec18-75-route-math-a005aaf9de08.webp",
    "source": "dec18-75-route-math.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a88eb41a7/dec18-75-route-math-195c9d82d95d.webp",
-    "thumbnail": "img/captures/a88eb41a7/dec18-75-route-math-195c9d82d95d-516.webp",
-    "thumbnailSha256": "90fae2362d856e7c53f51e78313af658d170626444c4201c5ebcf857504f634c",
-    "sourceHead": "a88eb41a7065459d6d848c852675e4d8f364215a",
+    "file": "img/captures/3edebaae6/dec18-75-route-math-a005aaf9de08.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-75-route-math-a005aaf9de08-516.webp",
+    "thumbnailSha256": "6bfd890d250ca4f717cddb663d98d0c9e82d55686d484c7b7556f2e8d9b72537",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Club and Friends standings",
     "actor": "League player",
-    "capturedAt": "2026-12-23T01:52:23.000Z",
+    "capturedAt": "2026-12-24T00:13:56.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "195c9d82d95d8da4487ea748874314639ccea33f85c9082079d462336b852d57",
-    "sha256": "2d0e2af6412102a77f1906a86f64215e3e9740b08b8667d8f767c85d8ee1d887",
+    "originalSha256": "a005aaf9de087ba3342fe9fdbd3c22ddac810ffeb9cde44bd6a2239354c6883e",
+    "sha256": "48a83dcf2c32396c9fae4bd7a2e11d0edfb86490a47efa3b7b76277618606dbe",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "2d0e2af6412102a77f1906a86f64215e3e9740b08b8667d8f767c85d8ee1d887"
+   "sha256": "48a83dcf2c32396c9fae4bd7a2e11d0edfb86490a47efa3b7b76277618606dbe"
   },
   {
    "n": 159,
@@ -3854,24 +3854,24 @@
    "chapter": "Club and Friends standings",
    "person": "League player",
    "title": "Show only games together",
-   "file": "img/captures/a88eb41a7/dec15-together-ada30b3dd813.webp",
+   "file": "img/captures/3edebaae6/dec15-together-ad0f4fb0d86b.webp",
    "source": "dec15-together.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a88eb41a7/dec15-together-ada30b3dd813.webp",
-    "thumbnail": "img/captures/a88eb41a7/dec15-together-ada30b3dd813-516.webp",
-    "thumbnailSha256": "f3ba54279609e3a9fed64122cb8887893beccaea0f32286ab10eed731757dec4",
-    "sourceHead": "a88eb41a7065459d6d848c852675e4d8f364215a",
+    "file": "img/captures/3edebaae6/dec15-together-ad0f4fb0d86b.webp",
+    "thumbnail": "img/captures/3edebaae6/dec15-together-ad0f4fb0d86b-516.webp",
+    "thumbnailSha256": "ee59e129081f62126a4631d5fb4b3f5122856eec991e100dcaad1b66e251fad4",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Club and Friends standings",
     "actor": "League player",
-    "capturedAt": "2026-12-23T01:53:55.000Z",
+    "capturedAt": "2026-12-24T00:19:47.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "ada30b3dd813083faf43bde45851aa4c50a9f2844bf869c03db5961958239ba2",
-    "sha256": "92e51be1df7f7f50a58857a47c637a74b246ff429e776ae8c7343cf330e1863c",
+    "originalSha256": "ad0f4fb0d86b90918331d9973b4d898f438fd214333a73959aebef7d62cb7131",
+    "sha256": "6f629daa660310b3ec7ca88147125d610719718d4e9cb5a20475147a0294f351",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "92e51be1df7f7f50a58857a47c637a74b246ff429e776ae8c7343cf330e1863c"
+   "sha256": "6f629daa660310b3ec7ca88147125d610719718d4e9cb5a20475147a0294f351"
   },
   {
    "n": 162,
@@ -5630,17 +5630,17 @@
    "chapter": "Win a court crown",
    "person": "League player",
    "title": "You took the crown",
-   "file": "img/captures/a743b9047/dec23-crown-19f45055a733.webp",
+   "file": "img/captures/3edebaae6/dec23-crown-19f45055a733.webp",
    "source": "dec23-crown.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-crown-19f45055a733.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-crown-19f45055a733-516.webp",
+    "file": "img/captures/3edebaae6/dec23-crown-19f45055a733.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-crown-19f45055a733-516.webp",
     "thumbnailSha256": "b8a9eba770980b1e9e4a3d4e455b46902796cd4e844bd50f43dc3fe1390c3fe2",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "You took the crown",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:25:26.000Z",
+    "capturedAt": "2026-12-24T00:22:58.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
     "originalSha256": "19f45055a733b2a78c4015e16055fe7dd5c835f95c603f9dabc6f6b753adf9ce",
     "sha256": "aa5eb07af55e2aba9d3535da866e6584d1a0b867f4e07c64e39b8b6cd786b211",
@@ -5654,43 +5654,43 @@
    "chapter": "Win a court crown",
    "person": "League player",
    "title": "Find it on the match",
-   "file": "img/captures/a743b9047/dec23-crown-match-79f4def913c4.webp",
+   "file": "img/captures/3edebaae6/dec23-crown-match-c1c4f677388a.webp",
    "source": "dec23-crown-match.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-crown-match-79f4def913c4.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-crown-match-79f4def913c4-516.webp",
-    "thumbnailSha256": "ae4f373ae5527249c6dd8370a0e7b6b7190bb82dff8caf0f24ae0d10e4ff8cc2",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec23-crown-match-c1c4f677388a.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-crown-match-c1c4f677388a-516.webp",
+    "thumbnailSha256": "33813624fdd22803621278a26019c494e8c2fdf8957b722c7cce8ac9923d66c7",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Find it on the match",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:25:30.000Z",
+    "capturedAt": "2026-12-24T00:23:03.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "79f4def913c42e6910d7d069cc2f31cb3724bbc269a9193740d071c96e62c991",
-    "sha256": "be8f9ef1e89f782994eebbfaccac76fa463d3e2731a8b72d3b4ab8b39c546bf1",
+    "originalSha256": "c1c4f677388ab791afd63c4bcbaf2e35625bbb719f308295ada59919ad825504",
+    "sha256": "81f25095a553681ee27cf6ccdc36145e985d4c555cd5678506917094a46e6f9a",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "be8f9ef1e89f782994eebbfaccac76fa463d3e2731a8b72d3b4ab8b39c546bf1"
+   "sha256": "81f25095a553681ee27cf6ccdc36145e985d4c555cd5678506917094a46e6f9a"
   },
   {
    "n": 237,
    "chapter": "Win a court crown",
    "person": "League player",
    "title": "See who holds the crown",
-   "file": "img/captures/a743b9047/dec23-crown-venue-1715eb2de7e3.webp",
+   "file": "img/captures/3edebaae6/dec23-crown-venue-d90309ef8711.webp",
    "source": "dec23-crown-venue.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-crown-venue-1715eb2de7e3.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-crown-venue-1715eb2de7e3-516.webp",
+    "file": "img/captures/3edebaae6/dec23-crown-venue-d90309ef8711.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-crown-venue-d90309ef8711-516.webp",
     "thumbnailSha256": "a41a80102568ffd3de9f02d0791401eeba40f1508b835419e379d7ac02b39927",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "See who holds the crown",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:25:21.000Z",
+    "capturedAt": "2026-12-24T00:22:53.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "1715eb2de7e3e50c997077b26bf2bef0930f722b99c695f56665c05148548ace",
+    "originalSha256": "d90309ef8711c5841b5fba5c3582b224d7ce9e78649481342b760e1dc7084974",
     "sha256": "4e95d131c0d37a25e7aa045be74502b34c0501e4b1bd801a6b30e0dfbbb6a9bc",
     "profile": "ios-dark-default",
     "review": "accepted"
@@ -5990,48 +5990,48 @@
    "chapter": "Bookings and check-in",
    "person": "League player",
    "title": "See who has checked in",
-   "file": "img/captures/1e15219d3/dec20-roster-90d66f046c48.webp",
+   "file": "img/captures/3edebaae6/dec20-roster-8ac7574346c2.webp",
    "source": "dec20-roster.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/dec20-roster-90d66f046c48.webp",
-    "thumbnail": "img/captures/1e15219d3/dec20-roster-90d66f046c48-516.webp",
-    "thumbnailSha256": "3e68d7b52d4777bbc9d55861566a2c0d4526efbf42d29ab2c58034ffecfa77f4",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/dec20-roster-8ac7574346c2.webp",
+    "thumbnail": "img/captures/3edebaae6/dec20-roster-8ac7574346c2-516.webp",
+    "thumbnailSha256": "29488d8415ad152aec2ef0d65cfd2f7fb92f6ca7646ed8240c2fc22be216cfb4",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Bookings and check-in",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:44:35.000Z",
+    "capturedAt": "2026-12-24T00:14:04.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "90d66f046c48dac3f6de05c1c1c3d31c9aa2e83968bd81cc19bcab4d8ea2c445",
-    "sha256": "6f56d235c8c90658f1bd4c5b4e3521b9f22432867d80741ceebd24c10155feae",
+    "originalSha256": "8ac7574346c292f17259fa6d57c7111cd95b75a8b8fa99adfa3eaea64880000e",
+    "sha256": "94d0a137e290cc6643f5097ccbb35077c7b10e9aac8e7d3a60ff6ce264ec939d",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "6f56d235c8c90658f1bd4c5b4e3521b9f22432867d80741ceebd24c10155feae"
+   "sha256": "94d0a137e290cc6643f5097ccbb35077c7b10e9aac8e7d3a60ff6ce264ec939d"
   },
   {
    "n": 251,
    "chapter": "Bookings and check-in",
    "person": "League player",
    "title": "When the fourth player checks in",
-   "file": "img/captures/1e15219d3/dec20-roster-complete-8ba55b6dfd8b.webp",
+   "file": "img/captures/3edebaae6/dec20-roster-complete-f067b992e6a5.webp",
    "source": "dec20-roster-complete.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/dec20-roster-complete-8ba55b6dfd8b.webp",
-    "thumbnail": "img/captures/1e15219d3/dec20-roster-complete-8ba55b6dfd8b-516.webp",
-    "thumbnailSha256": "a3c01825b76cb3fc1e0276e6a369628fb49d0098a380d50b801e7db5be1ee242",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/dec20-roster-complete-f067b992e6a5.webp",
+    "thumbnail": "img/captures/3edebaae6/dec20-roster-complete-f067b992e6a5-516.webp",
+    "thumbnailSha256": "b1c647b56326d0c41ff26551f95d84a9ce1dce055399f053dd559f39045b5c05",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Bookings and check-in",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:44:39.000Z",
+    "capturedAt": "2026-12-24T00:14:09.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "8ba55b6dfd8bc936dd226a3310ddea389b2cd54e69669579ce6996995cb2687e",
-    "sha256": "c9c9e6762f86436f346c09e3f5cb6b923f3bdb33ebbd1d9b0e557e9e5ddfc328",
+    "originalSha256": "f067b992e6a57156ca3004c28d17beef4dd143e4c319bcca5ab7b6ad8df948d8",
+    "sha256": "72fc74dbbaa11f7b811ce2cb5131db659b31af942e8d6294fd67a9d490bb2609",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "c9c9e6762f86436f346c09e3f5cb6b923f3bdb33ebbd1d9b0e557e9e5ddfc328"
+   "sha256": "72fc74dbbaa11f7b811ce2cb5131db659b31af942e8d6294fd67a9d490bb2609"
   },
   {
    "n": 252,
@@ -6182,24 +6182,24 @@
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Check the planned games",
-   "file": "img/captures/1e15219d3/nov10-faa-rotating-lineups-74245b7a2697.webp",
+   "file": "img/captures/3edebaae6/nov10-faa-rotating-lineups-9624f09f697f.webp",
    "source": "nov10-faa-rotating-lineups.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/nov10-faa-rotating-lineups-74245b7a2697.webp",
-    "thumbnail": "img/captures/1e15219d3/nov10-faa-rotating-lineups-74245b7a2697-516.webp",
-    "thumbnailSha256": "614eab8802c6c15fe56b888fea71a84a1d891eb9141567e66c7a3cbf3058f1cb",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/nov10-faa-rotating-lineups-9624f09f697f.webp",
+    "thumbnail": "img/captures/3edebaae6/nov10-faa-rotating-lineups-9624f09f697f-516.webp",
+    "thumbnailSha256": "633c96c33c1ba4ab0f02c8dfab1b987df59d708cb116af686a9d78eed5776fc9",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Match plans and chat",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:45:04.000Z",
+    "capturedAt": "2026-12-24T00:14:18.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "74245b7a2697523574fc53725d1831fa16f29f7a65dd111dec0c68e594c8f17f",
-    "sha256": "214a766f88662de7fbdb534ab3f4921a09ff5b3b2890d04e1ff7d2f410907674",
+    "originalSha256": "9624f09f697fb0e9ea6a206a755e27b013b443b7cdaa6bf9966dacbb2ea5fc8b",
+    "sha256": "1103513e569c50030880c5653c7346bb633d3d9e9d1ecabe868d9a8b8a463fbe",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "214a766f88662de7fbdb534ab3f4921a09ff5b3b2890d04e1ff7d2f410907674"
+   "sha256": "1103513e569c50030880c5653c7346bb633d3d9e9d1ecabe868d9a8b8a463fbe"
   },
   {
    "n": 259,
@@ -6278,41 +6278,41 @@
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Draft a message quickly",
-   "file": "img/captures/5c6de559d/nov09-chat-recovered-draft-a2bf396a98f5.webp",
+   "file": "img/captures/3edebaae6/nov09-chat-recovered-draft-a09794aba0f3.webp",
    "source": "nov09-chat-recovered-draft.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/5c6de559d/nov09-chat-recovered-draft-a2bf396a98f5.webp",
-    "thumbnail": "img/captures/5c6de559d/nov09-chat-recovered-draft-a2bf396a98f5-516.webp",
-    "thumbnailSha256": "3726b8cc028e40721eabdeed3b263f3cd73c657b1f0ad47c8a30b2264dc2d190",
-    "sourceHead": "5c6de559d7323db81b2033271517be7ca730b24b",
+    "file": "img/captures/3edebaae6/nov09-chat-recovered-draft-a09794aba0f3.webp",
+    "thumbnail": "img/captures/3edebaae6/nov09-chat-recovered-draft-a09794aba0f3-516.webp",
+    "thumbnailSha256": "c86b729cb2097005077548d1203074dad42486de6499177eb44d9a9685e9b249",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Match plans and chat",
     "actor": "League player",
-    "capturedAt": "2026-12-23T03:03:23.000Z",
+    "capturedAt": "2026-12-24T00:14:23.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "a2bf396a98f5d7b608ca5089d7951df38a1b841d37e46261462797a8aa1afa94",
-    "sha256": "8cef589e23f37de5a46de7f2edcc4794afbc06d6ca40ff669486ce501ec1e63e",
+    "originalSha256": "a09794aba0f30821345c7943c0e37d16e926b1a3d54fc0ac2267dba23107f8d2",
+    "sha256": "c4e005fe8699c78150f4517f99217e4ebe1a6bae98648aa5c765309a84e19a1a",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "8cef589e23f37de5a46de7f2edcc4794afbc06d6ca40ff669486ce501ec1e63e"
+   "sha256": "c4e005fe8699c78150f4517f99217e4ebe1a6bae98648aa5c765309a84e19a1a"
   },
   {
    "n": 263,
    "chapter": "Match plans and chat",
    "person": "League player",
    "title": "Send a quick update",
-   "file": "img/captures/a743b9047/dec23-match-day-chat-c8ef1dc17b2c.webp",
+   "file": "img/captures/3edebaae6/dec23-match-day-chat-c8ef1dc17b2c.webp",
    "source": "dec23-match-day-chat.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-match-day-chat-c8ef1dc17b2c.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-match-day-chat-c8ef1dc17b2c-516.webp",
+    "file": "img/captures/3edebaae6/dec23-match-day-chat-c8ef1dc17b2c.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-match-day-chat-c8ef1dc17b2c-516.webp",
     "thumbnailSha256": "d0e36d80381cd1088efae09b07500c8a82496cd11f99b8f75ba914ab591ad7b0",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Send a quick update",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:21:45.000Z",
+    "capturedAt": "2026-12-24T00:21:08.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
     "originalSha256": "c8ef1dc17b2cb8534d47615c0c208e072c8d7e3ce22331abc020dbc0a3336d3f",
     "sha256": "2d1c8a72a43bb945861188e6b24fbae81692db180fe1418cd2430f54368ea612",
@@ -7214,72 +7214,72 @@
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Check partners in doubles",
-   "file": "img/captures/081a80f43/dec18-close-score-8b27efefa28f.webp",
+   "file": "img/captures/3edebaae6/dec18-close-score-5e7f482455a5.webp",
    "source": "dec18-close-score.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/081a80f43/dec18-close-score-8b27efefa28f.webp",
-    "thumbnail": "img/captures/081a80f43/dec18-close-score-8b27efefa28f-516.webp",
-    "thumbnailSha256": "2ec73964f1f9232adb6016d2cd7f62a1131cda48176501331a6a7c9fe0e75194",
-    "sourceHead": "081a80f439ab2293bd2a6241cbda75889d467af3",
+    "file": "img/captures/3edebaae6/dec18-close-score-5e7f482455a5.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-close-score-5e7f482455a5-516.webp",
+    "thumbnailSha256": "36d56921120ebb34c6f30c4df863d3e484f122e94c16b0678d7223a905162c2e",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Correct or dispute a score",
     "actor": "League player",
-    "capturedAt": "2026-12-23T02:01:46.000Z",
+    "capturedAt": "2026-12-24T00:14:27.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "8b27efefa28f07fa4c467ec1baf03bb60c0146330efb0ec708d8e46a8143ed5c",
-    "sha256": "aabca5b77bcdf94370b0bc366bd30434b65717ee1262a002af0693a880df4146",
+    "originalSha256": "5e7f482455a52c7923d67400626b11cec8f11f56eabb2dd56b1310405fd0b276",
+    "sha256": "49e92d92a713832a686e2de2f20999759046871215e45a64c7acb77e0cf7d0c2",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "aabca5b77bcdf94370b0bc366bd30434b65717ee1262a002af0693a880df4146"
+   "sha256": "49e92d92a713832a686e2de2f20999759046871215e45a64c7acb77e0cf7d0c2"
   },
   {
    "n": 302,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Change one game",
-   "file": "img/captures/1e15219d3/nov10-dispute-propose-77924e80440e.webp",
+   "file": "img/captures/3edebaae6/nov10-dispute-propose-01d148da0e93.webp",
    "source": "nov10-dispute-propose.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/nov10-dispute-propose-77924e80440e.webp",
-    "thumbnail": "img/captures/1e15219d3/nov10-dispute-propose-77924e80440e-516.webp",
-    "thumbnailSha256": "5b0f56d3f66da1a0841fdf199207ca4c11ac509058964d9ad297dfcb5cb4a85d",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/nov10-dispute-propose-01d148da0e93.webp",
+    "thumbnail": "img/captures/3edebaae6/nov10-dispute-propose-01d148da0e93-516.webp",
+    "thumbnailSha256": "4f2e603ac059e57e8687679018b6e5d8893c3a9ae736242cc158e1d468283acc",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Correct or dispute a score",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:47:54.000Z",
+    "capturedAt": "2026-12-24T00:14:42.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "77924e80440ee4709979f77ed0e665d5d9b9fa35307d1525579ba23dd9fb7e0d",
-    "sha256": "bbfe1bf509c9cf37e8a50ad2fea912fe69b8afbcb920dd7ffbca7e216c694bd7",
+    "originalSha256": "01d148da0e93c3d19d830471d052a1714e3031023cee7df5a3a36c6cf50748ce",
+    "sha256": "196a5019366221ad3031bdb127b7e3f47a15208eb583bf623685e6be1b636833",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "bbfe1bf509c9cf37e8a50ad2fea912fe69b8afbcb920dd7ffbca7e216c694bd7"
+   "sha256": "196a5019366221ad3031bdb127b7e3f47a15208eb583bf623685e6be1b636833"
   },
   {
    "n": 303,
    "chapter": "Correct or dispute a score",
    "person": "League player",
    "title": "Confirm a corrected score",
-   "file": "img/captures/a743b9047/dec23-confirm-correction-008f0cd4c2f6.webp",
+   "file": "img/captures/3edebaae6/dec23-confirm-correction-68f349adc49e.webp",
    "source": "dec23-confirm-correction.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-confirm-correction-008f0cd4c2f6.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-confirm-correction-008f0cd4c2f6-516.webp",
-    "thumbnailSha256": "a8810c7797bf754514b740300fe4d63c9b529f3f93bcae9316ddd5fce7cf4747",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec23-confirm-correction-68f349adc49e.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-confirm-correction-68f349adc49e-516.webp",
+    "thumbnailSha256": "d3a9e0abc5f9ee87225e23f85e04e04dd8949165fc1f3f391f26c2783ef9906a",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Confirm a corrected score",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:22:14.000Z",
+    "capturedAt": "2026-12-24T00:21:36.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "008f0cd4c2f6bf586be48793f65552dbabb5da54858341365ec1064b500adeaf",
-    "sha256": "5ee890010aaeb232661ffea73e2e024880e45cf984a112ddea8218757fb32b04",
+    "originalSha256": "68f349adc49e0551410118c9df1b1d87f1500ea063f1c6aa03d0132193e96376",
+    "sha256": "ca83c97740e2bf371bd511cea7335588508e33262db9d5d59077c26ec39569dd",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "5ee890010aaeb232661ffea73e2e024880e45cf984a112ddea8218757fb32b04"
+   "sha256": "ca83c97740e2bf371bd511cea7335588508e33262db9d5d59077c26ec39569dd"
   },
   {
    "n": 304,
@@ -7574,192 +7574,192 @@
    "chapter": "Your season",
    "person": "League player",
    "title": "Open Your season from League home",
-   "file": "img/captures/a88eb41a7/dec18-open-the-season-summary-552ad0e75203.webp",
+   "file": "img/captures/3edebaae6/dec18-open-the-season-summary-8babea51fd1a.webp",
    "source": "dec18-open-the-season-summary.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a88eb41a7/dec18-open-the-season-summary-552ad0e75203.webp",
-    "thumbnail": "img/captures/a88eb41a7/dec18-open-the-season-summary-552ad0e75203-516.webp",
-    "thumbnailSha256": "1f1501b9b67a444a749e416805dad132c6a86d3487a8139b20ccf5ca89d57dba",
-    "sourceHead": "a88eb41a7065459d6d848c852675e4d8f364215a",
+    "file": "img/captures/3edebaae6/dec18-open-the-season-summary-8babea51fd1a.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-open-the-season-summary-8babea51fd1a-516.webp",
+    "thumbnailSha256": "6bae0f1b5c680591cf2428a5b0dee4fda3c367a96732cfb91ca7df9fe45a3b3c",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T01:48:55.000Z",
+    "capturedAt": "2026-12-24T00:15:07.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Native component shown in isolation with simulated data.",
-    "originalSha256": "552ad0e75203168644fc26ec72f5b62bc089d46be3baf2ac47dd0c10d76d6ca3",
-    "sha256": "10dfc7084ca09a48435af7607b62eafebbff6bca3f07dadf0fed3c44f3a31a22",
+    "originalSha256": "8babea51fd1abb587a250118cbdc6ec55432eb65bf23fda46ea2a218a612677e",
+    "sha256": "9047c37cb39319bb464270bed7f520aa7d8bb647f14f23c507438dbcb7580298",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "10dfc7084ca09a48435af7607b62eafebbff6bca3f07dadf0fed3c44f3a31a22"
+   "sha256": "9047c37cb39319bb464270bed7f520aa7d8bb647f14f23c507438dbcb7580298"
   },
   {
    "n": 317,
    "chapter": "Your season",
    "person": "League player",
    "title": "Read rank and record together",
-   "file": "img/captures/a88eb41a7/dec18-read-rank-and-record-together-c8f47d1ecc0e.webp",
+   "file": "img/captures/3edebaae6/dec18-read-rank-and-record-together-7f24a5d40cb6.webp",
    "source": "dec18-read-rank-and-record-together.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a88eb41a7/dec18-read-rank-and-record-together-c8f47d1ecc0e.webp",
-    "thumbnail": "img/captures/a88eb41a7/dec18-read-rank-and-record-together-c8f47d1ecc0e-516.webp",
-    "thumbnailSha256": "532af896de3ad14c20ea538324c62b5e63d9ffab1e3ab8f70adbc8735aa0ac5a",
-    "sourceHead": "a88eb41a7065459d6d848c852675e4d8f364215a",
+    "file": "img/captures/3edebaae6/dec18-read-rank-and-record-together-7f24a5d40cb6.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-read-rank-and-record-together-7f24a5d40cb6-516.webp",
+    "thumbnailSha256": "833c1bb0bff5ef56ab4d7c67e6ae6ef04569e2d775d3a28d9af303ccae1aee48",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T01:52:02.000Z",
+    "capturedAt": "2026-12-24T00:15:10.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "c8f47d1ecc0e6a394662ea529f99fba2c738bd00c5151886c2ef96ff968c50ba",
-    "sha256": "aa87491d8dad1c7e809a1c5b0270e718e0e6e691d4bce30365187172196ac47e",
+    "originalSha256": "7f24a5d40cb62aa0427507994b3093f14f571a75e6bb9a74e90744d3c4cdd67d",
+    "sha256": "0567bc1ae89a3046de8040d7914a5699f903fbbf5093df7e2d27b00b76756f1a",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "aa87491d8dad1c7e809a1c5b0270e718e0e6e691d4bce30365187172196ac47e"
+   "sha256": "0567bc1ae89a3046de8040d7914a5699f903fbbf5093df7e2d27b00b76756f1a"
   },
   {
    "n": 318,
    "chapter": "Your season",
    "person": "League player",
    "title": "Read recent games left to right",
-   "file": "img/captures/1e15219d3/dec18-391-summary-7c0a5cc3f8b8.webp",
+   "file": "img/captures/3edebaae6/dec18-391-summary-2d56e8dd5ee2.webp",
    "source": "dec18-391-summary.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/dec18-391-summary-7c0a5cc3f8b8.webp",
-    "thumbnail": "img/captures/1e15219d3/dec18-391-summary-7c0a5cc3f8b8-516.webp",
-    "thumbnailSha256": "4467e06528e132ac0656914c1e8703d336630991bd409d90c4b14439c854fee1",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/dec18-391-summary-2d56e8dd5ee2.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-391-summary-2d56e8dd5ee2-516.webp",
+    "thumbnailSha256": "59265ff39124c09d574eacfacbd12873c65a23fe29c3642c1315dc4df4df8c30",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:48:45.000Z",
+    "capturedAt": "2026-12-24T00:15:17.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "7c0a5cc3f8b8ee239ce027deaaa99609a951388cc5c3cc90cf6a740f21d85f97",
-    "sha256": "6ccae593d6bf404e2f16f20ee166a6fe2663ed133b2c4980a69f80c53b7c025c",
+    "originalSha256": "2d56e8dd5ee2d98c35e962d34695b09659765d14c0dd7b18535ccb0d42ed0b10",
+    "sha256": "53b578c803f0de0eb23bf82f370bdc701d796ce8f0df8809267b041ee096bef6",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "6ccae593d6bf404e2f16f20ee166a6fe2663ed133b2c4980a69f80c53b7c025c"
+   "sha256": "53b578c803f0de0eb23bf82f370bdc701d796ce8f0df8809267b041ee096bef6"
   },
   {
    "n": 319,
    "chapter": "Your season",
    "person": "League player",
    "title": "While standings update",
-   "file": "img/captures/cb05ae515/dec18-while-standings-update-ffcdcbbe1932.webp",
+   "file": "img/captures/3edebaae6/dec18-while-standings-update-1ef486c07291.webp",
    "source": "dec18-while-standings-update.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/cb05ae515/dec18-while-standings-update-ffcdcbbe1932.webp",
-    "thumbnail": "img/captures/cb05ae515/dec18-while-standings-update-ffcdcbbe1932-516.webp",
-    "thumbnailSha256": "d429b27cf50eafbb9f3aded65e624a869972fc6a8986e69aad10f6bf850dafda",
-    "sourceHead": "cb05ae51537432e38589063b8ea8c0519cbce0f8",
+    "file": "img/captures/3edebaae6/dec18-while-standings-update-1ef486c07291.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-while-standings-update-1ef486c07291-516.webp",
+    "thumbnailSha256": "e0a7145f4853a4e1a2a50ea44e401f8cf01b9d31e53c65f2c9d2f8477ec0eb7c",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T14:06:49.000Z",
+    "capturedAt": "2026-12-24T00:15:20.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "ffcdcbbe1932fafa8b7483f04690c9d191964060f1e4023f5f81c20ff0e4ef5c",
-    "sha256": "2c453220b02069345a4623cf57ff0c3838c5d8210d74a500fbe82680a9faf8ed",
+    "originalSha256": "1ef486c07291ca52eb50a9d72b254cc2c7a10dde6caa70556feab862d3944998",
+    "sha256": "5717a1135d9d0eb8dd52ff918d3eb1bc04b9ef9a8464468c504c153b0a5128dc",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "2c453220b02069345a4623cf57ff0c3838c5d8210d74a500fbe82680a9faf8ed"
+   "sha256": "5717a1135d9d0eb8dd52ff918d3eb1bc04b9ef9a8464468c504c153b0a5128dc"
   },
   {
    "n": 320,
    "chapter": "Your season",
    "person": "League player",
    "title": "Work out season point diff",
-   "file": "img/captures/a88eb41a7/dec18-understand-point-differential-3f23cd128d2d.webp",
+   "file": "img/captures/3edebaae6/dec18-understand-point-differential-901fa2b603d5.webp",
    "source": "dec18-understand-point-differential.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a88eb41a7/dec18-understand-point-differential-3f23cd128d2d.webp",
-    "thumbnail": "img/captures/a88eb41a7/dec18-understand-point-differential-3f23cd128d2d-516.webp",
-    "thumbnailSha256": "74b5690f208ddac9b77a4a97f79e50a90b49c09afe09696d036841b6229cf97e",
-    "sourceHead": "a88eb41a7065459d6d848c852675e4d8f364215a",
+    "file": "img/captures/3edebaae6/dec18-understand-point-differential-901fa2b603d5.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-understand-point-differential-901fa2b603d5-516.webp",
+    "thumbnailSha256": "36bb743fd3f86faeb9c70cc8ba8e7280d339899f9c1614409632f94a84b3be60",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T01:52:06.000Z",
+    "capturedAt": "2026-12-24T00:15:30.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "3f23cd128d2da16adb8157df2bfca2f0d34021bee92b1152285bc731251e2074",
-    "sha256": "c278374d83395ec34fc3e2e1b382b8db86a526a3c8bee7e027d7e5163fe9f8b5",
+    "originalSha256": "901fa2b603d5ec71c770cb0af9e36458f9859ccfbbe8af20901dc95aeb2b61bb",
+    "sha256": "cfe69dce9e91db1e372548a7d93f072e4c8861b99f77feba1de4a6f2964dfe86",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "c278374d83395ec34fc3e2e1b382b8db86a526a3c8bee7e027d7e5163fe9f8b5"
+   "sha256": "cfe69dce9e91db1e372548a7d93f072e4c8861b99f77feba1de4a6f2964dfe86"
   },
   {
    "n": 321,
    "chapter": "Your season",
    "person": "League player",
    "title": "A winning record with a negative point diff",
-   "file": "img/captures/5c6de559d/nov09-latest-season-home-5edab9950011.webp",
+   "file": "img/captures/3edebaae6/nov09-latest-season-home-7743ccc0456f.webp",
    "source": "nov09-latest-season-home.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/5c6de559d/nov09-latest-season-home-5edab9950011.webp",
-    "thumbnail": "img/captures/5c6de559d/nov09-latest-season-home-5edab9950011-516.webp",
-    "thumbnailSha256": "7a518ea5b00723e6d9d13d8480d0762b7e07c16a8f88c81a3d639df1abb3a2bc",
-    "sourceHead": "5c6de559d7323db81b2033271517be7ca730b24b",
+    "file": "img/captures/3edebaae6/nov09-latest-season-home-7743ccc0456f.webp",
+    "thumbnail": "img/captures/3edebaae6/nov09-latest-season-home-7743ccc0456f-516.webp",
+    "thumbnailSha256": "c69a79feb2cf45c29e484d7f4f20873f990c20acd96c8704775c7f24142bb0e2",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T03:21:04.000Z",
+    "capturedAt": "2026-12-24T00:15:36.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "5edab995001137f0e2b1818a5ecd2165d8fae78189a8080aaf951dc9ba83d932",
-    "sha256": "3d8ef6915cfc121fc7ee1db892fd9cc34aff151f1c390227789070bec920c1c6",
+    "originalSha256": "7743ccc0456fc1bbcd2e7db3afe51524fd91399b5f4a4a7e366f9f9ad7518e2e",
+    "sha256": "c28e64c6d820df7837814278bc484758be12db4db25bad86e650ca3a2910f179",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "3d8ef6915cfc121fc7ee1db892fd9cc34aff151f1c390227789070bec920c1c6"
+   "sha256": "c28e64c6d820df7837814278bc484758be12db4db25bad86e650ca3a2910f179"
   },
   {
    "n": 322,
    "chapter": "Your season",
    "person": "League player",
    "title": "When total points are even",
-   "file": "img/captures/5c6de559d/dec18-even-record-7f65ec4e31bb.webp",
+   "file": "img/captures/3edebaae6/dec18-even-record-63a4c9cbf680.webp",
    "source": "dec18-even-record.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/5c6de559d/dec18-even-record-7f65ec4e31bb.webp",
-    "thumbnail": "img/captures/5c6de559d/dec18-even-record-7f65ec4e31bb-516.webp",
-    "thumbnailSha256": "29d9f0ae2d964f7fc5b27cf07651028df397fa4ce8bbcdb1306ee8f57b955489",
-    "sourceHead": "5c6de559d7323db81b2033271517be7ca730b24b",
+    "file": "img/captures/3edebaae6/dec18-even-record-63a4c9cbf680.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-even-record-63a4c9cbf680-516.webp",
+    "thumbnailSha256": "94e331ea28ce348710e76de598633aa3c809603374aa534ba43a118c7b02e798",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T03:21:11.000Z",
+    "capturedAt": "2026-12-24T00:15:43.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "7f65ec4e31bb9a25f0a13744fb054a41d107f18ca6c24b18dafab53a171d049c",
-    "sha256": "66cc7f5dde3ec5698f9400a9793c823dd0e42286b8934183ab44913d2bde32a6",
+    "originalSha256": "63a4c9cbf680a246b9e166ab9078457d0b30ba7cb8aa303546a05d588f4892a1",
+    "sha256": "64e3720a475e9310ad0092fc211d97fae3b01c09dad4f3ff447c8825712b9982",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "66cc7f5dde3ec5698f9400a9793c823dd0e42286b8934183ab44913d2bde32a6"
+   "sha256": "64e3720a475e9310ad0092fc211d97fae3b01c09dad4f3ff447c8825712b9982"
   },
   {
    "n": 323,
    "chapter": "Your season",
    "person": "League player",
    "title": "See who you faced",
-   "file": "img/captures/8a0e2a99a/dec18-see-who-you-faced-d96259a4337f.webp",
+   "file": "img/captures/3edebaae6/dec18-see-who-you-faced-abd377e1b87d.webp",
    "source": "dec18-see-who-you-faced.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/8a0e2a99a/dec18-see-who-you-faced-d96259a4337f.webp",
-    "thumbnail": "img/captures/8a0e2a99a/dec18-see-who-you-faced-d96259a4337f-516.webp",
-    "thumbnailSha256": "e723f3f2f3d52eb11bb5072afaac0e1f3a2f91f3d5869e51c10ba837030549f4",
-    "sourceHead": "8a0e2a99a6fa807d53e10f4298d87136e8c9e810",
+    "file": "img/captures/3edebaae6/dec18-see-who-you-faced-abd377e1b87d.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-see-who-you-faced-abd377e1b87d-516.webp",
+    "thumbnailSha256": "c2e4954965d11181b8a6f45616bcb99efa776f78faa0d6016ac0a4e61937f79d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-22T22:45:55.000Z",
+    "capturedAt": "2026-12-24T00:15:53.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "d96259a4337f729b5ff4e469f28b1320e0078751d67168966178c9ef3bddef06",
-    "sha256": "36b3f05f7fea36b394782e820d385ca38cd51b5668728c41d454a56cdad5b244",
+    "originalSha256": "abd377e1b87d25bb0bcc813e1f1570ffd62bdf22df673648b46a8811f1c4e959",
+    "sha256": "650f0b2513aa5c0e9a7aaef7e62e0b63e48273584cd1dea20861b1b160cafd05",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "36b3f05f7fea36b394782e820d385ca38cd51b5668728c41d454a56cdad5b244"
+   "sha256": "650f0b2513aa5c0e9a7aaef7e62e0b63e48273584cd1dea20861b1b160cafd05"
   },
   {
    "n": 324,
@@ -7790,48 +7790,48 @@
    "chapter": "Your season",
    "person": "League player",
    "title": "Share a season, profile or history",
-   "file": "img/captures/a743b9047/nov10-own-season-current-aba972e60d99.webp",
+   "file": "img/captures/3edebaae6/nov10-own-season-current-94725ec1f2ae.webp",
    "source": "nov10-own-season-current.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/nov10-own-season-current-aba972e60d99.webp",
-    "thumbnail": "img/captures/a743b9047/nov10-own-season-current-aba972e60d99-516.webp",
-    "thumbnailSha256": "b8732212c063e79cb7963f38799c0e14ea56ad46262d6622c440bce12c460196",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/nov10-own-season-current-94725ec1f2ae.webp",
+    "thumbnail": "img/captures/3edebaae6/nov10-own-season-current-94725ec1f2ae-516.webp",
+    "thumbnailSha256": "017e442564b540be73849a3ec6861416980dc193bb3e3e3d0b1c5a13587a012a",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:21:21.000Z",
+    "capturedAt": "2026-12-24T00:15:58.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "aba972e60d9919580a286fa6c5a3f86b7ae7c916554b29d8e09b45bdbb8012b9",
-    "sha256": "ff948b4b5306532f4aa16b43f6936c56fb8fd603d6b47135b26da1fc25ff4eaf",
+    "originalSha256": "94725ec1f2ae00614bdaaa74783e02241f9743e7aa686cc1a5fbca12323249f9",
+    "sha256": "a56928d914fb10c281d27a749a513df2c15139ec67bcf783bea74fa180405281",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "ff948b4b5306532f4aa16b43f6936c56fb8fd603d6b47135b26da1fc25ff4eaf"
+   "sha256": "a56928d914fb10c281d27a749a513df2c15139ec67bcf783bea74fa180405281"
   },
   {
    "n": 326,
    "chapter": "Your season",
    "person": "League player",
    "title": "Replay your season",
-   "file": "img/captures/cb05ae515/dec20-play-season-adfc4af5667e.webp",
+   "file": "img/captures/3edebaae6/dec20-play-season-4db662bc50b3.webp",
    "source": "dec20-play-season.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/cb05ae515/dec20-play-season-adfc4af5667e.webp",
-    "thumbnail": "img/captures/cb05ae515/dec20-play-season-adfc4af5667e-516.webp",
-    "thumbnailSha256": "6178e0b6fc6c8a203cf1356f520f47439339d7459bee5b42931dcbdeadaf1799",
-    "sourceHead": "cb05ae51537432e38589063b8ea8c0519cbce0f8",
+    "file": "img/captures/3edebaae6/dec20-play-season-4db662bc50b3.webp",
+    "thumbnail": "img/captures/3edebaae6/dec20-play-season-4db662bc50b3-516.webp",
+    "thumbnailSha256": "a839eac236b4e38717c5da597a793ca73aed9ae2585aa69bba23e14beb8673d9",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T14:07:03.000Z",
+    "capturedAt": "2026-12-24T00:16:02.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "adfc4af5667eabeae6c66baf94fb3e63ff888fe8cb553aa111726503488bda7e",
-    "sha256": "fcb6bd000d3b011ed77ac622a5bc3801f0a20daf8809658398c84e6d4e0aa115",
+    "originalSha256": "4db662bc50b3a23f9a464602fb8b70aa2455a0a0a5ddf7b8b527b684905366c0",
+    "sha256": "e8e15904765fd81c4bb0f46c25884b2019ff52e3e629fdb5742c2e14cc963c0f",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "fcb6bd000d3b011ed77ac622a5bc3801f0a20daf8809658398c84e6d4e0aa115"
+   "sha256": "e8e15904765fd81c4bb0f46c25884b2019ff52e3e629fdb5742c2e14cc963c0f"
   },
   {
    "n": 327,
@@ -7982,48 +7982,48 @@
    "chapter": "Your season",
    "person": "League player",
    "title": "Read a team’s form",
-   "file": "img/captures/1e15219d3/nov10-team-result-wip-62afa870c24b.webp",
+   "file": "img/captures/3edebaae6/nov10-team-result-wip-7d2e3f606b17.webp",
    "source": "nov10-team-result-wip.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/nov10-team-result-wip-62afa870c24b.webp",
-    "thumbnail": "img/captures/1e15219d3/nov10-team-result-wip-62afa870c24b-516.webp",
-    "thumbnailSha256": "79e881285ad3409c5ddf105d4be3596d16f738cdde3dbd5facf55e87bbe8a102",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/nov10-team-result-wip-7d2e3f606b17.webp",
+    "thumbnail": "img/captures/3edebaae6/nov10-team-result-wip-7d2e3f606b17-516.webp",
+    "thumbnailSha256": "38860c29b3b2b5e0568fc0e1f1dab3680df136e874e2fde337ea70963fb24aff",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:49:32.000Z",
+    "capturedAt": "2026-12-24T00:16:07.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "62afa870c24bd95f22ff0d9190ee03189ae5452e6fa79577c3d6ae9276002e40",
-    "sha256": "8623ed3b5de247047f9b3b0db199127f9d0a6b340034c4a30e39513fdd6f59d3",
+    "originalSha256": "7d2e3f606b17a244777cea9bca85bf0c55fc5f5b809c04cc9b32875769e715f9",
+    "sha256": "8dcbe3de1d190cd6d68e94c2ddab469b28eab2d2f5ccf78be5eabb95efaa9d0f",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "8623ed3b5de247047f9b3b0db199127f9d0a6b340034c4a30e39513fdd6f59d3"
+   "sha256": "8dcbe3de1d190cd6d68e94c2ddab469b28eab2d2f5ccf78be5eabb95efaa9d0f"
   },
   {
    "n": 334,
    "chapter": "Your season",
    "person": "League player",
    "title": "Open a match for this pair",
-   "file": "img/captures/1e15219d3/dec18-75-route-team-results-7073cac729e2.webp",
+   "file": "img/captures/3edebaae6/dec18-75-route-team-results-122f1b61961b.webp",
    "source": "dec18-75-route-team-results.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/dec18-75-route-team-results-7073cac729e2.webp",
-    "thumbnail": "img/captures/1e15219d3/dec18-75-route-team-results-7073cac729e2-516.webp",
-    "thumbnailSha256": "b09463b7436e8fde11be4284d883f5154f0b331ac801e69410071c6d9c35bcd7",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/dec18-75-route-team-results-122f1b61961b.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-75-route-team-results-122f1b61961b-516.webp",
+    "thumbnailSha256": "8e90eec9875e3259ecb29c4d73e0bbfc19a5b75f94e5a22a966bc33bd6fc4ff2",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Your season",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:49:41.000Z",
+    "capturedAt": "2026-12-24T00:16:17.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "7073cac729e260d1977cd5e7d4be84dc27de64c87fe25ceaf43ad3bffee3e20e",
-    "sha256": "129484238c3b465ed86d01b614442c2b72d4e9e06f8081a63229bd2ba42415c5",
+    "originalSha256": "122f1b61961b04e0d13f63d6db9f90826585fe9380256fb6efeb4283700660ae",
+    "sha256": "ba7d47dbaf3ef59b6b50e0681ea90c36c9e60365b6f7bd87779ce2689f1173b6",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "129484238c3b465ed86d01b614442c2b72d4e9e06f8081a63229bd2ba42415c5"
+   "sha256": "ba7d47dbaf3ef59b6b50e0681ea90c36c9e60365b6f7bd87779ce2689f1173b6"
   },
   {
    "n": 335,
@@ -8102,41 +8102,41 @@
    "chapter": "Your rivals",
    "person": "League player",
    "title": "Find your rivals",
-   "file": "img/captures/a743b9047/dec23-rivals-25c452fad74f.webp",
+   "file": "img/captures/3edebaae6/dec23-rivals-09bcdae8c998.webp",
    "source": "dec23-rivals.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-rivals-25c452fad74f.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-rivals-25c452fad74f-516.webp",
-    "thumbnailSha256": "b3e7ffdd858caeb08ac0cb32d794e9c55347f11e948b7f4f05a8d609c6455701",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec23-rivals-09bcdae8c998.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-rivals-09bcdae8c998-516.webp",
+    "thumbnailSha256": "a0618cbd7fbda59db3f50bd3dbaf12bcc014c04ab3b69f8c5254a4f24e210e1e",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Find your rivals",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:22:52.000Z",
+    "capturedAt": "2026-12-24T00:22:14.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "25c452fad74fe4a913242145f8f337cc1b96e79ca97207716c45cb289b8c9d25",
-    "sha256": "e2602985418e2d157c93b50c02fb0508acdf07e58aefbc287c5bada78347f136",
+    "originalSha256": "09bcdae8c998680686dade30405dd37ad54ee8abbc253f5b88e36507a003b108",
+    "sha256": "2ef0a536173c4cb598f273af6390e8192d6a01d53c964ab282269e0d78e97992",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "e2602985418e2d157c93b50c02fb0508acdf07e58aefbc287c5bada78347f136"
+   "sha256": "2ef0a536173c4cb598f273af6390e8192d6a01d53c964ab282269e0d78e97992"
   },
   {
    "n": 339,
    "chapter": "Your rivals",
    "person": "League player",
    "title": "Read a singles rivalry",
-   "file": "img/captures/a743b9047/dec23-rivalry-41df23c813f0.webp",
+   "file": "img/captures/3edebaae6/dec23-rivalry-41df23c813f0.webp",
    "source": "dec23-rivalry.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-rivalry-41df23c813f0.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-rivalry-41df23c813f0-516.webp",
+    "file": "img/captures/3edebaae6/dec23-rivalry-41df23c813f0.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-rivalry-41df23c813f0-516.webp",
     "thumbnailSha256": "fe938ec4b0d8f1525579b20e0e59df4b8604f56b1b32b0e3ce2621bd968c5778",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Read a singles rivalry",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:22:57.000Z",
+    "capturedAt": "2026-12-24T00:22:18.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
     "originalSha256": "41df23c813f079d7fb5ef2660aa115130fe0d72835033c863030ae4ce7fad614",
     "sha256": "d9a0c1b9fd4a64cecda1f86e5639206ec21c3a0d500c9e5671f71d0086fe4bb9",
@@ -8150,17 +8150,17 @@
    "chapter": "Your rivals",
    "person": "League player",
    "title": "What point diff means",
-   "file": "img/captures/a743b9047/dec23-rivalry-diff-3e868be5ddbb.webp",
+   "file": "img/captures/3edebaae6/dec23-rivalry-diff-3e868be5ddbb.webp",
    "source": "dec23-rivalry-diff.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-rivalry-diff-3e868be5ddbb.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-rivalry-diff-3e868be5ddbb-516.webp",
+    "file": "img/captures/3edebaae6/dec23-rivalry-diff-3e868be5ddbb.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-rivalry-diff-3e868be5ddbb-516.webp",
     "thumbnailSha256": "6c4ee3ae97c68bd5b14fb098e15b4c10351060c6712a34c9dd26b97675a73c86",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "What point diff means",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:23:08.000Z",
+    "capturedAt": "2026-12-24T00:22:29.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
     "originalSha256": "3e868be5ddbbeb4fa7eec2ecd0d8101a357b0a4ec7488cfe282a718d71775b91",
     "sha256": "07cd3a0356de1839e885ebfd6df42e5e23df7e40ef3b2731fa1a0d433649deca",
@@ -8174,65 +8174,89 @@
    "chapter": "Your rivals",
    "person": "League player",
    "title": "Scroll through every match",
-   "file": "img/captures/a743b9047/dec23-rivalry-matches-334c1910d303.webp",
+   "file": "img/captures/3edebaae6/dec23-rivalry-matches-86441252f6b3.webp",
    "source": "dec23-rivalry-matches.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-rivalry-matches-334c1910d303.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-rivalry-matches-334c1910d303-516.webp",
-    "thumbnailSha256": "b3fd3f9e4e2fddd8b8c2f5f9dcf111dba5a1d278c5a173c4f757eeeb77bb9c1d",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec23-rivalry-matches-86441252f6b3.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-rivalry-matches-86441252f6b3-516.webp",
+    "thumbnailSha256": "f1ca14b91321e80ccfec04b462cd65cef6af3f22976ba68d7ba9a085dbddbf75",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Scroll through every match",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:23:28.000Z",
+    "capturedAt": "2026-12-24T00:22:49.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "334c1910d303eda0d4b5f69af52aa134bd9a7fea379ba2068a1187457e8f323d",
-    "sha256": "6e63280415d142d70fa81235a8192da7c106462394adc0d779f936653670acaf",
+    "originalSha256": "86441252f6b3bde3878f06ab30081b735a9cf5c9e5b51802ebe1ece5542a674f",
+    "sha256": "e3cb368a8b554c07417b9cb478eb6e6be3d63fc6d64c48ca4282f7e49ef063ce",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "6e63280415d142d70fa81235a8192da7c106462394adc0d779f936653670acaf"
+   "sha256": "e3cb368a8b554c07417b9cb478eb6e6be3d63fc6d64c48ca4282f7e49ef063ce"
   },
   {
    "n": 342,
    "chapter": "Your rivals",
    "person": "League player",
    "title": "With and against the same player",
-   "file": "img/captures/a743b9047/dec23-rivalry-doubles-37b498652867.webp",
+   "file": "img/captures/3edebaae6/dec23-rivalry-doubles-fc9f3b32cc3c.webp",
    "source": "dec23-rivalry-doubles.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-rivalry-doubles-37b498652867.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-rivalry-doubles-37b498652867-516.webp",
+    "file": "img/captures/3edebaae6/dec23-rivalry-doubles-fc9f3b32cc3c.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-rivalry-doubles-fc9f3b32cc3c-516.webp",
     "thumbnailSha256": "cbe11dfdc543f1e14099b80652255104f04d442a403911fde43f278da10c4a22",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "With and against the same player",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:23:01.000Z",
+    "capturedAt": "2026-12-24T00:22:22.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "37b498652867f075b224786cc45f5027b80a984136a4e55eecf678f6b7971994",
-    "sha256": "d1231c177259e1979c0b5cab076972d0112c286143fa62ce0459d55e1533d54f",
+    "originalSha256": "fc9f3b32cc3cfe2f4a7fd3c83870c100c709752f1ba023f4b6878d93993539c0",
+    "sha256": "48f8ca40564ca2f169dfd401ae13c22afb5285c59dd65f81b49eb5070ba9577a",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "d1231c177259e1979c0b5cab076972d0112c286143fa62ce0459d55e1533d54f"
+   "sha256": "48f8ca40564ca2f169dfd401ae13c22afb5285c59dd65f81b49eb5070ba9577a"
   },
   {
    "n": 343,
    "chapter": "Your rivals",
    "person": "League player",
+   "title": "Hold a bar to see that game",
+   "file": "img/captures/3edebaae6/dec23-rivalry-hold-3fb9f19600db.webp",
+   "source": "dec23-rivalry-hold.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/3edebaae6/dec23-rivalry-hold-3fb9f19600db.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-rivalry-hold-3fb9f19600db-516.webp",
+    "thumbnailSha256": "f41d31893ab35f3f3e3837202040335f50857f1dc510c00c9b3c488207de5f79",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Hold a bar to see that game",
+    "actor": "League player",
+    "capturedAt": "2026-12-24T00:20:38.000Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "3fb9f19600db218e8f2193d38cd59d4804d65317c59da99f9f47a5127484d7a9",
+    "sha256": "b19a3b2f5e52e391e6b3fddb50453dfb6f1f1161136a48b5ad031a29c3a15896",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "b19a3b2f5e52e391e6b3fddb50453dfb6f1f1161136a48b5ad031a29c3a15896"
+  },
+  {
+   "n": 344,
+   "chapter": "Your rivals",
+   "person": "League player",
    "title": "See the games you played together",
-   "file": "img/captures/a743b9047/dec23-rivalry-with-8de0e3db3494.webp",
+   "file": "img/captures/3edebaae6/dec23-rivalry-with-8de0e3db3494.webp",
    "source": "dec23-rivalry-with.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-rivalry-with-8de0e3db3494.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-rivalry-with-8de0e3db3494-516.webp",
+    "file": "img/captures/3edebaae6/dec23-rivalry-with-8de0e3db3494.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-rivalry-with-8de0e3db3494-516.webp",
     "thumbnailSha256": "713a9235ade8816178f2032a8fa14cd3ea5889fe03516dbcd04e4ce1b33184fb",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "See the games you played together",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:23:18.000Z",
+    "capturedAt": "2026-12-24T00:22:38.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
     "originalSha256": "8de0e3db34948af9756001d316ef6592f2b5ad303fb2ad5f60cca408630c9033",
     "sha256": "d2cd6145466812b5a8c048483bd835b4c1ca7c53636237089b38c1b8558fbb7d",
@@ -8242,31 +8266,31 @@
    "sha256": "d2cd6145466812b5a8c048483bd835b4c1ca7c53636237089b38c1b8558fbb7d"
   },
   {
-   "n": 344,
+   "n": 345,
    "chapter": "Your rivals",
    "person": "League player",
    "title": "Share a rivalry",
-   "file": "img/captures/a743b9047/dec23-rivalry-share-3a6ce09b050b.webp",
+   "file": "img/captures/3edebaae6/dec23-rivalry-share-e9f9dd1a5feb.webp",
    "source": "dec23-rivalry-share.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-rivalry-share-3a6ce09b050b.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-rivalry-share-3a6ce09b050b-516.webp",
-    "thumbnailSha256": "e9fb7d511beb6c96460efab6c80a8f9ef22bfeb91289d52472e51e529ee86ab3",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec23-rivalry-share-e9f9dd1a5feb.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-rivalry-share-e9f9dd1a5feb-516.webp",
+    "thumbnailSha256": "13311ceb9fbed9bdb3530dd72121d39dc2ed2810e2c198442bc9f522a0f0c5a5",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Share a rivalry",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:23:37.000Z",
+    "capturedAt": "2026-12-24T00:24:37.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "3a6ce09b050bddb1c6615a9596f573e34363b87cc40b2d7d0e6acf4a81753dbd",
-    "sha256": "1920416379e8a0505d1e2c12eb5b6cd85d3d6d5755e2f8203ffee8487675c155",
+    "originalSha256": "e9f9dd1a5feb86bfd85551cb7220131f87dd488783d95667f1f65e7c70c0c424",
+    "sha256": "1aa8607648048205603a99305f660e581e9e43e7567f2f1980fe76ab96f599ae",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "1920416379e8a0505d1e2c12eb5b6cd85d3d6d5755e2f8203ffee8487675c155"
+   "sha256": "1aa8607648048205603a99305f660e581e9e43e7567f2f1980fe76ab96f599ae"
   },
   {
-   "n": 345,
+   "n": 346,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Read one bar per game",
@@ -8290,7 +8314,7 @@
    "sha256": "c394e8bc946dde13277bd701499cc12525e26cb6fff34431a4fce2169bf2bc72"
   },
   {
-   "n": 346,
+   "n": 347,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "When you’ve played fewer games",
@@ -8314,7 +8338,7 @@
    "sha256": "3d455bf4abb60eaef34dea553a058656781b989b9b61e763e028a176037aca51"
   },
   {
-   "n": 347,
+   "n": 348,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Change the board",
@@ -8338,7 +8362,7 @@
    "sha256": "a67f15b0b8a89476d540aeafd986ac2dccd98871b95e573c751ccab40273f2b6"
   },
   {
-   "n": 348,
+   "n": 349,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Check who’s included",
@@ -8362,7 +8386,7 @@
    "sha256": "5c95f44189768f58b00188aeef7ceb7b349f017393b9cf1ed0ab985e0a1990d2"
   },
   {
-   "n": 349,
+   "n": 350,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Why can a win lower my rank?",
@@ -8386,7 +8410,7 @@
    "sha256": "ab29c6546c51eb338ac7c571eaf03cb4dc44794479fb1741a47847ead4c668be"
   },
   {
-   "n": 350,
+   "n": 351,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Use the ranking example",
@@ -8410,7 +8434,7 @@
    "sha256": "78a29d03dae3831092daecf1265f73e53325ab618d7727227a88d63f5f165e33"
   },
   {
-   "n": 351,
+   "n": 352,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "See how repeat games count",
@@ -8434,7 +8458,7 @@
    "sha256": "6d86fb7fd6fe6f2f81b5edac8ba9aa4b3c391ea4907e40d4b9a9e5bec16518b4"
   },
   {
-   "n": 352,
+   "n": 353,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "From rating to rank",
@@ -8458,7 +8482,7 @@
    "sha256": "88e30eb0b6acfc61bdb45c2e4dbcc865caf4fa90039300a9a5ba6c3b83790d3d"
   },
   {
-   "n": 353,
+   "n": 354,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "When there aren’t enough players",
@@ -8482,7 +8506,7 @@
    "sha256": "bff675b8f1013d9fcdb7ca5cc6a86301ecf3aabf010c6a68fca784784865a56d"
   },
   {
-   "n": 354,
+   "n": 355,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Find a player",
@@ -8506,7 +8530,7 @@
    "sha256": "420df40471406747b61bed56080434a9b17652ace59fbf5c5c1c67c4daaa1374"
   },
   {
-   "n": 355,
+   "n": 356,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Check a search result",
@@ -8530,7 +8554,7 @@
    "sha256": "0cd4b7a0e2b381409bc911f5a1eb0fba15c13990ccb5eb58956ec62fe6c775bc"
   },
   {
-   "n": 356,
+   "n": 357,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "If no names match",
@@ -8554,7 +8578,7 @@
    "sha256": "b496cae0b4045125e2eee61e8ce2a50c01f537632dd87ff2c7e386773cff2cf8"
   },
   {
-   "n": 357,
+   "n": 358,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "What the E means",
@@ -8578,7 +8602,7 @@
    "sha256": "82bb4bef04e396b85a3bce47a94b673df9bf4afd775d2aaa956a43db4d56dc09"
   },
   {
-   "n": 358,
+   "n": 359,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Find an area or venue",
@@ -8602,7 +8626,7 @@
    "sha256": "456b1b1d65372da1b3a698b2b02a7fb228ceb384ca8d6cb6f0b8bc8def323973"
   },
   {
-   "n": 359,
+   "n": 360,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Look up a pinned court",
@@ -8626,7 +8650,7 @@
    "sha256": "39dd5109bd2c7e52c9f1ecad9a30385c03aa4d808739ef5ad18e1d05f13fc315"
   },
   {
-   "n": 360,
+   "n": 361,
    "chapter": "Leaderboards",
    "person": "League player",
    "title": "Read a club board",
@@ -8650,7 +8674,7 @@
    "sha256": "78d96a49bb844a82c598b9d30f4b14127891cb6676b9103b7c8c10ca1ef10e3e"
   },
   {
-   "n": 361,
+   "n": 362,
    "chapter": "Check a player’s game history",
    "person": "Another League player",
    "title": "Start with a dash on the board",
@@ -8674,7 +8698,7 @@
    "sha256": "682fd6785756bf78ca667e4349474dc1e774d0ff510a9b8d7bb6e55cdfd13597"
   },
   {
-   "n": 362,
+   "n": 363,
    "chapter": "Check a player’s game history",
    "person": "Another League player",
    "title": "Read Ben’s season record",
@@ -8698,7 +8722,7 @@
    "sha256": "8518754c892449f268c604ad5c4922e5ff441b2adf7b567b925cfb1ba5976ced"
   },
   {
-   "n": 363,
+   "n": 364,
    "chapter": "Check a player’s game history",
    "person": "Another League player",
    "title": "See who played on each side",
@@ -8722,7 +8746,7 @@
    "sha256": "620c53bc68a95283f840df42309f1519fbc1ff0f3c2e8a4930000ef71555cce6"
   },
   {
-   "n": 364,
+   "n": 365,
    "chapter": "Check a player’s game history",
    "person": "Another League player",
    "title": "Compare the same group a week earlier",
@@ -8746,7 +8770,7 @@
    "sha256": "67fe347c925daa20fcc51268f179c5dc23aa25d4720ae0c0e8857b046032373e"
   },
   {
-   "n": 365,
+   "n": 366,
    "chapter": "Check a player’s game history",
    "person": "Public visitor",
    "title": "Open Ben’s public profile",
@@ -8770,7 +8794,7 @@
    "sha256": "5e7f78bce4346a6b593320da0ff60938cdcebdc0973ae39d7a890faab92b4fde"
   },
   {
-   "n": 366,
+   "n": 367,
    "chapter": "Check a player’s game history",
    "person": "Public visitor",
    "title": "Read every game from Ben’s side",
@@ -8794,7 +8818,7 @@
    "sha256": "97917924f9a154ffc33bad32aa64e9af12fda1234459d899b5ee368a78585cf8"
   },
   {
-   "n": 367,
+   "n": 368,
    "chapter": "Check a player’s game history",
    "person": "Public visitor",
    "title": "Check the December 16 result",
@@ -8818,7 +8842,7 @@
    "sha256": "1034cec8da8afe0b36fd6bca47114b75e4eee4d59fe173837ae406b236b29e14"
   },
   {
-   "n": 368,
+   "n": 369,
    "chapter": "Check a player’s game history",
    "person": "Public visitor",
    "title": "Compare a shared season",
@@ -8842,7 +8866,7 @@
    "sha256": "fe8f628bce01637f2c297d4d2d1a8e61cf7cf0f2371d7076001621e508917dd1"
   },
   {
-   "n": 369,
+   "n": 370,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "See how a player did",
@@ -8866,7 +8890,7 @@
    "sha256": "4f3751effefb3dfbd5820a724d21ba99b611a1ae008e4c9d0f2d5663cbfa361c"
   },
   {
-   "n": 370,
+   "n": 371,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Compare recent matches",
@@ -8890,7 +8914,7 @@
    "sha256": "59b5f5e6c44b4dab43f7f6c4de334dcaa8acaa450ca8a5b7a7dca65978b24cfe"
   },
   {
-   "n": 371,
+   "n": 372,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Open the loss",
@@ -8914,55 +8938,55 @@
    "sha256": "4824fa53ae1be4ccd2d5c8f3918b5a88db60d20269cb9f073d9c442d11307827"
   },
   {
-   "n": 372,
-   "chapter": "Player records and recent form",
-   "person": "Another League player",
-   "title": "Compare matches with individual games",
-   "file": "img/captures/1e15219d3/dec20-alex-games-b3787566cc4f.webp",
-   "source": "dec20-alex-games.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/1e15219d3/dec20-alex-games-b3787566cc4f.webp",
-    "thumbnail": "img/captures/1e15219d3/dec20-alex-games-b3787566cc4f-516.webp",
-    "thumbnailSha256": "2d499f948393424f876682448834b7ababbf3457ac4b341d98d6614c07966c69",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
-    "stage": "Player records and recent form",
-    "actor": "Another League player",
-    "capturedAt": "2026-12-23T08:05:39.000Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "b3787566cc4f65666dab8a41eec154393f80f9b60cde9d5a9cc8b93f74a91c82",
-    "sha256": "8a45eca4ecc4ab96fd11f0c69e500934d5c2a6d1c0d4a2f9a5b159b0d187206c",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "8a45eca4ecc4ab96fd11f0c69e500934d5c2a6d1c0d4a2f9a5b159b0d187206c"
-  },
-  {
    "n": 373,
    "chapter": "Player records and recent form",
    "person": "Another League player",
-   "title": "Expand a loss",
-   "file": "img/captures/453251eee/dec20-alex-loss-c3c96f8f2664.webp",
-   "source": "dec20-alex-loss.png",
+   "title": "Compare matches with individual games",
+   "file": "img/captures/3edebaae6/dec20-alex-games-5ab0bc472156.webp",
+   "source": "dec20-alex-games.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/453251eee/dec20-alex-loss-c3c96f8f2664.webp",
-    "thumbnail": "img/captures/453251eee/dec20-alex-loss-c3c96f8f2664-516.webp",
-    "thumbnailSha256": "8b53e4a170afc3beadf4e9d699a3c79fab9e9e81fb055bc6e59ad4b3141cc1a3",
-    "sourceHead": "453251eee9676780b4c6e7ad6d6693c85c8c07d3",
+    "file": "img/captures/3edebaae6/dec20-alex-games-5ab0bc472156.webp",
+    "thumbnail": "img/captures/3edebaae6/dec20-alex-games-5ab0bc472156-516.webp",
+    "thumbnailSha256": "77ebd6dc7841454a346c790f6781932be51d64fbbd1a245af3ad0dce97a7e57d",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Player records and recent form",
     "actor": "Another League player",
-    "capturedAt": "2026-12-23T02:23:30.000Z",
+    "capturedAt": "2026-12-24T00:16:23.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "c3c96f8f26642bcbfadabab034fab1b2a3ed77eb098b04c6975b007e311b5104",
-    "sha256": "528c15cf1438a964c0fe273516fd2f7d1b2e76634f9b70e5bef90ed98370522e",
+    "originalSha256": "5ab0bc472156484824aa0400b2d8d1d3b25000e72d18894025a6f33bc5bb5912",
+    "sha256": "d046c477cf4cd779d94a3c76d0887c5cdfffdd195c845425865feff92bb2cd7f",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "528c15cf1438a964c0fe273516fd2f7d1b2e76634f9b70e5bef90ed98370522e"
+   "sha256": "d046c477cf4cd779d94a3c76d0887c5cdfffdd195c845425865feff92bb2cd7f"
   },
   {
    "n": 374,
+   "chapter": "Player records and recent form",
+   "person": "Another League player",
+   "title": "Expand a loss",
+   "file": "img/captures/3edebaae6/dec20-alex-loss-5a113a3f8768.webp",
+   "source": "dec20-alex-loss.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/3edebaae6/dec20-alex-loss-5a113a3f8768.webp",
+    "thumbnail": "img/captures/3edebaae6/dec20-alex-loss-5a113a3f8768-516.webp",
+    "thumbnailSha256": "6e8e77348689cfb1f5b315b4bb862bc43b63b728ac65c7705b5a4072bae7b8c7",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Player records and recent form",
+    "actor": "Another League player",
+    "capturedAt": "2026-12-24T00:16:32.000Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "5a113a3f8768a3021fc29b7d202b9c74a16edf2356712ae87343d7c5a4351d07",
+    "sha256": "412488660509dff7b8600a68dd47211fd21a6c0dfb71a38326342d9acdb6b594",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "412488660509dff7b8600a68dd47211fd21a6c0dfb71a38326342d9acdb6b594"
+  },
+  {
+   "n": 375,
    "chapter": "Player records and recent form",
    "person": "Another League player",
    "title": "Read a head-to-head record",
@@ -8986,7 +9010,7 @@
    "sha256": "03c4d144611a549a1bbdf760598524c14e7f9d70d0f8040751ddf59e3a293dc6"
   },
   {
-   "n": 375,
+   "n": 376,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Why a higher score can be a loss",
@@ -9010,7 +9034,7 @@
    "sha256": "88295d80e9addb28d0a5e99d590f27ce715fc5d7ea9ad632dda5b52647a23480"
   },
   {
-   "n": 376,
+   "n": 377,
    "chapter": "Player records and recent form",
    "person": "League player",
    "title": "Trace a weekly rank",
@@ -9034,319 +9058,319 @@
    "sha256": "995b9a37adc29d518a091c7362a281ebea3a27c71644712c9ca4a241649e7877"
   },
   {
-   "n": 377,
-   "chapter": "Player records and recent form",
-   "person": "League player",
-   "title": "Find out how a badge was earned",
-   "file": "img/captures/1e15219d3/nov10-founder-current-6222e34d7bcd.webp",
-   "source": "nov10-founder-current.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/1e15219d3/nov10-founder-current-6222e34d7bcd.webp",
-    "thumbnail": "img/captures/1e15219d3/nov10-founder-current-6222e34d7bcd-516.webp",
-    "thumbnailSha256": "f30643d0452491efdaa3c074c8398b6a99da058182ccbc231fc49d6f79f50330",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
-    "stage": "Player records and recent form",
-    "actor": "League player",
-    "capturedAt": "2026-12-23T07:52:52.000Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "6222e34d7bcdb88225595603ee82d7f9ed8ae438ed143a64cc2f26cab39cef0d",
-    "sha256": "45a4c896a39dfa4413544e31427abf45d340ed1ec6f1ee0165b6d79629df39fe",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "45a4c896a39dfa4413544e31427abf45d340ed1ec6f1ee0165b6d79629df39fe"
-  },
-  {
    "n": 378,
    "chapter": "Player records and recent form",
    "person": "League player",
-   "title": "Check the completion threshold",
-   "file": "img/captures/1e15219d3/nov10-explorer-current-84011d891e1b.webp",
-   "source": "nov10-explorer-current.png",
+   "title": "Find out how a badge was earned",
+   "file": "img/captures/3edebaae6/nov10-founder-current-5e590eeacc0e.webp",
+   "source": "nov10-founder-current.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/nov10-explorer-current-84011d891e1b.webp",
-    "thumbnail": "img/captures/1e15219d3/nov10-explorer-current-84011d891e1b-516.webp",
-    "thumbnailSha256": "118b8b8aca00efad50203be4102e300e61764d4858f43854bd0487fae7b4b578",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/nov10-founder-current-5e590eeacc0e.webp",
+    "thumbnail": "img/captures/3edebaae6/nov10-founder-current-5e590eeacc0e-516.webp",
+    "thumbnailSha256": "117257148c92b38ce9f71716f3e62318464b2e8e0d1b05a4d687bea9f4340578",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Player records and recent form",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:52:58.000Z",
+    "capturedAt": "2026-12-24T00:16:40.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "84011d891e1b8bd0989f15b02f4f2b90a265a2115689fbd3a32eab480a84d719",
-    "sha256": "bef83636db22ad54535afab6f3a8af9b3eaaf96337e092be490a19aa821e4baa",
+    "originalSha256": "5e590eeacc0e2d968a26099c3d2031eb6c9c52ae4d133d3f17b9c628b8a4fc9d",
+    "sha256": "643f0256e8ba913aa5f03b7151be9680f774e70dd3cd40baf639cb88515255c4",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "bef83636db22ad54535afab6f3a8af9b3eaaf96337e092be490a19aa821e4baa"
+   "sha256": "643f0256e8ba913aa5f03b7151be9680f774e70dd3cd40baf639cb88515255c4"
   },
   {
    "n": 379,
    "chapter": "Player records and recent form",
    "person": "League player",
-   "title": "Check the Founding Member number",
-   "file": "img/captures/1e15219d3/nov10-venue-founder-current-a54ae5f6df8a.webp",
-   "source": "nov10-venue-founder-current.png",
+   "title": "Check the completion threshold",
+   "file": "img/captures/3edebaae6/nov10-explorer-current-a0ec93714eda.webp",
+   "source": "nov10-explorer-current.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/nov10-venue-founder-current-a54ae5f6df8a.webp",
-    "thumbnail": "img/captures/1e15219d3/nov10-venue-founder-current-a54ae5f6df8a-516.webp",
-    "thumbnailSha256": "78f63a8f340b5d90dbdb4c0df9a55bbfc1be14fc1216d6416063f5d859964b7f",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/nov10-explorer-current-a0ec93714eda.webp",
+    "thumbnail": "img/captures/3edebaae6/nov10-explorer-current-a0ec93714eda-516.webp",
+    "thumbnailSha256": "b0e187436a0b6bef53cd43ac5224eb2f7ce393b24691f50e1ca0b423d343a91e",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Player records and recent form",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:53:05.000Z",
+    "capturedAt": "2026-12-24T00:16:48.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "a54ae5f6df8a8e82f5db29e7579fbf03072a6afc99e7187eba11f08a0136b758",
-    "sha256": "fb2b92b7b6f09e57b5034475c44ba63562ee12cca2ec61c43c19460795e4a815",
+    "originalSha256": "a0ec93714eda13d54f41dbf5de54dff792f4f83f15853619f5c1c78ef3f42d69",
+    "sha256": "5088a488510d2272b2e66c3eeaa5eed3838ef3c5b4682e29dca7bb4f0a5224c8",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "fb2b92b7b6f09e57b5034475c44ba63562ee12cca2ec61c43c19460795e4a815"
+   "sha256": "5088a488510d2272b2e66c3eeaa5eed3838ef3c5b4682e29dca7bb4f0a5224c8"
   },
   {
    "n": 380,
-   "chapter": "Earn and show badges",
+   "chapter": "Player records and recent form",
    "person": "League player",
-   "title": "Find your badges",
-   "file": "img/captures/a743b9047/dec23-badges-season-0ff5b6c92aed.webp",
-   "source": "dec23-badges-season.png",
+   "title": "Check the Founding Member number",
+   "file": "img/captures/3edebaae6/nov10-venue-founder-current-f2570386cedf.webp",
+   "source": "nov10-venue-founder-current.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-badges-season-0ff5b6c92aed.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-badges-season-0ff5b6c92aed-516.webp",
-    "thumbnailSha256": "7653ce48b057d24215dde6315359d5ec522a99e0d4afc77f47e03281798c429c",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "Find your badges",
+    "file": "img/captures/3edebaae6/nov10-venue-founder-current-f2570386cedf.webp",
+    "thumbnail": "img/captures/3edebaae6/nov10-venue-founder-current-f2570386cedf-516.webp",
+    "thumbnailSha256": "9192df8db99cc2fdf689961a887d65c0d13aac6bf6c0700441cdcea41eb8d0ab",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Player records and recent form",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:22.000Z",
+    "capturedAt": "2026-12-24T00:16:56.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "0ff5b6c92aed0e4e25644229ae270c5b95a0ba4e1abe5c261b99024d51e73ac9",
-    "sha256": "ea6abd52ee56a06d5de4ee65802a2552f71c4bcfc94bf2f6a0867da1e1d644a4",
+    "originalSha256": "f2570386cedf6e35bb7f76a5d38f6f248b25ae53813ef2809f8ebeb90f7a77a6",
+    "sha256": "6e831210e192edac621ce3f0e2f340f15929998bf28c528562885ebc9e40fddd",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "ea6abd52ee56a06d5de4ee65802a2552f71c4bcfc94bf2f6a0867da1e1d644a4"
+   "sha256": "6e831210e192edac621ce3f0e2f340f15929998bf28c528562885ebc9e40fddd"
   },
   {
    "n": 381,
    "chapter": "Earn and show badges",
    "person": "League player",
-   "title": "Reach #1",
-   "file": "img/captures/a743b9047/dec23-badge-first-2e9065eda2ad.webp",
-   "source": "dec23-badge-first.png",
+   "title": "Find your badges",
+   "file": "img/captures/3edebaae6/dec23-badges-season-6f177ee64d39.webp",
+   "source": "dec23-badges-season.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-badge-first-2e9065eda2ad.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-badge-first-2e9065eda2ad-516.webp",
-    "thumbnailSha256": "c763a9d7cb4e70f4b6ef923908b33e6b549d8f7ebe499ebacdc85e126b13c9b6",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "Reach #1",
+    "file": "img/captures/3edebaae6/dec23-badges-season-6f177ee64d39.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-badges-season-6f177ee64d39-516.webp",
+    "thumbnailSha256": "f505c865dd476b8153c4add5f9a065e96a3a3319e4c6f57a9eee3c00a556545c",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Find your badges",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:25:56.000Z",
+    "capturedAt": "2026-12-24T00:25:40.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "2e9065eda2add3df1b1bd18c06f36c060cd252802b73c5728efe0910fc55183e",
-    "sha256": "731180bcf70053d55551bee0b38118df5eedba1c5d37b256519126fab3f330c9",
+    "originalSha256": "6f177ee64d399eb9792cadfb9c381e7de8542b07a771911a29d27ad9ba8a04fb",
+    "sha256": "531304460572dfe1e2de435c9febeac471fd21b44a1add8f8b0cf15f7a6b1eff",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "731180bcf70053d55551bee0b38118df5eedba1c5d37b256519126fab3f330c9"
+   "sha256": "531304460572dfe1e2de435c9febeac471fd21b44a1add8f8b0cf15f7a6b1eff"
   },
   {
    "n": 382,
    "chapter": "Earn and show badges",
    "person": "League player",
-   "title": "Hold #1",
-   "file": "img/captures/a743b9047/dec23-badge-king-f81049118bc5.webp",
-   "source": "dec23-badge-king.png",
+   "title": "Reach #1",
+   "file": "img/captures/3edebaae6/dec23-badge-first-990f488c82a4.webp",
+   "source": "dec23-badge-first.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-badge-king-f81049118bc5.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-badge-king-f81049118bc5-516.webp",
-    "thumbnailSha256": "c49b8ebd21d9725e122b4ba06030f4acd517ba61d8c67c822646ace0a44ba14b",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "Hold #1",
+    "file": "img/captures/3edebaae6/dec23-badge-first-990f488c82a4.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-badge-first-990f488c82a4-516.webp",
+    "thumbnailSha256": "9d4b2aa0d5eb51cc67a1f7cca69bac955dd2a46a3eb88ff2411b59d4c2d262cc",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Reach #1",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:04.000Z",
+    "capturedAt": "2026-12-24T00:23:29.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "f81049118bc57fad552b0ce41b2177f1fe79df6b5e2fe857f4f3fcb28fb0f411",
-    "sha256": "b502644eea082c173ac48ba51acc8623f7699f72ee906b174452aa778a90bb97",
+    "originalSha256": "990f488c82a493abf8cadd5f3c15596eb2c4ccc6622887f924b9f0db8dd4cf3a",
+    "sha256": "9269b58b66aa41e79080a6fe68b1a09c34977c16f10a87733634c9bc17715ed8",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "b502644eea082c173ac48ba51acc8623f7699f72ee906b174452aa778a90bb97"
+   "sha256": "9269b58b66aa41e79080a6fe68b1a09c34977c16f10a87733634c9bc17715ed8"
   },
   {
    "n": 383,
    "chapter": "Earn and show badges",
    "person": "League player",
-   "title": "Be one of the first in your city",
-   "file": "img/captures/a743b9047/dec23-badge-original-f57a446edaa2.webp",
-   "source": "dec23-badge-original.png",
+   "title": "Hold #1",
+   "file": "img/captures/3edebaae6/dec23-badge-king-44637ef0647f.webp",
+   "source": "dec23-badge-king.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-badge-original-f57a446edaa2.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-badge-original-f57a446edaa2-516.webp",
-    "thumbnailSha256": "789a0115c0b3a67f882a1ef819735eb24752d65cc5b0003f74721ea738ad4d46",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "Be one of the first in your city",
+    "file": "img/captures/3edebaae6/dec23-badge-king-44637ef0647f.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-badge-king-44637ef0647f-516.webp",
+    "thumbnailSha256": "b55bbb365bbe397cdd4366c26239ea5a658084135381948ca2c9283339ff5a78",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Hold #1",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:25:47.000Z",
+    "capturedAt": "2026-12-24T00:23:37.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "f57a446edaa256154225b1d505e3655907711c730c4599e3783fbbc1b85e311e",
-    "sha256": "8a919bb241beebf9b72219646dfbed5f6ba2e54ef9d839f039f012aee414f037",
+    "originalSha256": "44637ef0647f52d5474242f595f50ae58b0e24e4e684be21d97912fea18ab552",
+    "sha256": "9cd0b793297b1c7f31a5e56bfe2e3afac967e2e828bfae01d9810e170d6dde47",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "8a919bb241beebf9b72219646dfbed5f6ba2e54ef9d839f039f012aee414f037"
+   "sha256": "9cd0b793297b1c7f31a5e56bfe2e3afac967e2e828bfae01d9810e170d6dde47"
   },
   {
    "n": 384,
    "chapter": "Earn and show badges",
    "person": "League player",
-   "title": "See how many spots are left",
-   "file": "img/captures/a743b9047/dec23-originals-home-bbe0a3468cc9.webp",
-   "source": "dec23-originals-home.png",
+   "title": "Be one of the first in your city",
+   "file": "img/captures/3edebaae6/dec23-badge-original-264b104adca2.webp",
+   "source": "dec23-badge-original.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-originals-home-bbe0a3468cc9.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-originals-home-bbe0a3468cc9-516.webp",
-    "thumbnailSha256": "3e84346c754f0e94d93679c9d780c8dacd35e8f4e76b69adf177520c608e9ee9",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "See how many spots are left",
+    "file": "img/captures/3edebaae6/dec23-badge-original-264b104adca2.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-badge-original-264b104adca2-516.webp",
+    "thumbnailSha256": "47a004dc7120b43ccd860dc0914e488b698ba95413221313c523daef2d1d16f9",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Be one of the first in your city",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:25:39.000Z",
+    "capturedAt": "2026-12-24T00:23:20.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "bbe0a3468cc99dd3f33eaad0066be892d03558a8ef0e60add20db26dca8a7904",
-    "sha256": "e5ad5386428435f8ba08738101932ae2a6bb4558c3531aed0ca63eef2a824701",
+    "originalSha256": "264b104adca2032d37262330fb1d1ae5df4006af6ce88bdfd21e0992b07cb68c",
+    "sha256": "7114508a6badcdb551fca692163d5edab2a57f4008589f4be09cb833945f6657",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "e5ad5386428435f8ba08738101932ae2a6bb4558c3531aed0ca63eef2a824701"
+   "sha256": "7114508a6badcdb551fca692163d5edab2a57f4008589f4be09cb833945f6657"
   },
   {
    "n": 385,
    "chapter": "Earn and show badges",
    "person": "League player",
-   "title": "Choose the badges by your name",
-   "file": "img/captures/a743b9047/dec23-badge-picker-0b0c6e8e941e.webp",
-   "source": "dec23-badge-picker.png",
+   "title": "See how many spots are left",
+   "file": "img/captures/3edebaae6/dec23-originals-home-edc16f150a77.webp",
+   "source": "dec23-originals-home.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-badge-picker-0b0c6e8e941e.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-badge-picker-0b0c6e8e941e-516.webp",
-    "thumbnailSha256": "db8505ae91e47a2d48668f1dc8c19db90b94a6d0c168e0fcb3a36e7f2edaf341",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "Choose the badges by your name",
+    "file": "img/captures/3edebaae6/dec23-originals-home-edc16f150a77.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-originals-home-edc16f150a77-516.webp",
+    "thumbnailSha256": "45121698154defe4bf4f7c6ab8c5dafb94a15e72edbf7ef42edd23e53ff31e71",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "See how many spots are left",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:27.000Z",
+    "capturedAt": "2026-12-24T00:23:11.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "0b0c6e8e941eb6afaf1b5fc2936caea5c6683dc6b699c87f5bc84e39aab8707b",
-    "sha256": "58a03d6f64c2861106c4e3d3afa5f821c662cdae3f6196d3617d1a6b589f3d1d",
+    "originalSha256": "edc16f150a770215572be8a75559fb9f80c27799e1853d13a63df81a7e1e2ca2",
+    "sha256": "43fb9f090fb0f23824c200ec08da916af80d39d8821fd7974bcaa60f755612e9",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "58a03d6f64c2861106c4e3d3afa5f821c662cdae3f6196d3617d1a6b589f3d1d"
+   "sha256": "43fb9f090fb0f23824c200ec08da916af80d39d8821fd7974bcaa60f755612e9"
   },
   {
    "n": 386,
    "chapter": "Earn and show badges",
    "person": "League player",
-   "title": "Change your three badges",
-   "file": "img/captures/a743b9047/dec23-badge-change-6db118af6a51.webp",
-   "source": "dec23-badge-change.png",
+   "title": "Choose the badges by your name",
+   "file": "img/captures/3edebaae6/dec23-badge-picker-1ee7549a8dd5.webp",
+   "source": "dec23-badge-picker.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-badge-change-6db118af6a51.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-badge-change-6db118af6a51-516.webp",
-    "thumbnailSha256": "5b2b4c4db2ca2571b0e2c778350e503b8ef9cd147d02fe5d9fbd97fcbcd193ac",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "Change your three badges",
+    "file": "img/captures/3edebaae6/dec23-badge-picker-1ee7549a8dd5.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-badge-picker-1ee7549a8dd5-516.webp",
+    "thumbnailSha256": "d44ed764f12e618439bb4fb46052465772605c35b02e527dfd721acf956580b0",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Choose the badges by your name",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:34.000Z",
+    "capturedAt": "2026-12-24T00:25:48.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "6db118af6a516f63f2edb0db52c0f1d37fa10f692013f9b41bfae0f9ecaaa2c7",
-    "sha256": "9159a1d6e08e80f11809abec050c917a70d910fa2f1eb65dd471fe50645b3ec3",
+    "originalSha256": "1ee7549a8dd52f7930069bd6e199eefab4b8407c4d185b0de9e37961e2496d17",
+    "sha256": "913ac054fbe824fb14b43a209e26d077b8a8798edff40582031164056087e092",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "9159a1d6e08e80f11809abec050c917a70d910fa2f1eb65dd471fe50645b3ec3"
+   "sha256": "913ac054fbe824fb14b43a209e26d077b8a8798edff40582031164056087e092"
   },
   {
    "n": 387,
    "chapter": "Earn and show badges",
    "person": "League player",
-   "title": "See a badge before you play",
-   "file": "img/captures/a743b9047/dec23-badge-match-8bb1f75b8530.webp",
-   "source": "dec23-badge-match.png",
+   "title": "Change your three badges",
+   "file": "img/captures/3edebaae6/dec23-badge-change-6e9758a212c0.webp",
+   "source": "dec23-badge-change.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-badge-match-8bb1f75b8530.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-badge-match-8bb1f75b8530-516.webp",
-    "thumbnailSha256": "07a74977c379160fd15f7cce3cd60da49a29d3b18a898e34fab8785b915afb53",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "See a badge before you play",
+    "file": "img/captures/3edebaae6/dec23-badge-change-6e9758a212c0.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-badge-change-6e9758a212c0-516.webp",
+    "thumbnailSha256": "f308684279bdbab2f8ee3c3f8e24edcd18dd97eb6a289c58144e79934aee40ee",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Change your three badges",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:38.000Z",
+    "capturedAt": "2026-12-24T00:25:59.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "8bb1f75b853032924bdaef025d9b0c09bf5ac1f74cada5d00eab746c09d1a173",
-    "sha256": "cc6074bbde198a68f7f404edc53b0619f65f20962b732fb669411df8f2d14093",
+    "originalSha256": "6e9758a212c061cfe1b496ae1a1c6d88541abe62244892d2df19611b99353b98",
+    "sha256": "4bb0babef1b5fe10a59ef1a5713e4dad5832c7d75f0073ec2fc53798b01add00",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "cc6074bbde198a68f7f404edc53b0619f65f20962b732fb669411df8f2d14093"
+   "sha256": "4bb0babef1b5fe10a59ef1a5713e4dad5832c7d75f0073ec2fc53798b01add00"
   },
   {
    "n": 388,
    "chapter": "Earn and show badges",
    "person": "League player",
-   "title": "Tap a badge to see what it’s for",
-   "file": "img/captures/a743b9047/dec23-badge-tap-c757806ccf2d.webp",
-   "source": "dec23-badge-tap.png",
+   "title": "See a badge before you play",
+   "file": "img/captures/3edebaae6/dec23-badge-match-d1118800ae2f.webp",
+   "source": "dec23-badge-match.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-badge-tap-c757806ccf2d.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-badge-tap-c757806ccf2d-516.webp",
-    "thumbnailSha256": "b8213de179aecc808ce1cd879d44946735ae99acf28248f5e17351bdd9a2a640",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "Tap a badge to see what it’s for",
+    "file": "img/captures/3edebaae6/dec23-badge-match-d1118800ae2f.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-badge-match-d1118800ae2f-516.webp",
+    "thumbnailSha256": "061c249beeedaa55be2847a0af21a976b5b3fe3da3e279bd110ba7c43c4c82e6",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "See a badge before you play",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:46.000Z",
+    "capturedAt": "2026-12-24T00:24:12.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "c757806ccf2d71073dcaf258abe02a6903e638d96623276c9b58e5e5d8731c46",
-    "sha256": "5149f5414b99599760a6e222f493cb25b1595e5b80177a78f90cefdab9ea3737",
+    "originalSha256": "d1118800ae2f450aaa5cb3301ae8539f041f9b63a3ccd8b27eaf29e67bad6a97",
+    "sha256": "ab551b8c5c2af3f383cba15d21c7930118f6bfec33bbb67aff40a8567d0559ec",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "5149f5414b99599760a6e222f493cb25b1595e5b80177a78f90cefdab9ea3737"
+   "sha256": "ab551b8c5c2af3f383cba15d21c7930118f6bfec33bbb67aff40a8567d0559ec"
   },
   {
    "n": 389,
    "chapter": "Earn and show badges",
    "person": "League player",
-   "title": "Look at another player’s badges",
-   "file": "img/captures/a743b9047/dec23-badge-player-1a17fdfe1122.webp",
-   "source": "dec23-badge-player.png",
+   "title": "Tap a badge to see what it’s for",
+   "file": "img/captures/3edebaae6/dec23-badge-tap-a99a585ca008.webp",
+   "source": "dec23-badge-tap.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-badge-player-1a17fdfe1122.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-badge-player-1a17fdfe1122-516.webp",
-    "thumbnailSha256": "03512db4e285c40509f299e093ab5029d419fee042e13d74a2fc76c90bf845fe",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "Look at another player’s badges",
+    "file": "img/captures/3edebaae6/dec23-badge-tap-a99a585ca008.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-badge-tap-a99a585ca008-516.webp",
+    "thumbnailSha256": "fac4457cf2b54a225b88efddf6d4ff6fedbc96d2ee9c49de0f839508bdd2eee0",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Tap a badge to see what it’s for",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:54.000Z",
+    "capturedAt": "2026-12-24T00:24:20.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "1a17fdfe1122838cbcab726f9213771085478c4ff53d2c0412df742efb4377b1",
-    "sha256": "3c19dd8ceb226da9508cb3e0570b100f2c33399de66456ecf389fdac5818f773",
+    "originalSha256": "a99a585ca008f8d293af3cf145f58bf1fdcfba7597b09e7026d3c45f50b8b035",
+    "sha256": "ec5cdfcd62b28f3c46a7ff0872cd7d6648b853c0b407fe00d37f4412d1807293",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "3c19dd8ceb226da9508cb3e0570b100f2c33399de66456ecf389fdac5818f773"
+   "sha256": "ec5cdfcd62b28f3c46a7ff0872cd7d6648b853c0b407fe00d37f4412d1807293"
   },
   {
    "n": 390,
+   "chapter": "Earn and show badges",
+   "person": "League player",
+   "title": "Look at another player’s badges",
+   "file": "img/captures/3edebaae6/dec23-badge-player-b6f3ff2de56f.webp",
+   "source": "dec23-badge-player.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/3edebaae6/dec23-badge-player-b6f3ff2de56f.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-badge-player-b6f3ff2de56f-516.webp",
+    "thumbnailSha256": "d056ba617a09d5d67fc08938a5927d75d8e713edd641685b6c02ceccf832d084",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Look at another player’s badges",
+    "actor": "League player",
+    "capturedAt": "2026-12-24T00:26:07.000Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "b6f3ff2de56f06c7ea5dcc05baf4fc1fab71e2ac88ddabcceb204401aa586431",
+    "sha256": "9d54797186062945c1f69b6559ace4c1621d9b2e2be8b97d5f7aea0af4325a2e",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "9d54797186062945c1f69b6559ace4c1621d9b2e2be8b97d5f7aea0af4325a2e"
+  },
+  {
+   "n": 391,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Read your weekly result",
@@ -9370,7 +9394,7 @@
    "sha256": "1e094b57399351945030b593dfe020c7ff2b80917ac71e392da2bd791ccdc1d8"
   },
   {
-   "n": 391,
+   "n": 392,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Compare two standings",
@@ -9394,7 +9418,7 @@
    "sha256": "9a7467274e976a751777a7bb9045a7226ba425f0106c4838035975c96e9f86e0"
   },
   {
-   "n": 392,
+   "n": 393,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Revisit the rotation",
@@ -9418,31 +9442,31 @@
    "sha256": "1e2502a9d31362c7395738fa0a05bb95e54e28a6fc99a8bdbc18a14335d8fd4a"
   },
   {
-   "n": 393,
+   "n": 394,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "See new badges",
-   "file": "img/captures/a743b9047/dec18-week-badges-d50323a4310b.webp",
+   "file": "img/captures/3edebaae6/dec18-week-badges-9be561415736.webp",
    "source": "dec18-week-badges.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec18-week-badges-d50323a4310b.webp",
-    "thumbnail": "img/captures/a743b9047/dec18-week-badges-d50323a4310b-516.webp",
-    "thumbnailSha256": "a8bc519ceda0067548e1b7df460c05193d7b757453ba851eef3e4d9b54ecbf3f",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec18-week-badges-9be561415736.webp",
+    "thumbnail": "img/captures/3edebaae6/dec18-week-badges-9be561415736-516.webp",
+    "thumbnailSha256": "40cc51b57cef33a9e4796e81040d1029a001d2cbae91d8cbb56d097bec367340",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Weekly recap",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:21:17.000Z",
+    "capturedAt": "2026-12-24T00:17:03.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "d50323a4310b5c13306e5123245de347d88dd9fd04a1fcb97049dd4425d592d2",
-    "sha256": "df01f75acc28f6bcc74cccdfab9f7688cfd00eb4b9150954c45da66dae14b1bc",
+    "originalSha256": "9be56141573648eee7ddeee83d08c3da686600ce390689a09a315a194a3f7181",
+    "sha256": "ce6957bf49e21dbb00fc26fe8ffd05802be44dd08c77f74b3969cfba181134db",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "df01f75acc28f6bcc74cccdfab9f7688cfd00eb4b9150954c45da66dae14b1bc"
+   "sha256": "ce6957bf49e21dbb00fc26fe8ffd05802be44dd08c77f74b3969cfba181134db"
   },
   {
-   "n": 394,
+   "n": 395,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Check the season goal",
@@ -9466,7 +9490,7 @@
    "sha256": "168706de5a1b1396a597dbeae8031f7fd5d6008ae9a53137dc1096ae41abb972"
   },
   {
-   "n": 395,
+   "n": 396,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Read the full summary",
@@ -9490,31 +9514,31 @@
    "sha256": "d8245fe82c237be8513084cbd9db4179cf2919bdb1e939bcd16ba2bc1e388b6a"
   },
   {
-   "n": 396,
+   "n": 397,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Check each game in the summary",
-   "file": "img/captures/1e15219d3/dec20-recap-more-d5426727ac69.webp",
+   "file": "img/captures/3edebaae6/dec20-recap-more-aa8c705e1651.webp",
    "source": "dec20-recap-more.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/dec20-recap-more-d5426727ac69.webp",
-    "thumbnail": "img/captures/1e15219d3/dec20-recap-more-d5426727ac69-516.webp",
-    "thumbnailSha256": "8ef293d0df77c93527be5c7989f84bf0b360cb167bf57c762201c0c94c509c55",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/dec20-recap-more-aa8c705e1651.webp",
+    "thumbnail": "img/captures/3edebaae6/dec20-recap-more-aa8c705e1651-516.webp",
+    "thumbnailSha256": "5d25b5d552f07161da6b94f0ee371e5719bccd8c6ff5f80feee9f66be9032855",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Weekly recap",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:53:43.000Z",
+    "capturedAt": "2026-12-24T00:20:56.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "d5426727ac6900fbffc84df8ab8efdc84cdfefa88434283391ec553d7298faed",
-    "sha256": "2a688c2659ed2936700c9ebd81d709fcd291fb5e4ecca1eef4ed3aefd4866749",
+    "originalSha256": "aa8c705e1651cd7521fda53ae9d25604cfd5fa94cc6716600e934a03da4c9291",
+    "sha256": "7d4f7c7e39df4f3ddf723626ae058ead46b3e45af167c56f8cbfc4c68d4e0133",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "2a688c2659ed2936700c9ebd81d709fcd291fb5e4ecca1eef4ed3aefd4866749"
+   "sha256": "7d4f7c7e39df4f3ddf723626ae058ead46b3e45af167c56f8cbfc4c68d4e0133"
   },
   {
-   "n": 397,
+   "n": 398,
    "chapter": "Weekly recap",
    "person": "League player",
    "title": "Open an earlier week",
@@ -9538,7 +9562,7 @@
    "sha256": "fc3989f108dd4bfa24d91342498215aba0ae65ed64dc4446499c3529963e3ffd"
   },
   {
-   "n": 398,
+   "n": 399,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Invite a regular partner",
@@ -9562,55 +9586,55 @@
    "sha256": "1ed98d26d3301caee249087328ee1a2e40b40b5337cf51f9b9e6fe87423292e6"
   },
   {
-   "n": 399,
-   "chapter": "Team doubles",
-   "person": "League player",
-   "title": "Ask a friend to team up",
-   "file": "img/captures/a743b9047/dec23-ask-friend-dd40183a7783.webp",
-   "source": "dec23-ask-friend.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/a743b9047/dec23-ask-friend-dd40183a7783.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-ask-friend-dd40183a7783-516.webp",
-    "thumbnailSha256": "a5d2f8a741a01b006dc3d1d5bae29f44dadde40c9f545599e7b8d2e2824ac227",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "Ask a friend to team up",
-    "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:08.000Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "dd40183a77839560b10a01593723433ec06d815903ac68b78691c5975cbe74b7",
-    "sha256": "72750f6a296c1aae59e2c13df3ae113145f8283512e2b4ed82ac0e70aff023a6",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "72750f6a296c1aae59e2c13df3ae113145f8283512e2b4ed82ac0e70aff023a6"
-  },
-  {
    "n": 400,
    "chapter": "Team doubles",
    "person": "League player",
-   "title": "When a friend asks you",
-   "file": "img/captures/a743b9047/dec23-asked-a81462e33e3d.webp",
-   "source": "dec23-asked.png",
+   "title": "Ask a friend to team up",
+   "file": "img/captures/3edebaae6/dec23-ask-friend-6d3f694fae22.webp",
+   "source": "dec23-ask-friend.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-asked-a81462e33e3d.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-asked-a81462e33e3d-516.webp",
-    "thumbnailSha256": "09416365e16b9c4b0beb91a4103f8272f87aaf6edd4db7d7e939a85bcfd0abea",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-    "stage": "When a friend asks you",
+    "file": "img/captures/3edebaae6/dec23-ask-friend-6d3f694fae22.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-ask-friend-6d3f694fae22-516.webp",
+    "thumbnailSha256": "68073082a92b595e51bca4decf41f77f2aab8fffbc357b89563dc86fdc36bd45",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "Ask a friend to team up",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:26:12.000Z",
+    "capturedAt": "2026-12-24T00:23:41.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "a81462e33e3d615837057d68c10f78bf0647c248aeca3b1a6b99ad76c7c33f8c",
-    "sha256": "9679ee6b571bb92c8434824f628135eca072b765aab80f8bd5aee722417eb418",
+    "originalSha256": "6d3f694fae22ba79239480f2fe014999e42b390cfc28f64500e52fdc9082a74e",
+    "sha256": "13250fd0bf66881bbc07405caeb4ab47d9e7e2913305c6f2aea2706a2beea32e",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "9679ee6b571bb92c8434824f628135eca072b765aab80f8bd5aee722417eb418"
+   "sha256": "13250fd0bf66881bbc07405caeb4ab47d9e7e2913305c6f2aea2706a2beea32e"
   },
   {
    "n": 401,
+   "chapter": "Team doubles",
+   "person": "League player",
+   "title": "When a friend asks you",
+   "file": "img/captures/3edebaae6/dec23-asked-591b9ca78877.webp",
+   "source": "dec23-asked.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/3edebaae6/dec23-asked-591b9ca78877.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-asked-591b9ca78877-516.webp",
+    "thumbnailSha256": "09416365e16b9c4b0beb91a4103f8272f87aaf6edd4db7d7e939a85bcfd0abea",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+    "stage": "When a friend asks you",
+    "actor": "League player",
+    "capturedAt": "2026-12-24T00:23:45.000Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
+    "originalSha256": "591b9ca78877dad1ee25f3c7930f7e535467bef11530e7f0c05c0270db0e5b53",
+    "sha256": "a147d4f41dea0bb7957d85d623ac38d963a693b5b90cb9723fd9d4c9c197c4c9",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "a147d4f41dea0bb7957d85d623ac38d963a693b5b90cb9723fd9d4c9c197c4c9"
+  },
+  {
+   "n": 402,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Find an invitation you’ve already made",
@@ -9634,7 +9658,7 @@
    "sha256": "11c3910d8fabdfcde058470c072b4325f059226f16d2743d544e295458c07aea"
   },
   {
-   "n": 402,
+   "n": 403,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Withdraw an invitation",
@@ -9658,31 +9682,31 @@
    "sha256": "9576963b63ae4150e2dc1b5f9c88bc3a801af600dc90cb8963f2fa7597c3d093"
   },
   {
-   "n": 403,
+   "n": 404,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Review each request separately",
-   "file": "img/captures/1e15219d3/dec20-partner-requests-a1d451071345.webp",
+   "file": "img/captures/3edebaae6/dec20-partner-requests-e74be0ea9e8a.webp",
    "source": "dec20-partner-requests.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1e15219d3/dec20-partner-requests-a1d451071345.webp",
-    "thumbnail": "img/captures/1e15219d3/dec20-partner-requests-a1d451071345-516.webp",
-    "thumbnailSha256": "72ede38e09d37158c22ea626bb9e100546531f68cefd45029e6e85842566ac63",
-    "sourceHead": "1e15219d38f394164552e76415967533cdeb1bea",
+    "file": "img/captures/3edebaae6/dec20-partner-requests-e74be0ea9e8a.webp",
+    "thumbnail": "img/captures/3edebaae6/dec20-partner-requests-e74be0ea9e8a-516.webp",
+    "thumbnailSha256": "012a46433e7169b3d44467dcb5aeb59a64d8a5c1dd09ee9dc025f97cfea804e3",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Team doubles",
     "actor": "League player",
-    "capturedAt": "2026-12-23T07:53:58.000Z",
+    "capturedAt": "2026-12-24T00:17:21.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "a1d45107134563c2228375eaabbd4831e72215ec4293038f2c1b32004b6f6b3a",
-    "sha256": "36d72f8a2acc75e09f368664cdb8353346a83312cb15997651975e6b39781687",
+    "originalSha256": "e74be0ea9e8a4e57527b781f80335ad084975f907932e0f53e607da2a19fadbc",
+    "sha256": "fd8a5340ce144a3812bccfdfc64dced18d6831cb7c519d18c28c305291187068",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "36d72f8a2acc75e09f368664cdb8353346a83312cb15997651975e6b39781687"
+   "sha256": "fd8a5340ce144a3812bccfdfc64dced18d6831cb7c519d18c28c305291187068"
   },
   {
-   "n": 404,
+   "n": 405,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Confirm one partner",
@@ -9706,7 +9730,7 @@
    "sha256": "ca775286719a293990e36aac830a1e049cb43980c96df8b06bdc15e19cf4e9a6"
   },
   {
-   "n": 405,
+   "n": 406,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Manage different partners",
@@ -9730,7 +9754,7 @@
    "sha256": "6837634d79aecf19c10ae015f0ff6bf16ec1b3645abd7e744be95275d091bf93"
   },
   {
-   "n": 406,
+   "n": 407,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Compare your schedules",
@@ -9754,7 +9778,7 @@
    "sha256": "4ae36b3db698a67cfa2447b1557bf44c24a1df96a854e4b2ed3d6e8684199a8f"
   },
   {
-   "n": 407,
+   "n": 408,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Check individual hours",
@@ -9778,7 +9802,7 @@
    "sha256": "8317ee1a527d4716a680ce7bcaad8fba58ed6d008bcce49db6be2a5b6ac061de"
   },
   {
-   "n": 408,
+   "n": 409,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Look ahead a week",
@@ -9802,7 +9826,7 @@
    "sha256": "d926ac6342ea19a69f386226786e21a6881ece0a68e2024e3556668053b8104f"
   },
   {
-   "n": 409,
+   "n": 410,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Agree on a venue",
@@ -9826,7 +9850,7 @@
    "sha256": "324272b6a2da9454383dea08054b4ed693586fd83b969a0a06c2362d7eb477a8"
   },
   {
-   "n": 410,
+   "n": 411,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Find a common start",
@@ -9850,7 +9874,7 @@
    "sha256": "2ca3b52d9a02f0cb99192aa135b686b6e976cf5f32c8525b41a4fdff25c5d60b"
   },
   {
-   "n": 411,
+   "n": 412,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Agree on time and place",
@@ -9874,7 +9898,7 @@
    "sha256": "01e581f036f5a5510b23e1ecbd15a6e5cf4b087e8c354d39508b8a3cdb877a67"
   },
   {
-   "n": 412,
+   "n": 413,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Change one team’s settings",
@@ -9898,7 +9922,7 @@
    "sha256": "e62e2e092d1ae3baa04c35de43d977ddf8db82cc6cc5a560a3caabd0d182e189"
   },
   {
-   "n": 413,
+   "n": 414,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "When a partner leaves",
@@ -9922,7 +9946,7 @@
    "sha256": "a027c3f344dacd51fd4d324dcc0ecae1d133f826ee4fd2c7509c5f258736879d"
   },
   {
-   "n": 414,
+   "n": 415,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Open a partner invitation",
@@ -9946,7 +9970,7 @@
    "sha256": "9638de470473af43a17745b43151d988df3bbf5e3540844bdc1347da6fc17e3a"
   },
   {
-   "n": 415,
+   "n": 416,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Keep the invitation through setup",
@@ -9970,7 +9994,7 @@
    "sha256": "b598d7d2f17f4359336c01e1100273675150deb730967735a30ea6746d62d5c8"
   },
   {
-   "n": 416,
+   "n": 417,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Answer Alex’s invitation",
@@ -9994,7 +10018,7 @@
    "sha256": "315cb5731c9337af55933f90f4eddfd053159fcfb39724bb15c4fffe6048527f"
   },
   {
-   "n": 417,
+   "n": 418,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Wait for confirmation if needed",
@@ -10018,7 +10042,7 @@
    "sha256": "afdecedf6b30a7903474d529833bd520b5bf5055a91596ab669e6bf197c2aaac"
   },
   {
-   "n": 418,
+   "n": 419,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Check that you’re a team",
@@ -10042,7 +10066,7 @@
    "sha256": "d9670657f0c76c73003f40ecb7c07c46ae7306b7f7ef26610b447a9a658a0d3c"
   },
   {
-   "n": 419,
+   "n": 420,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Fill the last spot",
@@ -10066,7 +10090,7 @@
    "sha256": "e1ec1af83bfc3f737eb05540c742dd312cc647b5843403f018a14c8c15e0d23f"
   },
   {
-   "n": 420,
+   "n": 421,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Tell friends when to join",
@@ -10090,7 +10114,7 @@
    "sha256": "25faf821500d371f40e7ef25f4018a0476f38ff66637fcc73293686caf88536e"
   },
   {
-   "n": 421,
+   "n": 422,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Replace or disable a link",
@@ -10114,7 +10138,7 @@
    "sha256": "f84a7339255e7266521fb15589570805b1d5cd177bff77bbad580a652a8dc343"
   },
   {
-   "n": 422,
+   "n": 423,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Check the roster after managing a link",
@@ -10138,7 +10162,7 @@
    "sha256": "20adf7ab13cc08799fa09d656e657ece28dee420c47649c10cd4ea984f192265"
   },
   {
-   "n": 423,
+   "n": 424,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Check the host and match",
@@ -10162,7 +10186,7 @@
    "sha256": "d487299e8565cd4e21ac43561b1db6204d93b0168512c6c8327fa4d906677374"
   },
   {
-   "n": 424,
+   "n": 425,
    "chapter": "Join a match from a message",
    "person": "Visitor",
    "title": "Open the invitation in a browser",
@@ -10186,7 +10210,7 @@
    "sha256": "e2943f1108b381b3bae2f39a10061b7539d852e692699d3a449f7d4b1af72c8e"
   },
   {
-   "n": 425,
+   "n": 426,
    "chapter": "Join a match from a message",
    "person": "Signed-in player",
    "title": "If sign-in opened a different tab",
@@ -10210,7 +10234,7 @@
    "sha256": "e0d88b08993124d7c74b345d37b58ba21295b17c2c39dc690e54b9fc89ca7d58"
   },
   {
-   "n": 426,
+   "n": 427,
    "chapter": "Join a match from a message",
    "person": "Signed-in player",
    "title": "Continue with the right account",
@@ -10234,7 +10258,7 @@
    "sha256": "1aa1546d9b5817d4d1f6f47889c451b2507dbe0b4f870c63cc322c024cd4a06c"
   },
   {
-   "n": 427,
+   "n": 428,
    "chapter": "Join a match from a message",
    "person": "Signed-in player",
    "title": "Finish joining in the app",
@@ -10258,7 +10282,7 @@
    "sha256": "24d289a698a8c755c2ab4bad5ea1fb9acd5d6bd98465b19fbc68a4ba311fae2b"
   },
   {
-   "n": 428,
+   "n": 429,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Check for your name",
@@ -10282,7 +10306,7 @@
    "sha256": "aa3c1283df623c860ffe32a161c765e375f3077bef9ebdaeb0b67dc0d9001b35"
   },
   {
-   "n": 429,
+   "n": 430,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Wait for the host",
@@ -10306,7 +10330,7 @@
    "sha256": "fccf9439ba6e88cab63aa0d665814cd8daaffae0b083e1ff9dbd9a5d6891764f"
   },
   {
-   "n": 430,
+   "n": 431,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "When scores also go to DUPR",
@@ -10330,7 +10354,7 @@
    "sha256": "260b1e06da399a79c82ba6228abfbf5bff141de9b97b24407bc1443de54bd803"
   },
   {
-   "n": 431,
+   "n": 432,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "When scores stay in Circuit",
@@ -10354,7 +10378,7 @@
    "sha256": "1b4fdcaac4807b484db7e8191db9542ae239b0ecd5542cd28a9e4eb05f2f2728"
   },
   {
-   "n": 432,
+   "n": 433,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Retry an invitation check",
@@ -10378,7 +10402,7 @@
    "sha256": "157030aac27b0e9b4f3a6695eca916030ae96f1d5e139fc36e80015e4849f846"
   },
   {
-   "n": 433,
+   "n": 434,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "When all spots are taken",
@@ -10402,7 +10426,7 @@
    "sha256": "351aaa8f0d323d2972b473673c16eb9b8c59388df4013a764b631ba69f4a6e1e"
   },
   {
-   "n": 434,
+   "n": 435,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Replace an inactive link",
@@ -10426,7 +10450,7 @@
    "sha256": "4b08cba3806d416c4d1355a85102dedb5f0718fe98e7155668de5b9d9a181db0"
   },
   {
-   "n": 435,
+   "n": 436,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "If play has started",
@@ -10450,7 +10474,7 @@
    "sha256": "7b2c3d7d6142c3839ad11b6efe400f0c5cad2b0652da813e35b3816e0f58cfea"
   },
   {
-   "n": 436,
+   "n": 437,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "If the host closed the match",
@@ -10474,7 +10498,7 @@
    "sha256": "f0a7e6f41a0d1f82623cd9b1e3223d6e81a87f00a922b72bd97e1eddd69db86c"
   },
   {
-   "n": 437,
+   "n": 438,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "If the invitation expired",
@@ -10498,7 +10522,7 @@
    "sha256": "213053577943678ce52fd603bca6337fd23c08e05d46176e114f632dbf848a52"
   },
   {
-   "n": 438,
+   "n": 439,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "After quick sign-up",
@@ -10522,7 +10546,7 @@
    "sha256": "3d6ef79cc65c8f55bd1e687e137deab318f693282876e51772883f152bb270a8"
   },
   {
-   "n": 439,
+   "n": 440,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Record a game at the court",
@@ -10546,7 +10570,7 @@
    "sha256": "3fde323e543056313d3e80367317e5a125744f7945fbb5ecbf30eab3275fa969"
   },
   {
-   "n": 440,
+   "n": 441,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Stop after one game",
@@ -10570,7 +10594,7 @@
    "sha256": "b8881877eaad32a19094b3924b63447c1492131873d14697bbfb01877b594c7d"
   },
   {
-   "n": 441,
+   "n": 442,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Check a submitted game",
@@ -10594,7 +10618,7 @@
    "sha256": "d0ae96967efeaa169757a193b613bb9a34405ccbd81a93a3a42894483a0ae58e"
   },
   {
-   "n": 442,
+   "n": 443,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Add to the same session",
@@ -10618,7 +10642,7 @@
    "sha256": "2192c5a64d36aaa135324dc57c52610371864f534f9cc218746a748b110fe638"
   },
   {
-   "n": 443,
+   "n": 444,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Send two more scores",
@@ -10642,7 +10666,7 @@
    "sha256": "ecf9cd787bc2d044eefdf7f236c7c995f585753d77e276decb3847a00b27e12b"
   },
   {
-   "n": 444,
+   "n": 445,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Reopen all three games",
@@ -10666,7 +10690,7 @@
    "sha256": "ac63ad87e514a9205c045364e08d1e195a65d2f0ad3197604fe53f40a4b3305b"
   },
   {
-   "n": 445,
+   "n": 446,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Continue a rotation",
@@ -10690,7 +10714,7 @@
    "sha256": "57e61a292bec032630c56e526513c39b2a50ba3c240a9aa79ce75913b257130e"
   },
   {
-   "n": 446,
+   "n": 447,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Add the next game",
@@ -10714,7 +10738,7 @@
    "sha256": "09852df516dabbbc71eabf6c242ef38dd8662a77b90ed7e3af1a906e977baa2a"
   },
   {
-   "n": 447,
+   "n": 448,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Send game ten",
@@ -10738,7 +10762,7 @@
    "sha256": "096d78d570b7d12411ed56af363fd3530d1ba5065f45d5fdb007d328a6048273"
   },
   {
-   "n": 448,
+   "n": 449,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "When you reach ten games",
@@ -10762,31 +10786,31 @@
    "sha256": "bc333e7cb554c30d5a61c8b99919721e4cc1033459fc90243d5aaf55e1a070f6"
   },
   {
-   "n": 449,
+   "n": 450,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Confirm the games you add",
-   "file": "img/captures/a743b9047/dec23-confirm-added-3923bcd68df9.webp",
+   "file": "img/captures/3edebaae6/dec23-confirm-added-1f8330359b9d.webp",
    "source": "dec23-confirm-added.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/a743b9047/dec23-confirm-added-3923bcd68df9.webp",
-    "thumbnail": "img/captures/a743b9047/dec23-confirm-added-3923bcd68df9-516.webp",
-    "thumbnailSha256": "38147f865e90ed43fcbd6785367f4f858250a4d5d1e1689acfa9fe903817f703",
-    "sourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
+    "file": "img/captures/3edebaae6/dec23-confirm-added-1f8330359b9d.webp",
+    "thumbnail": "img/captures/3edebaae6/dec23-confirm-added-1f8330359b9d-516.webp",
+    "thumbnailSha256": "ddf53ac2ed90a03f8a79c54c4b22050fbc66a9bcfe92efa4ba97a3f7e995f8a4",
+    "sourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
     "stage": "Confirm the games you add",
     "actor": "League player",
-    "capturedAt": "2026-12-23T23:22:32.000Z",
+    "capturedAt": "2026-12-24T00:21:54.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "3923bcd68df9ed751128b44b7c99081f9c6af2c99922da85cdde3af83f6b6a94",
-    "sha256": "c9bc328d2dfb9a004ffff746b4f82573c2e99d0655b71fbac38a489931cb8716",
+    "originalSha256": "1f8330359b9d5fd71991a3191c5a38580381c84778fe99d47b44c0f476a6900c",
+    "sha256": "4ac45e9156fb7e6cc0925c040b1ada347c17d3772131da8f2d53309a85b80592",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "c9bc328d2dfb9a004ffff746b4f82573c2e99d0655b71fbac38a489931cb8716"
+   "sha256": "4ac45e9156fb7e6cc0925c040b1ada347c17d3772131da8f2d53309a85b80592"
   },
   {
-   "n": 450,
+   "n": 451,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Start from the match page",
@@ -10810,7 +10834,7 @@
    "sha256": "b282f70c06962b294fef6116959f9e07de5b6cfca4cb933ce77d0dda25d26059"
   },
   {
-   "n": 451,
+   "n": 452,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Review what following does",
@@ -10834,7 +10858,7 @@
    "sha256": "86ec8461529599c6455207b8f438dc0072b2595d3f73c642a2a73a5d7adbf4eb"
   },
   {
-   "n": 452,
+   "n": 453,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Check that you’re following",
@@ -10858,7 +10882,7 @@
    "sha256": "9b5e47fbe68d34c260b6e3fb0e2553330d401627bea6823d650665dee834cb92"
   },
   {
-   "n": 453,
+   "n": 454,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Find them in another match",
@@ -10882,7 +10906,7 @@
    "sha256": "58be783a283022cbe32993744fa596ae056387c38f50971f98a06ed7a0f615b7"
   },
   {
-   "n": 454,
+   "n": 455,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Return to your players",
@@ -10906,7 +10930,7 @@
    "sha256": "53092c97cb5d5a3838ebbda9ce4a32cd20772f76b6c10ba45700d03952b9b115"
   },
   {
-   "n": 455,
+   "n": 456,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Undo a follow",
@@ -10930,7 +10954,7 @@
    "sha256": "30524e3bc34175a4ba4d95e734b979008263d89488b68a0f3d998a17d845271e"
   },
   {
-   "n": 456,
+   "n": 457,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Check your follower count",
@@ -10954,7 +10978,7 @@
    "sha256": "26569a546cd33ac26da33d702f68955bc02142b7fc2bf5bc18bcb46958908e58"
   },
   {
-   "n": 457,
+   "n": 458,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "If the list won’t refresh",
@@ -10978,7 +11002,7 @@
    "sha256": "68341b12adedccd64cb806fe6e1b57c6d768d60f287f4ba1620d94a5f2e4adc9"
   },
   {
-   "n": 458,
+   "n": 459,
    "chapter": "Player alerts and privacy",
    "person": "Another League player",
    "title": "Follow from League stats",
@@ -11002,7 +11026,7 @@
    "sha256": "da3c7421477c318fa6fd2d1bfc82642da487620497ba3099cba44ed57dfa0453"
   },
   {
-   "n": 459,
+   "n": 460,
    "chapter": "Player alerts and privacy",
    "person": "League player",
    "title": "Retry an unsuccessful follow",
@@ -11026,7 +11050,7 @@
    "sha256": "4bba2cb2ae7664a7497a0bc23b517767434d5d6f8ae63acdad1e1a237d436bde"
   },
   {
-   "n": 460,
+   "n": 461,
    "chapter": "Player alerts and privacy",
    "person": "League player",
    "title": "See who you follow",
@@ -11050,7 +11074,7 @@
    "sha256": "7d800bfaa6dc10f41c5c8b568fcb1b2cf3a7c7abe18df7463940d29787f18b61"
   },
   {
-   "n": 461,
+   "n": 462,
    "chapter": "Grow your local League",
    "person": "League player",
    "title": "See activity around you",
@@ -11074,7 +11098,7 @@
    "sha256": "f82afb5a6eca5fc2e12bfd054e0e5d56f82bdaa1b72a800d23cad8e28aba74d2"
   },
   {
-   "n": 462,
+   "n": 463,
    "chapter": "Grow your local League",
    "person": "League player",
    "title": "Check invitation progress",
@@ -11098,7 +11122,7 @@
    "sha256": "6b7c11c79a2de312d0cbb7612afe3a02b195a6de05d4ff86b79964aa94ac5071"
   },
   {
-   "n": 463,
+   "n": 464,
    "chapter": "Grow your local League",
    "person": "Email recipient",
    "title": "When your city is getting started",
@@ -11122,7 +11146,7 @@
    "sha256": "5300efe9635eba4509ff5d886a25aa2e95d5efc043eb0c338a3a432c6ffce5b1"
   },
   {
-   "n": 464,
+   "n": 465,
    "chapter": "Grow your local League",
    "person": "Email recipient",
    "title": "Give friends a way in",
@@ -11146,7 +11170,7 @@
    "sha256": "ad4b453a0b4f5c4f8b8f70e526446987b9594016d71ce1a39db2e2660ad6b21e"
   },
   {
-   "n": 465,
+   "n": 466,
    "chapter": "Grow your local League",
    "person": "Visitor",
    "title": "See what friends receive",
@@ -11170,7 +11194,7 @@
    "sha256": "05f9a19afef564a3c88129173c1011dc76f576cf817d286488575abf484e8546"
   },
   {
-   "n": 466,
+   "n": 467,
    "chapter": "Grow your local League",
    "person": "Email recipient",
    "title": "When more players are ready",
@@ -11194,7 +11218,7 @@
    "sha256": "5b3fa0d6dbf7de4755dd6dedc0d82bf4fb78f21520de264cbd263bac508bca87"
   },
   {
-   "n": 467,
+   "n": 468,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Allow notifications when you open Circuit",
@@ -11218,7 +11242,7 @@
    "sha256": "aa80ef49334d97bf3b91f9fa1e81176849a6041ceb6b5b45a584b37a7fd31eea"
   },
   {
-   "n": 468,
+   "n": 469,
    "chapter": "Notifications",
    "person": "League player",
    "title": "If you declined on this phone",
@@ -11242,7 +11266,7 @@
    "sha256": "315ad44182cbcb91e43dab412d33ba2cfe28df625ea9a3dab89abce99fe2f3b7"
   },
   {
-   "n": 469,
+   "n": 470,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Find a new booking",
@@ -11266,7 +11290,7 @@
    "sha256": "e3832369277803242d5236c292755b2daddb345d8ef56efa1f5e6b9f438fdd07"
   },
   {
-   "n": 470,
+   "n": 471,
    "chapter": "Notifications",
    "person": "Reviewing opponent",
    "title": "Open a score request",
@@ -11290,7 +11314,7 @@
    "sha256": "530a8b3bda6163d0e784368d8aa38c1e347fa6b38dc6a669a6185dd052bf2320"
   },
   {
-   "n": 471,
+   "n": 472,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Check phone permissions",
@@ -11314,7 +11338,7 @@
    "sha256": "4afbc537d96be1b62eed85f5e34ad2aebd5dc32d3b29cea7c05c680403f372e9"
   },
   {
-   "n": 472,
+   "n": 473,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Choose your League alerts",
@@ -11338,7 +11362,7 @@
    "sha256": "443a906829bee74d25c6ca352756f2e57b8e59f65df08cf3d6132f224521caa3"
   },
   {
-   "n": 473,
+   "n": 474,
    "chapter": "League settings",
    "person": "League player",
    "title": "Manage your League preferences",
@@ -11362,7 +11386,7 @@
    "sha256": "0c4c72a234a182f21857f572137c2105bbae91a0dd46a77a4f146219750d458e"
   },
   {
-   "n": 474,
+   "n": 475,
    "chapter": "League settings",
    "person": "League player",
    "title": "Change a saved schedule",
@@ -11386,7 +11410,7 @@
    "sha256": "d072a6df65fa9a3dae2761fa0aed2ce71a69d7c3dfb421572f5df5dcbc7d9017"
   },
   {
-   "n": 475,
+   "n": 476,
    "chapter": "League settings",
    "person": "League player",
    "title": "Hide your record on leaderboards",
@@ -11410,7 +11434,7 @@
    "sha256": "66ea3387ac349916d4a9dc40fbc592cdba674a3f49b707f48a96642626708c8e"
   },
   {
-   "n": 476,
+   "n": 477,
    "chapter": "League settings",
    "person": "League player",
    "title": "Change it from Your season",
@@ -11434,7 +11458,7 @@
    "sha256": "1b5423285969705c07f91f49fc79c2a14da98bfc9a58043ee854f0c41d683191"
   },
   {
-   "n": 477,
+   "n": 478,
    "chapter": "League settings",
    "person": "League player",
    "title": "Replace a personal QR",
@@ -11458,7 +11482,7 @@
    "sha256": "678327ed8b0820324d097fdcdba0bc4d8e790f42335a24b354bf97ef97f4687c"
   },
   {
-   "n": 478,
+   "n": 479,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Find Pause matchmaking",
@@ -11482,7 +11506,7 @@
    "sha256": "5f366c19e8da08271703df551c6675488d253a988d8eddab428eea6c2e2b6f80"
   },
   {
-   "n": 479,
+   "n": 480,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Decide what to pause",
@@ -11506,7 +11530,7 @@
    "sha256": "350ec1e3cf0969773683c91d8c4c5efd63ee9c8b092272f73ab0edbd4d0c57a2"
   },
   {
-   "n": 480,
+   "n": 481,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Keep up with booked games",
@@ -11530,7 +11554,7 @@
    "sha256": "c1f70845cebf360c2cbcd5f9fa7a213ea3a1af450c43fe412ae7d613ff499abf"
   },
   {
-   "n": 481,
+   "n": 482,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Check the return date",
@@ -11554,7 +11578,7 @@
    "sha256": "2740774cf009b6a6a1433debf236130b88fe4c0a7f5bb7123c22e18e09d8bf7c"
   },
   {
-   "n": 482,
+   "n": 483,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Restart after a longer break",
@@ -11578,7 +11602,7 @@
    "sha256": "6e364fb55b937af30a3f17e4eac13930ce9c940ae3c048dee78b90aee1afeec8"
   },
   {
-   "n": 483,
+   "n": 484,
    "chapter": "Change how you play",
    "person": "League player",
    "title": "Choose formats in settings",
@@ -11602,7 +11626,7 @@
    "sha256": "2d2a893396c2e29eaf98ec3f3a600d3392fd66072e39c3b5fbabfdb286df1511"
   },
   {
-   "n": 484,
+   "n": 485,
    "chapter": "Change how you play",
    "person": "League player",
    "title": "Update your level",
@@ -11626,7 +11650,7 @@
    "sha256": "d641e690b24d817f60a907469173560d879cadaf98322c0a16e9f002e2574667"
   },
   {
-   "n": 485,
+   "n": 486,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Find a player’s block option",
@@ -11650,7 +11674,7 @@
    "sha256": "3ea27eb72958bb41d106d2c402de7dcc54518ac950aca1600b5be8842098db42"
   },
   {
-   "n": 486,
+   "n": 487,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Read what blocking changes",
@@ -11674,7 +11698,7 @@
    "sha256": "7190655b1e91b3597bde5ba5f42b3340d7b543455a1792cfda44773bcf62adcf"
   },
   {
-   "n": 487,
+   "n": 488,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Check affected matches",
@@ -11698,7 +11722,7 @@
    "sha256": "b248b61af71a7bd58a3579d66cf1366c3939e1a5f11ccc9e017f97f3b2958605"
   },
   {
-   "n": 488,
+   "n": 489,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "When your block list is full",
@@ -11722,7 +11746,7 @@
    "sha256": "98515cc63ab341e610468876533fb34ab3fb7ff4b483dc4793206db3524aa558"
   },
   {
-   "n": 489,
+   "n": 490,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Review blocked players",
@@ -11746,7 +11770,7 @@
    "sha256": "e582df2a170b1a9b88cd25bc23a6cc8f8b28d3db95a0e91be7206301eb0f8d84"
   },
   {
-   "n": 490,
+   "n": 491,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "If the saved list may be old",
@@ -11770,7 +11794,7 @@
    "sha256": "ac0c3e41b1f94f28b4cfbdff051e721c1337d09e4518efad2e80685a8536f35e"
   },
   {
-   "n": 491,
+   "n": 492,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Confirm an unblock",
@@ -11794,7 +11818,7 @@
    "sha256": "b15770eed6ff4d2796696190e21bcc8a1a6ec01e88a9c13c1a3e1098cceb63f1"
   },
   {
-   "n": 492,
+   "n": 493,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "If no one is blocked",
@@ -11818,7 +11842,7 @@
    "sha256": "8929bb97276e1ec038cd87c879aca8a2b5a0d466cd87c8856218169f95ce9aef"
   },
   {
-   "n": 493,
+   "n": 494,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Read your conduct record",
@@ -11842,7 +11866,7 @@
    "sha256": "396123df783a908bb425c5c691f3588323cd4c871f05d7c48ebc5e66deeb0a49"
   },
   {
-   "n": 494,
+   "n": 495,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Check a late cancellation",
@@ -11866,7 +11890,7 @@
    "sha256": "0639178e13df1781f875923da1153f29dccaa9e18e4e920c0f33b52bc33fdb1a"
   },
   {
-   "n": 495,
+   "n": 496,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Explain what happened",
@@ -11890,7 +11914,7 @@
    "sha256": "f3257540ed1e155bf3831a0c94ffa4de7cbb87a8e956dfb4d20c8b3b2be3f4cc"
   },
   {
-   "n": 496,
+   "n": 497,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Check a dispute in review",
@@ -11914,7 +11938,7 @@
    "sha256": "0f8e23cc2af4c50e492d61a75b7fb9afc40a4950d1086087cf84436467787cbe"
   },
   {
-   "n": 497,
+   "n": 498,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Review a disputed absence",
@@ -11938,7 +11962,7 @@
    "sha256": "a5ec7e0df0915b5f26302869a40750ff055585cfdabc579e6b72a6a235ef4ab4"
   },
   {
-   "n": 498,
+   "n": 499,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Understand a matchmaking pause",
@@ -11962,7 +11986,7 @@
    "sha256": "45e88ca985f17ce31e73b5a5f8eb2a4d369d38079440d8575059accbf348bd97"
   },
   {
-   "n": 499,
+   "n": 500,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If settings don’t load",
@@ -11986,7 +12010,7 @@
    "sha256": "1a7b93892b2aa7e9f5abcf7ec5ad8e24f63465c1c140886b36ff91f164b02507"
   },
   {
-   "n": 500,
+   "n": 501,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If saved venues don’t load",
@@ -12010,7 +12034,7 @@
    "sha256": "6d6fadad336298bd6b5ce5c85b0ac63e104aec4135962aae1c0989bc7fbbe6d9"
   },
   {
-   "n": 501,
+   "n": 502,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a recap link won’t open",
@@ -12034,7 +12058,7 @@
    "sha256": "549e1e1ecd1f4b3777d265d93ce8b9c86304dc52133e53ef9e80638c36c8a6e6"
   },
   {
-   "n": 502,
+   "n": 503,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a conduct report is unavailable",
@@ -12058,7 +12082,7 @@
    "sha256": "8f1c137d89ee0fa87a0d5ec5d1b0c18dcf5913e88cc269b3bf8192f7d28995e9"
   },
   {
-   "n": 503,
+   "n": 504,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a chat is unavailable",
@@ -12082,7 +12106,7 @@
    "sha256": "a1c4c50844ab5cc77618b4d171a635fd71623cf48b7aafaa33c7a7137c00b4cb"
   },
   {
-   "n": 504,
+   "n": 505,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a match link is unavailable",
@@ -12106,18 +12130,18 @@
    "sha256": "0146efe33cfa8ccc164f92e0dbc3410650e81e78ff2d53d98476870006ea3c2a"
   }
  ],
- "count": 504,
- "capturedOn": "2026-12-23",
+ "count": 505,
+ "capturedOn": "2026-12-24",
  "appBase": "The screens come from separate local player journeys. Each entry identifies its source and review status.",
- "freshReplacements": 504,
- "reviewedNativeCaptures": 477,
+ "freshReplacements": 505,
+ "reviewedNativeCaptures": 478,
  "reviewedEmailCaptures": 4,
  "reviewedWebCaptures": 23,
  "chapterCount": 57,
  "refreshSummary": {
-  "targetSourceHead": "a743b90476eb2c5e3f89a7ba8a78b9f7d6e3e74d",
-  "acceptedOnTarget": 57,
-  "total": 504,
+  "targetSourceHead": "3edebaae6b29b52fec8b28beac061e19d0593be0",
+  "acceptedOnTarget": 62,
+  "total": 505,
   "localWorkingChanges": false
  }
 }
