@@ -279,7 +279,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <footer id="about" class="wrap notes">
   <h2>About this tour</h2>
   <p>These examples use fictional players in the iPhone simulator and a mobile browser. The chapters combine separate examples, so names and scores can change. Some screens show a single part of a flow. The iPhone examples use Dark appearance and Default text.</p>
-  <p>Screens marked Updated were retaken on December 23, 2026, from the latest app version. The remaining screens and matchmaking video are from December 18–23. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
+  <p>Screens marked Updated were taken between December 23 and 25, 2026. The remaining screens and matchmaking video are from December 18–23. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
   <p>Earlier versions · <a href="archive-20261217.html">December 17 gallery</a> · <a href="archive-before-player-journeys.html">December 14 gallery</a> · <a href="archive-20261110-progress.html">November progress gallery</a> · <a href="archive-20261110-draft.html">Earlier draft</a> · <a href="archive-20261110.html">Original gallery</a></p>
 </footer>
 
@@ -299,11 +299,12 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261224-b28605d56-1"></script>
+<script src="capture-assets.js?v=20261225-f07f57e98-1"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
-  'b28605d5624a2a355e16f212d342ce429431f3e6',
+  'f07f57e985194ce831d5442f6d6b53002b39e03b',
+  '18c6e1d7dcb4c102741651e527e9c57503ae36e9',
   'd1f10c8d2ca481b4addd1f0200d4dc8040323ae7',
   'bbc8dd302a087105b845b38edbbc6b109999e4f8',
   '742de9bdc46ab385e8195af362c32464201b5c2c',
@@ -384,7 +385,7 @@ const CHAPTERS = [
   ] },
   { id: "play-now", title: "Play now with friends", shots: [
     ["dec15-host-league","These games count","Host a match or join one at the court. Confirmed games count toward your League record and rating. Sending scores to DUPR is a separate choice."],
-    ["dec15-qr-league","Show the match QR","Everyone can scan the same code. If someone needs a link, use Share join link or Copy link."],
+    ["dec15-qr-league","Show the match QR","Everyone can scan the same code. If someone needs a link, use Share link or Copy link."],
     ["dec18-join-with-qr","Join with QR","Choose Join with QR and allow camera access so Circuit can read the host’s match code."],
     ["dec18-allow-camera-access-later","Allow camera access later","If the camera is blocked, open Settings to give Circuit access, then return to the scanner."],
     ["dec18-my-show","Let the host scan you","Choose “Can’t scan? Show my QR” to join with your personal code. Show it when you’re ready to join."],
@@ -552,11 +553,11 @@ const CHAPTERS = [
     ["dec15-share-final","Choose a link or a result image","The link reflects later corrections. Before sharing an image, check the name, venue and city it will show."]
   ] },
   { id: "live-standings", title: "Club and Friends standings", shots: [
-    ["dec15-venue","Start at a club","Tap one of your courts on the rank card to see your place and game record there. Leaderboards opens the full board."],
+    ["dec15-venue","Start at a club","Swipe the rank card to see your place and game record at each of your courts. Leaderboards opens the full board."],
     ["dec15-season-games","See what one rotation counts for","Three games count as one match. This 2–1 game record has a positive point differential of 10.7%."],
     ["dec18-75-route-math","Work out the percentage","Subtract 25 points conceded from 31 scored. Divide the six-point difference by all 56 points to get +10.7%."],
     ["dec15-friends","Compare games with friends","Open Leaderboards and choose Friends. See each player’s point diff, then your wins and losses against them and with them as partners. Tap People you follow to change the format or category."],
-    ["dec18-77-shared","Open Shared games","You and Alex played as partners once and opponents twice. Check each pairing or choose View match for the full result."],
+    ["dec18-77-shared","Open Shared games","You and Alex played as partners once and opponents twice. Check each pairing or tap the date for the full match."],
     ["dec15-together","Show only games together","Together filters this rotation to one game. You and Alex won it 11–8."],
     ["dec18-79-against","See the games against Alex","Against shows both meetings on opposite sides. One win and one loss make the record 1–1."],
     ["dec18-spot-a-strong-partnership","Compare playing together and apart","You’re 2–0 against Dana but lost the one game you played together. With Alex you won your game as partners and split the two games against each other."],
@@ -885,7 +886,7 @@ const CHAPTERS = [
     ["dec24-crew-joined","Just joined","The crew chat and the next crew night are at the top. One tap says you’re in."],
     ["dec24-crew-badges","Crew badges","See this week’s new badges and everyone’s badges."],
     ["dec24-recap-crew-line","Your crew in the weekly recap","The recap adds your crew place, who won the week and who had the biggest jump."],
-    ["dec24-season-crew-slide","Your crew in the season story","See who won the season and where you finished."],
+    ["dec24-season-crew-slide","Your crew in the season story","See who leads the season and where you stand."],
     ["dec24-boards-picker","Open a crew from Leaderboards","Your crews are listed above your boards."]
   ] },
   { id: "crew-night", title: "Crew night and settings", shots: [
@@ -957,10 +958,10 @@ const CHAPTERS = [
   { id: "record-games", title: "Add games with friends", shots: [
     ["play-record","Record a game at the court","Check who played together. You can send one score now or add several before sending."],
     ["play-sent","Stop after one game","Only the 11–8 game is waiting for confirmation. If you play another game in this session, choose Add games."],
-    ["dec20-add-one-open","Check a submitted game","Tap View 1 submitted game. The game shows both pairs, 11–8 and +15.8% point diff while the next game is still blank."],
+    ["dec20-add-one-open","Check a submitted game","Tap 1 submitted game. The game shows both pairs, 11–8 and +15.8% point diff while the next game is still blank."],
     ["play-partners","Add to the same session","For these singles players, game one was already sent. The next entry starts at game two and keeps the original date and venue."],
     ["play-keep","Send two more scores","Check the scores for games two and three. The button names the games you’re about to send."],
-    ["dec20-submitted-games","Reopen all three games","Open View 3 submitted games. Each result has its own colors and point diff. The bottom line combines the three games for a 2–1 record and +10.7% point diff."],
+    ["dec20-submitted-games","Reopen all three games","Open 3 submitted games. Each result has its own colors and point diff. The bottom line combines the three games for a 2–1 record and +10.7% point diff."],
     ["play-four","Continue a rotation","Here four games have been recorded. Alex and Jordan won the fourth 12–10. Check the earlier pairings by scrolling up."],
     ["dec18-280-bottom","Add the next game","Use Add games for more games from this session or open Match chat to reach the other players."],
     ["dec20-capten","Send game ten","The scorecard shows point diff for the last game and for the session. Check the game number before tapping Send game 10."],
@@ -1172,18 +1173,18 @@ const MOTION = new Map([
   ['dec23-badges-season', 'media/badges-row-742de9bdc.mp4'],
   ['dec23-badge-first', 'media/badge-first-742de9bdc.mp4'],
   ['dec23-badge-king', 'media/badge-king-742de9bdc.mp4'],
-  ['dec24-slide-matches', 'media/slide-matches-7777c14c1.mp4'],
-  ['dec24-slide-months', 'media/slide-months-8391ec101.mp4'],
-  ['dec24-slide-weeks', 'media/slide-weeks-7777c14c1.mp4'],
-  ['dec24-slide-rank', 'media/slide-rank-7777c14c1.mp4'],
-  ['dec24-slide-closest', 'media/slide-closest-7777c14c1.mp4'],
-  ['dec24-slide-people', 'media/slide-people-7777c14c1.mp4'],
-  ['dec24-slide-partner', 'media/slide-partner-7777c14c1.mp4'],
-  ['dec24-slide-rival', 'media/slide-rival-7777c14c1.mp4'],
-  ['dec24-slide-club', 'media/slide-club-7777c14c1.mp4'],
-  ['dec24-slide-invited', 'media/slide-invited-7777c14c1.mp4'],
-  ['dec24-slide-badges', 'media/slide-badges-7777c14c1.mp4'],
-  ['dec24-slide-place', 'media/slide-place-7777c14c1.mp4'],
+  ['dec24-slide-matches', 'media/slide-matches-f07f57e98.mp4'],
+  ['dec24-slide-months', 'media/slide-months-f07f57e98.mp4'],
+  ['dec24-slide-weeks', 'media/slide-weeks-f07f57e98.mp4'],
+  ['dec24-slide-rank', 'media/slide-rank-f07f57e98.mp4'],
+  ['dec24-slide-closest', 'media/slide-closest-f07f57e98.mp4'],
+  ['dec24-slide-people', 'media/slide-people-f07f57e98.mp4'],
+  ['dec24-slide-partner', 'media/slide-partner-f07f57e98.mp4'],
+  ['dec24-slide-rival', 'media/slide-rival-f07f57e98.mp4'],
+  ['dec24-slide-club', 'media/slide-club-f07f57e98.mp4'],
+  ['dec24-slide-invited', 'media/slide-invited-f07f57e98.mp4'],
+  ['dec24-slide-badges', 'media/slide-badges-f07f57e98.mp4'],
+  ['dec24-slide-place', 'media/slide-place-f07f57e98.mp4'],
 ]);
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 function addMotion(file, frame) {
@@ -1328,7 +1329,7 @@ CHAPTERS.forEach((c, ci) => {
   }
 });
 document.getElementById('facts').innerHTML =
-  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 24, 2026</span>`;
+  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 25, 2026</span>`;
 const updatesButton = document.createElement('button');
 updatesButton.type = 'button';
 updatesButton.id = 'updates';
