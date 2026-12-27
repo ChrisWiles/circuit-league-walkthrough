@@ -2,6 +2,8 @@
 
 The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 562 screens in 60 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
+Thirteen League Open Play screens are from December 27, 2026 and Circuit app revision `567e27f06d4386f7e68b105db2d473b1206c16f5`. Pending scores and Game history now put each player on their own line, and a finished session has a Share results button.
+
 The match day screen is from December 27, 2026 and Circuit app revision `e74c2211956167d7175d6bbcc5b5c7a92bf7bfe3`, which removed the extra Open match button under the bright card.
 
 Before it, 148 screens are from the night of December 26, 2026 (December 27 UTC) and Circuit app revision `d6e9cda01ebaa971e2e7fff11ce3498495864a6e`. They show the bright card for your next match, players confirming a set match, first names in match plans, scores and chats, the lighter green QR codes, and the League web pages without their extra boxes. Every screen the capture preview can replay was compared with this revision. The screens that still matched keep their earlier pictures.
