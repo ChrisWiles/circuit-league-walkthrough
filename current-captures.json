@@ -158,24 +158,24 @@
    "chapter": "League home",
    "person": "League player",
    "title": "On match day",
-   "file": "img/captures/d6e9cda01/dec23-match-day-0d20a5bb92ff.webp",
+   "file": "img/captures/e74c22119/dec23-match-day-3785237102db.webp",
    "source": "dec23-match-day.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/d6e9cda01/dec23-match-day-0d20a5bb92ff.webp",
-    "thumbnail": "img/captures/d6e9cda01/dec23-match-day-0d20a5bb92ff-516.webp",
-    "thumbnailSha256": "b464159fa77ffd8ace7c67b62fcd756d4b1f38dea4a62b85a2af80d98fabf217",
-    "sourceHead": "d6e9cda01ebaa971e2e7fff11ce3498495864a6e",
+    "file": "img/captures/e74c22119/dec23-match-day-3785237102db.webp",
+    "thumbnail": "img/captures/e74c22119/dec23-match-day-3785237102db-516.webp",
+    "thumbnailSha256": "59eb45590e763eb3b43e84f5da632487b9708ac3eab0bcb09efbc67b071865bf",
+    "sourceHead": "e74c2211956167d7175d6bbcc5b5c7a92bf7bfe3",
     "stage": "On match day",
     "actor": "League player",
-    "capturedAt": "2026-12-27T05:41:01.000Z",
+    "capturedAt": "2026-12-27T13:40:15.000Z",
     "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "0d20a5bb92ffc6de264c0507ba44ada3b4c7b6737486e3027f087ca686c6438c",
-    "sha256": "9337e26e629f4579a94fe19ae1b212eb6ae0b96e2fbfef689e63707c98a4a959",
+    "originalSha256": "3785237102dbca81c69bdac3eab8dbf54d37e252bdc097760d74524bef5675b3",
+    "sha256": "976324a02af8aededc297f78af60d2caff379a0541ff5c4421d064c8bc1b9418",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "9337e26e629f4579a94fe19ae1b212eb6ae0b96e2fbfef689e63707c98a4a959"
+   "sha256": "976324a02af8aededc297f78af60d2caff379a0541ff5c4421d064c8bc1b9418"
   },
   {
    "n": 8,
@@ -13507,8 +13507,8 @@
  "reviewedWebCaptures": 27,
  "chapterCount": 60,
  "refreshSummary": {
-  "targetSourceHead": "d6e9cda01ebaa971e2e7fff11ce3498495864a6e",
-  "acceptedOnTarget": 149,
+  "targetSourceHead": "e74c2211956167d7175d6bbcc5b5c7a92bf7bfe3",
+  "acceptedOnTarget": 1,
   "total": 562,
   "localWorkingChanges": false
  }
