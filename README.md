@@ -2,10 +2,11 @@
 
 [Open the walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) or [watch matchmaking on iPhone](https://chriswiles.github.io/circuit-league-walkthrough/#finding-a-game).
 
-The walkthrough has 610 screens in 64 chapters. Choose **Browse 610 updated screens** for the December 27 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
+The walkthrough has 613 screens in 64 chapters. Choose **Browse 613 updated screens** for the December 27 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
 
 ## New this week
 
+- **Change the next game.** [See how Alex picks another matchup](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec27-choose-game) when Cal needs a minute. The rotation updates and Cal stays checked in. These screens preview the next app update.
 - **Run Open Play on three courts.** [Choose the format](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec27-format-skills) and [start three skill groups](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-skill-groups). The host moves Kai and swaps two players. Only the groups involved wait for each other.
 - **Follow a score across a move.** [Log the last game in B](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-group-scores), then [compare all three groups](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-group-results). Kai plays next in C. The 11–7 win stays in B.
 - **Keep everyone together.** [Round robin](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-round-robin) gives everyone new partners. [Next in line](https://chriswiles.github.io/circuit-league-walkthrough/#rotations-live) gives the next opening to someone waiting. Eight or fewer players always use a round robin.
