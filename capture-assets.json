@@ -8538,5 +8538,47 @@
     "sha256": "00bf4469659dbaf7ea3559a211a56e14483047ee770d31f12b10e950fe78e98b",
     "profile": "ios-dark-default",
     "review": "accepted"
+  },
+  "dec27-choose-game": {
+    "file": "img/captures/1bad71ce6/dec27-choose-game-a32c7399b2b6.webp",
+    "thumbnail": "img/captures/1bad71ce6/dec27-choose-game-a32c7399b2b6-516.webp",
+    "thumbnailSha256": "2feecc7a47c9dd7db67febd608b8030d8bd5c9dd62c62dead1cea148e025a596",
+    "sourceHead": "1bad71ce634b72ac984567f30212a2ccacd42c23",
+    "stage": "When someone needs another minute",
+    "actor": "League player",
+    "capturedAt": "2026-12-27T22:51:58.228Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Fictional players on local Supabase. App source verified identical to the merged revision.",
+    "originalSha256": "a32c7399b2b6c057d329f6b4b90efb29b6a94c94ceb840d79493d55a45682a0b",
+    "sha256": "ac9cc699ea07db9dd0385e304779aa5e7f243a4fb4a5d1126e4d1fce35fa80ca",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec27-play-next": {
+    "file": "img/captures/1bad71ce6/dec27-play-next-c4c528dbba9d.webp",
+    "thumbnail": "img/captures/1bad71ce6/dec27-play-next-c4c528dbba9d-516.webp",
+    "thumbnailSha256": "56f10cb34dc0774578186d6e29742a68a85f3956efec76710061ba7f952f3928",
+    "sourceHead": "1bad71ce634b72ac984567f30212a2ccacd42c23",
+    "stage": "Pick the four who are ready",
+    "actor": "League player",
+    "capturedAt": "2026-12-27T22:51:59.938Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Fictional players on local Supabase. App source verified identical to the merged revision.",
+    "originalSha256": "c4c528dbba9dc735a606765b84d6ebdaa13cd8774850e387752b5c885733dbb4",
+    "sha256": "b16200f1c39caccf8b8a5676da2c6ddd8f9c4e220124020a7540fad08cfadd5b",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+  },
+  "dec27-rotation-updated": {
+    "file": "img/captures/1bad71ce6/dec27-rotation-updated-7ce2dc9967f4.webp",
+    "thumbnail": "img/captures/1bad71ce6/dec27-rotation-updated-7ce2dc9967f4-516.webp",
+    "thumbnailSha256": "6e515f972a1f1320184096eca60768f2d55a888ce491e6ae2f4ed0820dd5f926",
+    "sourceHead": "1bad71ce634b72ac984567f30212a2ccacd42c23",
+    "stage": "Check the new lineup",
+    "actor": "League player",
+    "capturedAt": "2026-12-27T22:52:01.845Z",
+    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Fictional players on local Supabase. App source verified identical to the merged revision.",
+    "originalSha256": "7ce2dc9967f4b4a80eb14809a2878f63f48551464c0c02a4cb0d699804590414",
+    "sha256": "3e28f91af67c2bd4c9f85d7ab49f8628731cd6639d2fe9cd50518249012c19ea",
+    "profile": "ios-dark-default",
+    "review": "accepted"
   }
 }

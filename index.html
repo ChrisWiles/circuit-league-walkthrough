@@ -300,10 +300,11 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261227-ecaf27940-1"></script>
+<script src="capture-assets.js?v=20261227-1bad71ce6-1"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  '1bad71ce634b72ac984567f30212a2ccacd42c23',
   'ecaf27940fe176e03b45f1259c66ba7d8a9e9115',
   '6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3',
   '567e27f06d4386f7e68b105db2d473b1206c16f5',
@@ -504,6 +505,9 @@ const CHAPTERS = [
     ["dec27-rr-next","Step in for game two","Chris joins Alex against Jordan and Ben. The game on court has its own Log a game button. Your games now shows the three games still to come."],
     ["dec27-rr-players","Find the player taking a break","In Players, Cal is sitting out and the other four are in Group 1. After five games, each player will have partnered with all four others."],
     ["dec27-rr-fill","Log a game played out of order","If you played game three early, tap it under Your games. Circuit fills in Chris and Jordan against Alex and Cal. An opponent must confirm the score. The game you skipped is still due."],
+    ["dec27-choose-game","When someone needs another minute","In this preview of a six-player round robin, Cal needs another minute. Alex taps Play a different game under Log a game. Cal stays checked in."],
+    ["dec27-play-next","Pick the four who are ready","Anyone in the current four can tap Play next beside an available matchup, even one they’ll sit out. Alex picks Ella as a partner against Dana and Finn."],
+    ["dec27-rotation-updated","Check the new lineup","Ella is now Alex’s partner. The skipped matchup with Cal is next under Your games. Circuit adjusted the rotation without recording a score. Picked the wrong game? Tap Undo right away."],
     ["dec27-rr-ten","Mix across two courts","The host chose Round robin for ten players. Jamie and Blake sit out while eight play. The next partners depend on which four finish first, so there’s no full game list."],
     ["dec27-rr-join","Rotate in on the first free court","Group 2 finishes first. Jamie joins Chris against Robin and Blake. The original Group 1 game carries on."],
     ["dec27-rr-whole","Change partners across groups","When Group 1 finishes, Riley and Taylor come over from Group 2 to play with Jordan and Alex. Everyone shares one set of standings."]
@@ -1292,6 +1296,7 @@ const relatedLinks = new Map([
   ['dec27-groups-history', ['#shot-dec27-group-send', 'Revisit the 11–7 score']],
   ['dec27-groups-copy', ['#shot-dec27-groups-web', 'See what the link opens']],
   ['dec27-groups-web-games', ['#open-play-scores', 'Review and correct a score']],
+  ['dec27-rotation-updated', ['#shot-dec27-rr-fill', 'Already played? Log the score instead']],
   ['dec27-rr-fill', ['#open-play-scores', 'Check a score with an opponent']],
   ['dec20-night-players', ['#open-play-skill-groups', 'Compare with skill groups']],
   ['dec20-night-stats', ['#open-play-group-results', 'See standings for several groups']],
