@@ -44,9 +44,13 @@
   const normalize = value => value.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const terms = {
     'open-play': 'league night sessions venue sign',
-    'host-open-play': 'league night courts signup',
+    'host-open-play': 'league night courts signup format',
     'check-in': 'league night attendance',
-    'rotations-live': 'league night group court calls',
+    'open-play-skill-groups': 'open play league night host move swap player court skill rotation',
+    'open-play-group-scores': 'open play league night skill groups court report confirm game',
+    'open-play-group-results': 'open play league night skill groups standings scores share link PD point differential',
+    'open-play-round-robin': 'open play league night round robin partners sit out',
+    'rotations-live': 'league night open play group court calls line queue',
     'open-play-scores': 'league night confirmation opponent',
     'open-play-results': 'league night session standings PD point differential',
     'player-history': 'leaderboard record privacy partners opponents repeat games',
