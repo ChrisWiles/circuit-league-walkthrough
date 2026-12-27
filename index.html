@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Circuit League walkthrough</title>
-<meta name="description" content="Follow Circuit League on iPhone and the web. Join or host Open Play, review scores and check the players and results behind each game.">
+<meta name="description" content="Follow Circuit League on iPhone and the web. Set up Open Play skill groups, rotate partners, report scores and compare each court’s results.">
 <link rel="canonical" href="https://chriswiles.github.io/circuit-league-walkthrough/">
 <link rel="icon" sizes="32x32" type="image/png" href="favicon-32x32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -169,6 +169,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
       <a href="#play-now">Play with friends</a>
       <a href="#open-play">Join Open Play</a>
       <a href="#host-open-play">Host Open Play</a>
+      <a href="#open-play-skill-groups">Skill groups</a>
       <a href="#rotation-scores">Enter scores</a>
       <a href="#open-play-scores">Review scores</a>
       <a href="#open-play-results">Session standings</a>
@@ -279,7 +280,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <footer id="about" class="wrap notes">
   <h2>About this tour</h2>
   <p>These examples use fictional players in the iPhone simulator and a mobile browser. The chapters combine separate examples, so names and scores can change. Some screens show a single part of a flow. The iPhone examples use Dark appearance and Default text.</p>
-  <p>Screens marked Updated were taken between December 23 and 25, 2026. The remaining screens and matchmaking video are from December 18–23. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
+  <p>The screens marked Updated are from December 23–27, 2026. The matchmaking video is from December 24. Some changes may reach your app later. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
   <p>Earlier versions · <a href="archive-20261217.html">December 17 gallery</a> · <a href="archive-before-player-journeys.html">December 14 gallery</a> · <a href="archive-20261110-progress.html">November progress gallery</a> · <a href="archive-20261110-draft.html">Earlier draft</a> · <a href="archive-20261110.html">Original gallery</a></p>
 </footer>
 
@@ -299,10 +300,12 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261227-567e27f06-1"></script>
+<script src="capture-assets.js?v=20261227-ecaf27940-1"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  'ecaf27940fe176e03b45f1259c66ba7d8a9e9115',
+  '6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3',
   '567e27f06d4386f7e68b105db2d473b1206c16f5',
   'e74c2211956167d7175d6bbcc5b5c7a92bf7bfe3',
   'd6e9cda01ebaa971e2e7fff11ce3498495864a6e',
@@ -419,21 +422,26 @@ const CHAPTERS = [
     ["dec20-open-play-directory","Find a session or scan a sign","Open League Open Play from League home. Check which sessions are open for check-in now, or search by venue or city for a later date. A DUPR mark shows which sessions use DUPR."],
     ["dec20-web-dates-mobile","Browse dates in a browser","Check the day, court count, level and whether scores go to DUPR before choosing a session."],
     ["dec20-web-date-mobile","Check the club’s signup first","Lakeside requires a separate reservation. Use the club link for a spot, then RSVP on Circuit to let the group know you plan to come."],
+    ["dec27-groups-web-invite","Check the format before you RSVP","Alex has three courts for the weekly session. The invitation says Skill groups with more than 8 players. Sign in to RSVP or open this date in Circuit."],
     ["dec20-nightpreview","Read the plan for Monday","This weekly session has one court. Check the time, the venue signup steps and where the group will meet."],
     ["dec20-night-rsvp","RSVP for this date","Tap RSVP on Circuit to say you’re planning to go. The count shows how many players plan to attend."],
     ["dec20-night-going","Change your plans","Withdraw Circuit RSVP updates the group’s head count. Cancel a separate venue reservation with the venue."],
     ["dec20-nightdupr","When DUPR is required","East Practice Courts sends eligible results to Circuit and DUPR. Link your DUPR account before joining this session."]
   ] },
   { id: "host-open-play", title: "Host League Open Play", shots: [
-    ["dec20-nighthost","Pick a listed venue","In Hosting, choose Host League Open Play. Search by venue or city. Circuit uses the venue’s local time for your dates."],
-    ["dec20-night-host-top","Set the schedule and court count","Choose one date or a weekly session. Enter only the courts set aside for this group, then choose who can start rotations."],
-    ["dec20-host-week","Plan Mondays at Lakeside","Choose Weekly and set the first date to Monday, December 21, from 6 to 8 PM. Then enter how many courts the group has."],
-    ["dec20-host-start-choices","Decide who starts","Let any checked-in player start, reserve the start for the organizer or choose Automatic."],
-    ["dec20-night-host-mid","Choose where scores go","Choose Not DUPR or DUPR before you publish. Neither is picked for you, and you can’t change it later. Then choose whether to list the session publicly and add any separate signup instructions."],
-    ["dec20-host-requirement","Explain the venue’s requirements","Choose whether the venue has a separate signup and whether that signup is optional or required."],
-    ["dec20-host-finished","Publish the schedule","Choose where scores go and add where to meet if players need directions. Then choose Publish session. This example has no separate venue signup."],
-    ["dec20-host-received","Check that it saved","Schedule saved means the session is live. Go back to League Open Play and open Hosting before creating another one."],
-    ["dec20-night-hosting","Find your published session","Hosting lists your schedule. Edit it, end the weekly sessions or open the venue QR code."],
+    ["dec20-nighthost","Pick a listed venue","Choose Host League Open Play under Hosting, then find the venue by name or city. Lakeside has four courts. Arrange access with the venue first."],
+    ["dec20-night-host-top","Set the date and time","Pick One date or Weekly. Times follow the venue’s clock. With one court, Skill groups gives everyone a single round robin."],
+    ["dec20-host-week","Plan Sundays at Lakeside","The host has three courts for the 6–8 PM session, so the court count is three. The first date sets the day of the week."],
+    ["dec20-host-start-choices","Choose who starts rotations","Any checked-in player can start by default. Choose Organizer only to review the turnout first, or Automatic to start as soon as the session is ready at or after the scheduled time."],
+    ["dec27-format-skills","Use skill groups for a larger turnout","New schedules default to Skill groups above eight players. Each group needs a court and at least four eligible players. If Circuit can’t form two groups, everyone plays one round robin."],
+    ["dec27-format-round-robin","Rotate across the whole session","Choose Round robin to give players new partners across the full roster. With eight or fewer, everyone plays this way regardless of your selection."],
+    ["dec27-format-line","Let waiting time decide","Choose Next in line for a larger session if you want the players who have waited longest to go on next."],
+    ["dec20-night-host-mid","Choose where scores go","The host switches back to Skill groups. Choose Not DUPR or DUPR before publishing. Players need a linked account for a DUPR session."],
+    ["dec20-host-requirement","Explain the venue’s requirements","Choose whether a separate signup is optional or required. Lakeside has no separate list for this session."],
+    ["dec20-host-finished","Publish the schedule","Check the format, score reporting and venue signup before publishing. The format is fixed once the schedule is published."],
+    ["dec20-host-received","Check that it published","Open the first session or share its date directly from the confirmation. The weekly schedule starts Sunday at 6 PM."],
+    ["dec27-visit-invite","Check the invitation","Players can see the three courts, the time and the format before they RSVP. The split depends on who checks in at the courts."],
+    ["dec20-night-hosting","Find your published schedule","Hosting shows that the organizer starts rotations and that larger turnouts use skill groups. Open Edit schedule to change the time or court count."],
     ["dec20-night-sign","Print one sign for the venue","Print or share the venue PDF. The same sign opens every upcoming session here. The code shown is an example."],
     ["dec20-nighthostdate","Manage an individual date","Open the date you’re hosting to check its time, rules and signup link."],
     ["dec20-night-host-edit","Replace a signup link for one date","Choose Change link for this date if a club uses a different signup page for one session. Use its public signup link."],
@@ -451,29 +459,80 @@ const CHAPTERS = [
     ["dec20-nighthoststart","When the organizer starts","If the organizer controls the start, stay checked in. Your group will appear here."],
     ["dec20-nightauto","When rotations start automatically","On an automatic date, wait for your group to appear. There’s no start button to press."]
   ] },
-  { id: "rotations-live", title: "Play an Open Play rotation", shots: [
+  { id: "open-play-skill-groups", title: "Set up skill groups", shots: [
+    ["dec27-groups-ready","Start with 15 players on three courts","The host can start without playing. These 15 players form three groups of five. With nine players and two courts, A would have five and B would have four."],
+    ["dec27-groups-start","Confirm who’s ready","Tap Start rotations to use today’s check-ins. A late arrival waits for their group’s next rotation. The current games stay together."],
+    ["dec27-groups-courts","Find Group A, B or C","The five strongest doubles players go to A, the next five to B and the rest to C. Ratings stay private. Each court rotates partners at its own pace."],
+    ["dec27-groups-players","Find a player to move","Open Players and look up a name or number. Only the host can move players. A win or loss never changes anyone’s group."],
+    ["dec27-groups-move-picker","Choose the next group","Tap Kai’s row, then Move or swap player. Each destination lists the available moves and swaps. Scroll past Group A to reach Group C."],
+    ["dec27-groups-move","Schedule Kai’s move from B to C","Review the destination and tap Schedule move. Kai finishes this rotation with B. The move takes effect once both groups finish."],
+    ["dec27-groups-planned","Read both assignments","Kai is sitting out one game in B. Group C next rotation means Kai still plays the rest of this rotation on Court 2."],
+    ["dec27-groups-swap-picker","Keep four players in B","With Kai moving, B has four players left for the next rotation. To move Gabe too, the host picks someone to swap with him."],
+    ["dec27-groups-swap","Review both sides of the swap","Gabe will join A and Ben will take his place in B. Schedule swap keeps their current games intact and leaves earlier scores with the group that played."],
+    ["dec27-groups-retry","If the swap doesn’t save","If Circuit can’t confirm a swap, let the roster refresh. Check both players and try again only if the change is missing."],
+    ["dec27-groups-scheduled","Check the next rotation","Ben’s row shows A now and B next. Gabe’s shows B now and A next. With Kai heading to C, the next groups will have five, four and six players."]
+  ] },
+  { id: "open-play-group-scores", title: "Score a group game", shots: [
+    ["dec27-group-games","Check your four games","Kai sits out the first game. Your games shows the next four partners on Court 2. The note about Group C applies to the next rotation."],
+    ["dec27-group-turn","Play this game on Court 2","Kai’s turn comes up with Gabe. The green card shows Group B and the current opponents, even though Kai is due to move to C."],
+    ["dec27-group-review","Check a score for Group B","In Live stats, Kai checks a score from the other team. Ian and Gabe beat Hayden and Kai 11–5 in B. Confirm only if the players and score are right."],
+    ["dec27-group-confirmed","See the confirmed result","Kai’s first confirmed game now appears in B. Kai needs one more confirmed game here for a place. The upcoming move to C stays on the schedule."],
+    ["dec27-group-compare","Compare the other groups","Scroll through Live stats to see every group. A and C have played five games each. Evan leads A with four wins, and Omar leads C with four."],
+    ["dec27-group-c-stats","Read another court’s standings","Group C has its own places and record for each player. Tap Your turn at the bottom to return to your court."],
+    ["dec27-group-final-pair","Play the last game in B","Kai partners with Jordan against Hayden and Ian. Group B has rotated through the other pairings, so this is Kai’s last game on Court 2."],
+    ["dec27-group-wait","See which courts are waiting","A is swapping Ben for Gabe and C is waiting for Kai. Both groups have finished, so their next games wait for B. Unaffected courts can keep playing."],
+    ["dec27-group-log","Log the game you played","Tap Log a game on Court 2. Check that Kai and Jordan are together and that Hayden and Ian are on the other side."],
+    ["dec27-group-score","Enter the final points","Kai and Jordan won 11–7. Check the points beside both pairs, then tap Send score."],
+    ["dec27-group-send","Send it for review","Use Edit if the teams or points need changing. Otherwise, send the score for an opponent to check."],
+    ["dec27-group-after","Move to C after the last game","Kai’s next game is with Liam in Group C. The 11–7 score below still belongs to Group B while an opponent reviews it."],
+    ["dec27-group-new-teams","Count five, four and six","Scroll down in Session. A has five players, including Gabe. B has four, including Ben. C has six, with Kai and Liam playing while Omar and Pat sit out."]
+  ] },
+  { id: "open-play-group-results", title: "Compare group results", shots: [
+    ["dec27-groups-live-c","Start with your current group","Kai’s five games in C count here. The table shows one win and four losses. Tap Your games to check the results behind your place."],
+    ["dec27-groups-live-b","Look back at Group B","Kai’s four games in B still count in B. The note beside Kai’s name tells everyone where to find them now. Each group has its own minimum number of games for a place."],
+    ["dec27-groups-recap","Read the final standings","The finished session opens with point diff. Kai appears in both B and C. Tap Your games in B to see just the four games Kai played there."],
+    ["dec27-groups-history","Find the 11–7 win","The win with Jordan is still in Group B, along with Kai’s three earlier losses. Only those four games contribute to the point diff shown here."],
+    ["dec27-groups-share","Share the results","Scroll past the last group and tap Share results to share this date. Venue standings opens the wider Lakeside leaderboard."],
+    ["dec27-groups-picture","Preview the picture","Each group has its own first place. Anyone with the link can see who played and every confirmed score, so check who you’re sharing with."],
+    ["dec27-groups-copy","Choose a picture or a link","Scroll to the bottom of the preview. Share image sends a picture of the standings. Copy link gives you the full session, including all the scores."],
+    ["dec27-groups-web","Open the shared link","The link opens in a browser without signing in. This session has 15 players and 31 confirmed games. Evan leads Group A and Jordan leads B."],
+    ["dec27-groups-web-c","Compare two records for one player","Kai has −19.4% point diff in B and −15.9% in C. Each row counts only the games Kai played with that group."],
+    ["dec27-groups-web-games","Check a game on any court","Scroll to Games. The group above each score tells you where it belongs. Game 4 was Ian and Gabe’s 11–5 win over Hayden and Kai in Group B."]
+  ] },
+  { id: "open-play-round-robin", title: "Play a round robin", shots: [
+    ["dec27-rr-five","See who sits out","Eight or fewer players use one round robin. With five players and one court, Chris sits out the first game and plays each of the next four with a different partner."],
+    ["dec27-rr-next","Step in for game two","Chris joins Alex against Jordan and Ben. The game on court has its own Log a game button. Your games now shows the three games still to come."],
+    ["dec27-rr-players","Find the player taking a break","In Players, Cal is sitting out and the other four are in Group 1. After five games, each player will have partnered with all four others."],
+    ["dec27-rr-fill","Log a game played out of order","If you played game three early, tap it under Your games. Circuit fills in Chris and Jordan against Alex and Cal. An opponent must confirm the score. The game you skipped is still due."],
+    ["dec27-rr-ten","Mix across two courts","The host chose Round robin for ten players. Jamie and Blake sit out while eight play. The next partners depend on which four finish first, so there’s no full game list."],
+    ["dec27-rr-join","Rotate in on the first free court","Group 2 finishes first. Jamie joins Chris against Robin and Blake. The original Group 1 game carries on."],
+    ["dec27-rr-whole","Change partners across groups","When Group 1 finishes, Riley and Taylor come over from Group 2 to play with Jordan and Alex. Everyone shares one set of standings."]
+  ] },
+  { id: "rotations-live", title: "Play with Next in line", shots: [
     ["dec20-overviewnight","Get back to your session","Tap Open session under Return to League Open Play to go back to the date at Lakeside."],
-    ["dec20-nightlive","Find the other three players","You’re on with Alex against Ben and Cal. Stay together while you wait for an open court."],
-    ["dec20-night-players","Look up a name or player number","The Players tab shows who’s in a group and who’s waiting. Tap Your turn at the bottom to return to your lineup."],
-    ["dec20-nightwait","Check your place in line","Next up means you’re first in line. A score coming in or more players arriving can free up a place."],
-    ["dec20-night-missing","Find a fourth","Choose Someone’s missing and select the player. Asking for a replacement leaves that player checked in."],
-    ["dec20-nightoffer","Answer an opening","Read the lineup and decide before the time shown. Join group fills the fourth spot. Pass keeps you in line."],
-    ["dec20-night-courts-select","Report a change in available courts","Use Courts available when the group loses a court or gets it back. The change applies to this session only."],
-    ["dec20-nightcourt2","Confirm a court change","Someone has proposed a second court. Confirm the new count only if the court is available for this session."],
-    ["dec20-nightstale","Refresh an old lineup","If Circuit can’t check your group, tap to refresh before starting another game."],
-    ["dec20-night-leave","Leave the rotation","Leaving frees your place. Games you played still count, and you can check in again."],
+    ["dec20-nightlive","Find the other three players","With Next in line, nine players share two courts. Chris and Robin play Riley and Taylor in Group 2. The next opening goes to a waiting player."],
+    ["dec20-night-players","Look up a name or number","Players shows who’s playing and who’s waiting. Tap Your turn at the bottom to return to your lineup."],
+    ["dec20-nightwait","Check your place in line","Jamie is next up. With nine checked in and eight on court, Jamie can join the next four when a game finishes."],
+    ["dec20-night-missing","Find a fourth","Taylor hasn’t come to the court. Chris taps Someone’s missing and chooses Taylor. If Taylor has gone home, use Players to mark them as left."],
+    ["dec27-line-eight","When only eight can play","With Taylor missing, eight players are available. Circuit switches to one round robin. Jamie gets the open spot with Riley, and Your games shows the new rotation."],
+    ["dec20-nightoffer","Answer an opening","With ten checked in and one missing, nine can still play. Jamie gets an offer to join Group 2. Tap Join group before the timer runs out, or Pass to stay in line."],
+    ["dec27-line-filled","Check the new lineup","Jamie takes Taylor’s spot and plays with Riley against Chris and Robin. Blake stays in line for the next opening."],
+    ["dec20-night-courts-select","Report a change in available courts","If the group loses a court, tap Courts available, reduce the number from two to one and choose Report a change. The change applies to this session only."],
+    ["dec20-nightcourt2","Confirm a court change","A second checked-in player has five minutes to confirm. Choose Confirm court count only if there really is just one court left."],
+    ["dec20-nightstale","Refresh an old lineup","If Circuit can’t check the group, the names on screen are from the last update. Tap Refresh at the bottom before starting another game."],
+    ["dec20-night-leave","Leave the rotation","Tap Leave session to free your place. You can still log earlier games or check in again while the session is open."],
     ["dec20-markedhome","If someone marked you as gone","League home shows the change. Tap the notice to return to the session."],
     ["dec20-nightreturn","Restore your place","Choose I’m still here for a mistake, or I left and came back if you returned. A replacement who already accepted keeps the group."]
   ] },
   { id: "open-play-scores", title: "Log and review Open Play scores", shots: [
-    ["dec20-night-log","Enter one game","Check both pairs, then tap the side that won or type the scores. One player reports the game. An opponent can review it while the next group gets ready."],
+    ["dec20-night-log","Enter one game","Jordan and Alex played Ben and Cal in a five-player round robin. One of the four reports the score. Check both pairs before entering the points."],
     ["dec20-night-score","Check the points before sending","Jordan and Alex won 11–8. The three-point difference divided by 19 points gives Jordan +15.8% point diff for this game."],
     ["dec23-confirm-open-play","Check the score once more","Confirm score shows both pairs and the final points. Tap Send score if it’s right, or Edit to go back."],
     ["dec20-night-edit","Correct the lineup first","Use Change players or game time if you swapped partners, played a different group or need to record an earlier game."],
-    ["dec20-nightsent","After you send the score","The 11–8 report stays under Needs confirmation while an opponent reviews it. You can see your next turn separately."],
-    ["dec20-nightreview","Find a score from the other side","The next group can appear before the previous score is settled. Tap Score to check to review the earlier game."],
-    ["dec20-confirm-open-play","Confirm as an opponent","Verify the four players and both scores. Confirm if they’re right. For this game the screen shows when it will count if nobody responds."],
-    ["dec20-confirmed-game","Check the confirmed result","Under Game history, Jordan and Alex have an 11–8 win. The same game counts as a loss for Ben and Cal. The pending request is gone."],
+    ["dec20-nightsent","After you send the score","The 11–8 result stays under Needs confirmation while an opponent reviews it. Jordan’s next partner is Ben, who was on the other side in game one."],
+    ["dec20-nightreview","Find a score from the other side","Ben’s next game is with Jordan, but the previous score still needs attention. Tap Score to check or open Live stats to review it."],
+    ["dec20-confirm-open-play","Confirm as an opponent","Check the four players and the 11–8 score. If both are right, tap Confirm score. This report shows when it will count if nobody responds."],
+    ["dec20-confirmed-game","Check the confirmed result","Under Game history, Alex and Jordan have an 11–8 win. The same game counts as a loss for Ben and Cal. Cal is sitting out game two."],
     ["dec20-night-issue","If the teams are wrong","Choose Wrong players or teams to flag the lineup for Circuit. The game won’t count while it’s disputed."],
     ["dec20-night-manual","When an opponent must confirm","Here the game needs an explicit answer. If no opponent responds by the deadline, the score goes to review."],
     ["dec20-night-flag","Flag an incorrect score","If the points are wrong on a game that requires confirmation, check the message before sending it to Circuit for review."],
@@ -481,12 +540,12 @@ const CHAPTERS = [
     ["dec20-nightleft","Review games after leaving","You can still review pending scores and log a game you played earlier, even after you leave the rotation."]
   ] },
   { id: "open-play-results", title: "Open Play standings and results", shots: [
-    ["dec20-night-stats","Follow the live standings","During play the list starts with win percentage. Only confirmed games count. Here you need two games to place."],
-    ["dec20-night-stats-b","Trace the results","Scroll to Game history for each confirmed lineup. Green marks the winners of that game and red marks the other team."],
-    ["dec20-open-play-recap","Reopen a finished session","Select Recaps in League Open Play and choose the date under Past sessions."],
-    ["dec20-session-standings","Compare everyone at the finish","The finished list opens with point diff first. Ben and Jordan both went 3–1. Ben leads with +15.1% to Jordan’s +14.3%."],
-    ["dec20-night-personal","See your four games","Tap Your games. Jordan scored 40 points and conceded 30 across four games. The 10-point margin divided by 70 points gives +14.3%."],
-    ["dec20-night-top","Check another player’s games","Tap Ben’s row to see his partners and opponents. He scored 42 and conceded 31, so his 11-point margin is 15.1% of the 73 points played."]
+    ["dec20-night-stats","Follow the live standings","Live stats opens with win rate. After four confirmed games, Jordan leads at 3–1 and sits out the last game. Ben still has one to play."],
+    ["dec20-night-stats-b","Trace your results","Ben’s Game history shows the three games he played. Ben and Jamie won the most recent one 11–7. Tap a player’s row in the table to see their games."],
+    ["dec20-open-play-recap","Reopen a finished session","Open Recaps in League Open Play and choose the date under Past sessions. Ben opens the one-court session on December 27."],
+    ["dec20-session-standings","Compare everyone at the finish","The finished list opens with point diff. Ben and Jordan both went 3–1. Ben leads with +15.1% to Jordan’s +14.3%."],
+    ["dec20-night-personal","See your four games","Tap Your games. Ben’s 12–10 win with Alex finished the rotation. Ben scored 42 points and gave up 31. The 11-point margin divided by 73 points gives +15.1%."],
+    ["dec20-night-top","Check another player’s games","Tap Jordan’s row to see all four games. Jordan scored 40 points and gave up 30, so the 10-point margin is +14.3% of the 70 points played."]
   ] },
   { id: "your-times", title: "Your saved week", shots: [
     ["dec17-saved-week","Read a full week","Each green line marks a possible match start. Select Monday to see all four times underneath the chart."],
@@ -1221,6 +1280,21 @@ if (/^#s\d+$/.test(location.hash)) {
 }
 
 const relatedLinks = new Map([
+  ['dec20-host-start-choices', ['#check-in', 'See the three ways to start']],
+  ['dec27-format-skills', ['#open-play-skill-groups', 'See 15 players on three courts']],
+  ['dec27-format-round-robin', ['#open-play-round-robin', 'See the round robin']],
+  ['dec27-format-line', ['#rotations-live', 'See who plays next']],
+  ['dec20-night-begin', ['#open-play-round-robin', 'Follow a five-player rotation']],
+  ['dec20-nighthoststart', ['#open-play-skill-groups', 'See how a host starts three groups']],
+  ['dec27-groups-ready', ['#shot-dec27-format-skills', 'Choose the format when hosting']],
+  ['dec27-groups-scheduled', ['#open-play-group-scores', 'Follow Kai in Group B']],
+  ['dec27-group-new-teams', ['#open-play-group-results', 'See where the scores count']],
+  ['dec27-groups-history', ['#shot-dec27-group-send', 'Revisit the 11–7 score']],
+  ['dec27-groups-copy', ['#shot-dec27-groups-web', 'See what the link opens']],
+  ['dec27-groups-web-games', ['#open-play-scores', 'Review and correct a score']],
+  ['dec27-rr-fill', ['#open-play-scores', 'Check a score with an opponent']],
+  ['dec20-night-players', ['#open-play-skill-groups', 'Compare with skill groups']],
+  ['dec20-night-stats', ['#open-play-group-results', 'See standings for several groups']],
   ['dec20-roster-complete', ['#shot-dec20-score-alert', 'See a score review request']],
   ['dec20-first-visit', ['#open-play', 'Find an Open Play session']],
   ['dec20-group-entry', ['#play-now', 'Join with a match QR code']],
@@ -1332,7 +1406,7 @@ CHAPTERS.forEach((c, ci) => {
   }
 });
 document.getElementById('facts').innerHTML =
-  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 26, 2026</span>`;
+  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 27, 2026</span>`;
 const updatesButton = document.createElement('button');
 updatesButton.type = 'button';
 updatesButton.id = 'updates';
@@ -1347,6 +1421,10 @@ const sections = links.map(link => document.getElementById(link.hash.slice(1)));
 const nav = toc.closest('nav');
 let currentChapter;
 let chapterFrame = 0;
+function centerChapter() {
+  const link = links[currentChapter];
+  if (link) toc.scrollLeft = link.offsetLeft - (toc.clientWidth - link.offsetWidth) / 2;
+}
 function updateChapter() {
   chapterFrame = 0;
   const threshold = nav.offsetHeight + Math.min(120, innerHeight * 0.18);
@@ -1360,7 +1438,7 @@ function updateChapter() {
   const link = links[index];
   if (link) {
     link.setAttribute('aria-current', 'true');
-    toc.scrollLeft = link.offsetLeft - (toc.clientWidth - link.offsetWidth) / 2;
+    centerChapter();
   } else if (next === 0) {
     toc.scrollLeft = 0;
   }
@@ -1371,6 +1449,9 @@ function scheduleChapter() {
 addEventListener('scroll', scheduleChapter, { passive: true });
 addEventListener('resize', scheduleChapter);
 new ResizeObserver(scheduleChapter).observe(host);
+// A direct link can land before the web fonts give the chapter names their final widths.
+document.fonts.addEventListener('loadingdone', centerChapter);
+new ResizeObserver(centerChapter).observe(toc);
 scheduleChapter();
 
 // Viewer
@@ -1827,6 +1908,6 @@ if (location.hash !== '#finding-a-game' && !openHashScreen() && location.hash.le
 }
 
 </script>
-<script src="tour.js?v=20261220"></script>
+<script src="tour.js?v=20261227-6fafd9c59"></script>
 </body>
 </html>

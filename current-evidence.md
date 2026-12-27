@@ -1,32 +1,50 @@
 # How the December 27 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 562 screens in 60 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 610 screens in 64 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. Links to the retired Earlier challenges and Earlier scheduled invitations chapters open the December 17 archive.
 
-Thirteen League Open Play screens are from December 27, 2026 and Circuit app revision `567e27f06d4386f7e68b105db2d473b1206c16f5`. Pending scores and Game history now put each player on their own line, and a finished session has a Share results button.
+## Open Play skill groups, December 27
+
+We captured 73 screens after the Open Play change merged in Circuit app revision `6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3`. We captured 7 more after revision `ecaf27940fe176e03b45f1259c66ba7d8a9e9115` made Players and Live stats both say “Sitting out” during a round robin break. The refresh adds 48 screens and replaces 32 at their existing links. It includes 76 iPhone simulator screens and 4 mobile browser screens. These examples show the merged code. Availability depends on the version installed and the server release.
+
+- [Hosting](index.html#host-open-play) shows the three choices on a weekly schedule. The app saved the Sunday schedule. We opened the [invitation](index.html#shot-dec27-groups-web-invite) in a signed-out browser.
+- For [the noon example](index.html#open-play-skill-groups), 15 fictional players checked in on three courts. Each group started with five players. The host scheduled Kai’s move and a two-player swap. We checked that the active rosters and games stayed the same, including after the host retried the swap. The next rotation had five players in A, four in B and six in C.
+- [Kai’s last game in B](index.html#shot-dec27-group-after) was an 11–7 win. We checked that it stayed in B after the move and that the [final records](index.html#open-play-group-results) counted Kai’s four games in B separately from five in C. The signed-out [results link](index.html#shot-dec27-groups-web) showed three tables and all 31 confirmed games. Players who changed groups can appear in more than one table. There were 15 distinct players.
+- Separate sessions show [five and ten players rotating partners](index.html#open-play-round-robin) and [nine and ten players using Next in line](index.html#rotations-live). When a player was marked missing, eight available players led to a round robin. With nine available, Jamie received and accepted an offer to fill the fourth spot. We checked the stale lineup and its recovery by temporarily interrupting the local connection.
+- In the [five-player results](index.html#open-play-results), we confirmed all five games. Ben and Jordan both finished 3–1. Ben scored 42 points and gave up 31, for +15.1% point diff. Jordan scored 40 and gave up 30 for +14.3%.
+
+Maestro drove the app on an iPhone 17 Pro simulator running iOS 26.4 with Dark appearance and Default text. Other fictional players used the same League actions through the local API. We set up player levels and adjusted session and court proposal times in the local database to reach each example. The web captures use Chromium at 390 CSS pixels. We also checked the invitation and the finished session in Chromium at 320, 360, 768 and 1280 pixels. These examples use fictional games. No score was submitted to DUPR.
+
+## Previous captures
+
+An earlier refresh included 13 League Open Play screens from December 27, 2026 and Circuit app revision `567e27f06d4386f7e68b105db2d473b1206c16f5`. Pending scores and Game history now put each player on their own line, and a finished session has a Share results button.
 
 The match day screen is from December 27, 2026 and Circuit app revision `e74c2211956167d7175d6bbcc5b5c7a92bf7bfe3`, which removed the extra Open match button under the bright card.
 
-Before it, 148 screens are from the night of December 26, 2026 (December 27 UTC) and Circuit app revision `d6e9cda01ebaa971e2e7fff11ce3498495864a6e`. They show the bright card for your next match, players confirming a set match, first names in match plans, scores and chats, the lighter green QR codes, and the League web pages without their extra boxes. Every screen the capture preview can replay was compared with this revision. The screens that still matched keep their earlier pictures.
+An earlier refresh included 148 screens from the night of December 26, 2026 (December 27 UTC) and Circuit app revision `d6e9cda01ebaa971e2e7fff11ce3498495864a6e`. They show the bright card for your next match, players confirming a set match, first names in match plans, scores and chats, the lighter green QR codes, and the League web pages without their extra boxes. Every screen the capture preview can replay was compared with this revision. The screens that still matched keep their earlier pictures.
 
 Another 286 screens are from the night of December 24, 2026. Some have since been replaced. 273 came from Circuit app revision `18c6e1d7dcb4c102741651e527e9c57503ae36e9`. The other 13, the crew screens and Report score, came from `f07f57e985194ce831d5442f6d6b53002b39e03b`. They show the rank card you can swipe, fewer pills and boxes, and falling snow in the season story.
 
-Other League screens were replayed on the same revision and kept their earlier pictures when nothing visible had changed. Website pages and emails, and a few screens that need a real account, were not retaken. The counts and revisions below describe the previous refresh, before those 286 were retaken.
+Other League screens were replayed on the same revision and kept their earlier pictures when nothing visible had changed. Website pages and emails, and a few screens that need a real account, were not retaken. The revision history includes some screenshots since replaced. The table below counts only images in the current chapters.
 
-The 562 screens marked **Updated** are the whole tour. Of the 502 iPhone screens before crews were added, 433 were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
-The two friends-only screens, one team invite, and 24 website pages and emails were captured later that night from revision `1a0ce3f2bf98583ac94a8878e791d081684332c7`. The 13 screens for joining the League, with their new “Join the League” title, are from December 24 and revision `e4eb0b5f07cb62ba4478ad3f13afcd551b6fbb22`. The two other screens with the new court crown are from later that day and revision `dacc5ded3cd5a34985c26e8197fd8b2062974682`. The #1 moment and the two Austin Original screens followed from revision `7777c14c18c558cb2f7d3cbebb63d55f5588224c`, and the season story’s month by month slide from `8391ec1011d38cb438b612f57b81fcb867fb0ee8`. Public League pages show a first name and last initial, so names there are shorter than in the app. The 46 screens that name the season as Winter or Winter 2027, instead of by number, are from the afternoon of December 24 and revision `742de9bdc46ab385e8195af362c32464201b5c2c`. They include leaderboards, player records, badges, recaps and three website pages. The club board with the crown and four season slides (the opening, the season card, its share sheet and the last slide) followed from revision `bbc8dd302a087105b845b38edbbc6b109999e4f8`, which names the season in the slideshow. The matchmaking video was recorded on December 24 from revision `eb92fcefb2f002bc028e3d2fd22da782a052cdb6`. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
+The 610 screens marked **Updated** are the whole tour. Of the 502 iPhone screens before crews were added, 433 were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
+The two friends-only screens, one team invite, and 24 website pages and emails were captured later that night from revision `1a0ce3f2bf98583ac94a8878e791d081684332c7`. The 13 screens for joining the League, with their new “Join the League” title, are from December 24 and revision `e4eb0b5f07cb62ba4478ad3f13afcd551b6fbb22`. The two other screens with the new court crown are from later that day and revision `dacc5ded3cd5a34985c26e8197fd8b2062974682`. The #1 moment and the two Austin Original screens followed from revision `7777c14c18c558cb2f7d3cbebb63d55f5588224c`, and the season story’s month by month slide from `8391ec1011d38cb438b612f57b81fcb867fb0ee8`. Some examples use first names and last initials. The 46 screens that name the season as Winter or Winter 2027, instead of by number, are from the afternoon of December 24 and revision `742de9bdc46ab385e8195af362c32464201b5c2c`. They include leaderboards, player records, badges, recaps and three website pages. The club board with the crown and four season slides (the opening, the season card, its share sheet and the last slide) followed from revision `bbc8dd302a087105b845b38edbbc6b109999e4f8`, which names the season in the slideshow. The matchmaking video was recorded on December 24 from revision `eb92fcefb2f002bc028e3d2fd22da782a052cdb6`. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
-| iPhone app with local navigation | 440 | League routes and controls with simulated account and match data |
-| Individual iPhone views | 60 | Native components in isolation, including hard-to-reach states |
-| Mobile browser | 23 | Web pages in Chromium at 390 CSS pixels with simulated responses |
+| iPhone app with local navigation | 411 | League routes and controls with simulated account and match data |
+| Individual iPhone views | 59 | Native components in isolation, including hard-to-reach states |
+| Open Play in the iPhone app | 76 | Merged app with fictional players and a local Supabase database |
+| Other iPhone screens with a local database | 29 | Earlier examples, including the three crew screens with a temporary database fix described below |
+| Mobile browser with simulated responses | 23 | Pages at 390 CSS pixels with simulated accounts and data |
+| Open Play in a mobile browser | 4 | Signed-out invitation, group standings and games from the local database |
+| Other browser examples | 4 | Local website pages with sample data |
 | Email | 4 | Locally rendered Circuit email templates with fictional details |
 
-The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark appearance and Default text. The simulator ran the merged app code in a local preview with fictional data. The examples combine separate journeys. A change in player, date or venue can indicate a different example. A captured confirmation screen alone does not establish that a change was saved on a server.
+The iPhone examples combine separate journeys. A change in player, date or venue can indicate a different example. The earlier previews include simulated data. A confirmation screen alone does not establish that a change was saved on a server.
 
-## League workflows reviewed for December 13–23
+## League workflows reviewed through December 27
 
 | What changed | Where to see it |
 | --- | --- |
@@ -36,6 +54,7 @@ The iPhone captures use an iPhone 17 Pro simulator running iOS 26.4 with Dark ap
 | Finding a game | Check [active searches on Home](index.html#shot-dec20-main-home) or [add another search](index.html#shot-dec20-add-search). |
 | Team doubles | Compare [each partner’s start times](index.html#teams) and [answer separate requests from one link](index.html#shot-dec20-partner-requests). The [invited player](index.html#team-link) can finish setup first. |
 | Open Play before arrival | [Choose a date](index.html#open-play) and check the venue’s signup requirements. [Hosting](index.html#host-open-play) covers score reporting, start options, publishing, a reusable sign and a link change for one date. |
+| Skill groups | [Move or swap players](index.html#open-play-skill-groups), [score within a group](index.html#open-play-group-scores) and [share the results](index.html#open-play-group-results). |
 | At the courts | [Check in](index.html#check-in), [fill a missing spot or rejoin](index.html#rotations-live), [report and review a game](index.html#open-play-scores) and [compare final PD and records](index.html#open-play-results). |
 | Match check-ins | Review [optional sharing](index.html#shot-dec20-share-time) and compare the roster [before](index.html#shot-dec20-roster) and [after](index.html#shot-dec20-roster-complete) the fourth check-in. Check-in times appear on the match screen without arrival alerts. |
 | Score requests | [App launch](index.html#notifications) shows permission states simulated on the phone. [Confirm your scores](index.html#shot-dec20-score-alert) is an inbox example. [Review on the other side](index.html#scores) shows a report and the restriction on using the submitting phone. |
