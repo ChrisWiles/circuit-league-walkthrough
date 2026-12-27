@@ -299,10 +299,11 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261225-f07f57e98-1"></script>
+<script src="capture-assets.js?v=20261227-d6e9cda01-1"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  'd6e9cda01ebaa971e2e7fff11ce3498495864a6e',
   'f07f57e985194ce831d5442f6d6b53002b39e03b',
   '18c6e1d7dcb4c102741651e527e9c57503ae36e9',
   'd1f10c8d2ca481b4addd1f0200d4dc8040323ae7',
@@ -365,11 +366,11 @@ const CHAPTERS = [
     ["dec20-add-search","Add another format","Open Matchmaking to see every format. Singles and rotating doubles are both on here, so tap the plus next to Team doubles to invite a partner."],
     ["dec15-one-search","Keep just one search on","Turn off singles to keep looking for rotating doubles. Matches you already booked stay on your calendar."],
     ["dec15-finding","When few players are nearby","Circuit keeps looking after you close the app. Under Play sooner, host Open Play at your courts or start a match with friends."],
-    ["dec15-home-active","An offer and a booked match","Answer today’s offer before the deadline in Needs you. Tomorrow’s confirmed match has its own place under Next match."],
-    ["dec23-match-day","On match day","Today’s match moves to the top of League home with its time and court. Tap Open match for the plan, chat and check-in."],
+    ["dec15-home-active","An offer and a booked match","Answer today’s offer before the deadline in Needs you. Tomorrow’s match is the bright card under Next match. Alex has confirmed and Jordan hasn’t yet."],
+    ["dec23-match-day","On match day","Today’s match is the bright card at the top of League home, with its time and court. Tap it, or Open match, for the plan, chat and check-in."],
     ["dec23-match-day-offer","An offer on match day","A new offer sits above today’s match because it has a deadline. Answer by Friday at 2 PM for Sunday’s game."],
-    ["dec15-off-league","Choose how to play","Tap Add times to finish setting up matchmaking for a future game. To play sooner, tap Play."],
-    ["dec16-rotation-home","When you’ve matched this week","The Find a game panel says when Circuit will look again. Open Matchmaking if you want to check your searches."],
+    ["dec15-off-league","Choose how to play","With matchmaking off, League home opens with your last result and your place at the court. Tap Play to start another game."],
+    ["dec16-rotation-home","When you’ve matched this week","After a match this week, Find a game asks for next week’s start times. Tap Add times, or Matchmaking to check your searches."],
     ["dec18-zero-active","When no venue is saved","Choose a court where you can play before turning on matchmaking. You can still play with friends at the court."],
     ["dec11-first-waiting","Find your QR and settings","Open the three dots next to the bell for My QR code, League settings or Rules and help."],
     ["dec20-main-home","Find both searches on Home","The Home tab shows the active formats, court and start times. Tap Manage searches here or on the League tab."],
@@ -553,7 +554,7 @@ const CHAPTERS = [
     ["dec15-share-final","Choose a link or a result image","The link reflects later corrections. Before sharing an image, check the name, venue and city it will show."]
   ] },
   { id: "live-standings", title: "Club and Friends standings", shots: [
-    ["dec15-venue","Start at a club","Swipe the rank card to see your place and game record at each of your courts. Leaderboards opens the full board."],
+    ["dec15-venue","Start at a club","Swipe the rank card to see your place and game record at each of your courts. It sits below your matches. Leaderboards opens the full board."],
     ["dec15-season-games","See what one rotation counts for","Three games count as one match. This 2–1 game record has a positive point differential of 10.7%."],
     ["dec18-75-route-math","Work out the percentage","Subtract 25 points conceded from 31 scored. Divide the six-point difference by all 56 points to get +10.7%."],
     ["dec15-friends","Compare games with friends","Open Leaderboards and choose Friends. See each player’s point diff, then your wins and losses against them and with them as partners. Tap People you follow to change the format or category."],
@@ -566,9 +567,9 @@ const CHAPTERS = [
   { id: "first-match", title: "Your first singles match", shots: [
     ["dec11-first-alerts","Choose alerts","Offers and cancellations can reach you by email if notifications stay off. The one-hour match reminder needs push notifications."],
     ["dec11-first-match","Find a booked match","Tomorrow’s singles match with Alex appears under Next match. Tap it for the venue and match plan."],
-    ["dec11-first-plan","Arrange court access","Check the venue address and any booking requirements. Circuit matches players, and you arrange access to the court."],
+    ["dec11-first-plan","Confirm you’ll be there","Tap Confirm and add to calendar so Alex knows you’ll be there. Alex has already confirmed. The match is on either way."],
     ["dec11-first-chat","Agree who will book","Start with a suggested message in Match chat. Check the details with the other player before reserving."],
-    ["dec11-first-report","Check the reporting deadline","For this match with Ben, Needs you shows the Sunday deadline in Hawaii–Aleutian Standard Time. Report score opens the scorecard."],
+    ["dec11-first-report","Check the reporting deadline","For this match with Ben, Needs you shows the Sunday deadline and its time zone. Report score opens the scorecard."],
     ["dec11-first-sent","After you send a score","Jordan reported 11–8, 9–11 and 11–6 against Alex. The match plan shows when these games will count."],
     ["dec15-celebration","Review the other player’s report","If Alex reported the games, check all three columns before tapping Confirm 3 games. Choose Something’s wrong if any score is off."],
     ["dec11-first-win","See a final win","Jordan won games one and three. Alex won game two. Under Match totals, compare each player’s games and point diff above the scores."]
@@ -1329,7 +1330,7 @@ CHAPTERS.forEach((c, ci) => {
   }
 });
 document.getElementById('facts').innerHTML =
-  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 25, 2026</span>`;
+  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 26, 2026</span>`;
 const updatesButton = document.createElement('button');
 updatesButton.type = 'button';
 updatesButton.id = 'updates';

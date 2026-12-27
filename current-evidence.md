@@ -1,8 +1,10 @@
-# How the December 25 walkthrough was captured
+# How the December 27 walkthrough was captured
 
 The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 562 screens in 60 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. The Earlier challenges and Earlier scheduled invitations chapters are no longer in the tour; their links open the December 17 archive.
 
-The newest 286 screens are from the night of December 24, 2026. 273 came from Circuit app revision `18c6e1d7dcb4c102741651e527e9c57503ae36e9`. The other 13, the crew screens and Report score, came from `f07f57e985194ce831d5442f6d6b53002b39e03b`. They show the rank card you can swipe, fewer pills and boxes, and falling snow in the season story.
+The newest 53 screens are from the night of December 26, 2026 (December 27 UTC) and Circuit app revision `d6e9cda01ebaa971e2e7fff11ce3498495864a6e`. They show the bright card for your next match, players confirming a set match, first names in match plans and scores, and the lighter green QR codes. More screens from the same revision follow in batches.
+
+Another 286 screens are from the night of December 24, 2026. Some have since been replaced. 273 came from Circuit app revision `18c6e1d7dcb4c102741651e527e9c57503ae36e9`. The other 13, the crew screens and Report score, came from `f07f57e985194ce831d5442f6d6b53002b39e03b`. They show the rank card you can swipe, fewer pills and boxes, and falling snow in the season story.
 
 Other League screens were replayed on the same revision and kept their earlier pictures when nothing visible had changed. Website pages and emails, and a few screens that need a real account, were not retaken. The counts and revisions below describe the previous refresh, before those 286 were retaken.
 
