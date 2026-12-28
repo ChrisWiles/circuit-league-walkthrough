@@ -1,3 +1,9 @@
+import { leagueBadgeLayers, leagueBadgeTone } from "./illustrations/league-badge";
+import { celebrate } from "./illustrations/badge-backdrop";
+import { LEAGUE_PERFORMANCE_KIND, LEAGUE_PERFORMANCE_TIERS } from "./league/badge-kinds";
+import { leagueBadgeDescription, leagueBadgeLabel, leaguePerformanceLevel, leaguePerformanceRule } from "./league/badges";
+import { LEAGUE_BADGE_MOTION } from "../../../apps/mobile/src/components/league/boards/leagueBadgeMotion";
+import { LEAGUE_BADGE_BACKDROP } from "../../../apps/mobile/src/components/league/boards/leagueBadgeBackdrop";
 import { leagueHighlightMedal } from "./illustrations/league-highlight-medal";
 import { leagueSessionMedal } from "./illustrations/session-medal";
 import { tournamentBadgeLayers, tournamentBadgeTone } from "./illustrations/tournament-badge";
@@ -16,7 +22,39 @@ export function extend(groups) {
   });
   const league = groups.find((g) => g.id === "league").sections;
   const events = groups.find((g) => g.id === "tournaments").sections;
+  const medalFor = (kind, tier) => ({
+    tone: leagueBadgeTone(kind, tier),
+    layers: (colors) => leagueBadgeLayers({ kind, tier, ...colors }),
+    motion: LEAGUE_BADGE_MOTION[kind],
+    backdrop: celebrate(kind, tier, LEAGUE_BADGE_BACKDROP[kind]),
+  });
+  const odds = {
+    underdog: "Win a game your side had a 30% chance or less of winning.",
+    giant_slayer: "Win a game your side had a 15% chance or less of winning.",
+    against_all_odds: "Win a game your side had a 5% chance or less of winning.",
+  };
+  const performance = LEAGUE_PERFORMANCE_KIND.map((kind) => {
+    const name = leagueBadgeLabel({ kind });
+    const rule = odds[kind] ?? leaguePerformanceRule(kind);
+    return {
+      name,
+      rule,
+      badges: LEAGUE_PERFORMANCE_TIERS.map((tier) => {
+        const short = leaguePerformanceLevel(tier);
+        return {
+          id: "league-" + kind.replaceAll("_", "-") + "-" + short.toLowerCase(),
+          title: name + " · " + short,
+          short,
+          text: rule + (tier === 1 ? " Earn Bronze the first time." : " Earn " + short + " at " + tier + "."),
+          medal: medalFor(kind, tier),
+        };
+      }),
+    };
+  });
+  const milestones = ["top_ten", "podium"];
   const recaps = [
+    ["moving_up", "Moving up", "Move up in the standings with your latest win."],
+    ["close_finish", "Close finish", "Win by two points. A close game can lead the recap when no other highlight stands out."],
     [
       "right_four",
       "The Right Four",
@@ -39,9 +77,23 @@ export function extend(groups) {
   ];
   league.unshift(
     {
+      id: "performance",
+      title: "League performance badges",
+      note: "Collect Bronze at 1, Silver at 5, Gold at 15 and Diamond at 50. Upsets use the pregame forecast for established players. A long shot can earn several badges in one game.",
+      families: performance,
+    },
+    {
+      id: "leaderboard-milestones",
+      title: "Leaderboard milestones",
+      note: "These firsts use weekly League standings with at least 10 ranked competitors.",
+      families: milestones.map((kind) =>
+        single("league-" + kind, leagueBadgeLabel({ kind }), leagueBadgeDescription({ kind }, 1), medalFor(kind)),
+      ),
+    },
+    {
       id: "open-play",
       title: "Open Play highlights",
-      note: "Tap a medal in a finished session to see the games behind it. You can earn these again at your next session.",
+      note: "Tap a highlight in live standings or the recap to see the games behind it. These moments can happen again in your next session.",
       families: recaps.map(([kind, name, rule]) => {
         const medal =
           kind === "right_four" ? leagueHighlightMedal(kind) : leagueSessionMedal({ kind });
@@ -97,4 +149,8 @@ export function extend(groups) {
     note: "This badge belongs to the person who created Circuit.",
     families: [tournament("creator")],
   });
+  return {
+    league: performance.length + milestones.length + 1, // Double Crown
+    session: recaps.length,
+  };
 }

@@ -2,10 +2,12 @@
 
 [Open the walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) or [watch matchmaking on iPhone](https://chriswiles.github.io/circuit-league-walkthrough/#finding-a-game).
 
-The walkthrough has 615 screens in 64 chapters. Choose **Browse 615 updated screens** for the December 27 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
+The walkthrough has 627 screens in 65 chapters. Choose **Browse 627 updated screens** for the December 28 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
 
 ## New this week
 
+- **See what changed in your crew.** [Compare one badge with two](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-crew-board-tip) and [react to a climb or an upset](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec28-crew-highlights) in Highlights. Chat stays separate.
+- **Follow an Open Play upset.** [See the live standings](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-highlights), open the winning game and [check the shared recap](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec28-open-play-public-recap). The [badge gallery](https://chriswiles.github.io/circuit-league-walkthrough/badges/#performance) explains how to earn each level.
 - **Change the next game.** [See how Alex picks another matchup](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec27-choose-game) when Cal needs a minute. The rotation updates and Cal stays checked in.
 - **Reopen a session from history.** [Find all four games in one entry](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec27-my-session) and tap **Open session** for the standings.
 - **Run Open Play on three courts.** [Choose the format](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec27-format-skills) and [start three skill groups](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-skill-groups). The host moves Kai and swaps two players. Only the groups involved wait for each other.
@@ -65,4 +67,4 @@ Check the preview on a phone and desktop, including search, video, season exampl
 
 ## Badge gallery
 
-The gallery keeps the original badge links and viewer. The new medals use artwork from Circuit commit `2b7095db75`. From the walkthrough root, run `node badges/build.mjs /path/to/Pickleball-Tournaments` with the app dependencies installed to rebuild `badges/catalog.min.js` from `badges/catalog.js`. Run `node verify.mjs` and open the gallery to check animations, stills and badge links.
+The gallery keeps the original badge links and viewer. The League performance levels, leaderboard milestones and Open Play highlights use the artwork in Circuit commit `1d585574dd`. From the walkthrough root, run `node badges/build.mjs /path/to/Pickleball-Tournaments` with the app dependencies installed to rebuild `badges/catalog.min.js` from `badges/catalog.js`. Run `node verify.mjs` and open the gallery to check animations, stills and badge links.
