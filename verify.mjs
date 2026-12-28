@@ -224,3 +224,16 @@ assert.equal(examples.league.versions[0].monthly[6], examples.league.versions[0]
 console.log('Verified six fictional Year in Review examples at both dates.');
 console.log(count, 'screens and previews in', sections.size, 'chapters,', updated, 'updated,', current, 'on', source.slice(0, 9));
 console.log(previous.count, 'previous screens verified,', aliases.size, 'updated links and', retired.size, 'archive links');
+
+const catalog = {};
+runInNewContext(text('badges/catalog.min.js'), catalog);
+const groups = [{ id: 'league', sections: [] }, { id: 'tournaments', sections: [{ id: 'hosting', families: [] }] }];
+catalog.CircuitCatalog.extend(groups);
+const additions = groups.flatMap(group => group.sections.flatMap(section => section.families.flatMap(f => f.badges)));
+assert.equal(new Set(additions.map(b => b.id)).size, 17);
+for (const { id, title, text: rule, medal } of additions) {
+  assert.ok(title && rule && medal.layers({ id, accent: '#ffffff', face: '#111111' }).length, id);
+  if (!id.startsWith('session-') || id === 'session-right-four') assert.ok(medal.motion && medal.backdrop, id);
+}
+assert.ok(text('badges/badges.js').includes('CircuitCatalog.extend('));
+assert.ok(text('badges/index.html').includes('src="catalog.min.js"'));
