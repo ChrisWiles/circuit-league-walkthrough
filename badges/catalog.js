@@ -130,6 +130,21 @@ export function extend(groups) {
     });
   };
   events.unshift({
+    id: "same-day",
+    title: "In one day",
+    note: "Reach three to earn both badges in a pair. Each tournament uses its local date. After a division finishes, credit goes to each day you played and medals count on your last match day. Two golds and a silver in three divisions across two tournaments earn six of these badges.",
+    families: [
+      "double_duty",
+      "triple_threat",
+      "tournament_hopper",
+      "tournament_tour",
+      "double_hardware",
+      "heavy_metal",
+      "double_gold",
+      "golden_hat_trick",
+    ].map(tournament),
+  });
+  events.unshift({
     id: "match-stories",
     title: "Matches and draws",
     note: "These six achievements come from completed tournament results.",
@@ -152,5 +167,7 @@ export function extend(groups) {
   return {
     league: performance.length + milestones.length + 1, // Double Crown
     session: recaps.length,
+    tournament: events.filter(s => ['same-day', 'match-stories'].includes(s.id))
+      .reduce((total, s) => total + s.families.length, 1), // plus On the Call
   };
 }
