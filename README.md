@@ -17,7 +17,7 @@ The walkthrough has 615 screens in 64 chapters. Choose **Browse 615 updated scre
 - **See the Club Regular.** [Each venue’s board](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-club-regular) shows who plays there most.
 - **Follow your rivals.** [Open a rivalry](https://chriswiles.github.io/circuit-league-walkthrough/#rivals) to see your record, point difference and every game with or against one player.
 - **Win a court crown.** [Watch it land](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec23-crown) after you [beat the player who holds it](https://chriswiles.github.io/circuit-league-walkthrough/#crowns), then play at that venue often enough to keep it.
-- **See every badge.** [Tap any of them](https://chriswiles.github.io/circuit-league-walkthrough/badges/) to watch it play and see how it’s earned.
+- **See every badge.** [Explore the badge gallery](https://chriswiles.github.io/circuit-league-walkthrough/badges/) to see Open Play highlights, crew medals, court crowns and tournament achievements.
 - **Show your badges.** [Choose up to three](https://chriswiles.github.io/circuit-league-walkthrough/#badges) to appear by your name, and tap anyone’s badge to see how it was earned.
 - **Check a score before it goes.** [Confirm score](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec23-confirm-open-play) shows the teams and points once more.
 - **Check your place from League home.** The [rank card](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec18-open-the-season-summary) shows your place and game record, with links to Leaderboards, Friends and Your season.
@@ -61,3 +61,8 @@ The importer checks the original PNG hashes and creates full-size WebP images an
 Keep the app revisions used in the latest refresh in `REFRESH_SOURCES`, newest first, and set `REFRESH_FROM` in `verify.mjs` to its first day (UTC). The Updated filter includes all of them. The manifest also counts screens captured from the newest revision separately.
 
 Check the preview on a phone and desktop, including search, video, season examples, named screen links and older bookmarks. A named link uses `#shot-<id>`. Older numbered links open the original gallery. GitHub Pages serves the root of `main`. Confirm the Pages build and check the public URL after merging.
+
+
+## Badge gallery
+
+The gallery keeps the original badge links and viewer. The new medals use artwork from Circuit commit `2b7095db75`. From the walkthrough root, run `node badges/build.mjs /path/to/Pickleball-Tournaments` with the app dependencies installed to rebuild `badges/catalog.min.js` from `badges/catalog.js`. Run `node verify.mjs` and open the gallery to check animations, stills and badge links.

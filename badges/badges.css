@@ -44,3 +44,7 @@
   .singles .badge { padding: 14px 8px 16px; justify-content: flex-start; }
 }
 @media (min-width: 721px) { .tiles.ten { grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: 620px; } }
+
+#stage > svg { display:block; width: 128px; margin: 28px auto; }
+#again[hidden] { display:none; }
+.lede a { color:inherit; text-underline-offset:3px; }
