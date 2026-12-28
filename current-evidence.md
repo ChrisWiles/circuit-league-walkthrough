@@ -2,6 +2,10 @@
 
 The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 615 screens in 64 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. Links to the retired Earlier challenges and Earlier scheduled invitations chapters open the December 17 archive.
 
+## Season badge at 30 games, December 28
+
+Eight screens in Your season, the badge sheet and the recaps are from December 28, 2026 and Circuit app revision `fb479f903a1a2e8683c992f2b54d34c24a3d7665`. Season complete now takes 30 confirmed games. The weekly recap's sample player has 30 games in 10 matches.
+
 ## Choosing a game and returning to a session, December 27
 
 The [three screens starting with Cal’s break](index.html#shot-dec27-choose-game) show a six-player session at Lakeside Courts. The [history example](index.html#shot-dec27-my-session) uses a separate four-player session. Alex won two of four games. Maestro checked the picker, expanded the games in My matches, opened standings from a player’s League stats and checked the public recap while signed out.
