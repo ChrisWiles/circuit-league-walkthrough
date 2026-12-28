@@ -228,12 +228,23 @@ console.log(previous.count, 'previous screens verified,', aliases.size, 'updated
 const catalog = {};
 runInNewContext(text('badges/catalog.min.js'), catalog);
 const groups = [{ id: 'league', sections: [] }, { id: 'tournaments', sections: [{ id: 'hosting', families: [] }] }];
-catalog.CircuitCatalog.extend(groups);
+const catalogCounts = catalog.CircuitCatalog.extend(groups);
+assert.equal(catalogCounts.league, 10);
+assert.equal(catalogCounts.session, 9);
 const additions = groups.flatMap(group => group.sections.flatMap(section => section.families.flatMap(f => f.badges)));
-assert.equal(new Set(additions.map(b => b.id)).size, 17);
+assert.equal(additions.length, 49);
+assert.equal(new Set(additions.map(b => b.id)).size, additions.length);
+const performance = groups[0].sections.find(s => s.id === 'performance');
+assert.equal(performance.families.length, 7);
+for (const family of performance.families) {
+  assert.deepEqual(Array.from(family.badges, b => b.short), ['Bronze', 'Silver', 'Gold', 'Diamond']);
+}
+for (const name of ['session-moving-up', 'session-close-finish', 'league-giant-slayer-bronze', 'league-top-ten', 'league-podium']) {
+  assert.ok(additions.some(b => b.id === name), name);
+}
 for (const { id, title, text: rule, medal } of additions) {
   assert.ok(title && rule && medal.layers({ id, accent: '#ffffff', face: '#111111' }).length, id);
   if (!id.startsWith('session-') || id === 'session-right-four') assert.ok(medal.motion && medal.backdrop, id);
 }
 assert.ok(text('badges/badges.js').includes('CircuitCatalog.extend('));
-assert.ok(text('badges/index.html').includes('src="catalog.min.js"'));
+assert.ok(text('badges/index.html').includes('src="catalog.min.js?v=20261228-1d585574d"'));

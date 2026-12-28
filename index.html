@@ -172,7 +172,9 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
       <a href="#open-play-skill-groups">Skill groups</a>
       <a href="#rotation-scores">Enter scores</a>
       <a href="#open-play-scores">Review scores</a>
+      <a href="#open-play-highlights">Open Play highlights</a>
       <a href="#open-play-results">Session standings</a>
+      <a href="#shot-dec28-crew-highlights">Crew highlights</a>
       <a href="#notifications">Score alerts</a>
       <a href="#leaderboards">Leaderboards</a>
       <a href="badges/">Explore all badges</a>
@@ -301,10 +303,11 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261228-fb479f903-1"></script>
+<script src="capture-assets.js?v=20261228-1d585574d-1"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  '1d585574ddf638f20e1fd6cd5e1cddb04ab04f39',
   'fb479f903a1a2e8683c992f2b54d34c24a3d7665',
   '99f6696983d058e820f74c0632c88e780b9a3069',
   'ecaf27940fe176e03b45f1259c66ba7d8a9e9115',
@@ -319,7 +322,6 @@ const REFRESH_SOURCES = [
   '742de9bdc46ab385e8195af362c32464201b5c2c',
   '9645e0b84abe36cf42bf5d9f883adb26b0dee22a',
   'b46814bff70b47e2ce8a4fb98e99f8ff2674b748',
-  'e4d10e67325ce0936e57b32b1d3deb7dabcdb26c',
   '8d05cd69757e4c52afaa493e54d15da441bdc238',
   '8391ec1011d38cb438b612f57b81fcb867fb0ee8',
   '7777c14c18c558cb2f7d3cbebb63d55f5588224c',
@@ -544,6 +546,15 @@ const CHAPTERS = [
     ["dec20-night-flag","Flag an incorrect score","If the points are wrong on a game that requires confirmation, check the message before sending it to Circuit for review."],
     ["dec20-night-correct","Review a proposed correction","Open the proposed score to compare it with the original. Check the response deadline before deciding."],
     ["dec20-nightleft","Review games after leaving","You can still review pending scores and log a game you played earlier, even after you leave the rotation."]
+  ] },
+  { id: "open-play-highlights", title: "Open Play highlights and badges", shots: [
+    ["dec28-open-play-live","Find the biggest upset","In Live stats, Jordan and Casey’s 11–7 win leads Session highlights. Tap See all to browse the four highlights, or tap the badge beside a player in the standings."],
+    ["dec28-open-play-badges","Open the game behind a badge","Tap the 2 beside Jordan’s name. Game 5 earned two badges. Giant Slayer shows the teams, the score and Jordan’s new Bronze level."],
+    ["dec28-open-play-underdog","Switch to Underdog","Choose Underdog to see why the same win earned another badge. The game counts once in the standings."],
+    ["dec28-open-play-public-live","Follow the live results link","Viewers see first names and last initials. Taylor leads by point differential. The badges show which players had a standout game."],
+    ["dec28-open-play-public-badges","See an upset from the shared link","Open Jordan S.’s badge to see the 11–7 win with Casey J. The result link shows the game and the two badges earned in this session."],
+    ["dec28-open-play-recap","Revisit the finished session","Jordan finished third by point differential. Tap Your games for Jordan’s five games, or open the biggest upset above the standings."],
+    ["dec28-open-play-public-recap","Keep the same results link","After play ends, the live link opens the recap. The final standings, game bars and earned badges are still there."],
   ] },
   { id: "open-play-results", title: "Open Play standings and results", shots: [
     ["dec20-night-stats","Follow the live standings","Live stats opens with win rate. After four confirmed games, Jordan leads at 3–1 and sits out the last game. Ben still has one to play."],
@@ -942,19 +953,24 @@ const CHAPTERS = [
   { id: "crews", title: "Your crew", shots: [
     ["dec24-crews-friends","Find your crews","Your crews sit at the top of Friends and following, with your place and the next crew night."],
     ["dec24-crews-list","Two crews","Each crew shows its size and your place. Start a crew is at the bottom."],
-    ["dec24-crew-start","Start a crew","Name it, then send the link to the people you play with. A crew takes 3 to 128 people."],
-    ["dec24-crew-first-steps","A new crew","Share the link, set a crew night or play now to get the first game in."],
+    ["dec24-crew-start","Start a crew","Give the group a name and send the invite link. Up to 128 people can join."],
+    ["dec24-crew-first-steps","Get the first game in","Share the link, set a weekly crew night or play with the people who are here. A member can bring a new League badge into the crew before the first game."],
     ["dec24-crew-link-signed-out","Invite for a new player","Someone new to the League joins it first and comes back here after setup."],
     ["dec24-crew-link-outside","Join from the link","The page says what the crew can see before you join."],
     ["dec24-crew-link-member","Already in the crew","Opening the link again takes you to the crew."],
     ["dec24-crew-web-inv-m","Invite on a phone","Without the app, the link opens this page with the App Store button."],
     ["dec24-crew-web-inv-d","Invite on a computer","On a computer, scan the code with your phone."],
-    ["dec24-crew-home-card","Your crew on League home","The card shows your place, the last chat message and the newest badge in the crew. The number counts new messages."],
+    ["dec24-crew-home-card","Your crew on League home","You’re sixth in Tuesday Night Crew. Tap Highlights to catch up on six new moments, including your first Giant Slayer badge."],
     ["dec24-crew-chat","Chat with your crew","The next crew night stays at the top. Press and hold a message to reply, react or report it."],
-    ["dec24-crew-board-tip","The crew board","Only the crew sees it. Open the chat from the top. Each bar is a game, and a tip explains the board the first time."],
-    ["dec24-crew-stats","Crew stats","Each square is your place after a week. A gold outline marks who won a finished week."],
-    ["dec24-crew-joined","Just joined","The crew chat and the next crew night are at the top. One tap says you’re in."],
-    ["dec24-crew-badges","Crew badges","See this week’s new badges and everyone’s badges."],
+    ["dec24-crew-board-tip","Read the crew board","All four players in a doubles game must belong to the crew. In singles, both players must belong. Green bars are wins and red bars are losses. Hold a bar to see the score."],
+    ["dec28-crew-one","One badge this week","Avery’s shield is the Underdog badge. A single badge appears beside the player’s name on its own. Tap it to see what Avery earned this week."],
+    ["dec28-crew-two","Two badges from one win","The 2 next to Casey’s name counts both badges earned this week. Tap the badge to see Giant Slayer and Underdog together."],
+    ["dec28-giant-slayer","See the next level","Casey earned Bronze by beating a heavy favorite. The fifth qualifying win earns Silver, the fifteenth earns Gold and the fiftieth earns Diamond."],
+    ["dec28-crew-highlights","Catch up in Highlights","Riley moved from fourth to third. Avery earned Underdog. Crew members can react to a climb or a new badge here without posting to Chat."],
+    ["dec28-crew-activity","React to an upset","Open a highlight to see the week, the badges earned together and what it takes to level up. Tap a reaction to cheer someone on."],
+    ["dec24-crew-stats","Compare weeks in Stats","Taylor leads this week. Casey won the previous week, marked with a gold outline. The numbers show where each player stood that week."],
+    ["dec24-crew-joined","Join the next crew night","Tomorrow’s game starts at 6 PM at Cedar Park Courts. Tap I’m in to let the crew know you’re coming."],
+    ["dec24-crew-badges","See the full collection","New this week shows who earned each badge. Under Everyone’s badges, tap a player’s badge to see their collection across weeks."],
     ["dec24-recap-crew-line","Your crew in the weekly recap","The recap adds your crew place, who won the week and who had the biggest jump."],
     ["dec24-season-crew-slide","Your crew in the season story","See who leads the season and where you stand."],
     ["dec24-boards-picker","Open a crew from Leaderboards","Your crews are listed above your boards."]
@@ -1288,6 +1304,9 @@ if (/^#s\d+$/.test(location.hash)) {
 }
 
 const relatedLinks = new Map([
+  ['dec28-crew-two', ['#shot-dec28-open-play-badges', 'See the same win in Open Play']],
+  ['dec28-open-play-badges', ['#shot-dec28-crew-highlights', 'See the crew reaction options']],
+  ['dec28-open-play-public-recap', ['#open-play-results', 'Follow another session game by game']],
   ['dec20-host-start-choices', ['#check-in', 'See the three ways to start']],
   ['dec27-format-skills', ['#open-play-skill-groups', 'See 15 players on three courts']],
   ['dec27-format-round-robin', ['#open-play-round-robin', 'See the round robin']],
@@ -1917,6 +1936,6 @@ if (location.hash !== '#finding-a-game' && !openHashScreen() && location.hash.le
 }
 
 </script>
-<script src="tour.js?v=20261227-6fafd9c59"></script>
+<script src="tour.js?v=20261228-1d585574d"></script>
 </body>
 </html>

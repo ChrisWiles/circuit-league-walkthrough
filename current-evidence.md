@@ -1,6 +1,12 @@
-# How the December 27 walkthrough was captured
+# How the December 28 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 615 screens in 64 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. Links to the retired Earlier challenges and Earlier scheduled invitations chapters open the December 17 archive.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 627 screens in 65 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. Links to the retired Earlier challenges and Earlier scheduled invitations chapters open the December 17 archive.
+
+## Crew and Open Play highlights, December 28
+
+Nineteen screenshots come from Circuit app revision `1d585574ddf638f20e1fd6cd5e1cddb04ab04f39`. We replaced seven crew screens and added five crew details and seven live and finished Open Play views. The [crew board](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-crew-board-tip) and [Open Play highlights](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-highlights) show a fictional 11–7 upset. Only the crew sees its own activity. The session link shows first names and last initials.
+
+The iPhone 17 Pro simulator ran iOS 26.4 in dark mode with default text size. Fictional players, game scores, forecasts and earlier results were set up in a local database. The app computed the awards and standings. We checked opening one and two badges, switching between the badges on a game and following a link to a second crew with the first crew’s badge detail open. The captures show this local build and do not establish production availability.
 
 ## Season badge at 30 games, December 28
 
@@ -36,7 +42,7 @@ Another 286 screens are from the night of December 24, 2026. Some have since bee
 
 Other League screens were replayed on the same revision and kept their earlier pictures when nothing visible had changed. Website pages and emails, and a few screens that need a real account, were not retaken. The revision history includes some screenshots since replaced. The table below counts only images in the current chapters.
 
-The 615 screens marked **Updated** are the whole tour. Of the 502 iPhone screens before crews were added, 433 were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
+The 627 screens marked **Updated** are the whole tour. Of the 502 iPhone screens before crews were added, 433 were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
 The two friends-only screens, one team invite, and 24 website pages and emails were captured later that night from revision `1a0ce3f2bf98583ac94a8878e791d081684332c7`. The 13 screens for joining the League, with their new “Join the League” title, are from December 24 and revision `e4eb0b5f07cb62ba4478ad3f13afcd551b6fbb22`. The two other screens with the new court crown are from later that day and revision `dacc5ded3cd5a34985c26e8197fd8b2062974682`. The #1 moment and the two Austin Original screens followed from revision `7777c14c18c558cb2f7d3cbebb63d55f5588224c`, and the season story’s month by month slide from `8391ec1011d38cb438b612f57b81fcb867fb0ee8`. Some examples use first names and last initials. The 46 screens that name the season as Winter or Winter 2027, instead of by number, are from the afternoon of December 24 and revision `742de9bdc46ab385e8195af362c32464201b5c2c`. They include leaderboards, player records, badges, recaps and three website pages. The club board with the crown and four season slides (the opening, the season card, its share sheet and the last slide) followed from revision `bbc8dd302a087105b845b38edbbc6b109999e4f8`, which names the season in the slideshow. The matchmaking video was recorded on December 24 from revision `eb92fcefb2f002bc028e3d2fd22da782a052cdb6`. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
@@ -46,7 +52,8 @@ The sample games now use varied scores, so the bars on leaderboards and player p
 | iPhone app with local navigation | 411 | League routes and controls with simulated account and match data |
 | Individual iPhone views | 59 | Native components in isolation, including hard-to-reach states |
 | Open Play in the iPhone app | 81 | Merged app with fictional players and a local Supabase database |
-| Other iPhone screens with a local database | 29 | Earlier examples, including the three crew screens with a temporary database fix described below |
+| Crew and Open Play highlights in the iPhone app | 19 | Fictional players and a local Supabase database on December 28 |
+| Other iPhone screens with a local database | 22 | Earlier examples, including the two crew screens with a temporary database fix described below |
 | Mobile browser with simulated responses | 23 | Pages at 390 CSS pixels with simulated accounts and data |
 | Open Play in a mobile browser | 4 | Signed-out invitation, group standings and games from the local database |
 | Other browser examples | 4 | Local website pages with sample data |
@@ -54,10 +61,12 @@ The sample games now use varied scores, so the bars on leaderboards and player p
 
 The iPhone examples combine separate journeys. A change in player, date or venue can indicate a different example. The earlier previews include simulated data. A confirmation screen alone does not establish that a change was saved on a server.
 
-## League workflows reviewed through December 27
+## League workflows reviewed through December 28
 
 | What changed | Where to see it |
 | --- | --- |
+| Crew activity | [Open a weekly badge](index.html#shot-dec28-crew-one) or [react to a climb](index.html#shot-dec28-crew-highlights) in the private crew. |
+| Open Play activity | [Follow an upset](index.html#open-play-highlights) from the live standings to the shared recap. |
 | Rivals, crowns and badges | Open a [rivalry](index.html#rivals) to compare games with and against one player. See how a [court crown](index.html#crowns) is won and kept, and [choose badges](index.html#badges) to show by your name. |
 | First visit and reminders | [Pick how to play](index.html#shot-dec20-first-visit) or [join a group at the court](index.html#shot-dec20-group-entry). [Try the player tours](index.html#learn), then follow a [reminder through the browser to Your times](index.html#resume). |
 | City pages on the website | [Check if League is open near you](index.html#shot-dec23-city-finder), open [an area’s page](index.html#shot-dec23-city-page) and see its [tournaments](index.html#shot-dec23-city-tournaments). The venues come from the public directory. The tournaments are made up. |

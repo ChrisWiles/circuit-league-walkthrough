@@ -52,6 +52,8 @@
     'open-play-round-robin': 'open play league night round robin partners sit out',
     'rotations-live': 'league night open play group court calls line queue',
     'open-play-scores': 'league night confirmation opponent',
+    crews: 'weekly badges giant slayer underdog highlights rank reactions chat private points movement',
+    'open-play-highlights': 'upset standings giant slayer underdog badges recap achievements rank live stats',
     'open-play-results': 'league night session standings PD point differential',
     'player-history': 'leaderboard record privacy partners opponents repeat games',
     notifications: 'push permission score alerts',
