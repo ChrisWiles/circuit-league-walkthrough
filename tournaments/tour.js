@@ -46,7 +46,7 @@
     video.addEventListener('playing', () => video.classList.add('on'));
     frame.append(video);
   };
-  const PLATFORM = { desk: 'Website, computer', phone: 'Website, phone', iphone: 'iPhone app' };
+  const PLATFORM = { desk: 'Website, computer', phone: 'Website, phone', iphone: 'iPhone app', email: 'Results email' };
   let number = 0;
   for (const part of guide.parts) {
     if (guide.parts.length > 1) {

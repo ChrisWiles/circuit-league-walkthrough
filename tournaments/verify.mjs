@@ -26,7 +26,7 @@ assert.deepEqual(new Set(Object.keys(captures)), used);
 for (const [key, video] of Object.entries(load('tour-data.js', 'MOTION'))) assert.ok(used.has(key) && existsSync(path(video)), video);
 const files = new Set();
 for (const [key, { file, thumbnail, view, width, height }] of Object.entries(captures)) {
-  assert.ok(['desk', 'phone', 'iphone'].includes(view) && width && height, key);
+  assert.ok(['desk', 'phone', 'iphone', 'email'].includes(view) && width && height, key);
   for (const image of [file, thumbnail]) { assert.ok(existsSync(path(image)), image); files.add(image); }
 }
 assert.deepEqual(new Set(readdirSync(path('img')).map(name => 'img/' + name)), files, 'unused image');
