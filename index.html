@@ -285,7 +285,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <footer id="about" class="wrap notes">
   <h2>About this tour</h2>
   <p>These examples use fictional players in the iPhone simulator and a mobile browser. The chapters combine separate examples, so names and scores can change. Some screens show a single part of a flow. The iPhone examples use Dark appearance and Default text.</p>
-  <p>The screens marked Updated are from December 23–27, 2026. The matchmaking video is from December 24. Some changes may reach your app later. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
+  <p>The screens marked Updated are from December 23–28, 2026. The matchmaking video is from December 24. Some changes may reach your app later. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
   <p>Earlier versions · <a href="archive-20261217.html">December 17 gallery</a> · <a href="archive-before-player-journeys.html">December 14 gallery</a> · <a href="archive-20261110-progress.html">November progress gallery</a> · <a href="archive-20261110-draft.html">Earlier draft</a> · <a href="archive-20261110.html">Original gallery</a></p>
 </footer>
 
@@ -305,10 +305,12 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261228-490006d92-crews"></script>
+<script src="capture-assets.js?v=20261229-afa7efba0-invite"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  'afa7efba0d53f3ee0f4b8a6e598bcdcd76a6caf1',
+  '4c81549868904cd49889a6cbe95de786e2e7880a',
   '490006d9213f5f5b36185eb6a5d2feb59e40274e',
   '5d25c643efd19cf1d359c95b5163589c43fa6268',
   'a287fb2338131a973851d42f90e9cbf17b8cbdd0',
@@ -957,8 +959,10 @@ const CHAPTERS = [
     ["dec24-crew-start","Victor starts Lakeside Four","From Friends on League home, Victor chooses Start a crew and names the group. Create and share link gives him an invitation to send to his partners."],
     ["dec24-crew-first-steps","One member, three invitations to go","The Board is ready. Victor can host Open Play for later or use Play now when everyone is together."],
     ["dec28-crew-three","Why the first three see zero games","Victor, Ava and Dominic have already played three doubles games with Serena. All four need to belong to the crew for those games to count."],
-    ["dec24-crew-link-signed-out","Serena opens the invitation","The link names the crew and its owner. Serena already plays in Circuit League, so she can sign in with her existing account."],
-    ["dec24-crew-link-outside","Review who sees what","Serena is back at the same invitation. Joining lets the crew see her crew results, League badges and yes replies. A decline stays private."],
+    ["dec24-crew-link-signed-out","Serena opens her crew invite","Before signing in, Serena can see who runs Lakeside Four and how its private leaderboard works. The five games are an example. Only members see the actual rankings."],
+    ["dec29-crew-invite-six","How to earn Six for Six","Serena taps the purple badge. The same four friends play on at least two days. They earn Six for Six together when all six pairs have won against the other two players."],
+    ["dec29-crew-invite-guide","How crews work","What if you switch partners? One confirmed score updates all four records. The guide explains which games count and what the crew sees when you reply to Open Play."],
+    ["dec24-crew-link-outside","Decide after signing in","Serena returns to the same invite. She can choose Join crew or Not now. Signing in alone leaves the crew at three members."],
     ["dec28-crew-fourth","The fourth player joins","Circuit confirms that three earlier games count. This season’s confirmed League doubles carry over once all four join. For tournament doubles, everyone must already have belonged to the crew at game time."],
     ["dec28-crew-tied","Two players share first","Victor and Ava have identical results, so both get first place. Dominic and Serena share third. Their separate singles games stay on personal League records."],
     ["dec28-crew-points","Where −22.2% comes from","Serena taps Season standings to see her three scores. She won 21 points and conceded 33. The 12-point gap divided by 54 points played gives her point differential."],
@@ -991,13 +995,13 @@ const CHAPTERS = [
   { id: "crew-invites", title: "Crew links, replies and chat", shots: [
     ["dec24-crews-friends","Find the crew again","From League home, Serena opens Friends and following. The crew is above the people she follows."],
     ["dec24-crews-list","Your crews","Open a crew to see its Board. A player can belong to five crews at a time."],
-    ["dec24-crew-web-inv-m","An invitation on iPhone","The browser shows the crew name, owner and size. Open in Circuit goes to this crew. After installing, open the same invitation again."],
-    ["dec28-crew-web-android","On an Android phone","The same invitation offers Google Play on Android. Store availability depends on the build."],
-    ["dec28-crew-copy","When a message opens its own browser","Copy link, paste it in Safari or Chrome and open it in Circuit. If the browser blocks copying, select the address instead."],
-    ["dec24-crew-web-inv-d","An invitation on a computer","Scan the QR code in your own invitation with a phone. The code here belongs to a fictional local example."],
+    ["dec24-crew-web-inv-m","An invitation on iPhone","See the example standings and tap a badge in the browser. Open in Circuit takes you to the invitation. If you need to install the app, open the same link again afterward."],
+    ["dec28-crew-web-android","On an Android phone","The same example and badge details open on Android. The invitation offers Google Play and a direct link to Circuit."],
+    ["dec28-crew-copy","When a message opens its own browser","Choose Copy link and open it in Safari or Chrome. If the browser blocks copying, select the address instead."],
+    ["dec24-crew-web-inv-d","An invitation on a computer","Scan the QR code in your own invitation to continue on your phone. This example uses a local test crew."],
     ["dec28-crew-intro","New to Circuit League","Kieran has a Circuit account and needs to join League before deciding about the crew."],
     ["dec28-crew-setup","Join League first","Kieran reviews the League terms for his account. He can join League without choosing a weekly schedule."],
-    ["dec28-crew-confirm","Decide about the crew separately","Kieran is a League player. Membership in Lakeside Four still needs his confirmation."],
+    ["dec28-crew-confirm","Decide about the crew separately","Kieran has joined League. He can explore the sample standings and badges before choosing whether to join the four players in Lakeside Four."],
     ["dec24-crew-link-member","Already in the crew","When Serena opens the same invitation again, Open crew takes her straight to the group."],
     ["dec24-crew-home-question","Review the invitation on League home","In Weekday Picklers, Tara sees that Lakeside requires separate signup. She can decline here or review the session before saying yes."],
     ["dec28-crew-required","The venue controls its own list","Sign up at venue opens the venue’s site. A yes on Circuit tells the crew you plan to play. It doesn’t reserve a court or a spot."],
@@ -1025,8 +1029,8 @@ const CHAPTERS = [
     ["dec24-crew-settings-member","Settings for members","Members can change chat alerts, invite someone, report the name or leave."],
     ["dec24-crew-leave","Before leaving","Serena checks what would happen if she left. She would lose access to the Board and chat. The others would keep their results and today’s session would stay open. She chooses Stay."],
     ["dec24-crew-report-name","Report a crew name","Only Circuit sees this report."],
-    ["dec24-crew-web-help-m","Find help on your phone","The Crews guide covers invites, scoring, Open Play and membership."],
-    ["dec24-crew-web-help-d","Read the same guide on desktop","Use the page links to jump to a specific question."]
+    ["dec24-crew-web-help-m","Find help on your phone","League crews covers invitations, standings and Open Play. Open On this page to jump to a question."],
+    ["dec24-crew-web-help-d","Read the same guide on desktop","The League crews guide explains how to start your group, share a link and play together."]
   ] },
   { id: "teams", title: "Team doubles", shots: [
     ["nov09-team-invite-compose","Invite a regular partner","Create one invite link and send it to as many players as you like. Each player you confirm forms a separate team with you, and you have seven days to answer each request."],
@@ -1342,6 +1346,10 @@ if (/^#s\d+$/.test(location.hash)) {
 
 const relatedLinks = new Map([
   ['dec24-crew-first-steps', ['#crew-invites', 'See what the invitation opens']],
+  ['dec24-crew-link-signed-out', ['#shot-dec24-crew-web-inv-m', 'Open the same invitation in a browser']],
+  ['dec29-crew-invite-six', ['#shot-dec24-crew-badges', 'See badges from the crew']],
+  ['dec29-crew-invite-guide', ['#shot-dec28-crew-points', 'See how point differential works']],
+  ['dec24-crew-web-inv-m', ['#shot-dec29-crew-invite-guide', 'Read How crews work']],
   ['dec24-crew-board-tip', ['#crew-night', 'Host Open Play with these four players']],
   ['dec28-crew-stats-two', ['#shot-dec28-crew-updated', 'See how the Board changed']],
   ['dec28-crew-again', ['#crew-settings', 'Manage a weekly schedule']],
@@ -1478,7 +1486,7 @@ CHAPTERS.forEach((c, ci) => {
   }
 });
 document.getElementById('facts').innerHTML =
-  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 27, 2026</span>`;
+  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 28, 2026</span>`;
 const updatesButton = document.createElement('button');
 updatesButton.type = 'button';
 updatesButton.id = 'updates';
@@ -1980,6 +1988,6 @@ if (location.hash !== '#finding-a-game' && !openHashScreen() && location.hash.le
 }
 
 </script>
-<script src="tour.js?v=20261228-490006d92-crews"></script>
+<script src="tour.js?v=20261229-afa7efba0-invite"></script>
 </body>
 </html>

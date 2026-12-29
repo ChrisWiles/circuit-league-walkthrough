@@ -54,7 +54,7 @@
     'open-play-scores': 'league night confirmation opponent',
     crews: 'leaderboard doubles only shared first tied place PD point differential three games singles join fourth',
     'crew-night': 'weekly crew night session Open Play automatic check-in arrive attendance RSVP rotation hosting confirmation',
-    'crew-invites': 'crew links invitation QR code chat friends member venue signup',
+    'crew-invites': 'crew links invitation browser QR code chat friends member venue signup',
     'crew-settings': 'owner remove host leave cancel weekly dates report name',
     'crew-highlights': 'weekly badges giant slayer underdog highlights rank reactions chat private points movement',
     'open-play-highlights': 'upset standings giant slayer underdog badges recap achievements rank live stats',
