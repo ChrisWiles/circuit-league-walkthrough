@@ -2,10 +2,11 @@
 
 [Open the walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) or [watch matchmaking on iPhone](https://chriswiles.github.io/circuit-league-walkthrough/#finding-a-game).
 
-The walkthrough has 655 screens in 68 chapters. Choose **Browse 655 updated screens** for the December 28 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
+The walkthrough has 657 screens in 68 chapters. Choose **Browse 657 updated screens** for the December 28 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
 
 ## New this week
 
+- **Open a crew invite.** [Preview a private leaderboard](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-crew-link-signed-out), [find out how to earn Six for Six](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec29-crew-invite-six) and [see which games count](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec29-crew-invite-guide) before deciding whether to join.
 - **Follow Lakeside Four.** [Start a doubles crew](https://chriswiles.github.io/circuit-league-walkthrough/#crews), [host Open Play](https://chriswiles.github.io/circuit-league-walkthrough/#crew-night) and [see the updated Board after two games](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec28-crew-updated).
 - **Get on the court.** See the difference between [saying yes](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-crew-joined) and [checking in at the venue](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec28-crew-arrive).
 - **Follow an Open Play upset.** [See the live standings](https://chriswiles.github.io/circuit-league-walkthrough/#open-play-highlights), open the winning game and [check the shared recap](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec28-open-play-public-recap). The [badge gallery](https://chriswiles.github.io/circuit-league-walkthrough/badges/#performance) explains how to earn each level.
