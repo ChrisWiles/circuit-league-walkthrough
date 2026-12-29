@@ -161,16 +161,16 @@ const TOUR = {
         ['org-cancel', 'Cancel the tournament', 'Finished divisions keep their results. You review refunds first, and you can’t undo it.'],
         ] },
       ] },
-      { title: 'Quick tournaments', lede: 'One free division for a day. Players join with a code.', chapters: [
-        { id: 'orgq-setup', title: 'Create and share', lede: 'Name it, choose rotating or fixed partners and send the code.', shots: [
-        ['orgq-create', 'Create', 'The name is filled in for you. With rotating partners, players sign up alone and get new partners each round.'],
-        ['orgq-details', 'Partners and location', 'With fixed partners, teams stay together and you choose the format after sign-up closes.'],
-        ['orgq-welcome', 'Ready to share', 'You get a code, a link and a flyer as soon as you create it.'],
-        ['orgq-open', 'Share the code', 'Quick tournaments never appear in search, so players need the link or the code.'],
+      { title: 'Quick tournaments', lede: 'One free division for a day. Players sign in to join. For events without DUPR reporting, you can also add walk-ups by name.', chapters: [
+        { id: 'orgq-setup', title: 'Create and share', lede: 'Name it, choose singles or doubles and share the code.', shots: [
+        ['orgq-create', 'Choose how to play', 'Pick Singles for one-on-one play. Choose Rotating doubles to change partners each round or Fixed doubles to keep teams together.'],
+        ['orgq-details', 'Add a location', 'A venue name and address help everyone find the courts. You can leave them blank.'],
+        ['orgq-welcome', 'Share the invitation', 'Send the link, show the QR code or share the six-character code from your own tournament.'],
+        ['orgq-open', 'Find the link again', 'Copy the player link from Overview. Quick tournaments stay out of public search.'],
         ['orgq-flyer', 'Flyer', 'Print it or save it as a PDF. The code opens the sign-up page.'],
-        ['orgq-start', 'Setup', 'Add someone who walked up, or let players add extra rounds.'],
-        ['orgq-walkup', 'Add one walk-up', 'They don’t need an account. Add an email if they want to keep their results.'],
-        ['orgq-list', 'Add a whole list', 'Type or paste the names. You or a signed-in player enters their scores.'],
+        ['orgq-start', 'Build the roster', 'Use Add players for a list or Add walk-up player for one person. For DUPR play, ask each player to join with a linked account.'],
+        ['orgq-walkup', 'Add one walk-up', 'Add the player by name. You can score their matches and share the public results link.'],
+        ['orgq-list', 'Add a whole list', 'Paste names separated by commas or line breaks. If a save is interrupted, retry the names left in the box.'],
         ['orgq-cohost', 'Co-hosts', 'Send a link to a friend who can help you start, score and add players.'],
         ] },
         { id: 'orgq-fixed', title: 'Fixed partners', lede: 'Teams stay together and play a bracket or a round robin.', shots: [
@@ -281,7 +281,7 @@ const TOUR = {
         ['ios-org-duplicate', 'Run it again', 'Copies the setup with a new date. Players and payments stay behind.'],
         ] },
         { id: 'ios-orgq', title: 'Quick tournament', lede: 'One division, from start to finish on your phone.', shots: [
-        ['ios-orgq-create', 'Create it', 'Choose rotating or fixed partners.'],
+        ['ios-orgq-create', 'Create it', 'Choose singles or doubles. In doubles you can keep partners together or rotate them.'],
         ['ios-orgq-open', 'Share the code', 'Players join with the code, link or QR code.'],
         ['ios-orgq-run', 'Run it', 'Enter scores and Circuit calls the next match.'],
         ['ios-orgq-score', 'Enter a score', 'Tap who won, or type both scores.'],
@@ -390,23 +390,23 @@ const TOUR = {
         ['play-cancelled', 'If the organizer cancels', 'The tournament and every division say Cancelled.'],
         ] },
       ] },
-      { title: 'Quick tournaments', lede: 'Free to join with a code.', chapters: [
-        { id: 'playq-join', title: 'Join with a code', lede: 'Quick tournaments don’t appear in search.', shots: [
+      { title: 'Quick tournaments', lede: 'Use the code to find your tournament. Sign in to join for free, or ask the host about walk-ups.', chapters: [
+        { id: 'playq-join', title: 'Join with a code', lede: 'Open the link or enter the code. You can see the tournament before you sign in.', shots: [
         ['playq-code', 'Enter the code', 'Type it or scan the flyer.'],
         ['playq-wrong', 'Wrong code', 'Check it with the organizer and try again.'],
-        ['playq-open', 'Tournament page', 'See who has joined and how many places are left.'],
-        ['playq-review', 'Confirm your place', 'There is nothing to pay.'],
-        ['playq-done', 'You are in', 'Add it to your calendar.'],
+        ['playq-open', 'Choose Sign in to join', 'Check the tournament name, date and places left before you sign in.'],
+        ['playq-review', 'Confirm your place', 'Use your free Circuit account. Check the division before you join.'],
+        ['playq-done', 'You are in', 'Open Circuit on your phone for your court and your next match.'],
         ] },
-        { id: 'playq-no-account', title: 'Play without an account', lede: 'On tournament day you can join with only your name.', shots: [
-        ['playq-guest', 'Tap Join', 'You see this on the day of the tournament. Before that, you need to sign in.'],
-        ['playq-guest-name', 'Enter your name', 'Your place is saved on this phone only.'],
-        ['playq-guest-in', 'You are in', 'Come back to this page for your matches.'],
-        ['playq-guest-score', 'Report your score', 'You can report your own matches without signing in.'],
-        ['playq-guest-done', 'Keep your results', 'Create an account on the same phone within 90 days.'],
-        ['playq-guest-save', 'Save them', 'Your matches move to your new account.'],
+        { id: 'playq-no-account', title: 'Sign in or ask the host', lede: 'Joining yourself takes a free Circuit account. If the host adds you by name, they can enter your scores.', shots: [
+        ['playq-guest', 'Continue registration', 'Choose Sign in to join on the tournament page. Use your Circuit account or choose Sign up to create one for free.'],
+        ['playq-guest-name', 'Return to your division', 'After sign-in you return to the tournament you picked. Check the division, then continue to review and confirm.'],
+        ['playq-guest-in', 'Play from the app', 'Open My Matches to find your opponent. Use the same account in the Circuit app to enter the score.'],
+        ['playq-guest-score', 'Ask the host to add you', 'At the courts without an account? The host can add you by name for a game that doesn’t report to DUPR.'],
+        ['playq-guest-done', 'Give the score to the host', 'Tell the host who played and the score of each game. They can enter it for you.'],
+        ['playq-guest-save', 'Find your result', 'Open the tournament link and choose Standings. Anyone with the link can see the results.'],
         ] },
-        { id: 'playq-play', title: 'Results', lede: 'Calls and scores work the same way as in an organized tournament.', shots: [
+        { id: 'playq-play', title: 'Results', lede: 'Look for your name in the standings. Open your match history for the scores and any tournament badges you earned.', shots: [
         ['play-quick-done', 'Your matches', 'With rotating partners, each round shows who you played with.'],
         ['play-quick-standings', 'Your Mixer finish', 'Players rank individually because partners change. Tap See your story for your matches or Share my result for a picture.'],
         ['play-story-silver', 'Silver at the Mixer', 'Jordan finished second out of eight. Tap pause to stay on the medal.'],
@@ -489,7 +489,7 @@ const TOUR = {
         ['ios-play-story-meeting', 'When they meet', 'The two players Jordan follows met in the quarterfinal. Match details opens the 15–13 scorecard.'],
         ] },
         { id: 'ios-play-quick', title: 'Quick and Team Match', lede: 'Join with a code, or play for a team.', shots: [
-        ['ios-playq-code', 'Enter the code', 'You can also scan the QR code.'],
+        ['ios-playq-code', 'Enter the code', 'You can also scan the QR code. Sign in or create a free account to join.'],
         ['ios-playq-done', 'You’re in', 'Come back here to change your registration or message the organizer.'],
         ['ios-play-quick-standings', 'Your Mixer finish', 'Jordan took silver. Tap See your story for Jordan’s matches or View story for the whole Mixer.'],
         ['ios-play-mixer-medal', 'The silver medal', 'Jordan came second at Friday Night Mixer. Tap the right side to see each game.'],
