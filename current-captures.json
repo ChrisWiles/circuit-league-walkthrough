@@ -1236,290 +1236,290 @@
   {
    "n": 52,
    "chapter": "Host League Open Play",
-   "person": "Session host",
+   "person": "Serena",
    "title": "Pick a listed venue",
-   "file": "img/captures/6fafd9c59/dec20-nighthost-ae6c22912435.webp",
+   "file": "img/captures/5d25c643e/dec20-nighthost-bca5f6e7d58e.webp",
    "source": "dec20-nighthost.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec20-nighthost-ae6c22912435.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec20-nighthost-ae6c22912435-516.webp",
-    "thumbnailSha256": "fd87fa2a5a6503a0d0f0557e660f9e7a86c42a7cdf2cb382c603984fb8537eee",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
+    "file": "img/captures/5d25c643e/dec20-nighthost-bca5f6e7d58e.webp",
+    "thumbnail": "img/captures/5d25c643e/dec20-nighthost-bca5f6e7d58e-516.webp",
+    "thumbnailSha256": "ca7aab9563ec4d511644cd864857ac9861e7b1059fb81c9f850bb5edef4a7c89",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
     "stage": "Pick a listed venue",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:13:27.532Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "ae6c2291243536937d51102d8e97414fdb85dad27ca4da8025e78537bd14d9a7",
-    "sha256": "e6c6940ce191ead9c0e4a56e8ffa68ce22782eb498ba58ac52a767f82a9f5bf2",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:51:15.345Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "bca5f6e7d58e6918e038b4d40238962f8d27fc2974a1b54ca39cb0afebc33cd8",
+    "sha256": "29fadaf73b06c2ebd7ba1fc3be17dbd6970c989e4b188ed7ee2ea7b605bb7126",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "e6c6940ce191ead9c0e4a56e8ffa68ce22782eb498ba58ac52a767f82a9f5bf2"
+   "sha256": "29fadaf73b06c2ebd7ba1fc3be17dbd6970c989e4b188ed7ee2ea7b605bb7126"
   },
   {
    "n": 53,
    "chapter": "Host League Open Play",
-   "person": "Session host",
-   "title": "Set the date and time",
-   "file": "img/captures/6fafd9c59/dec20-night-host-top-e46aa88ce943.webp",
+   "person": "Serena",
+   "title": "Who can find this session?",
+   "file": "img/captures/5d25c643e/dec20-night-host-top-abc7ab3c3de6.webp",
    "source": "dec20-night-host-top.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec20-night-host-top-e46aa88ce943.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec20-night-host-top-e46aa88ce943-516.webp",
-    "thumbnailSha256": "3d9975294d7d4089dd043b6e20119cbb3d544e23a3db1531ef56040c2d8e677e",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
-    "stage": "Set the date and time",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:13:30.194Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "e46aa88ce943298908170fd291d8cb2f83d0de53ff1f5f8162edb27446ae648d",
-    "sha256": "e362ce7265f0c326673b7fcb112bbec3dc99cf6b9540e20c607c64aa7b9899d4",
+    "file": "img/captures/5d25c643e/dec20-night-host-top-abc7ab3c3de6.webp",
+    "thumbnail": "img/captures/5d25c643e/dec20-night-host-top-abc7ab3c3de6-516.webp",
+    "thumbnailSha256": "8e306e76d720db6fdbc2c5d57a3543dbd1e5e314b6a54d22509eae7094cde23a",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Who can find this session?",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:51:29.892Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "abc7ab3c3de603ff5d46159533e5fca50f6a2203f38cd64c7e5bb00c1dab5fce",
+    "sha256": "1f90696071ca27c5af242cb0aeec46f39ad513039c70d60a94a345692d0276fb",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "e362ce7265f0c326673b7fcb112bbec3dc99cf6b9540e20c607c64aa7b9899d4"
+   "sha256": "1f90696071ca27c5af242cb0aeec46f39ad513039c70d60a94a345692d0276fb"
   },
   {
    "n": 54,
    "chapter": "Host League Open Play",
-   "person": "Session host",
+   "person": "Serena",
    "title": "Plan Sundays at Lakeside",
-   "file": "img/captures/6fafd9c59/dec20-host-week-aa78c4534419.webp",
+   "file": "img/captures/5d25c643e/dec20-host-week-88238f5554aa.webp",
    "source": "dec20-host-week.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec20-host-week-aa78c4534419.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec20-host-week-aa78c4534419-516.webp",
-    "thumbnailSha256": "446223b84fbaa45736e2ed52d32e0acfc23acf5084242aa7257d9f7134a9fd68",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
+    "file": "img/captures/5d25c643e/dec20-host-week-88238f5554aa.webp",
+    "thumbnail": "img/captures/5d25c643e/dec20-host-week-88238f5554aa-516.webp",
+    "thumbnailSha256": "a6c70e142612c2eef2841129dcd9e6a03c0d410772504889dd3ed89f7f165fbf",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
     "stage": "Plan Sundays at Lakeside",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:13:36.301Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "aa78c4534419d005c6c23634c81e9d4a52671783e36c8c16dda96f96f5134c92",
-    "sha256": "536511a1cd983b2544194dfb23448c46887389160383efb399149cc526233fdc",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:53:21.745Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "88238f5554aa9685df160f4b4d6a76b134b65ca9dee84254fce3fda89291e45e",
+    "sha256": "7332fd61fdb3d56d99dd462433b905c4ce715f77c774afc0133494e1354862d3",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "536511a1cd983b2544194dfb23448c46887389160383efb399149cc526233fdc"
+   "sha256": "7332fd61fdb3d56d99dd462433b905c4ce715f77c774afc0133494e1354862d3"
   },
   {
    "n": 55,
    "chapter": "Host League Open Play",
-   "person": "Session host",
+   "person": "Serena",
    "title": "Choose who starts rotations",
-   "file": "img/captures/6fafd9c59/dec20-host-start-choices-9133536c21c9.webp",
+   "file": "img/captures/5d25c643e/dec20-host-start-choices-2609d4da8c68.webp",
    "source": "dec20-host-start-choices.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec20-host-start-choices-9133536c21c9.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec20-host-start-choices-9133536c21c9-516.webp",
-    "thumbnailSha256": "c5d7009a1faa0be474fdec0970ddadd7818e6dc62e25df65faabdbe2ffcb9b55",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
+    "file": "img/captures/5d25c643e/dec20-host-start-choices-2609d4da8c68.webp",
+    "thumbnail": "img/captures/5d25c643e/dec20-host-start-choices-2609d4da8c68-516.webp",
+    "thumbnailSha256": "19ac79c08adadea2741aeb9667ddd0481f54dfa3edf128caf981ef14b1d67e2e",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
     "stage": "Choose who starts rotations",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:14:08.093Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "9133536c21c9625887a5a2e88d190456345ab8463a5bd4463f6d8ddf28bd2f80",
-    "sha256": "0ca36f35182bb0f2a4408f06c86a783e4a824b024db42b5ab53b09bdba2741c4",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:54:25.439Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "2609d4da8c68399006c31471f0793e658f84695dc26e13118b2157226426598a",
+    "sha256": "aa12a22191a666910c0edb15501da63cf5393807a10be29ee92f12ebfeb6fbbe",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "0ca36f35182bb0f2a4408f06c86a783e4a824b024db42b5ab53b09bdba2741c4"
+   "sha256": "aa12a22191a666910c0edb15501da63cf5393807a10be29ee92f12ebfeb6fbbe"
   },
   {
    "n": 56,
    "chapter": "Host League Open Play",
-   "person": "Session host",
+   "person": "Serena",
    "title": "Use skill groups for a larger turnout",
-   "file": "img/captures/6fafd9c59/dec27-format-skills-b7ac8fc9cd8a.webp",
+   "file": "img/captures/5d25c643e/dec27-format-skills-ba7723e41ca4.webp",
    "source": "dec27-format-skills.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec27-format-skills-b7ac8fc9cd8a.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec27-format-skills-b7ac8fc9cd8a-516.webp",
-    "thumbnailSha256": "6e84a223786776a3d7fb68b79311c751370fa6ec2b1705940ae02eaa80678f76",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
+    "file": "img/captures/5d25c643e/dec27-format-skills-ba7723e41ca4.webp",
+    "thumbnail": "img/captures/5d25c643e/dec27-format-skills-ba7723e41ca4-516.webp",
+    "thumbnailSha256": "4147b6e0f1dbd650e3b9e286070718b21b304424c13d791f743309e25c83175c",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
     "stage": "Use skill groups for a larger turnout",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:16:10.457Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "b7ac8fc9cd8a5042102795817dc1fe6b28ee85fecc9c905db2e66972dfe532b4",
-    "sha256": "6184a728d957276528f143365ee33caab789d059482016a4e95ad6429808bb57",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:57:16.892Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "ba7723e41ca4da0675d69f458c96597342287ef7fd1f83e23fe0c2bb1246260b",
+    "sha256": "d88f4b07efa54d5e09c28af0b1cc2702aca4af827494ec95532986d4166ecaee",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "6184a728d957276528f143365ee33caab789d059482016a4e95ad6429808bb57"
+   "sha256": "d88f4b07efa54d5e09c28af0b1cc2702aca4af827494ec95532986d4166ecaee"
   },
   {
    "n": 57,
    "chapter": "Host League Open Play",
-   "person": "Session host",
+   "person": "Serena",
    "title": "Rotate across the whole session",
-   "file": "img/captures/6fafd9c59/dec27-format-round-robin-ad59419e81ca.webp",
+   "file": "img/captures/5d25c643e/dec27-format-round-robin-2d2bc10bc5cf.webp",
    "source": "dec27-format-round-robin.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec27-format-round-robin-ad59419e81ca.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec27-format-round-robin-ad59419e81ca-516.webp",
-    "thumbnailSha256": "2e6c21fcdf1110a20ccfc11238629adbc89f8af063315377e4194dfc24177ca4",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
+    "file": "img/captures/5d25c643e/dec27-format-round-robin-2d2bc10bc5cf.webp",
+    "thumbnail": "img/captures/5d25c643e/dec27-format-round-robin-2d2bc10bc5cf-516.webp",
+    "thumbnailSha256": "fa430b165b21bd5a05415382a1d9f650f128bd677e38059fc9c05f7ad2606170",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
     "stage": "Rotate across the whole session",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:16:12.722Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "ad59419e81ca4919134e0783220e1fd43f0a431437a685f8de062ded26ed335d",
-    "sha256": "3f96de58e291a287de9fd0cd5ce5ed93f68d32cc39c7aca79a73c5a7e9f7285e",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:57:13.879Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "2d2bc10bc5cf3349438018ef3aa41538bd87ca07c76dca7d0ced0ad715a2183d",
+    "sha256": "02e899aa370caa79d3af79be3e1ce908e2642d9088c2a6a3ba6af4b62e26388e",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "3f96de58e291a287de9fd0cd5ce5ed93f68d32cc39c7aca79a73c5a7e9f7285e"
+   "sha256": "02e899aa370caa79d3af79be3e1ce908e2642d9088c2a6a3ba6af4b62e26388e"
   },
   {
    "n": 58,
    "chapter": "Host League Open Play",
-   "person": "Session host",
+   "person": "Serena",
    "title": "Let waiting time decide",
-   "file": "img/captures/6fafd9c59/dec27-format-line-31047adc014b.webp",
+   "file": "img/captures/5d25c643e/dec27-format-line-838cb4a67f16.webp",
    "source": "dec27-format-line.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec27-format-line-31047adc014b.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec27-format-line-31047adc014b-516.webp",
-    "thumbnailSha256": "7a46aa24cb7c825d0507bdf069919e8a194644b79665acc10325d26f21d4437f",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
+    "file": "img/captures/5d25c643e/dec27-format-line-838cb4a67f16.webp",
+    "thumbnail": "img/captures/5d25c643e/dec27-format-line-838cb4a67f16-516.webp",
+    "thumbnailSha256": "603a07eb69175b46aaf88ecacc03a1d28159b5f8969e5393ae0ef4f3659aa92f",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
     "stage": "Let waiting time decide",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:16:14.207Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "31047adc014bfd98dafad08bc4dca2acc9a66ef41b5d1a59fa7e87b4e3c8b381",
-    "sha256": "c7e6dba0febe24b29a5f2690593c5910c315e10c9b5926016e656f238fb47c29",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:57:15.448Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "838cb4a67f16f763da0a3ae9b8c88e5190b678996fcda3dfc572175ebe43a941",
+    "sha256": "96f633c3da0595e806e3e8b297c04bd7059bd2d90f2af6a2a0272280a43e3f02",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "c7e6dba0febe24b29a5f2690593c5910c315e10c9b5926016e656f238fb47c29"
+   "sha256": "96f633c3da0595e806e3e8b297c04bd7059bd2d90f2af6a2a0272280a43e3f02"
   },
   {
    "n": 59,
    "chapter": "Host League Open Play",
-   "person": "Session host",
+   "person": "Serena",
    "title": "Choose where scores go",
-   "file": "img/captures/6fafd9c59/dec20-night-host-mid-bc67d064350b.webp",
+   "file": "img/captures/5d25c643e/dec20-night-host-mid-efb05e4a2abb.webp",
    "source": "dec20-night-host-mid.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec20-night-host-mid-bc67d064350b.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec20-night-host-mid-bc67d064350b-516.webp",
-    "thumbnailSha256": "4537c672f3a4de6663f3f05ce89d605fa4b74f9ed1eda3b0439d878eaff44b93",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
+    "file": "img/captures/5d25c643e/dec20-night-host-mid-efb05e4a2abb.webp",
+    "thumbnail": "img/captures/5d25c643e/dec20-night-host-mid-efb05e4a2abb-516.webp",
+    "thumbnailSha256": "d969b2e9aae553b5e0bc892e1286769d513b24383863229d8260ac8bcdcedb0b",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
     "stage": "Choose where scores go",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:16:18.402Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "bc67d064350b078fb89de4ebe8fb170c7d63f11aa230f57d0e6b480e9abfed8a",
-    "sha256": "e7da667752020d248a59e86544d6b16c64b610b2eb06d4012b936a70433ec663",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:56:56.729Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "efb05e4a2abb546acd8773d62ce06f0e4c2df9a899ca1db4969e35cfaf9c249d",
+    "sha256": "1545a2466a9cbdbe66b9d27b743bee4af384c1dde695a9fa1d13c8c2b66ad969",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "e7da667752020d248a59e86544d6b16c64b610b2eb06d4012b936a70433ec663"
+   "sha256": "1545a2466a9cbdbe66b9d27b743bee4af384c1dde695a9fa1d13c8c2b66ad969"
   },
   {
    "n": 60,
    "chapter": "Host League Open Play",
-   "person": "Session host",
+   "person": "Serena",
    "title": "Explain the venue’s requirements",
-   "file": "img/captures/6fafd9c59/dec20-host-requirement-382fcdeb8bfc.webp",
+   "file": "img/captures/5d25c643e/dec20-host-requirement-cdaf12cbf1fc.webp",
    "source": "dec20-host-requirement.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec20-host-requirement-382fcdeb8bfc.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec20-host-requirement-382fcdeb8bfc-516.webp",
-    "thumbnailSha256": "91e02a0c26a6f4ef82d34589e788cb29c1af4f8a088cc4e68ebc14ea4b9ecad4",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
+    "file": "img/captures/5d25c643e/dec20-host-requirement-cdaf12cbf1fc.webp",
+    "thumbnail": "img/captures/5d25c643e/dec20-host-requirement-cdaf12cbf1fc-516.webp",
+    "thumbnailSha256": "38fe959e6b14ba1f6ca97b8992d30e0e82eaeb99996e3885312f873ffc70d734",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
     "stage": "Explain the venue’s requirements",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:14:23.060Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "382fcdeb8bfcfb8dbab6bc1b217655b9b76e951dfcadcce49b4cf9556c64b1a6",
-    "sha256": "25beb77f5fb0a7d923ff0f3a01d0cb221cc3fbf1bccc405c36f309078997e1c2",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:57:21.578Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "cdaf12cbf1fc127c71463d15b8f71912f39ba7582454c283bd1e318667136a14",
+    "sha256": "1fe5d9317949412fe6be1c37f06eb34a20713beb9a92b6e21a74ec13735eb8af",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "25beb77f5fb0a7d923ff0f3a01d0cb221cc3fbf1bccc405c36f309078997e1c2"
+   "sha256": "1fe5d9317949412fe6be1c37f06eb34a20713beb9a92b6e21a74ec13735eb8af"
   },
   {
    "n": 61,
    "chapter": "Host League Open Play",
-   "person": "Session host",
-   "title": "Publish the schedule",
-   "file": "img/captures/6fafd9c59/dec20-host-finished-022cd4bbb76c.webp",
+   "person": "Serena",
+   "title": "Check the plan before publishing",
+   "file": "img/captures/5d25c643e/dec20-host-finished-57e85cab93de.webp",
    "source": "dec20-host-finished.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec20-host-finished-022cd4bbb76c.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec20-host-finished-022cd4bbb76c-516.webp",
-    "thumbnailSha256": "75ac36c549e24b3ca892ffcd4039e0502356cd1c621ec9d9ef08c45b6a15b092",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
-    "stage": "Publish the schedule",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:15:02.814Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "022cd4bbb76c099538f14a9c784c9edf4ecda5649adedb23b695e40e195c188b",
-    "sha256": "3bf6a41d6eed58f675319de16f82d7f25fb59903e428beacd67994a1ea1441e2",
+    "file": "img/captures/5d25c643e/dec20-host-finished-57e85cab93de.webp",
+    "thumbnail": "img/captures/5d25c643e/dec20-host-finished-57e85cab93de-516.webp",
+    "thumbnailSha256": "f76493eac6ef86ade41ce9ef27f91c687cdc16fd472651c1b9591498f149fa20",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Check the plan before publishing",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:58:12.379Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "57e85cab93de7aa26bca7f2c552781d4229895b2be8bb3220db725080d46972d",
+    "sha256": "332650e3016f430861c0aeee10d683efb42106f36e24b69d28eb13a30c0a9233",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "3bf6a41d6eed58f675319de16f82d7f25fb59903e428beacd67994a1ea1441e2"
+   "sha256": "332650e3016f430861c0aeee10d683efb42106f36e24b69d28eb13a30c0a9233"
   },
   {
    "n": 62,
    "chapter": "Host League Open Play",
-   "person": "Session host",
-   "title": "Check that it published",
-   "file": "img/captures/6fafd9c59/dec20-host-received-ef7961eb092c.webp",
+   "person": "Serena",
+   "title": "Check that the schedule published",
+   "file": "img/captures/5d25c643e/dec20-host-received-47cdf69ce635.webp",
    "source": "dec20-host-received.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec20-host-received-ef7961eb092c.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec20-host-received-ef7961eb092c-516.webp",
-    "thumbnailSha256": "27972e2951a694cf63c4b187d81d2fe164d3027648d3754e55cad9b8fe33b2e0",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
-    "stage": "Check that it published",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:15:24.042Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "ef7961eb092c04baf960f9e941267ce1fc772c305a2dd91e377a2966938d1c4a",
-    "sha256": "70204849f9c3c53012d353e2ee8d30d4fbd73e20f7481fdad447e74f5f05c1ae",
+    "file": "img/captures/5d25c643e/dec20-host-received-47cdf69ce635.webp",
+    "thumbnail": "img/captures/5d25c643e/dec20-host-received-47cdf69ce635-516.webp",
+    "thumbnailSha256": "c8602c70cf9d460f5fddade64787e2da3eeb1c4403d864953969693be4865e41",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Check that the schedule published",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:58:17.534Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "47cdf69ce6358c3ddd1efc955cb0b142a79e5d36b13c37923895ea170b319a26",
+    "sha256": "d73ad8d48e5a3fb754b649f483103b87782e6f4602d94d3d5637388f99fad4a1",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "70204849f9c3c53012d353e2ee8d30d4fbd73e20f7481fdad447e74f5f05c1ae"
+   "sha256": "d73ad8d48e5a3fb754b649f483103b87782e6f4602d94d3d5637388f99fad4a1"
   },
   {
    "n": 63,
    "chapter": "Host League Open Play",
-   "person": "Session host",
+   "person": "Taylor",
    "title": "Check the invitation",
-   "file": "img/captures/6fafd9c59/dec27-visit-invite-4e76cad8bb45.webp",
+   "file": "img/captures/490006d92/dec27-visit-invite-647511fc186f.webp",
    "source": "dec27-visit-invite.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/6fafd9c59/dec27-visit-invite-4e76cad8bb45.webp",
-    "thumbnail": "img/captures/6fafd9c59/dec27-visit-invite-4e76cad8bb45-516.webp",
-    "thumbnailSha256": "50a0219ee0d28a2707d814e4341f463b4472e699bec2c2ad335207424c120cd3",
-    "sourceHead": "6fafd9c593a3aa55d6a24a0e018e4bf295a3b9c3",
+    "file": "img/captures/490006d92/dec27-visit-invite-647511fc186f.webp",
+    "thumbnail": "img/captures/490006d92/dec27-visit-invite-647511fc186f-516.webp",
+    "thumbnailSha256": "62fc60824fd80b0e6041e52130b2792cc906b0d7bb86a61df5fe29132d7e5093",
+    "sourceHead": "490006d9213f5f5b36185eb6a5d2feb59e40274e",
     "stage": "Check the invitation",
-    "actor": "Session host",
-    "capturedAt": "2026-12-27T18:15:26.482Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Merged app with fictional players and a local Supabase database.",
-    "originalSha256": "4e76cad8bb4542e30cbdb9a24768c33b9f8649bbc0a168f8115461f5f2ed717b",
-    "sha256": "f9c76784ce66aea0c7a22769b6e12566e87b55fabc99a3f459dff962c424031a",
+    "actor": "Taylor",
+    "capturedAt": "2026-12-29T00:04:42.396Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "647511fc186f17aa88dde77e6c398b36d5c5a33f5ace210b728770a8aef046f0",
+    "sha256": "7828b0717b009d66918b5aa244cf1a7f076eb5c06aad3586b0ea49025d5e4a17",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "f9c76784ce66aea0c7a22769b6e12566e87b55fabc99a3f459dff962c424031a"
+   "sha256": "7828b0717b009d66918b5aa244cf1a7f076eb5c06aad3586b0ea49025d5e4a17"
   },
   {
    "n": 64,
@@ -1716,26 +1716,26 @@
   {
    "n": 72,
    "chapter": "Check in for Open Play",
-   "person": "League player",
-   "title": "Choose session alerts",
-   "file": "img/captures/18c6e1d7d/dec20-nightcheck-20f7bbeaf024.webp",
+   "person": "Taylor",
+   "title": "Allow check-in on this phone",
+   "file": "img/captures/490006d92/dec20-nightcheck-a64f2922134d.webp",
    "source": "dec20-nightcheck.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/18c6e1d7d/dec20-nightcheck-20f7bbeaf024.webp",
-    "thumbnail": "img/captures/18c6e1d7d/dec20-nightcheck-20f7bbeaf024-516.webp",
-    "thumbnailSha256": "334a084a5f5ff4b0781f75a2839eb66684ed03e7ed68143d6e1adf3ea62f1b65",
-    "sourceHead": "18c6e1d7dcb4c102741651e527e9c57503ae36e9",
-    "stage": "Check in for Open Play",
-    "actor": "League player",
-    "capturedAt": "2026-12-25T05:11:24.000Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. League screens with local navigation and simulated data.",
-    "originalSha256": "20f7bbeaf024a33ccaedd760272ed83e2fff1f5facd3abb871380b895114d5b0",
-    "sha256": "ac4d3f3cc86a17dea6442ce31832c80e56113158f459aa5cd13c4f41f5416c45",
+    "file": "img/captures/490006d92/dec20-nightcheck-a64f2922134d.webp",
+    "thumbnail": "img/captures/490006d92/dec20-nightcheck-a64f2922134d-516.webp",
+    "thumbnailSha256": "df3c128e4e5bd134871829bc99fe161262c531e2db92fe93b42933ca2007966a",
+    "sourceHead": "490006d9213f5f5b36185eb6a5d2feb59e40274e",
+    "stage": "Allow check-in on this phone",
+    "actor": "Taylor",
+    "capturedAt": "2026-12-29T00:05:40.194Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "a64f2922134d5546e90ca5821f2d498e5af9fb23f87be2fd4d6baaf1688f1831",
+    "sha256": "c0e8995bed3b1bd7cd6cd26f87db7a2efad8073ce153133319631d676a0a88b4",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "ac4d3f3cc86a17dea6442ce31832c80e56113158f459aa5cd13c4f41f5416c45"
+   "sha256": "c0e8995bed3b1bd7cd6cd26f87db7a2efad8073ce153133319631d676a0a88b4"
   },
   {
    "n": 73,
@@ -11579,295 +11579,1115 @@
   },
   {
    "n": 483,
-   "chapter": "Your crew",
-   "person": "League player",
-   "title": "Find your crews",
-   "file": "img/captures/f07f57e98/dec24-crews-friends-cf9736d29f0d.webp",
-   "source": "dec24-crews-friends.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/f07f57e98/dec24-crews-friends-cf9736d29f0d.webp",
-    "thumbnail": "img/captures/f07f57e98/dec24-crews-friends-cf9736d29f0d-516.webp",
-    "thumbnailSha256": "426692ffe2af0bd9f232fde93cf3708b96611e3f9b236cc927be0a00d0490e54",
-    "sourceHead": "f07f57e985194ce831d5442f6d6b53002b39e03b",
-    "stage": "Your crew",
-    "actor": "League player",
-    "capturedAt": "2026-12-25T06:08:44.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "cf9736d29f0db7726d5028f9cf2ff163206abf5d1c97e1081adb64f4b56c3197",
-    "sha256": "762f222068582c263c22000ccdadb05cac630f513a6eda1b7891cc4a600e04f8",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "762f222068582c263c22000ccdadb05cac630f513a6eda1b7891cc4a600e04f8"
-  },
-  {
-   "n": 484,
-   "chapter": "Your crew",
-   "person": "League player",
-   "title": "Two crews",
-   "file": "img/captures/b46814bff/dec24-crews-list-68ff8eb6612a.webp",
-   "source": "dec24-crews-list.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/b46814bff/dec24-crews-list-68ff8eb6612a.webp",
-    "thumbnail": "img/captures/b46814bff/dec24-crews-list-68ff8eb6612a-516.webp",
-    "thumbnailSha256": "324bfe9c5d1f158b927c5e6baf371580da8bb48930ff5409cbc38f9b88e35f89",
-    "sourceHead": "b46814bff70b47e2ce8a4fb98e99f8ff2674b748",
-    "stage": "Your crew",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "68ff8eb6612ae3758ed12b7b0ec95046dc44f5e668fa3e80e2b0a7875f097bc6",
-    "sha256": "aff6840f58b839e47762ebd83098e02780750af36c5e8a9363eb8b9f4cf1a346",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "aff6840f58b839e47762ebd83098e02780750af36c5e8a9363eb8b9f4cf1a346"
-  },
-  {
-   "n": 485,
-   "chapter": "Your crew",
-   "person": "Crew member",
-   "title": "Start a crew",
-   "file": "img/captures/1d585574d/dec24-crew-start-9982021dd743.webp",
+   "chapter": "Start a doubles crew",
+   "person": "Victor",
+   "title": "Victor starts Lakeside Four",
+   "file": "img/captures/6ab95ef92/dec24-crew-start-1833b7aee449.webp",
    "source": "dec24-crew-start.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1d585574d/dec24-crew-start-9982021dd743.webp",
-    "thumbnail": "img/captures/1d585574d/dec24-crew-start-9982021dd743-516.webp",
-    "thumbnailSha256": "a06b1f6bc5f63c87655c5dee68a3c777027ad4a2bc4ba3fa1a393a09225eff86",
-    "sourceHead": "1d585574ddf638f20e1fd6cd5e1cddb04ab04f39",
-    "stage": "Start a crew",
-    "actor": "Crew member",
-    "capturedAt": "2026-12-28T17:28:40.491Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Local Circuit build with fictional players, a seeded Supabase database and confirmed game examples.",
-    "originalSha256": "9982021dd7438bced3e8c48d9465e939381ecef8ba36dac2160544990869604d",
-    "sha256": "8c44df7b4558edb143bcc60d11a0994c3be858f5129221d12398d0140eafe5fe",
+    "file": "img/captures/6ab95ef92/dec24-crew-start-1833b7aee449.webp",
+    "thumbnail": "img/captures/6ab95ef92/dec24-crew-start-1833b7aee449-516.webp",
+    "thumbnailSha256": "9ad5cc15778ff814d7f8fea186c0b591f13ba61e3503c038e7ba8401842271f5",
+    "sourceHead": "6ab95ef925e0e5606e84c3a4a6aa9e3b80bac362",
+    "stage": "Victor starts Lakeside Four",
+    "actor": "Victor",
+    "capturedAt": "2026-12-28T21:06:27.894Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "1833b7aee449309365463f21d32bd14946bf5eb5154f05eec131f5a95aa407e6",
+    "sha256": "e5091d06823392c1fbf7b2340ff39cc3160cc6ab738d3847fdbb9382d368d5a5",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "8c44df7b4558edb143bcc60d11a0994c3be858f5129221d12398d0140eafe5fe"
+   "sha256": "e5091d06823392c1fbf7b2340ff39cc3160cc6ab738d3847fdbb9382d368d5a5"
   },
   {
-   "n": 486,
-   "chapter": "Your crew",
-   "person": "Crew member",
-   "title": "Get the first game in",
-   "file": "img/captures/1d585574d/dec24-crew-first-steps-184786fb7e24.webp",
+   "n": 484,
+   "chapter": "Start a doubles crew",
+   "person": "Victor",
+   "title": "One member, three invitations to go",
+   "file": "img/captures/6ab95ef92/dec24-crew-first-steps-9e906af4a589.webp",
    "source": "dec24-crew-first-steps.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1d585574d/dec24-crew-first-steps-184786fb7e24.webp",
-    "thumbnail": "img/captures/1d585574d/dec24-crew-first-steps-184786fb7e24-516.webp",
-    "thumbnailSha256": "fc1f6f9765e8b53f29f6a3c18755353062b6645c5e2ca8a7b86e35c4cbb0b594",
-    "sourceHead": "1d585574ddf638f20e1fd6cd5e1cddb04ab04f39",
-    "stage": "Get the first game in",
-    "actor": "Crew member",
-    "capturedAt": "2026-12-28T17:26:47.285Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Local Circuit build with fictional players, a seeded Supabase database and confirmed game examples.",
-    "originalSha256": "184786fb7e24b2cf9063441af5a0ce5cf92d10f8f117ab92d7970fb47dd76f79",
-    "sha256": "0237090aceb7100c6e15fda36f6e5cc559122d85b45b7fe56f63fb7aca7d81e1",
+    "file": "img/captures/6ab95ef92/dec24-crew-first-steps-9e906af4a589.webp",
+    "thumbnail": "img/captures/6ab95ef92/dec24-crew-first-steps-9e906af4a589-516.webp",
+    "thumbnailSha256": "1400b3c1829eb2bb064a9b136b114cd37207673724005a9b17d565c2bfff25a5",
+    "sourceHead": "6ab95ef925e0e5606e84c3a4a6aa9e3b80bac362",
+    "stage": "One member, three invitations to go",
+    "actor": "Victor",
+    "capturedAt": "2026-12-28T21:06:49.323Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "9e906af4a58939e857220038fe645c34917b386b6c312aedbdcdbc03f599b0b2",
+    "sha256": "4e1e0f3157b105e1f35738c05021747d1fcf09ed8e5909dc0eccc88518d57e7f",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "0237090aceb7100c6e15fda36f6e5cc559122d85b45b7fe56f63fb7aca7d81e1"
+   "sha256": "4e1e0f3157b105e1f35738c05021747d1fcf09ed8e5909dc0eccc88518d57e7f"
   },
   {
-   "n": 487,
-   "chapter": "Your crew",
-   "person": "League player",
-   "title": "Invite for a new player",
-   "file": "img/captures/b46814bff/dec24-crew-link-signed-out-50d78622fb35.webp",
+   "n": 485,
+   "chapter": "Start a doubles crew",
+   "person": "Victor",
+   "title": "Why the first three see zero games",
+   "file": "img/captures/e83cc3b5e/dec28-crew-three-17a66340af46.webp",
+   "source": "dec28-crew-three.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/e83cc3b5e/dec28-crew-three-17a66340af46.webp",
+    "thumbnail": "img/captures/e83cc3b5e/dec28-crew-three-17a66340af46-516.webp",
+    "thumbnailSha256": "86a5de6e3108aa02426823460d7dab8431fa24370e0277231cc6f0c101b153cd",
+    "sourceHead": "e83cc3b5e838f6546c0911ecf8024a6180accfce",
+    "stage": "Why the first three see zero games",
+    "actor": "Victor",
+    "capturedAt": "2026-12-28T23:23:42.865Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "17a66340af46af79d671fe9b1e6888011aab39f0eabfe7896339c3c0c1b47666",
+    "sha256": "9b45e2b293f05301ea5517ee27fb3d4c6db6e4f4ae757cf7df52426aa0e2a73d",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "9b45e2b293f05301ea5517ee27fb3d4c6db6e4f4ae757cf7df52426aa0e2a73d"
+  },
+  {
+   "n": 486,
+   "chapter": "Start a doubles crew",
+   "person": "Serena",
+   "title": "Serena opens the invitation",
+   "file": "img/captures/e83cc3b5e/dec24-crew-link-signed-out-e44dcf479b7f.webp",
    "source": "dec24-crew-link-signed-out.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/b46814bff/dec24-crew-link-signed-out-50d78622fb35.webp",
-    "thumbnail": "img/captures/b46814bff/dec24-crew-link-signed-out-50d78622fb35-516.webp",
-    "thumbnailSha256": "fb5f42a04b93d0a5cf69a5472f3a9f20c9b57d933c463de1499e528c05f6e042",
-    "sourceHead": "b46814bff70b47e2ce8a4fb98e99f8ff2674b748",
-    "stage": "Your crew",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "50d78622fb3579ec92f9afc1170ba240aa465ee7ebd3f9506ca1784fe956633e",
-    "sha256": "8937fbf3de97a3cffc8afcdbe9ada8b6155d1fc575739a8226a87547bbfa9883",
+    "file": "img/captures/e83cc3b5e/dec24-crew-link-signed-out-e44dcf479b7f.webp",
+    "thumbnail": "img/captures/e83cc3b5e/dec24-crew-link-signed-out-e44dcf479b7f-516.webp",
+    "thumbnailSha256": "64668242f1d7975f6b51d94911c63314925cf109d684fc6ea17d5f0d7f31fbbc",
+    "sourceHead": "e83cc3b5e838f6546c0911ecf8024a6180accfce",
+    "stage": "Serena opens the invitation",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:23:58.530Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "e44dcf479b7f1a726d67206b12ce65050b46851e1a694764342f688f8ca27ed1",
+    "sha256": "3d9a6f99d1416579b9e820141e2b5a1392aab111375f2a1c51604f4217141364",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "8937fbf3de97a3cffc8afcdbe9ada8b6155d1fc575739a8226a87547bbfa9883"
+   "sha256": "3d9a6f99d1416579b9e820141e2b5a1392aab111375f2a1c51604f4217141364"
   },
   {
-   "n": 488,
-   "chapter": "Your crew",
-   "person": "League player",
-   "title": "Join from the link",
-   "file": "img/captures/b46814bff/dec24-crew-link-outside-82c84816d991.webp",
+   "n": 487,
+   "chapter": "Start a doubles crew",
+   "person": "Serena",
+   "title": "Review who sees what",
+   "file": "img/captures/e83cc3b5e/dec24-crew-link-outside-6de11ca85e63.webp",
    "source": "dec24-crew-link-outside.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/b46814bff/dec24-crew-link-outside-82c84816d991.webp",
-    "thumbnail": "img/captures/b46814bff/dec24-crew-link-outside-82c84816d991-516.webp",
-    "thumbnailSha256": "8ce365ba371e94c34d1ecc7079991514b8a5b26e6bd81b8856f641258b251d31",
-    "sourceHead": "b46814bff70b47e2ce8a4fb98e99f8ff2674b748",
-    "stage": "Your crew",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "82c84816d991481176fd8ce04f0f256809258d1e3e03b4b15fb748672d4822c6",
-    "sha256": "2b20c1fad19e948739c16359b5d31f799e669a2775321e49ec9ce00d4239b701",
+    "file": "img/captures/e83cc3b5e/dec24-crew-link-outside-6de11ca85e63.webp",
+    "thumbnail": "img/captures/e83cc3b5e/dec24-crew-link-outside-6de11ca85e63-516.webp",
+    "thumbnailSha256": "0852628afa75c78f61373eaf91ba7344670b0becd627c659d81c6c15fbf57f06",
+    "sourceHead": "e83cc3b5e838f6546c0911ecf8024a6180accfce",
+    "stage": "Review who sees what",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:25:03.305Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "6de11ca85e632aca4be1314e46f9c072825fafadc8e85a73cf307f2a2c73cf26",
+    "sha256": "1c6788645cb1faa9d8917d54628b0acd4224efe49ab3e98f39db4f84e04507d8",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "2b20c1fad19e948739c16359b5d31f799e669a2775321e49ec9ce00d4239b701"
+   "sha256": "1c6788645cb1faa9d8917d54628b0acd4224efe49ab3e98f39db4f84e04507d8"
+  },
+  {
+   "n": 488,
+   "chapter": "Start a doubles crew",
+   "person": "Serena",
+   "title": "The fourth player joins",
+   "file": "img/captures/a287fb233/dec28-crew-fourth-621d29ffd43c.webp",
+   "source": "dec28-crew-fourth.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-fourth-621d29ffd43c.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-fourth-621d29ffd43c-516.webp",
+    "thumbnailSha256": "89442fbb36ca418be0e62a7f621eef5443e7446134856260afbb5f4576babc16",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "The fourth player joins",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:28:48.286Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "621d29ffd43c4944449fd4cf760408cb7277e1cf633a6adadc6110ad833981e6",
+    "sha256": "fd477e607b2142259809fa6ad82d818a7885bdfbb1f2cae93fe8f2353ec0fca6",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "fd477e607b2142259809fa6ad82d818a7885bdfbb1f2cae93fe8f2353ec0fca6"
   },
   {
    "n": 489,
-   "chapter": "Your crew",
-   "person": "League player",
-   "title": "Already in the crew",
-   "file": "img/captures/b46814bff/dec24-crew-link-member-031e70b03ac0.webp",
-   "source": "dec24-crew-link-member.png",
+   "chapter": "Start a doubles crew",
+   "person": "Serena",
+   "title": "Two players share first",
+   "file": "img/captures/a287fb233/dec28-crew-tied-1fee4c6cc1c5.webp",
+   "source": "dec28-crew-tied.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/b46814bff/dec24-crew-link-member-031e70b03ac0.webp",
-    "thumbnail": "img/captures/b46814bff/dec24-crew-link-member-031e70b03ac0-516.webp",
-    "thumbnailSha256": "bb81ad0e3558ecb745a64e13d99d8c15060da979a99b8e278f3d0a0a683a06f3",
-    "sourceHead": "b46814bff70b47e2ce8a4fb98e99f8ff2674b748",
-    "stage": "Your crew",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "031e70b03ac08070aa227eb559c54a2c4dfcf6c5c1b29a108c623a637a421e09",
-    "sha256": "f8fe5346231c16b6896950d304be3a9fd33355572a123b791936a581aa62a988",
+    "file": "img/captures/a287fb233/dec28-crew-tied-1fee4c6cc1c5.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-tied-1fee4c6cc1c5-516.webp",
+    "thumbnailSha256": "cce9b599d3f313c00686c2371832bf8b7c6d1b56767e6f0989491e213f2508b9",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Two players share first",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:28:52.675Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "1fee4c6cc1c5983ec14edaccf252324204904a07b18fcb0172707a8d21b0feb7",
+    "sha256": "531c7f6d66ab715124fb2b85a8c070e6f7f62d8bfed6f9924e8ede30a2d2fde2",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "f8fe5346231c16b6896950d304be3a9fd33355572a123b791936a581aa62a988"
+   "sha256": "531c7f6d66ab715124fb2b85a8c070e6f7f62d8bfed6f9924e8ede30a2d2fde2"
   },
   {
    "n": 490,
-   "chapter": "Your crew",
-   "person": "Visitor",
-   "title": "Invite on a phone",
-   "file": "img/captures/8d05cd697/dec24-crew-web-inv-m-8de55ebf2b39.webp",
-   "source": "dec24-crew-web-inv-m.png",
-   "status": "reviewed-web-capture",
+   "chapter": "Start a doubles crew",
+   "person": "Serena",
+   "title": "Where −22.2% comes from",
+   "file": "img/captures/a287fb233/dec28-crew-points-2f7ff10688f6.webp",
+   "source": "dec28-crew-points.png",
+   "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/8d05cd697/dec24-crew-web-inv-m-8de55ebf2b39.webp",
-    "thumbnail": "img/captures/8d05cd697/dec24-crew-web-inv-m-8de55ebf2b39-516.webp",
-    "thumbnailSha256": "5a610af44d3620657124e8acc99e16cb00addbfd20ce27922a6e23dbf0f9462a",
-    "sourceHead": "8d05cd69757e4c52afaa493e54d15da441bdc238",
-    "stage": "Your crew",
-    "actor": "Visitor",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "Website page from a local build with sample data.",
-    "originalSha256": "8de55ebf2b398c0cfdda553c2906fd4ee7a3258d9336846ea36333e9c8089df6",
-    "sha256": "7da439e8786adefc644d6d7c35a0ef705d632e57263ccbd98d3e89662ae4926f",
-    "profile": "web-dark",
+    "file": "img/captures/a287fb233/dec28-crew-points-2f7ff10688f6.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-points-2f7ff10688f6-516.webp",
+    "thumbnailSha256": "7b6031d38d7fcdfd86f2cacbafb720a7a9ef6dfb20e2b5dffcb904432aead235",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Where −22.2% comes from",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:29:02.959Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "2f7ff10688f6e3207c92afa47665ef1089c715dfaff3178b419561e8201f7fc1",
+    "sha256": "3a3829dfacbe6ad7950485b5b3cb99ee6728cbdabc4fb09ee2ff45f6020a9392",
+    "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "7da439e8786adefc644d6d7c35a0ef705d632e57263ccbd98d3e89662ae4926f"
+   "sha256": "3a3829dfacbe6ad7950485b5b3cb99ee6728cbdabc4fb09ee2ff45f6020a9392"
   },
   {
    "n": 491,
-   "chapter": "Your crew",
-   "person": "Visitor",
-   "title": "Invite on a computer",
-   "file": "img/captures/8d05cd697/dec24-crew-web-inv-d-38e1322b9e01.webp",
-   "source": "dec24-crew-web-inv-d.png",
-   "status": "reviewed-web-capture",
-   "capture": {
-    "file": "img/captures/8d05cd697/dec24-crew-web-inv-d-38e1322b9e01.webp",
-    "thumbnail": "img/captures/8d05cd697/dec24-crew-web-inv-d-38e1322b9e01-516.webp",
-    "thumbnailSha256": "58721a6710e83c98a142434a30daabd0205a025f4417c29f900e755db2fe73b5",
-    "sourceHead": "8d05cd69757e4c52afaa493e54d15da441bdc238",
-    "stage": "Your crew",
-    "actor": "Visitor",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "Website page from a local build with sample data.",
-    "originalSha256": "38e1322b9e01912ed3ee25d07c5e6007065873ff26b85a37b782cbfe1a599d3f",
-    "sha256": "73d5e61998baf4545b3d58b0e061bb8344b11d1f56e2934c55defd3a64eacb52",
-    "profile": "web-dark",
-    "review": "accepted"
-   },
-   "sha256": "73d5e61998baf4545b3d58b0e061bb8344b11d1f56e2934c55defd3a64eacb52"
-  },
-  {
-   "n": 492,
-   "chapter": "Your crew",
-   "person": "Crew member",
-   "title": "Your crew on League home",
-   "file": "img/captures/1d585574d/dec24-crew-home-card-daa5013fd727.webp",
-   "source": "dec24-crew-home-card.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/1d585574d/dec24-crew-home-card-daa5013fd727.webp",
-    "thumbnail": "img/captures/1d585574d/dec24-crew-home-card-daa5013fd727-516.webp",
-    "thumbnailSha256": "e855f26cddadac4e73bbf91ac98c468cdcf2f3041c37b29a59dad3e03b106f90",
-    "sourceHead": "1d585574ddf638f20e1fd6cd5e1cddb04ab04f39",
-    "stage": "Your crew on League home",
-    "actor": "Crew member",
-    "capturedAt": "2026-12-28T17:28:40.501Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Local Circuit build with fictional players, a seeded Supabase database and confirmed game examples.",
-    "originalSha256": "daa5013fd727e2e87d926326994b2022e37a46ad1f7b8842c8cb6948add242df",
-    "sha256": "e685ac1935d1dc089dcc003171e4698828fbdb165f0e53d8fba73eac96bdf6f8",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "e685ac1935d1dc089dcc003171e4698828fbdb165f0e53d8fba73eac96bdf6f8"
-  },
-  {
-   "n": 493,
-   "chapter": "Your crew",
-   "person": "League player",
-   "title": "Chat with your crew",
-   "file": "img/captures/d6e9cda01/dec24-crew-chat-de9fe6e44a91.webp",
-   "source": "dec24-crew-chat.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/d6e9cda01/dec24-crew-chat-de9fe6e44a91.webp",
-    "thumbnail": "img/captures/d6e9cda01/dec24-crew-chat-de9fe6e44a91-516.webp",
-    "thumbnailSha256": "7fe6a4c8feb49d05fb9bab7a992b8b6369f93aa1437d6991205892704835a788",
-    "sourceHead": "d6e9cda01ebaa971e2e7fff11ce3498495864a6e",
-    "stage": "Your crew",
-    "actor": "League player",
-    "capturedAt": "2026-12-27T06:10:40.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "de9fe6e44a91cc58991cc78431468ad530e3052019deca7a8b57d7e34341ffb0",
-    "sha256": "9c037ea1030f61e787748926e906ee9427f6179a9e281e49792dc7324ed13ef9",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "9c037ea1030f61e787748926e906ee9427f6179a9e281e49792dc7324ed13ef9"
-  },
-  {
-   "n": 494,
-   "chapter": "Your crew",
-   "person": "Crew member",
-   "title": "Read the crew board",
-   "file": "img/captures/1d585574d/dec24-crew-board-tip-a97948677ee2.webp",
+   "chapter": "Start a doubles crew",
+   "person": "Serena",
+   "title": "How the crew decides a tie",
+   "file": "img/captures/a287fb233/dec24-crew-board-tip-b9c810f1fd90.webp",
    "source": "dec24-crew-board-tip.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1d585574d/dec24-crew-board-tip-a97948677ee2.webp",
-    "thumbnail": "img/captures/1d585574d/dec24-crew-board-tip-a97948677ee2-516.webp",
-    "thumbnailSha256": "415b685c7846bc77839db0bb0025ced448a47d062f2d189e1e91c7632b643a27",
-    "sourceHead": "1d585574ddf638f20e1fd6cd5e1cddb04ab04f39",
-    "stage": "Read the crew board",
-    "actor": "Crew member",
-    "capturedAt": "2026-12-28T17:28:45.186Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Local Circuit build with fictional players, a seeded Supabase database and confirmed game examples.",
-    "originalSha256": "a97948677ee2d3e9cae4834e08801f936c8138bdf661bcb1f8c6fad0e9f61473",
-    "sha256": "14d43aa3e887b1f3e108bee50c3abd5146dffe66eb766a56c7057aa6a6d2553d",
+    "file": "img/captures/a287fb233/dec24-crew-board-tip-b9c810f1fd90.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-board-tip-b9c810f1fd90-516.webp",
+    "thumbnailSha256": "9c17caab8663b37b45d50d84b275be786f5f98a80cc233c23d9023197abc85c2",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "How the crew decides a tie",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:29:35.927Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "b9c810f1fd90c6064fb3fa5cc23e960610a9c8790cb41274eddb14fc2f28c4cb",
+    "sha256": "beb39690b1171d735a4ac41abae6a4c0c35eb84bc7bc50f5867eab8f2d5e20d8",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "14d43aa3e887b1f3e108bee50c3abd5146dffe66eb766a56c7057aa6a6d2553d"
+   "sha256": "beb39690b1171d735a4ac41abae6a4c0c35eb84bc7bc50f5867eab8f2d5e20d8"
+  },
+  {
+   "n": 492,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Serena hosts Open Play",
+   "file": "img/captures/a287fb233/dec24-crew-night-set-bb53c5e75583.webp",
+   "source": "dec24-crew-night-set.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crew-night-set-bb53c5e75583.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-night-set-bb53c5e75583-516.webp",
+    "thumbnailSha256": "ba643c5805c8b90e2cbd5ce6367c4f86be98f51f5c0fef11666f338aed887f57",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Serena hosts Open Play",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:29:44.192Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "bb53c5e75583a1b5e97fbe65625bd0e98b09eb0761b9511dfabe9506a1271fdc",
+    "sha256": "275260dba0b6574e3ecaefddf0ec0ae3e9d54fd219b52466e5dddcae130ff23c",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "275260dba0b6574e3ecaefddf0ec0ae3e9d54fd219b52466e5dddcae130ff23c"
+  },
+  {
+   "n": 493,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "One date, one court",
+   "file": "img/captures/a287fb233/dec24-crew-night-set-2-72776bb8159a.webp",
+   "source": "dec24-crew-night-set-2.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crew-night-set-2-72776bb8159a.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-night-set-2-72776bb8159a-516.webp",
+    "thumbnailSha256": "94d202024d88fcb5b658c0eadbdcdf0f4c162aee0fb34ff4195bfffc4f15bd3f",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "One date, one court",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:30:23.927Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "72776bb8159aa49073fa54d40ae1a69a7505189fb12fb44d202a9b19d24df4be",
+    "sha256": "be737ca0820f734ad014494aeb365ebd24df4e41fc48014e94fdcb27ae73ac3a",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "be737ca0820f734ad014494aeb365ebd24df4e41fc48014e94fdcb27ae73ac3a"
+  },
+  {
+   "n": 494,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Decide where scores go",
+   "file": "img/captures/a287fb233/dec28-crew-reporting-833523ddc68e.webp",
+   "source": "dec28-crew-reporting.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-reporting-833523ddc68e.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-reporting-833523ddc68e-516.webp",
+    "thumbnailSha256": "3fb0b54339358791b058dc7fcf452a24ff31a3c5f0bee662c5c4630eb6765d6f",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Decide where scores go",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:30:30.925Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "833523ddc68e573f8c4f5fd5164588d5d999395893e3a7e32f87f433132a10a6",
+    "sha256": "a139b8967b283f6456a5ee8346dc84c5b9b2c7b64da2dc2f460832056e148089",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "a139b8967b283f6456a5ee8346dc84c5b9b2c7b64da2dc2f460832056e148089"
   },
   {
    "n": 495,
-   "chapter": "Your crew",
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "The session is on the Board",
+   "file": "img/captures/a287fb233/dec24-crew-night-done-81d73766211e.webp",
+   "source": "dec24-crew-night-done.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crew-night-done-81d73766211e.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-night-done-81d73766211e-516.webp",
+    "thumbnailSha256": "f6b4f6d828d6ddf6db22739dcee8c02b5d98b9acde619f63bdfc866e3467e9b1",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "The session is on the Board",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:30:46.365Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "81d73766211eaf7feb26dd61b817b838bba3e118ecb545434df3d06c4c9b4f0a",
+    "sha256": "e789f429bbf08cfd483b7da2b5baa1c2f36f062d0064b75bebf89cef8e6bd3fa",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "e789f429bbf08cfd483b7da2b5baa1c2f36f062d0064b75bebf89cef8e6bd3fa"
+  },
+  {
+   "n": 496,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Allow check-in once",
+   "file": "img/captures/a287fb233/dec28-crew-permission-8d04bc1de604.webp",
+   "source": "dec28-crew-permission.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-permission-8d04bc1de604.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-permission-8d04bc1de604-516.webp",
+    "thumbnailSha256": "0e01f62336bc662f430c971a40775bc5af2cee0397cca522f1f523c18ea2a1eb",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Allow check-in once",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:31:15.776Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "8d04bc1de6047da608b1366f0e342988f76243506aa9befa2d8a1db7551a77d2",
+    "sha256": "f9c2e18799d0a1a3acf9f53cb60d5a1cd7512aacd15190485ab6bb652f2c7d5b",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "f9c2e18799d0a1a3acf9f53cb60d5a1cd7512aacd15190485ab6bb652f2c7d5b"
+  },
+  {
+   "n": 497,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Serena is on the list",
+   "file": "img/captures/a287fb233/dec24-crew-joined-16ce454ad1a4.webp",
+   "source": "dec24-crew-joined.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crew-joined-16ce454ad1a4.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-joined-16ce454ad1a4-516.webp",
+    "thumbnailSha256": "6aa886cc69212fcbf5c2b4fcf8d4ae474cfc6c7292784821f037a941c7cc3832",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Serena is on the list",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:31:33.979Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "16ce454ad1a4be724f8254a14f4d80c4f9f384ce20ad774606bc6abbeba4cb0d",
+    "sha256": "11a5866688fa4b5fc4e5ff8a383b395c28ce6b9044c821eeb11ce563eef214ae",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "11a5866688fa4b5fc4e5ff8a383b395c28ce6b9044c821eeb11ce563eef214ae"
+  },
+  {
+   "n": 498,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "See who plans to play",
+   "file": "img/captures/a287fb233/dec28-crew-plans-979c0c5d6358.webp",
+   "source": "dec28-crew-plans.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-plans-979c0c5d6358.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-plans-979c0c5d6358-516.webp",
+    "thumbnailSha256": "ba9391bc70d727865fb048f4e96325de6ddd50b32a55ecfad1c427539feffd4c",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "See who plans to play",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:31:39.409Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "979c0c5d6358157d2cbdfbbebc17ccbdea614df965df259d2afee16c423afdb4",
+    "sha256": "bde53f772f154b164185541ef493eeb289592141438400471767eebc0bca0d6c",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "bde53f772f154b164185541ef493eeb289592141438400471767eebc0bca0d6c"
+  },
+  {
+   "n": 499,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Three players have checked in",
+   "file": "img/captures/a287fb233/dec24-crew-night-62cdb09d4ca8.webp",
+   "source": "dec24-crew-night.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crew-night-62cdb09d4ca8.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-night-62cdb09d4ca8-516.webp",
+    "thumbnailSha256": "80069c9fe4c4b426cfca766bbbfbef8d6a9ba25fae6b8df1299ba89aa6f37ebb",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "appSourcePatchHash": "5e3f7d2bcdd3aa6e4fca9d8b288b275646c2a996ce3569d3be821b5c6508e868",
+    "localWorkingChanges": true,
+    "stage": "Three players have checked in",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:33:24.314Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database. Simulated location outside the venue. Serena is still absent from the checked-in roster.",
+    "originalSha256": "62cdb09d4ca8077eb57d5cfa32428b82abd2ba7e769795c50bb7fd77782fd0a0",
+    "sha256": "e15e43921f00031910daec25e455ce286b233dda30c5e5cb14a5bfb1f0c6f459",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "e15e43921f00031910daec25e455ce286b233dda30c5e5cb14a5bfb1f0c6f459"
+  },
+  {
+   "n": 500,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Open Circuit at the courts",
+   "file": "img/captures/a287fb233/dec28-crew-arrive-3aa2eb450bbb.webp",
+   "source": "dec28-crew-arrive.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-arrive-3aa2eb450bbb.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-arrive-3aa2eb450bbb-516.webp",
+    "thumbnailSha256": "b90eeb06f561ead1b71384a449f3a45297c09a19f755f4c878217a5eb49c64df",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "appSourcePatchHash": "5e3f7d2bcdd3aa6e4fca9d8b288b275646c2a996ce3569d3be821b5c6508e868",
+    "localWorkingChanges": true,
+    "stage": "Open Circuit at the courts",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:34:23.814Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database. Simulated location reading. Check-in confirmed by the local server. No physical GPS test.",
+    "originalSha256": "3aa2eb450bbb8cd8730af8d7b13a29db7d59b929dca6d77072ae60f2dfa49699",
+    "sha256": "56cc78b4406b497665919b75cf9348fe6505c6639bbdac318a67cf83d0dd34b2",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "56cc78b4406b497665919b75cf9348fe6505c6639bbdac318a67cf83d0dd34b2"
+  },
+  {
+   "n": 501,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Four on the roster",
+   "file": "img/captures/a287fb233/dec28-crew-here-5edc7a42451b.webp",
+   "source": "dec28-crew-here.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-here-5edc7a42451b.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-here-5edc7a42451b-516.webp",
+    "thumbnailSha256": "bd5b51e39097ce79ebb40f9ff65c3118bbebfd35dcc6c85f8208264fd5ef3e72",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Four on the roster",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:40:07.089Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "5edc7a42451b5b19ddd9bb21667f6b52fadefb2ba1593cc952a6008253f6a498",
+    "sha256": "e84724c6e1b42c880ef2f1755cc7b1a3acf25a9e8c7d941316afde2853c9c809",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "e84724c6e1b42c880ef2f1755cc7b1a3acf25a9e8c7d941316afde2853c9c809"
+  },
+  {
+   "n": 502,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Time to start",
+   "file": "img/captures/a287fb233/dec28-crew-ready-0865fa4ee158.webp",
+   "source": "dec28-crew-ready.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-ready-0865fa4ee158.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-ready-0865fa4ee158-516.webp",
+    "thumbnailSha256": "61f2d2115d51c87ab1c5421451145b3f76cc13e5c3215ff267bfe7164c7d17b0",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Time to start",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:40:18.753Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "0865fa4ee15827d1871352c987a06088a1a69268669ee029cf8e70758b889790",
+    "sha256": "f53f565f2cbca591a9afd98a0cd78e716fc4c3bc2a2582fbaf833659b4696a03",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "f53f565f2cbca591a9afd98a0cd78e716fc4c3bc2a2582fbaf833659b4696a03"
+  },
+  {
+   "n": 503,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Find your partner",
+   "file": "img/captures/a287fb233/dec28-crew-court-b17d37c93dfa.webp",
+   "source": "dec28-crew-court.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-court-b17d37c93dfa.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-court-b17d37c93dfa-516.webp",
+    "thumbnailSha256": "e0d1aa0f41e267580f0f93646bd15b61e418382d4e7e98c863cbcadb0c12c3e5",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Find your partner",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:40:59.395Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "b17d37c93dfa310eebc894e2b967e3665ef6bc81edeb463b7da7af48e88f934a",
+    "sha256": "14380cc573861c77304c83d295446812b567ed9c432e3c2e4c6b541ca94a16ea",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "14380cc573861c77304c83d295446812b567ed9c432e3c2e4c6b541ca94a16ea"
+  },
+  {
+   "n": 504,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Check the score",
+   "file": "img/captures/a287fb233/dec28-crew-review-91453afc7d31.webp",
+   "source": "dec28-crew-review.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-review-91453afc7d31.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-review-91453afc7d31-516.webp",
+    "thumbnailSha256": "3df9e23197f7233e5cd700d7ff0e1ef3b7ce863836303982fbcf720c2ea4c7a5",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Check the score",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:41:27.138Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "91453afc7d31abe239bd9aea3df1c9c57500b015851000d206950e929a62c301",
+    "sha256": "2b6eac8f751d3b4dbd76af9dfd6b80aa4c73cc7da5c75b209560ef9158640201",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "2b6eac8f751d3b4dbd76af9dfd6b80aa4c73cc7da5c75b209560ef9158640201"
+  },
+  {
+   "n": 505,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Wait for the other side",
+   "file": "img/captures/a287fb233/dec28-crew-wait-7429f860652c.webp",
+   "source": "dec28-crew-wait.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-wait-7429f860652c.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-wait-7429f860652c-516.webp",
+    "thumbnailSha256": "5bb984c9cb38a021e103965814c9afe4ba58c221eb192b843b786086d6a71a11",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Wait for the other side",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:41:44.642Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "7429f860652cb05c42194d61c22ba189e34e264feccb849e7058a25efd4035ec",
+    "sha256": "e0f70b4d6bbdb0185d51c8696d6961cd0f85b0c9ea069b1b3a498d4b8dee136d",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "e0f70b4d6bbdb0185d51c8696d6961cd0f85b0c9ea069b1b3a498d4b8dee136d"
+  },
+  {
+   "n": 506,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "The first result counts",
+   "file": "img/captures/a287fb233/dec28-crew-stats-one-e8519ecf61a1.webp",
+   "source": "dec28-crew-stats-one.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-stats-one-e8519ecf61a1.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-stats-one-e8519ecf61a1-516.webp",
+    "thumbnailSha256": "5994a59d8198572609fb36ecc06b503ee1867a1f378bc26ffbf856ba33586697",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "The first result counts",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:42:04.168Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "e8519ecf61a1beac0a5d9b9c6cbb2ad56198cfc49d2012e79c2dac50480ece54",
+    "sha256": "6d67a0d065214ec69043eab4eafa4bead92dfaa39bd2a1386b2dd8816e39347f",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "6d67a0d065214ec69043eab4eafa4bead92dfaa39bd2a1386b2dd8816e39347f"
+  },
+  {
+   "n": 507,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "The next partners are ready",
+   "file": "img/captures/a287fb233/dec28-crew-next-pair-c7dce6251a3e.webp",
+   "source": "dec28-crew-next-pair.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-next-pair-c7dce6251a3e.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-next-pair-c7dce6251a3e-516.webp",
+    "thumbnailSha256": "c6422ca146720cf9a359b9ebaa1938b0b51713d8e706f884bbb0cf7e2527f2c4",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "The next partners are ready",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:41:58.943Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "c7dce6251a3e6519911d77e7b88a8cd143b8a9579d51f403d85e1603bd82d3c3",
+    "sha256": "0a5729dc8413d37e0a951e02d517b2af92e34467e7961830c0acf095e158ad7c",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "0a5729dc8413d37e0a951e02d517b2af92e34467e7961830c0acf095e158ad7c"
+  },
+  {
+   "n": 508,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "A second game with new partners",
+   "file": "img/captures/a287fb233/dec28-crew-stats-two-deb5539f62d8.webp",
+   "source": "dec28-crew-stats-two.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-stats-two-deb5539f62d8.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-stats-two-deb5539f62d8-516.webp",
+    "thumbnailSha256": "5f82e827fda4e3d16e8619062cfc56089769c69cee0d01fe527ad9ee8f56c5db",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "A second game with new partners",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:43:35.361Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "deb5539f62d8cf0435c6e5846fe04b951e491e6a57e5f3e663a51c6a82e9f8ea",
+    "sha256": "3ca89154170723490276ffa0ec479a707b4891f49a34bc7726dfdc991e26215a",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "3ca89154170723490276ffa0ec479a707b4891f49a34bc7726dfdc991e26215a"
+  },
+  {
+   "n": 509,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Why Ava leads the crew",
+   "file": "img/captures/a287fb233/dec28-crew-updated-b6e94f21a69f.webp",
+   "source": "dec28-crew-updated.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-updated-b6e94f21a69f.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-updated-b6e94f21a69f-516.webp",
+    "thumbnailSha256": "a71f0a2f515c2c8e38a34627bcc76c407dd5d08ad686af15cf1d1603add4f77c",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Why Ava leads the crew",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:44:58.341Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "b6e94f21a69f8d37e5bfff37a6e1b310c69ae524089a1b730e4ee8aa829a5a73",
+    "sha256": "31c3e87eb0d9242802f00c8a5d75eab31c870812db7bc95ae45c4d96e8792a9e",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "31c3e87eb0d9242802f00c8a5d75eab31c870812db7bc95ae45c4d96e8792a9e"
+  },
+  {
+   "n": 510,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Open the close finish",
+   "file": "img/captures/a287fb233/dec28-crew-latest-20c3c792f349.webp",
+   "source": "dec28-crew-latest.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec28-crew-latest-20c3c792f349.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-latest-20c3c792f349-516.webp",
+    "thumbnailSha256": "78424fc4744b0f85fab31f7c2dbb0ad6b223f823ad7f9121b4f3062431684c78",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Open the close finish",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:44:04.928Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "20c3c792f349ee1c73ade116fb2cd5b4730c03add53da848f3765c6bc7b3dcee",
+    "sha256": "fdb19be0761fc2bb5ec72627ba8ad574953f6f2f76d6c7f5609800f0fc0710b0",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "fdb19be0761fc2bb5ec72627ba8ad574953f6f2f76d6c7f5609800f0fc0710b0"
+  },
+  {
+   "n": 511,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "End today’s session",
+   "file": "img/captures/5d25c643e/dec28-crew-end-a0a4dc335cb0.webp",
+   "source": "dec28-crew-end.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec28-crew-end-a0a4dc335cb0.webp",
+    "thumbnail": "img/captures/5d25c643e/dec28-crew-end-a0a4dc335cb0-516.webp",
+    "thumbnailSha256": "303aeaa2e443b5b748b9ee42527bf9a8673520ef743c92aec83356c0e259827e",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "End today’s session",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:50:36.285Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "a0a4dc335cb099d9cda12e965cbdb650f548037578cebe964c2610596fdb53e5",
+    "sha256": "ec1ecb8ddfd71eb05b6b10082c48ebbf55f0a5ddf3d18f5582868106009b99a9",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "ec1ecb8ddfd71eb05b6b10082c48ebbf55f0a5ddf3d18f5582868106009b99a9"
+  },
+  {
+   "n": 512,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Check the final results",
+   "file": "img/captures/5d25c643e/dec28-crew-finished-7f1def01083a.webp",
+   "source": "dec28-crew-finished.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec28-crew-finished-7f1def01083a.webp",
+    "thumbnail": "img/captures/5d25c643e/dec28-crew-finished-7f1def01083a-516.webp",
+    "thumbnailSha256": "4eb6e25ce6fdbe1f32faab207ec1de19b2ebf6ca5c4a72df1647527568d68573",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Check the final results",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:50:52.108Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "7f1def01083a325e3e6627c44301e76b1b8bc64759d8028691595a7f47ab7a6e",
+    "sha256": "75065496886fbb16ce75496e8bdaec636f1e44232d90a14232c19dfcbf540a05",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "75065496886fbb16ce75496e8bdaec636f1e44232d90a14232c19dfcbf540a05"
+  },
+  {
+   "n": 513,
+   "chapter": "Open Play with your crew",
+   "person": "Serena",
+   "title": "Play together again",
+   "file": "img/captures/5d25c643e/dec28-crew-again-d9dbe233cbb5.webp",
+   "source": "dec28-crew-again.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec28-crew-again-d9dbe233cbb5.webp",
+    "thumbnail": "img/captures/5d25c643e/dec28-crew-again-d9dbe233cbb5-516.webp",
+    "thumbnailSha256": "5359b9ec69c506b766eb11802ff91224128a97ad349a8fc593300fdb07d7b9f5",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Play together again",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:51:03.324Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "d9dbe233cbb5a3c9ce017b4c53b9a9660831a1dded09daf60721e9235b6be034",
+    "sha256": "19ec97074d6b36a22908531bf4686025c4ec77f94e313267b0fec17b7c6d9afb",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "19ec97074d6b36a22908531bf4686025c4ec77f94e313267b0fec17b7c6d9afb"
+  },
+  {
+   "n": 514,
+   "chapter": "Crew links, replies and chat",
+   "person": "Serena",
+   "title": "Find the crew again",
+   "file": "img/captures/a287fb233/dec24-crews-friends-308502c7be29.webp",
+   "source": "dec24-crews-friends.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crews-friends-308502c7be29.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crews-friends-308502c7be29-516.webp",
+    "thumbnailSha256": "76e12f9793ec76583705f1a526c5ea9583134571b3acdd58900eee01c6e056a3",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Find the crew again",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:35:12.789Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "308502c7be29506b1dc29b245eeaa94f85ef95a942e10cf807ee3a99acfd8680",
+    "sha256": "1689ec65bd64319ff989de55a201779e84781dfd1d0fe1cc698c4d5962eb1ad3",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "1689ec65bd64319ff989de55a201779e84781dfd1d0fe1cc698c4d5962eb1ad3"
+  },
+  {
+   "n": 515,
+   "chapter": "Crew links, replies and chat",
+   "person": "Serena",
+   "title": "Your crews",
+   "file": "img/captures/a287fb233/dec24-crews-list-9cbf33d80269.webp",
+   "source": "dec24-crews-list.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crews-list-9cbf33d80269.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crews-list-9cbf33d80269-516.webp",
+    "thumbnailSha256": "87d4c066736cbb5418994740256127edbc6d9f833aded2a7163ec06a69441b4a",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Your crews",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:35:19.384Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "9cbf33d80269b793f26e790f1c30515104cb19b6679c151c03965425a6b38590",
+    "sha256": "d8388737f6538755465405f476838987a24d6c475adc5e5e15783f795527ffb8",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "d8388737f6538755465405f476838987a24d6c475adc5e5e15783f795527ffb8"
+  },
+  {
+   "n": 516,
+   "chapter": "Crew links, replies and chat",
+   "person": "Invite recipient",
+   "title": "An invitation on iPhone",
+   "file": "img/captures/e83cc3b5e/dec24-crew-web-inv-m-b5e99a017022.webp",
+   "source": "dec24-crew-web-inv-m.png",
+   "status": "reviewed-web-capture",
+   "capture": {
+    "file": "img/captures/e83cc3b5e/dec24-crew-web-inv-m-b5e99a017022.webp",
+    "thumbnail": "img/captures/e83cc3b5e/dec24-crew-web-inv-m-b5e99a017022-516.webp",
+    "thumbnailSha256": "24f04728daa8b69b8aa5b82a1d40cf44efa6bcc5d79eb152d7b6c2dc4eaca0fd",
+    "sourceHead": "e83cc3b5e838f6546c0911ecf8024a6180accfce",
+    "stage": "An invitation on iPhone",
+    "actor": "Invite recipient",
+    "capturedAt": "2026-12-28T22:18:43.414Z",
+    "evidenceLevel": "Chromium with a 390 px viewport, local web build, fictional data and test store destinations.",
+    "originalSha256": "b5e99a0170227959d7253a6617b751ca76430c4fe698d3cfee95225e4e1c4ee6",
+    "sha256": "449ecee69e08d365b8d639a961e747964b693b1ef4495be03d5d25ab8ed9a262",
+    "profile": "web-390",
+    "review": "accepted"
+   },
+   "sha256": "449ecee69e08d365b8d639a961e747964b693b1ef4495be03d5d25ab8ed9a262"
+  },
+  {
+   "n": 517,
+   "chapter": "Crew links, replies and chat",
+   "person": "Invite recipient",
+   "title": "On an Android phone",
+   "file": "img/captures/e83cc3b5e/dec28-crew-web-android-3365c8530749.webp",
+   "source": "dec28-crew-web-android.png",
+   "status": "reviewed-web-capture",
+   "capture": {
+    "file": "img/captures/e83cc3b5e/dec28-crew-web-android-3365c8530749.webp",
+    "thumbnail": "img/captures/e83cc3b5e/dec28-crew-web-android-3365c8530749-516.webp",
+    "thumbnailSha256": "5ff744e09983b2d5d3a0c70f1e62e99f70f11d72fc6074ce908aaac6148fbb12",
+    "sourceHead": "e83cc3b5e838f6546c0911ecf8024a6180accfce",
+    "stage": "On an Android phone",
+    "actor": "Invite recipient",
+    "capturedAt": "2026-12-28T22:18:45.301Z",
+    "evidenceLevel": "Chromium with a 360 px viewport, local web build, fictional data and test store destinations.",
+    "originalSha256": "3365c85307497f3fe383a721a8ed9ccd89ce7bdd8722d7f5ec9e0d2898372414",
+    "sha256": "309ed31980a5467d968dc9093a0f20804fcd3a55da9dc8cef926f56815e20df7",
+    "profile": "web-360",
+    "review": "accepted"
+   },
+   "sha256": "309ed31980a5467d968dc9093a0f20804fcd3a55da9dc8cef926f56815e20df7"
+  },
+  {
+   "n": 518,
+   "chapter": "Crew links, replies and chat",
+   "person": "Invite recipient",
+   "title": "When a message opens its own browser",
+   "file": "img/captures/e83cc3b5e/dec28-crew-copy-ab020b8c752d.webp",
+   "source": "dec28-crew-copy.png",
+   "status": "reviewed-web-capture",
+   "capture": {
+    "file": "img/captures/e83cc3b5e/dec28-crew-copy-ab020b8c752d.webp",
+    "thumbnail": "img/captures/e83cc3b5e/dec28-crew-copy-ab020b8c752d-516.webp",
+    "thumbnailSha256": "3d1e493d9f65abd2a0168a18e04c5c5954191fe10f59535c6aa9c8927d3b22ba",
+    "sourceHead": "e83cc3b5e838f6546c0911ecf8024a6180accfce",
+    "stage": "When a message opens its own browser",
+    "actor": "Invite recipient",
+    "capturedAt": "2026-12-28T22:18:42.348Z",
+    "evidenceLevel": "Chromium with a 390 px viewport, local web build, fictional data and test store destinations.",
+    "originalSha256": "ab020b8c752d259c9c41c64edd8d6bc1180da655eef49b0cba263971e0ef5bba",
+    "sha256": "fffa2740e5ec431b476df8d091f55161603c690122d44c1b9181396bf793d183",
+    "profile": "web-390",
+    "review": "accepted"
+   },
+   "sha256": "fffa2740e5ec431b476df8d091f55161603c690122d44c1b9181396bf793d183"
+  },
+  {
+   "n": 519,
+   "chapter": "Crew links, replies and chat",
+   "person": "Invite recipient",
+   "title": "An invitation on a computer",
+   "file": "img/captures/e83cc3b5e/dec24-crew-web-inv-d-494feabf03c7.webp",
+   "source": "dec24-crew-web-inv-d.png",
+   "status": "reviewed-web-capture",
+   "capture": {
+    "file": "img/captures/e83cc3b5e/dec24-crew-web-inv-d-494feabf03c7.webp",
+    "thumbnail": "img/captures/e83cc3b5e/dec24-crew-web-inv-d-494feabf03c7-516.webp",
+    "thumbnailSha256": "e7dd1a6c321069d8ff56c0ed8de47b284fb65d4bb48016192f1938219d95172f",
+    "sourceHead": "e83cc3b5e838f6546c0911ecf8024a6180accfce",
+    "stage": "An invitation on a computer",
+    "actor": "Invite recipient",
+    "capturedAt": "2026-12-28T22:18:46.476Z",
+    "evidenceLevel": "Chromium with a 1280 px viewport, local web build, fictional data and test store destinations.",
+    "originalSha256": "494feabf03c73ec6efe9c10291a11f64e062a1ca8108cacb24336e621b04a795",
+    "sha256": "628d253b91171c571ac5ffd9975c58c5cad21d65257247c8718d314530303eed",
+    "profile": "web-dark",
+    "review": "accepted"
+   },
+   "sha256": "628d253b91171c571ac5ffd9975c58c5cad21d65257247c8718d314530303eed"
+  },
+  {
+   "n": 520,
+   "chapter": "Crew links, replies and chat",
+   "person": "Kieran",
+   "title": "New to Circuit League",
+   "file": "img/captures/5d25c643e/dec28-crew-intro-74e3996edb2e.webp",
+   "source": "dec28-crew-intro.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec28-crew-intro-74e3996edb2e.webp",
+    "thumbnail": "img/captures/5d25c643e/dec28-crew-intro-74e3996edb2e-516.webp",
+    "thumbnailSha256": "d1c538b7b5c751f41587d02065a478942e134eb7bc431ad2fa0f1ab95f760417",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "New to Circuit League",
+    "actor": "Kieran",
+    "capturedAt": "2026-12-28T23:59:31.710Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "74e3996edb2e5f370208c80013c037893fca5c41155008ae93ee9f92190ef81e",
+    "sha256": "8a49f51554c0bf25a2418c960c11980dbd9adb12429124b7afd0f02558753e87",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "8a49f51554c0bf25a2418c960c11980dbd9adb12429124b7afd0f02558753e87"
+  },
+  {
+   "n": 521,
+   "chapter": "Crew links, replies and chat",
+   "person": "Kieran",
+   "title": "Join League first",
+   "file": "img/captures/5d25c643e/dec28-crew-setup-72a30c46379f.webp",
+   "source": "dec28-crew-setup.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec28-crew-setup-72a30c46379f.webp",
+    "thumbnail": "img/captures/5d25c643e/dec28-crew-setup-72a30c46379f-516.webp",
+    "thumbnailSha256": "534250eab17370c672f12eba00740148f7ce4b3ebe2e27cdb974ad02e4dc5af7",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Join League first",
+    "actor": "Kieran",
+    "capturedAt": "2026-12-28T23:59:43.716Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "72a30c46379fd4a816e8f234b9ce044672a5d80fe1e1ceed347542b969a64cd6",
+    "sha256": "2ecee09087077e31d4bb9639cabb7af03a60f0c4f0c5299ffa53d69a0580efcf",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "2ecee09087077e31d4bb9639cabb7af03a60f0c4f0c5299ffa53d69a0580efcf"
+  },
+  {
+   "n": 522,
+   "chapter": "Crew links, replies and chat",
+   "person": "Kieran",
+   "title": "Decide about the crew separately",
+   "file": "img/captures/5d25c643e/dec28-crew-confirm-848d9e06cae2.webp",
+   "source": "dec28-crew-confirm.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec28-crew-confirm-848d9e06cae2.webp",
+    "thumbnail": "img/captures/5d25c643e/dec28-crew-confirm-848d9e06cae2-516.webp",
+    "thumbnailSha256": "0d2754cdcb54fcfa27e8921af3a4df791a1520df12145342ddf98fae2117baa3",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Decide about the crew separately",
+    "actor": "Kieran",
+    "capturedAt": "2026-12-28T23:59:49.362Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "848d9e06cae275c36a39b7a1bb2ca1d9b4d418a82b48c22ad830cccda586cf4d",
+    "sha256": "a22371d118e233591a6589e04a1818d6a9634578f2e1fb2a798ae7ecd0518f9e",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "a22371d118e233591a6589e04a1818d6a9634578f2e1fb2a798ae7ecd0518f9e"
+  },
+  {
+   "n": 523,
+   "chapter": "Crew links, replies and chat",
+   "person": "Serena",
+   "title": "Already in the crew",
+   "file": "img/captures/a287fb233/dec24-crew-link-member-34e7a59b8f63.webp",
+   "source": "dec24-crew-link-member.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crew-link-member-34e7a59b8f63.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-link-member-34e7a59b8f63-516.webp",
+    "thumbnailSha256": "e2a513ed5c8a36c98c631c5200b66a7a71e37cc039fd3401cc49b9e8ec5ed9e5",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Already in the crew",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:35:26.431Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "34e7a59b8f6326f9b03bb7e53e7eaa63f07c69f772578f508124d8e6fef99d3b",
+    "sha256": "eb3a4a588538f43acec1f65ae52a7044d1c2ab71fe0cba9847e7f34902c00268",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "eb3a4a588538f43acec1f65ae52a7044d1c2ab71fe0cba9847e7f34902c00268"
+  },
+  {
+   "n": 524,
+   "chapter": "Crew links, replies and chat",
+   "person": "Tara",
+   "title": "Review the invitation on League home",
+   "file": "img/captures/5d25c643e/dec24-crew-home-question-9a58ab395e1c.webp",
+   "source": "dec24-crew-home-question.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec24-crew-home-question-9a58ab395e1c.webp",
+    "thumbnail": "img/captures/5d25c643e/dec24-crew-home-question-9a58ab395e1c-516.webp",
+    "thumbnailSha256": "c0b7d4bc1745a03abdf8631e4804e5daac9c7afc9fec1082c901c1f2384543f9",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Review the invitation on League home",
+    "actor": "Tara",
+    "capturedAt": "2026-12-29T00:01:09.114Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "9a58ab395e1cc9894452558e41b54078967b2c7c9abd09a7281b5cd2a7a01672",
+    "sha256": "0252d6b9ae18def1bb9f954904bc9f2c02e88786fd37dbcb877f03b8de8a5781",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "0252d6b9ae18def1bb9f954904bc9f2c02e88786fd37dbcb877f03b8de8a5781"
+  },
+  {
+   "n": 525,
+   "chapter": "Crew links, replies and chat",
+   "person": "Tara",
+   "title": "The venue controls its own list",
+   "file": "img/captures/5d25c643e/dec28-crew-required-0bc230dbc96a.webp",
+   "source": "dec28-crew-required.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec28-crew-required-0bc230dbc96a.webp",
+    "thumbnail": "img/captures/5d25c643e/dec28-crew-required-0bc230dbc96a-516.webp",
+    "thumbnailSha256": "331a0b5db4908a3f848510489fdc2bbbad0debc9e76d505143432dd0809c12b5",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "The venue controls its own list",
+    "actor": "Tara",
+    "capturedAt": "2026-12-29T00:01:24.658Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "0bc230dbc96a9ceebc71a4a8b8553440d4bd72ede439c04e351457ee26fe5813",
+    "sha256": "39a0d0f448d75ad8fe3bd68c39e89e23370a493e096e7fbb64ff844f3820565c",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "39a0d0f448d75ad8fe3bd68c39e89e23370a493e096e7fbb64ff844f3820565c"
+  },
+  {
+   "n": 526,
+   "chapter": "Crew links, replies and chat",
+   "person": "Tara",
+   "title": "Decline privately",
+   "file": "img/captures/5d25c643e/dec28-crew-no-31eca0c0a441.webp",
+   "source": "dec28-crew-no.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec28-crew-no-31eca0c0a441.webp",
+    "thumbnail": "img/captures/5d25c643e/dec28-crew-no-31eca0c0a441-516.webp",
+    "thumbnailSha256": "25b31e3ffff6f391319cbaebf6faa7e5ea3e0c9e8f268ba2f617cbac63c6b6ac",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Decline privately",
+    "actor": "Tara",
+    "capturedAt": "2026-12-29T00:01:39.075Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "31eca0c0a4417d4b66aa1e2708f326dd58a22af2fdea9797c60a4531f55647a6",
+    "sha256": "c5c64693a9b0d17f21de2163221f2302f23b9f508774615aa01860a22039b230",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "c5c64693a9b0d17f21de2163221f2302f23b9f508774615aa01860a22039b230"
+  },
+  {
+   "n": 527,
+   "chapter": "Crew links, replies and chat",
+   "person": "Taylor",
+   "title": "Check a saved reply on League home",
+   "file": "img/captures/5d25c643e/dec24-crew-home-card-abda4b52c3db.webp",
+   "source": "dec24-crew-home-card.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/5d25c643e/dec24-crew-home-card-abda4b52c3db.webp",
+    "thumbnail": "img/captures/5d25c643e/dec24-crew-home-card-abda4b52c3db-516.webp",
+    "thumbnailSha256": "f4c54c5d58ed7320574d2be1b63504af9633a4734891104393e259d4b16f3536",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Check a saved reply on League home",
+    "actor": "Taylor",
+    "capturedAt": "2026-12-29T00:02:17.388Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "abda4b52c3db43512050b4ef191f32cf491dae8117693f88f90aec77242b5edb",
+    "sha256": "71854ffd193da9381e1f5c5cf3260aac5dfb7c6e324fc5db739cb397958088bf",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "71854ffd193da9381e1f5c5cf3260aac5dfb7c6e324fc5db739cb397958088bf"
+  },
+  {
+   "n": 528,
+   "chapter": "Crew links, replies and chat",
+   "person": "Serena",
+   "title": "Talk with the crew",
+   "file": "img/captures/a287fb233/dec24-crew-chat-99cb1fa59b73.webp",
+   "source": "dec24-crew-chat.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crew-chat-99cb1fa59b73.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-chat-99cb1fa59b73-516.webp",
+    "thumbnailSha256": "9ea3b1e3732f7847d7109b4da73b22c6131b1fe83afba986e74a0390fe90a65c",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Talk with the crew",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:35:43.966Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "99cb1fa59b73a3e6e020283916079ec40d5d019853876567b0b64d4376d761a8",
+    "sha256": "8de2602d1f18e249388c06d458d29a1263f2e54a06d3897f456c087c7d0ff455",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "8de2602d1f18e249388c06d458d29a1263f2e54a06d3897f456c087c7d0ff455"
+  },
+  {
+   "n": 529,
+   "chapter": "Crew highlights and badges",
    "person": "Crew member",
    "title": "One badge this week",
    "file": "img/captures/1d585574d/dec28-crew-one-26d459b0b3b1.webp",
@@ -11890,8 +12710,8 @@
    "sha256": "e0132b49f468c3f32f7200635714de2fab77cc127ccd5d4ed4043b59de51177c"
   },
   {
-   "n": 496,
-   "chapter": "Your crew",
+   "n": 530,
+   "chapter": "Crew highlights and badges",
    "person": "Crew member",
    "title": "Two badges from one win",
    "file": "img/captures/1d585574d/dec28-crew-two-26eca69d24e2.webp",
@@ -11914,8 +12734,8 @@
    "sha256": "5dada844a4a633a7743dbc7386d2af1eb6ea9ced6fcfa4fc89b732700d2f9cab"
   },
   {
-   "n": 497,
-   "chapter": "Your crew",
+   "n": 531,
+   "chapter": "Crew highlights and badges",
    "person": "Crew member",
    "title": "See the next level",
    "file": "img/captures/1d585574d/dec28-giant-slayer-2cf308ad5bed.webp",
@@ -11938,32 +12758,32 @@
    "sha256": "f45ee284c3d5eed37e072700fb2420be25c7a39578217cbde280434616db0eeb"
   },
   {
-   "n": 498,
-   "chapter": "Your crew",
-   "person": "Crew member",
-   "title": "Catch up in Highlights",
-   "file": "img/captures/1d585574d/dec28-crew-highlights-3046dca1da9d.webp",
+   "n": 532,
+   "chapter": "Crew highlights and badges",
+   "person": "Serena",
+   "title": "Find a game among the badges",
+   "file": "img/captures/a287fb233/dec28-crew-highlights-20456b860920.webp",
    "source": "dec28-crew-highlights.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1d585574d/dec28-crew-highlights-3046dca1da9d.webp",
-    "thumbnail": "img/captures/1d585574d/dec28-crew-highlights-3046dca1da9d-516.webp",
-    "thumbnailSha256": "d69a9b6aa1da620f0941444a92e0dd65c48331af0693869fc1c6f0a688901bf3",
-    "sourceHead": "1d585574ddf638f20e1fd6cd5e1cddb04ab04f39",
-    "stage": "Catch up in Highlights",
-    "actor": "Crew member",
-    "capturedAt": "2026-12-28T17:29:06.868Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Local Circuit build with fictional players, a seeded Supabase database and confirmed game examples.",
-    "originalSha256": "3046dca1da9d115323054c3a9487baf7555578dd59180925b89135318957b521",
-    "sha256": "f94caffa30446815e1ca2a2497fba77eec883a5fa79b9c0728dc4a292f0b155b",
+    "file": "img/captures/a287fb233/dec28-crew-highlights-20456b860920.webp",
+    "thumbnail": "img/captures/a287fb233/dec28-crew-highlights-20456b860920-516.webp",
+    "thumbnailSha256": "43222b23c8dbac45019cdc11a75e4cfc940ed40f5d91f145c5ee3351c9fd6ace",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Find a game among the badges",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:43:44.117Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "20456b860920b05ab12282bc7c37f3d0008d44601f73a5fa2250e3760c0e3b2a",
+    "sha256": "db36f072e5240b6a65a44ccbb6d1e18cc9ce5a7123527fdc382cf5e6361dad58",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "f94caffa30446815e1ca2a2497fba77eec883a5fa79b9c0728dc4a292f0b155b"
+   "sha256": "db36f072e5240b6a65a44ccbb6d1e18cc9ce5a7123527fdc382cf5e6361dad58"
   },
   {
-   "n": 499,
-   "chapter": "Your crew",
+   "n": 533,
+   "chapter": "Crew highlights and badges",
    "person": "Crew member",
    "title": "React to an upset",
    "file": "img/captures/1d585574d/dec28-crew-activity-4bce18f0586d.webp",
@@ -11986,80 +12806,56 @@
    "sha256": "49a2e787d7f22c88ac003917418ce7e19c076a6e8755872e9390ac596953858d"
   },
   {
-   "n": 500,
-   "chapter": "Your crew",
-   "person": "Crew member",
+   "n": 534,
+   "chapter": "Crew highlights and badges",
+   "person": "Serena",
    "title": "Compare weeks in Stats",
-   "file": "img/captures/1d585574d/dec24-crew-stats-e7b78b63222c.webp",
+   "file": "img/captures/a287fb233/dec24-crew-stats-97bf40cbe5e3.webp",
    "source": "dec24-crew-stats.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1d585574d/dec24-crew-stats-e7b78b63222c.webp",
-    "thumbnail": "img/captures/1d585574d/dec24-crew-stats-e7b78b63222c-516.webp",
-    "thumbnailSha256": "b6a5b058fa28c2e6cd9a8661ebdebe009dc0cd5940d33818bd244d7f505f6333",
-    "sourceHead": "1d585574ddf638f20e1fd6cd5e1cddb04ab04f39",
+    "file": "img/captures/a287fb233/dec24-crew-stats-97bf40cbe5e3.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-stats-97bf40cbe5e3-516.webp",
+    "thumbnailSha256": "4a312259646158007e4f149dfcca9f3ee8f4bb4220bdca4d2743fd5044b7aea7",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
     "stage": "Compare weeks in Stats",
-    "actor": "Crew member",
-    "capturedAt": "2026-12-28T17:28:40.493Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Local Circuit build with fictional players, a seeded Supabase database and confirmed game examples.",
-    "originalSha256": "e7b78b63222c38c2c33de4082236a329c6d82983c3a7fce2c3c8adda81533faa",
-    "sha256": "9c9529fff66b72b652a147bda61ae6d1d8c62f3157bbd55fd9cde8450fd9707f",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:44:18.371Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "97bf40cbe5e31500365278692ee3a9a86c2029a6cfb9f7155fd7750611f0e1a3",
+    "sha256": "7292d4f164b21ecf8ba621fb3ce4cd51f539ef0c4bad6fa2cc0954029bb1c42e",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "9c9529fff66b72b652a147bda61ae6d1d8c62f3157bbd55fd9cde8450fd9707f"
+   "sha256": "7292d4f164b21ecf8ba621fb3ce4cd51f539ef0c4bad6fa2cc0954029bb1c42e"
   },
   {
-   "n": 501,
-   "chapter": "Your crew",
-   "person": "Crew member",
-   "title": "Join the next crew night",
-   "file": "img/captures/1d585574d/dec24-crew-joined-b65a135375c2.webp",
-   "source": "dec24-crew-joined.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/1d585574d/dec24-crew-joined-b65a135375c2.webp",
-    "thumbnail": "img/captures/1d585574d/dec24-crew-joined-b65a135375c2-516.webp",
-    "thumbnailSha256": "123f27bbc04a0416154630aa19b3efb978f03890fdab7f750f892ead977ebf2b",
-    "sourceHead": "1d585574ddf638f20e1fd6cd5e1cddb04ab04f39",
-    "stage": "Join the next crew night",
-    "actor": "Crew member",
-    "capturedAt": "2026-12-28T17:29:35.144Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Local Circuit build with fictional players, a seeded Supabase database and confirmed game examples.",
-    "originalSha256": "b65a135375c2a72142f2ac4d60a697ca4f81c5f92db6b825cf84e33383978313",
-    "sha256": "483c45067f7102937ded3b5a23fc82c710a7ceb39dea72176d3437a304851fc2",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "483c45067f7102937ded3b5a23fc82c710a7ceb39dea72176d3437a304851fc2"
-  },
-  {
-   "n": 502,
-   "chapter": "Your crew",
-   "person": "Crew member",
-   "title": "See the full collection",
-   "file": "img/captures/1d585574d/dec24-crew-badges-9b2b5f144c8f.webp",
+   "n": 535,
+   "chapter": "Crew highlights and badges",
+   "person": "Serena",
+   "title": "See League badges",
+   "file": "img/captures/a287fb233/dec24-crew-badges-ad76b7b712cd.webp",
    "source": "dec24-crew-badges.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/1d585574d/dec24-crew-badges-9b2b5f144c8f.webp",
-    "thumbnail": "img/captures/1d585574d/dec24-crew-badges-9b2b5f144c8f-516.webp",
-    "thumbnailSha256": "cb45d792722cf84e1ec813fa46b309870a4b95beb86c699d32e58179f9199846",
-    "sourceHead": "1d585574ddf638f20e1fd6cd5e1cddb04ab04f39",
-    "stage": "See the full collection",
-    "actor": "Crew member",
-    "capturedAt": "2026-12-28T17:28:40.488Z",
-    "evidenceLevel": "iPhone 17 Pro simulator, iOS 26.4. Local Circuit build with fictional players, a seeded Supabase database and confirmed game examples.",
-    "originalSha256": "9b2b5f144c8fc6d9748f4f96f80879e701f8c69de7ec862471252135d05459ad",
-    "sha256": "295d855c60671b560278ae15ba74b95292b1b1aec99c737423705d3d5775483a",
+    "file": "img/captures/a287fb233/dec24-crew-badges-ad76b7b712cd.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-badges-ad76b7b712cd-516.webp",
+    "thumbnailSha256": "71b0f7e9c19d57dafd342190262ca4cba5034729431a794bc0c85ed47e2241be",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "See League badges",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:44:20.143Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "ad76b7b712cd637505d08096f46396f5857b11af0ad11a489bb99dc3c3a84a6e",
+    "sha256": "9e728cb34869510113e4e2c0c00123b1c347dee53d906edb18625fdf1245815d",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "295d855c60671b560278ae15ba74b95292b1b1aec99c737423705d3d5775483a"
+   "sha256": "9e728cb34869510113e4e2c0c00123b1c347dee53d906edb18625fdf1245815d"
   },
   {
-   "n": 503,
-   "chapter": "Your crew",
+   "n": 536,
+   "chapter": "Crew highlights and badges",
    "person": "League player",
    "title": "Your crew in the weekly recap",
    "file": "img/captures/f07f57e98/dec24-recap-crew-line-464139e4830f.webp",
@@ -12082,391 +12878,271 @@
    "sha256": "24d1e804ecf843063a6d48691d4b32e66d7f95acd5a42e4e373574d6d542f0f2"
   },
   {
-   "n": 504,
-   "chapter": "Your crew",
-   "person": "League player",
-   "title": "Your crew in the season story",
-   "file": "img/captures/f07f57e98/dec24-season-crew-slide-4e963d9d93df.webp",
+   "n": 537,
+   "chapter": "Crew highlights and badges",
+   "person": "Serena",
+   "title": "See a shared lead in Your season",
+   "file": "img/captures/a287fb233/dec24-season-crew-slide-7c3e8ddcec80.webp",
    "source": "dec24-season-crew-slide.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/f07f57e98/dec24-season-crew-slide-4e963d9d93df.webp",
-    "thumbnail": "img/captures/f07f57e98/dec24-season-crew-slide-4e963d9d93df-516.webp",
-    "thumbnailSha256": "3b3cd9f087892becc03498e263627127d6489f675bfc7ad1f952a7e6d222be5e",
-    "sourceHead": "f07f57e985194ce831d5442f6d6b53002b39e03b",
-    "stage": "Your crew",
-    "actor": "League player",
-    "capturedAt": "2026-12-25T06:15:10.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "4e963d9d93dfcf405da73938ba7601c6abe87d04ca7ec7b9a4a7780bef2cff00",
-    "sha256": "43a94fc7f8ae177651568de3bdf96efa1dacc68ba1f2c88fadbe58fa74d2178c",
+    "file": "img/captures/a287fb233/dec24-season-crew-slide-7c3e8ddcec80.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-season-crew-slide-7c3e8ddcec80-516.webp",
+    "thumbnailSha256": "ec19f05766d50e683d645b52af73cd26ab3d0d590482e2bcda15e838e1c55d85",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "See a shared lead in Your season",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:39:20.855Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "7c3e8ddcec8024b98e2ece84efd66d66b5c167403117a7d3f08c3d2d081bbabd",
+    "sha256": "afc71b21811199a2c3f4d62eeb018f796e09c818512aab0e005938f256df1a90",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "43a94fc7f8ae177651568de3bdf96efa1dacc68ba1f2c88fadbe58fa74d2178c"
+   "sha256": "afc71b21811199a2c3f4d62eeb018f796e09c818512aab0e005938f256df1a90"
   },
   {
-   "n": 505,
-   "chapter": "Your crew",
-   "person": "League player",
+   "n": 538,
+   "chapter": "Crew highlights and badges",
+   "person": "Taylor",
    "title": "Open a crew from Leaderboards",
-   "file": "img/captures/f07f57e98/dec24-boards-picker-0a99c69e3630.webp",
+   "file": "img/captures/490006d92/dec24-boards-picker-d40b93376bdd.webp",
    "source": "dec24-boards-picker.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/f07f57e98/dec24-boards-picker-0a99c69e3630.webp",
-    "thumbnail": "img/captures/f07f57e98/dec24-boards-picker-0a99c69e3630-516.webp",
-    "thumbnailSha256": "7299f65a7052603ef82be156c98eba9f0d259bfb81d59c3afe1b1315cae5fcc3",
-    "sourceHead": "f07f57e985194ce831d5442f6d6b53002b39e03b",
-    "stage": "Your crew",
-    "actor": "League player",
-    "capturedAt": "2026-12-25T06:08:44.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "0a99c69e3630254109156723f207793a8eb7116481e12f5399dc2b07d6296654",
-    "sha256": "747947e73342ca2357f13ef23f5dc25c9bb4b726cf6f3c239cb41a700f8d97d6",
+    "file": "img/captures/490006d92/dec24-boards-picker-d40b93376bdd.webp",
+    "thumbnail": "img/captures/490006d92/dec24-boards-picker-d40b93376bdd-516.webp",
+    "thumbnailSha256": "68339424e1736636090a5aa36165cddd211af9a05edb12f10eb8be6ffbb50e20",
+    "sourceHead": "490006d9213f5f5b36185eb6a5d2feb59e40274e",
+    "stage": "Open a crew from Leaderboards",
+    "actor": "Taylor",
+    "capturedAt": "2026-12-29T00:08:04.524Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "d40b93376bddaedf9d9358b91956913267cfe73ae5bf81523b0bb17481f47fed",
+    "sha256": "047c6b383703cc7d62e83efd60061f52e663f1f26b088ead0b3e8ff50dbdbda5",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "747947e73342ca2357f13ef23f5dc25c9bb4b726cf6f3c239cb41a700f8d97d6"
+   "sha256": "047c6b383703cc7d62e83efd60061f52e663f1f26b088ead0b3e8ff50dbdbda5"
   },
   {
-   "n": 506,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Choose the venue",
-   "file": "img/captures/9645e0b84/dec24-crew-night-set-440b558474e0.webp",
-   "source": "dec24-crew-night-set.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/9645e0b84/dec24-crew-night-set-440b558474e0.webp",
-    "thumbnail": "img/captures/9645e0b84/dec24-crew-night-set-440b558474e0-516.webp",
-    "thumbnailSha256": "05bd41b9bf979f638f324b2a4ac473dd3238159f75430aca82a541cb48c0dfa3",
-    "sourceHead": "9645e0b84abe36cf42bf5d9f883adb26b0dee22a",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "440b558474e0e06ed8257a15682ace2b80bdf7f173a4c0f34addb03284f7bd5f",
-    "sha256": "0657dc230dac12390a8f9761fef81f3ec458394c81b08b60c4623bee2becfdc6",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "0657dc230dac12390a8f9761fef81f3ec458394c81b08b60c4623bee2becfdc6"
-  },
-  {
-   "n": 507,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Pick the time",
-   "file": "img/captures/9645e0b84/dec24-crew-night-set-2-ff3b12cc7df9.webp",
-   "source": "dec24-crew-night-set-2.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/9645e0b84/dec24-crew-night-set-2-ff3b12cc7df9.webp",
-    "thumbnail": "img/captures/9645e0b84/dec24-crew-night-set-2-ff3b12cc7df9-516.webp",
-    "thumbnailSha256": "8985f7d4136b088868d82dcc0e72a424e6f22b965fa84babbcb7edaee92e0b7e",
-    "sourceHead": "9645e0b84abe36cf42bf5d9f883adb26b0dee22a",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "ff3b12cc7df9349f9a659a61cbde4ab832be93740407a8fb013b0aea3f51db31",
-    "sha256": "d2c537b3256e5ce31c171e21e53c82e60dfa2cc93ab7e03698a4ed4df9dcdd32",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "d2c537b3256e5ce31c171e21e53c82e60dfa2cc93ab7e03698a4ed4df9dcdd32"
-  },
-  {
-   "n": 508,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Crew night is set",
-   "file": "img/captures/9645e0b84/dec24-crew-night-done-03a2b432a96e.webp",
-   "source": "dec24-crew-night-done.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/9645e0b84/dec24-crew-night-done-03a2b432a96e.webp",
-    "thumbnail": "img/captures/9645e0b84/dec24-crew-night-done-03a2b432a96e-516.webp",
-    "thumbnailSha256": "8b6774912ca87b2fec6b4a4af52b3b652b9ddc62bd232739a508d9ced4e8243d",
-    "sourceHead": "9645e0b84abe36cf42bf5d9f883adb26b0dee22a",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "03a2b432a96e8442ad5eeb05972a0cd34f82169340d9f21e0789c890ed757485",
-    "sha256": "91505b60dcaf80dee2b86a590ba749e39a914467bd2faa6471822fcfa8c61f16",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "91505b60dcaf80dee2b86a590ba749e39a914467bd2faa6471822fcfa8c61f16"
-  },
-  {
-   "n": 509,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Are you in tomorrow?",
-   "file": "img/captures/d6e9cda01/dec24-crew-home-question-26e20f758fb4.webp",
-   "source": "dec24-crew-home-question.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/d6e9cda01/dec24-crew-home-question-26e20f758fb4.webp",
-    "thumbnail": "img/captures/d6e9cda01/dec24-crew-home-question-26e20f758fb4-516.webp",
-    "thumbnailSha256": "95465c3a679a19b6c7f044efc3eb4e977de80dfa7fb13204d8e769217fe40f70",
-    "sourceHead": "d6e9cda01ebaa971e2e7fff11ce3498495864a6e",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-27T06:07:25.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players. A temporary local database fix for the crew badge bug was in place; app code was unchanged.",
-    "originalSha256": "26e20f758fb46cf4efa3c2ec261ff87dd6b1657ecd2055b416980ec60473a178",
-    "sha256": "b751aa2bc7c39db4b308372d9c4927c3f66697613601de8cc16b94038ef4f0db",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "b751aa2bc7c39db4b308372d9c4927c3f66697613601de8cc16b94038ef4f0db"
-  },
-  {
-   "n": 510,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Who’s coming",
-   "file": "img/captures/f07f57e98/dec24-crew-night-3c52b42e3702.webp",
-   "source": "dec24-crew-night.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/f07f57e98/dec24-crew-night-3c52b42e3702.webp",
-    "thumbnail": "img/captures/f07f57e98/dec24-crew-night-3c52b42e3702-516.webp",
-    "thumbnailSha256": "568442c1f584076c18070ceaaeb0adb71b134e6b50ef51b3d6d582a1051a4884",
-    "sourceHead": "f07f57e985194ce831d5442f6d6b53002b39e03b",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-25T06:07:45.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players. A temporary local database fix for the crew badge bug was in place; app code was unchanged.",
-    "originalSha256": "3c52b42e37021337fc7c1817f829f7dc01cc6c66ecb867647ba05be9febc1f69",
-    "sha256": "e839c120173156b6ffce36644a9781c1e0720cd654cd37365ace431c84eb9b11",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "e839c120173156b6ffce36644a9781c1e0720cd654cd37365ace431c84eb9b11"
-  },
-  {
-   "n": 511,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Run your crew",
-   "file": "img/captures/d1f10c8d2/dec24-crew-settings-768c4caf4d77.webp",
+   "n": 539,
+   "chapter": "Running a crew",
+   "person": "Taylor",
+   "title": "Manage a weekly schedule",
+   "file": "img/captures/5d25c643e/dec24-crew-settings-9df57dd863d6.webp",
    "source": "dec24-crew-settings.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/d1f10c8d2/dec24-crew-settings-768c4caf4d77.webp",
-    "thumbnail": "img/captures/d1f10c8d2/dec24-crew-settings-768c4caf4d77-516.webp",
-    "thumbnailSha256": "41071dd158707fad2cfebf55878fba0c04406e6feccdee1eb5f9e1c84d79e2cb",
-    "sourceHead": "d1f10c8d2ca481b4addd1f0200d4dc8040323ae7",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T23:10:34.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "768c4caf4d7717e85eadea9f04fa23d6fb2dc28f91d99b8fe14beee59f080390",
-    "sha256": "1b32751523949150aa2cb5153e24c1882d747b6aa1a08b9caaf56ca9568181ba",
+    "file": "img/captures/5d25c643e/dec24-crew-settings-9df57dd863d6.webp",
+    "thumbnail": "img/captures/5d25c643e/dec24-crew-settings-9df57dd863d6-516.webp",
+    "thumbnailSha256": "b877676ac813244c0b36284140ba1e12f8d81f4578724bb75d361b0982f3fb56",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Manage a weekly schedule",
+    "actor": "Taylor",
+    "capturedAt": "2026-12-29T00:02:28.322Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "9df57dd863d68abdc6d155f491f544987014f8b1ebd55f5abc4fb41b1af7964a",
+    "sha256": "5522df4b008e01c95aaa91fa4fb4d0e5b6c9454188438c64e62931b4cb24d6b9",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "1b32751523949150aa2cb5153e24c1882d747b6aa1a08b9caaf56ca9568181ba"
+   "sha256": "5522df4b008e01c95aaa91fa4fb4d0e5b6c9454188438c64e62931b4cb24d6b9"
   },
   {
-   "n": 512,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Settings for members",
-   "file": "img/captures/d1f10c8d2/dec24-crew-settings-member-53e5b01e9edd.webp",
-   "source": "dec24-crew-settings-member.png",
-   "status": "reviewed-native-capture",
-   "capture": {
-    "file": "img/captures/d1f10c8d2/dec24-crew-settings-member-53e5b01e9edd.webp",
-    "thumbnail": "img/captures/d1f10c8d2/dec24-crew-settings-member-53e5b01e9edd-516.webp",
-    "thumbnailSha256": "d955b28e5cc3489349869ee9ed5ee74c1445bedd3786e96fc7969acbd25c8005",
-    "sourceHead": "d1f10c8d2ca481b4addd1f0200d4dc8040323ae7",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T23:09:15.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "53e5b01e9edd6178dbd264d034a47b2540a59766b8ae1129b5ec6e8f33e00349",
-    "sha256": "36ebf70a83b30400d88bd21c6721d9d9d4c5ffbe51b9b4bab51e947383e27ad9",
-    "profile": "ios-dark-default",
-    "review": "accepted"
-   },
-   "sha256": "36ebf70a83b30400d88bd21c6721d9d9d4c5ffbe51b9b4bab51e947383e27ad9"
-  },
-  {
-   "n": 513,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Members",
-   "file": "img/captures/b46814bff/dec24-crew-members-5faebebfda52.webp",
+   "n": 540,
+   "chapter": "Running a crew",
+   "person": "Taylor",
+   "title": "See who hosts",
+   "file": "img/captures/5d25c643e/dec24-crew-members-301363f63156.webp",
    "source": "dec24-crew-members.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/b46814bff/dec24-crew-members-5faebebfda52.webp",
-    "thumbnail": "img/captures/b46814bff/dec24-crew-members-5faebebfda52-516.webp",
-    "thumbnailSha256": "335962b8ec29b18c739dab912fb25f054b3d53f60d1c585bb97dc9d700811ef3",
-    "sourceHead": "b46814bff70b47e2ce8a4fb98e99f8ff2674b748",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "5faebebfda5227894a6a48ef56538adf1cf720084b3cc4e5aa6395c7e07ddfd0",
-    "sha256": "bffab85f38dd0f39db3541c4c4da65ea8303e67b3eae8b19832d37d571407cd5",
+    "file": "img/captures/5d25c643e/dec24-crew-members-301363f63156.webp",
+    "thumbnail": "img/captures/5d25c643e/dec24-crew-members-301363f63156-516.webp",
+    "thumbnailSha256": "51c5642d09f607e3c7ca11f97c716e878ef982dc8a603d9cee9e81ba6969bba2",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "See who hosts",
+    "actor": "Taylor",
+    "capturedAt": "2026-12-29T00:04:04.513Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "301363f63156ad130297fe0c2ba5e36ea4eed7d3ce564492bc4fb6cd0484cd59",
+    "sha256": "b6c086af78a5524e9f2668b484557570a472940135687becb4e464e42cde0b85",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "bffab85f38dd0f39db3541c4c4da65ea8303e67b3eae8b19832d37d571407cd5"
+   "sha256": "b6c086af78a5524e9f2668b484557570a472940135687becb4e464e42cde0b85"
   },
   {
-   "n": 514,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Remove someone",
-   "file": "img/captures/b46814bff/dec24-crew-remove-aa0652243695.webp",
+   "n": 541,
+   "chapter": "Running a crew",
+   "person": "Taylor",
+   "title": "Check what removal would cancel",
+   "file": "img/captures/5d25c643e/dec24-crew-remove-d90bdaedde51.webp",
    "source": "dec24-crew-remove.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/b46814bff/dec24-crew-remove-aa0652243695.webp",
-    "thumbnail": "img/captures/b46814bff/dec24-crew-remove-aa0652243695-516.webp",
-    "thumbnailSha256": "dc49b86ec3637b1250d10de39778abd155078c904567d44797ca781c8945ab21",
-    "sourceHead": "b46814bff70b47e2ce8a4fb98e99f8ff2674b748",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "aa0652243695f5648c4401f63bdab74c596151ea466002cb98358bfc8aed052c",
-    "sha256": "1ab30deac7b0622d28dda2c36cc84525fa55fc84a2fff0e9a44f9673cd173866",
+    "file": "img/captures/5d25c643e/dec24-crew-remove-d90bdaedde51.webp",
+    "thumbnail": "img/captures/5d25c643e/dec24-crew-remove-d90bdaedde51-516.webp",
+    "thumbnailSha256": "397ab6247f254b465f5f25594d9650f1c9a393c66b2b0173a1a2ba49d1fa1ff4",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Check what removal would cancel",
+    "actor": "Taylor",
+    "capturedAt": "2026-12-29T00:02:41.802Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "d90bdaedde51a417caf13c5dc01c7979007b455f6ad5d41d709bab26ad10387f",
+    "sha256": "92abe9ac369cde37d17900f55df27b132da117b7d6aff7c52421cf648ee59045",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "1ab30deac7b0622d28dda2c36cc84525fa55fc84a2fff0e9a44f9673cd173866"
+   "sha256": "92abe9ac369cde37d17900f55df27b132da117b7d6aff7c52421cf648ee59045"
   },
   {
-   "n": 515,
-   "chapter": "Crew night and settings",
-   "person": "League player",
+   "n": 542,
+   "chapter": "Running a crew",
+   "person": "Taylor",
    "title": "Rename the crew",
-   "file": "img/captures/b46814bff/dec24-crew-rename-6b09aaa96658.webp",
+   "file": "img/captures/5d25c643e/dec24-crew-rename-c05178cb1af0.webp",
    "source": "dec24-crew-rename.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/b46814bff/dec24-crew-rename-6b09aaa96658.webp",
-    "thumbnail": "img/captures/b46814bff/dec24-crew-rename-6b09aaa96658-516.webp",
-    "thumbnailSha256": "390c8aa0405bbc0842e71218936106807b8d7b92bc86cfff3c5458b7d5d7534d",
-    "sourceHead": "b46814bff70b47e2ce8a4fb98e99f8ff2674b748",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "6b09aaa966582e6f13e7267a02e7995d1d08bf4a0f12bacfd29f75fd8b159f39",
-    "sha256": "d246aa16beb2487f070de4c5a618671ae9abb3b00f71578244011a6081847302",
+    "file": "img/captures/5d25c643e/dec24-crew-rename-c05178cb1af0.webp",
+    "thumbnail": "img/captures/5d25c643e/dec24-crew-rename-c05178cb1af0-516.webp",
+    "thumbnailSha256": "b777534a472c26dad5551d3ed92fed60145eb329bdd575a14208b1797a6a18ec",
+    "sourceHead": "5d25c643efd19cf1d359c95b5163589c43fa6268",
+    "stage": "Rename the crew",
+    "actor": "Taylor",
+    "capturedAt": "2026-12-29T00:03:45.285Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "c05178cb1af002d289f50797faaa6b5079ab3abcb8e7a9f3db2c2e0faecfba75",
+    "sha256": "1261d8f83e861c8b1e14d717b0be634c1387c798d7eadaf514cf77d49d7fd786",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "d246aa16beb2487f070de4c5a618671ae9abb3b00f71578244011a6081847302"
+   "sha256": "1261d8f83e861c8b1e14d717b0be634c1387c798d7eadaf514cf77d49d7fd786"
   },
   {
-   "n": 516,
-   "chapter": "Crew night and settings",
-   "person": "League player",
-   "title": "Leave a crew",
-   "file": "img/captures/b46814bff/dec24-crew-leave-77c3e2d01037.webp",
+   "n": 543,
+   "chapter": "Running a crew",
+   "person": "Serena",
+   "title": "Settings for members",
+   "file": "img/captures/a287fb233/dec24-crew-settings-member-512d16548acd.webp",
+   "source": "dec24-crew-settings-member.png",
+   "status": "reviewed-native-capture",
+   "capture": {
+    "file": "img/captures/a287fb233/dec24-crew-settings-member-512d16548acd.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-settings-member-512d16548acd-516.webp",
+    "thumbnailSha256": "20b92e0446a03ce81cea09b193da44ad0a59520624c4e895963f82b1ab70e88a",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Settings for members",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:35:52.116Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "512d16548acd7454a89fe884a3d5f5e208dd8f6ca01b195f44505855c2bec1c8",
+    "sha256": "7999899c9f2e9ca7bd48950fccdb6be7bfd564f11ba4bbf3bbf1a5750d0a6cb5",
+    "profile": "ios-dark-default",
+    "review": "accepted"
+   },
+   "sha256": "7999899c9f2e9ca7bd48950fccdb6be7bfd564f11ba4bbf3bbf1a5750d0a6cb5"
+  },
+  {
+   "n": 544,
+   "chapter": "Running a crew",
+   "person": "Serena",
+   "title": "Before leaving",
+   "file": "img/captures/a287fb233/dec24-crew-leave-9197b267c018.webp",
    "source": "dec24-crew-leave.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/b46814bff/dec24-crew-leave-77c3e2d01037.webp",
-    "thumbnail": "img/captures/b46814bff/dec24-crew-leave-77c3e2d01037-516.webp",
-    "thumbnailSha256": "09b31f240728fa8c650bcb4238bd83daeff7fc27765435439816b3f402c91efa",
-    "sourceHead": "b46814bff70b47e2ce8a4fb98e99f8ff2674b748",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "77c3e2d01037a960319e85cc57fd122a250266cc59d61e781c7e6691aef8579e",
-    "sha256": "972e38baf773bf290840dd6e1a920699ae200059aab8cd67159ee4fee00f48e8",
+    "file": "img/captures/a287fb233/dec24-crew-leave-9197b267c018.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-leave-9197b267c018-516.webp",
+    "thumbnailSha256": "cabba2d2d4a164b59b9bc4748a55bd0aacd303ba5f683e0b485bed7e8a88c2c5",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Before leaving",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:36:02.950Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "9197b267c018fceead30f4225d26c98c99390411b8c193b269f4351858c7ede1",
+    "sha256": "c3104345b7b343d2e626c8cdab35610329802d8e44c89f588a8e935dc08dcfd9",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "972e38baf773bf290840dd6e1a920699ae200059aab8cd67159ee4fee00f48e8"
+   "sha256": "c3104345b7b343d2e626c8cdab35610329802d8e44c89f588a8e935dc08dcfd9"
   },
   {
-   "n": 517,
-   "chapter": "Crew night and settings",
-   "person": "League player",
+   "n": 545,
+   "chapter": "Running a crew",
+   "person": "Serena",
    "title": "Report a crew name",
-   "file": "img/captures/b46814bff/dec24-crew-report-name-350fe704375a.webp",
+   "file": "img/captures/a287fb233/dec24-crew-report-name-979b9d887290.webp",
    "source": "dec24-crew-report-name.png",
    "status": "reviewed-native-capture",
    "capture": {
-    "file": "img/captures/b46814bff/dec24-crew-report-name-350fe704375a.webp",
-    "thumbnail": "img/captures/b46814bff/dec24-crew-report-name-350fe704375a-516.webp",
-    "thumbnailSha256": "1f2c64d4de554e0fa4b60f3bda1a749a69c564ea5b2a656e328a169a7b0f4d6c",
-    "sourceHead": "b46814bff70b47e2ce8a4fb98e99f8ff2674b748",
-    "stage": "Crew night and settings",
-    "actor": "League player",
-    "capturedAt": "2026-12-24T18:59:28.000Z",
-    "evidenceLevel": "iPhone simulator with a local database and made-up players.",
-    "originalSha256": "350fe704375a757abf5e7d1b279fd8d2abbc8cb34aaa6694bcb0742d2b314005",
-    "sha256": "2305805c15a3155c94aec42229f595ae4a4af94b0302e8bb16ace53f270d14a5",
+    "file": "img/captures/a287fb233/dec24-crew-report-name-979b9d887290.webp",
+    "thumbnail": "img/captures/a287fb233/dec24-crew-report-name-979b9d887290-516.webp",
+    "thumbnailSha256": "1adc6aebefac2d5b4835102abaa24379c7bf957b0dab64b38b8da3a01d47aa63",
+    "sourceHead": "a287fb2338131a973851d42f90e9cbf17b8cbdd0",
+    "stage": "Report a crew name",
+    "actor": "Serena",
+    "capturedAt": "2026-12-28T23:36:05.939Z",
+    "evidenceLevel": "iPhone 17 Pro simulator on iOS 26.4 with default text. Local Circuit app and fictional players on an isolated local database.",
+    "originalSha256": "979b9d887290abdb62ec824ff667f97e2cd1270ca2535176ed57b761a8e6f798",
+    "sha256": "7255a5c5bf075487fc2565bda6d1c682278b3df0076c9ce0ddf8b4907db4c80b",
     "profile": "ios-dark-default",
     "review": "accepted"
    },
-   "sha256": "2305805c15a3155c94aec42229f595ae4a4af94b0302e8bb16ace53f270d14a5"
+   "sha256": "7255a5c5bf075487fc2565bda6d1c682278b3df0076c9ce0ddf8b4907db4c80b"
   },
   {
-   "n": 518,
-   "chapter": "Crew night and settings",
-   "person": "Visitor",
-   "title": "Crews help on a phone",
-   "file": "img/captures/d6e9cda01/dec24-crew-web-help-m-092651badc39.webp",
+   "n": 546,
+   "chapter": "Running a crew",
+   "person": "Reader",
+   "title": "Find help on your phone",
+   "file": "img/captures/e83cc3b5e/dec24-crew-web-help-m-76e7bf32b0e3.webp",
    "source": "dec24-crew-web-help-m.png",
    "status": "reviewed-web-capture",
    "capture": {
-    "file": "img/captures/d6e9cda01/dec24-crew-web-help-m-092651badc39.webp",
-    "thumbnail": "img/captures/d6e9cda01/dec24-crew-web-help-m-092651badc39-516.webp",
-    "thumbnailSha256": "840d5cca85fa6a1f13a4725778bda554bc669aabcc7ef29ca6d4e7e8c7575435",
-    "sourceHead": "d6e9cda01ebaa971e2e7fff11ce3498495864a6e",
-    "stage": "Crew night and settings",
-    "actor": "Visitor",
-    "capturedAt": "2026-12-27T06:18:01.000Z",
-    "evidenceLevel": "Website page from a local build with sample data.",
-    "originalSha256": "092651badc39d338dc81b88cfa7d19812546bd06f51e7da3241f99a99d4f4a22",
-    "sha256": "9eef0a6abfda81ef6089e7be78510d5f27f263311a183da5ea4a5473f3206439",
-    "profile": "web-dark",
+    "file": "img/captures/e83cc3b5e/dec24-crew-web-help-m-76e7bf32b0e3.webp",
+    "thumbnail": "img/captures/e83cc3b5e/dec24-crew-web-help-m-76e7bf32b0e3-516.webp",
+    "thumbnailSha256": "18feaf71e3f591dde846105b6542211d97600850cc9a99e80aa1eb54165438f6",
+    "sourceHead": "e83cc3b5e838f6546c0911ecf8024a6180accfce",
+    "stage": "Find help on your phone",
+    "actor": "Reader",
+    "capturedAt": "2026-12-28T22:18:44.333Z",
+    "evidenceLevel": "Chromium with a 390 px viewport, local web build, fictional data and test store destinations.",
+    "originalSha256": "76e7bf32b0e3648bc81691b0e102a2e414af55e3baab1f029d8bb35bc88f365c",
+    "sha256": "8f1377a00584f0c87309cc1457c8470a9c62e1e9a9023a27ecd027619ac8dbd9",
+    "profile": "web-390",
     "review": "accepted"
    },
-   "sha256": "9eef0a6abfda81ef6089e7be78510d5f27f263311a183da5ea4a5473f3206439"
+   "sha256": "8f1377a00584f0c87309cc1457c8470a9c62e1e9a9023a27ecd027619ac8dbd9"
   },
   {
-   "n": 519,
-   "chapter": "Crew night and settings",
-   "person": "Visitor",
-   "title": "Crews help on a computer",
-   "file": "img/captures/d6e9cda01/dec24-crew-web-help-d-337c86eb56d7.webp",
+   "n": 547,
+   "chapter": "Running a crew",
+   "person": "Reader",
+   "title": "Read the same guide on desktop",
+   "file": "img/captures/e83cc3b5e/dec24-crew-web-help-d-cd37e2cb0aa0.webp",
    "source": "dec24-crew-web-help-d.png",
    "status": "reviewed-web-capture",
    "capture": {
-    "file": "img/captures/d6e9cda01/dec24-crew-web-help-d-337c86eb56d7.webp",
-    "thumbnail": "img/captures/d6e9cda01/dec24-crew-web-help-d-337c86eb56d7-516.webp",
-    "thumbnailSha256": "42ef73bdab728b9d8b25caf90a752b57131108f3d5aa30e9e73ee90e5af3b7ca",
-    "sourceHead": "d6e9cda01ebaa971e2e7fff11ce3498495864a6e",
-    "stage": "Crew night and settings",
-    "actor": "Visitor",
-    "capturedAt": "2026-12-27T06:18:04.000Z",
-    "evidenceLevel": "Website page from a local build with sample data.",
-    "originalSha256": "337c86eb56d7186fb54531f7b425db408501977dc9c1fac0be5b7b3d77ffbedd",
-    "sha256": "232cf9f8f044b0961d23f59b354c48128dded5cb9fb66036f09e0ab2c6a184c7",
+    "file": "img/captures/e83cc3b5e/dec24-crew-web-help-d-cd37e2cb0aa0.webp",
+    "thumbnail": "img/captures/e83cc3b5e/dec24-crew-web-help-d-cd37e2cb0aa0-516.webp",
+    "thumbnailSha256": "7995233249f0ee11055d44dc878f38eae0078a3cee469530416f0758cc623d0d",
+    "sourceHead": "e83cc3b5e838f6546c0911ecf8024a6180accfce",
+    "stage": "Read the same guide on desktop",
+    "actor": "Reader",
+    "capturedAt": "2026-12-28T22:18:47.374Z",
+    "evidenceLevel": "Chromium with a 1280 px viewport, local web build, fictional data and test store destinations.",
+    "originalSha256": "cd37e2cb0aa05621644a405b7ccb8fb43f87dfddd30f84c15075bd0d10d15abd",
+    "sha256": "4b6c41187a31790f5056671d706115388011122fc614a773bca8b7c930fb5a23",
     "profile": "web-dark",
     "review": "accepted"
    },
-   "sha256": "232cf9f8f044b0961d23f59b354c48128dded5cb9fb66036f09e0ab2c6a184c7"
+   "sha256": "4b6c41187a31790f5056671d706115388011122fc614a773bca8b7c930fb5a23"
   },
   {
-   "n": 520,
+   "n": 548,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Invite a regular partner",
@@ -12490,7 +13166,7 @@
    "sha256": "7880e1660f67a5ef1e635dff9d3393d806106f2a44ad42d724849bf064f22bd7"
   },
   {
-   "n": 521,
+   "n": 549,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Ask a friend to team up",
@@ -12514,7 +13190,7 @@
    "sha256": "14124838bce0b8cfa6da11f2c2a4ed9647a8d0d5c38e21b91f709d16bb0e4813"
   },
   {
-   "n": 522,
+   "n": 550,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "When a friend asks you",
@@ -12538,7 +13214,7 @@
    "sha256": "f32be67a16e905c38e88843d7a98725e62e45bf790515917a3bbaaf64222f8b9"
   },
   {
-   "n": 523,
+   "n": 551,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Find an invitation you’ve already made",
@@ -12562,7 +13238,7 @@
    "sha256": "fbf46c63e1819fd4280a3c1850e23302570181a3b89d845c6f0133a04bb79079"
   },
   {
-   "n": 524,
+   "n": 552,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Withdraw an invitation",
@@ -12586,7 +13262,7 @@
    "sha256": "82564fd7ef941d9250578192cc7099dcae11c1779d0e9124ae89aa2cb60e1745"
   },
   {
-   "n": 525,
+   "n": 553,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Review each request separately",
@@ -12610,7 +13286,7 @@
    "sha256": "7ce6c726f39cff4590c62ef5e93e66b23bc5fd2acc7a3cf1de44237ea95b6c94"
   },
   {
-   "n": 526,
+   "n": 554,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Confirm one partner",
@@ -12634,7 +13310,7 @@
    "sha256": "a28785d1b2b919265eedd9d2fb682dfa36bc5e346989cb0751af68a1fbb68f49"
   },
   {
-   "n": 527,
+   "n": 555,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Manage different partners",
@@ -12658,7 +13334,7 @@
    "sha256": "8a80e50e6c3cdb66c3170d67d7fd6af0ab0b5b42dc4bea98997b3c04e2bef23a"
   },
   {
-   "n": 528,
+   "n": 556,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Compare your schedules",
@@ -12682,7 +13358,7 @@
    "sha256": "bd40d3f85901287ac4062dee06663af33d338fb232b87fab2848d5346bac973e"
   },
   {
-   "n": 529,
+   "n": 557,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Check individual hours",
@@ -12706,7 +13382,7 @@
    "sha256": "2a086abef980ef23d6f1845f55d0e6d4013e8ceb0d9dea1917bfd04630a4efa7"
   },
   {
-   "n": 530,
+   "n": 558,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Look ahead a week",
@@ -12730,7 +13406,7 @@
    "sha256": "88c96b1e9bbc917b690f27667767df68b96c3b0b4f1601db5deec9e8d08a3796"
   },
   {
-   "n": 531,
+   "n": 559,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Agree on a venue",
@@ -12754,7 +13430,7 @@
    "sha256": "e3d5323ef1e11af116a80b1520f65f1276b41066a8a0792a91a5b3caa175ecfe"
   },
   {
-   "n": 532,
+   "n": 560,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Find a common start",
@@ -12778,7 +13454,7 @@
    "sha256": "35c10ff174b797c15848aa15d334e895946f2be34874d7d5484e1c56ca42e717"
   },
   {
-   "n": 533,
+   "n": 561,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Agree on time and place",
@@ -12802,7 +13478,7 @@
    "sha256": "3ada6053b7da1293b46d803acd68be3292806f74e322eb6e71df631dc0c33d62"
   },
   {
-   "n": 534,
+   "n": 562,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Chat with your partner",
@@ -12826,7 +13502,7 @@
    "sha256": "6f0700db1728d08cadfb58c0f17848931fc331ea06ca2efa60f788d2dde923c4"
   },
   {
-   "n": 535,
+   "n": 563,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "Change one team’s settings",
@@ -12850,7 +13526,7 @@
    "sha256": "965a2d0665cc55d481fffe811306e872bf3c9d5d35c0a6e1eb7a9ae6e462875f"
   },
   {
-   "n": 536,
+   "n": 564,
    "chapter": "Team doubles",
    "person": "League player",
    "title": "When a partner leaves",
@@ -12874,7 +13550,7 @@
    "sha256": "3d0fb551f2249241d76a561f26845a0f363ab827321547ddca3db000ffda4d4a"
   },
   {
-   "n": 537,
+   "n": 565,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Open a partner invitation",
@@ -12898,7 +13574,7 @@
    "sha256": "65bcf63807bf1ea37ca63508140a40a36ed938885ff44d0f6445e5c5b772fa8d"
   },
   {
-   "n": 538,
+   "n": 566,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Keep the invitation through setup",
@@ -12922,7 +13598,7 @@
    "sha256": "fd63a70bcf4d2ecfe9d71322cbb51761ec9a8b006f586837b2b2c150d3b2b1dd"
   },
   {
-   "n": 539,
+   "n": 567,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Answer Alex’s invitation",
@@ -12946,7 +13622,7 @@
    "sha256": "d29a7d25b8dcd401c7dd53115ce5aae461a4c8fe99ae50a4e6fc4fd421197f73"
   },
   {
-   "n": 540,
+   "n": 568,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Wait for confirmation if needed",
@@ -12970,7 +13646,7 @@
    "sha256": "9ae8ba99e3e39f1480f8bb113e77eec41e413c1204058b5247cd7e95e9135b6a"
   },
   {
-   "n": 541,
+   "n": 569,
    "chapter": "Join from a team link",
    "person": "League player",
    "title": "Check that you’re a team",
@@ -12994,7 +13670,7 @@
    "sha256": "55fb131d5c7811a347e5d3070c09c7085cb5452d3812302c3ed7e015be485caa"
   },
   {
-   "n": 542,
+   "n": 570,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Fill the last spot",
@@ -13018,7 +13694,7 @@
    "sha256": "8aef5661723c3fdcd3cf0ee36dc6e97fcd78076b2bafb318a411934f686d64b4"
   },
   {
-   "n": 543,
+   "n": 571,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Tell friends when to join",
@@ -13042,7 +13718,7 @@
    "sha256": "87cecef6bbd35571d1fbbca25735a7584ed4d72a11093ee8e6fb7a67e41913a6"
   },
   {
-   "n": 544,
+   "n": 572,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Replace or disable a link",
@@ -13066,7 +13742,7 @@
    "sha256": "daf698edf9846ca9332cc402688ecbb32006a27c9ffb901f4297721efda73cdd"
   },
   {
-   "n": 545,
+   "n": 573,
    "chapter": "Share a match link",
    "person": "Host",
    "title": "Check the roster after managing a link",
@@ -13090,7 +13766,7 @@
    "sha256": "7b472e9ad0c097729037b560aee83457a3cef4cbc3da9782c71ce7e7fd9ffe79"
   },
   {
-   "n": 546,
+   "n": 574,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Check the host and match",
@@ -13114,7 +13790,7 @@
    "sha256": "15028bd2e8c995dc50dfb6274bd708e146d7078e56921cda7ee6f84d642a3e83"
   },
   {
-   "n": 547,
+   "n": 575,
    "chapter": "Join a match from a message",
    "person": "Visitor",
    "title": "Open the invitation in a browser",
@@ -13138,7 +13814,7 @@
    "sha256": "1764f4c7210d863713d96ea642bfd5cf85a96b3713ad76120383d86268f69c1c"
   },
   {
-   "n": 548,
+   "n": 576,
    "chapter": "Join a match from a message",
    "person": "Signed-in player",
    "title": "If sign-in opened a different tab",
@@ -13162,7 +13838,7 @@
    "sha256": "9d9b4bd560a1d7d9b211198c624266067e76d1b3905255cf14894f3393107ff0"
   },
   {
-   "n": 549,
+   "n": 577,
    "chapter": "Join a match from a message",
    "person": "Signed-in player",
    "title": "Continue with the right account",
@@ -13186,7 +13862,7 @@
    "sha256": "0ee7808384c950bc5f03e38b63f24d6d7894c7fb2be792abc2a3379c50c1e798"
   },
   {
-   "n": 550,
+   "n": 578,
    "chapter": "Join a match from a message",
    "person": "Signed-in player",
    "title": "Finish joining in the app",
@@ -13210,7 +13886,7 @@
    "sha256": "b693133fb70be7b5bb2ea91dae6312f50a6743d7ca02b8ff098cf99475e236f1"
   },
   {
-   "n": 551,
+   "n": 579,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Check for your name",
@@ -13234,7 +13910,7 @@
    "sha256": "2a5e628d511b9813e24746e798fb80a8abc167d7217652bf741f29e4be301cc0"
   },
   {
-   "n": 552,
+   "n": 580,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Wait for the host",
@@ -13258,7 +13934,7 @@
    "sha256": "7d8eb2ae1efae916f0ed89d7264b6c4342f5d59c6e69f90eb3d35e9e97f7c4f4"
   },
   {
-   "n": 553,
+   "n": 581,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "When scores also go to DUPR",
@@ -13282,7 +13958,7 @@
    "sha256": "819294f5a525a33a837ac06849d3c9668bc09a6daf7897a7c88563ed0d570c92"
   },
   {
-   "n": 554,
+   "n": 582,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "When scores stay in Circuit",
@@ -13306,7 +13982,7 @@
    "sha256": "b5f161ffc1188bdb965adb5a9bfeece6ff8524e6af97357ce9bf671dc351395a"
   },
   {
-   "n": 555,
+   "n": 583,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Retry an invitation check",
@@ -13330,7 +14006,7 @@
    "sha256": "b3aa131e1f618d678c4c7129c39df9a6ac99eb2e531d903bfb45e936d6d315cb"
   },
   {
-   "n": 556,
+   "n": 584,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "When all spots are taken",
@@ -13354,7 +14030,7 @@
    "sha256": "3ff7ed8a2edc6c65ff7da2556d78e210b07b20aab9492145758a24b3240e38c1"
   },
   {
-   "n": 557,
+   "n": 585,
    "chapter": "Join a match from a message",
    "person": "Invitee",
    "title": "Replace an inactive link",
@@ -13378,7 +14054,7 @@
    "sha256": "c0043dc46e153e810b134bfc8f340d6843bb3105a8cecce4270bbc8014ef3c9d"
   },
   {
-   "n": 558,
+   "n": 586,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "If play has started",
@@ -13402,7 +14078,7 @@
    "sha256": "bdf99c2e567f689939147032cb86a0795acaf44a18f1bfe2d35c0126aafb9ee2"
   },
   {
-   "n": 559,
+   "n": 587,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "If the host closed the match",
@@ -13426,7 +14102,7 @@
    "sha256": "22d10d257264d2cd3146f55fa33f7a9bbcb076f8ade1ed4386cf2433b476b9b6"
   },
   {
-   "n": 560,
+   "n": 588,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "If the invitation expired",
@@ -13450,7 +14126,7 @@
    "sha256": "e17859f4eb29e1cc3ae4089d38bee1f61c0d7f24c175a1a28d31d40e8502d5ee"
   },
   {
-   "n": 561,
+   "n": 589,
    "chapter": "Join a match from a message",
    "person": "League player",
    "title": "After quick sign-up",
@@ -13474,7 +14150,7 @@
    "sha256": "90e08c5b7c835c5827e43d55c3b6adf7e0568fe82edbab63f6aa8a1c648f9a34"
   },
   {
-   "n": 562,
+   "n": 590,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Record a game at the court",
@@ -13498,7 +14174,7 @@
    "sha256": "5aceab4d3b0fdc917e7a28ada4eda461c12f0e95132b682f540684445c958add"
   },
   {
-   "n": 563,
+   "n": 591,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Stop after one game",
@@ -13522,7 +14198,7 @@
    "sha256": "7b326b5953fd0a569c3823e62114b29506d80939fe6a95100aeefd27137d3a00"
   },
   {
-   "n": 564,
+   "n": 592,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Check a submitted game",
@@ -13546,7 +14222,7 @@
    "sha256": "3fbcf0aa8e28f8ed392706f72596c6107214d42c3a3dad7c67173b4eaa72d79a"
   },
   {
-   "n": 565,
+   "n": 593,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Add to the same session",
@@ -13570,7 +14246,7 @@
    "sha256": "335daaed353eed848e814cd8aadb805474c2779a4af3b3fc0c39caefd059dce8"
   },
   {
-   "n": 566,
+   "n": 594,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Send two more scores",
@@ -13594,7 +14270,7 @@
    "sha256": "7555fd31ed830509e010b23dcee139104de952b553b49f47a87a669709878f9c"
   },
   {
-   "n": 567,
+   "n": 595,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Reopen all three games",
@@ -13618,7 +14294,7 @@
    "sha256": "a0cc34fb600ddc8e68de325d391424e6638a992c1b1f015bf850ab8a96bfe568"
   },
   {
-   "n": 568,
+   "n": 596,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Continue a rotation",
@@ -13642,7 +14318,7 @@
    "sha256": "bcf60ed8c8e3c04e8ccaef0845f093e698eca91d1bf76f88d3f510f2ab6dd570"
   },
   {
-   "n": 569,
+   "n": 597,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Add the next game",
@@ -13666,7 +14342,7 @@
    "sha256": "f61ff829b2e8e6189b1bf2529ccbc2592f0a18ba9cc93e89e9ee7c5383203902"
   },
   {
-   "n": 570,
+   "n": 598,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Send game ten",
@@ -13690,7 +14366,7 @@
    "sha256": "c87f1ccf39b0d772ae27586eaf50eeb7ffb25dd136281755bd19c2e461dc0271"
   },
   {
-   "n": 571,
+   "n": 599,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "When you reach ten games",
@@ -13714,7 +14390,7 @@
    "sha256": "53a2346b7498f6b65435f0b2f238ed5249ebececec978024d2d5e97c0f50046e"
   },
   {
-   "n": 572,
+   "n": 600,
    "chapter": "Add games with friends",
    "person": "League player",
    "title": "Confirm the games you add",
@@ -13738,7 +14414,7 @@
    "sha256": "202177edede0a4b78ca8771a8f9426accc1b268585fa20d47732dd06abe2ea72"
   },
   {
-   "n": 573,
+   "n": 601,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Start from the match page",
@@ -13762,7 +14438,7 @@
    "sha256": "7084ad987f8afbe8b6eeb2dc474e118ed319cfbfd0f8c0daea1d27509baff4ec"
   },
   {
-   "n": 574,
+   "n": 602,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Review what following does",
@@ -13786,7 +14462,7 @@
    "sha256": "53ce3a604a94a28194379ffbaac97ca549e21157307cb880eaf944918bc6ef47"
   },
   {
-   "n": 575,
+   "n": 603,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Check that you’re following",
@@ -13810,7 +14486,7 @@
    "sha256": "e7ecc7a903977c9067401b293f6038c80583cd40dce68c9eed87660d9a3c0f57"
   },
   {
-   "n": 576,
+   "n": 604,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Find them in another match",
@@ -13834,7 +14510,7 @@
    "sha256": "902e75721b4533094b92aeb5ae08e4a74ba9d874ee6afcda9c904d50df104db2"
   },
   {
-   "n": 577,
+   "n": 605,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Return to your players",
@@ -13858,7 +14534,7 @@
    "sha256": "c346e1dd0e78ab2cf6319b6b72a37a95beed1aeddbc1e85815d85d8c952892fd"
   },
   {
-   "n": 578,
+   "n": 606,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Undo a follow",
@@ -13882,7 +14558,7 @@
    "sha256": "0956d7b162cd0bce979a08f275bf3041260a65fee912481ea8049a6fc832c8bb"
   },
   {
-   "n": 579,
+   "n": 607,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "Check your follower count",
@@ -13906,7 +14582,7 @@
    "sha256": "94fd69ecaff3e68b77b1b55ca58f1709f9a44b3a787c95c2687e999136bccba9"
   },
   {
-   "n": 580,
+   "n": 608,
    "chapter": "Follow a League player",
    "person": "League player",
    "title": "If the list won’t refresh",
@@ -13930,7 +14606,7 @@
    "sha256": "3df32a2b40a7522366253af2fa9edca23f6c30a4a0a6a2eaaaf96bd79cf0867c"
   },
   {
-   "n": 581,
+   "n": 609,
    "chapter": "Player alerts and privacy",
    "person": "Another League player",
    "title": "Follow from League stats",
@@ -13954,7 +14630,7 @@
    "sha256": "65a42d34578049afea7a9373e0cf9517b05e3432511dcf5dc9909fc8a0784dec"
   },
   {
-   "n": 582,
+   "n": 610,
    "chapter": "Player alerts and privacy",
    "person": "League player",
    "title": "Retry an unsuccessful follow",
@@ -13978,7 +14654,7 @@
    "sha256": "795af1c8885a0abb0f944a9a29a403351d0180e78a29ac7ede35e035b9ef98e8"
   },
   {
-   "n": 583,
+   "n": 611,
    "chapter": "Player alerts and privacy",
    "person": "League player",
    "title": "See who you follow",
@@ -14002,7 +14678,7 @@
    "sha256": "2d3a2adcefe0b852f723e1b28a09ded8c6caa618be1743540fbb9dfc8d583878"
   },
   {
-   "n": 584,
+   "n": 612,
    "chapter": "Grow your local League",
    "person": "League player",
    "title": "See activity around you",
@@ -14026,7 +14702,7 @@
    "sha256": "f82afb5a6eca5fc2e12bfd054e0e5d56f82bdaa1b72a800d23cad8e28aba74d2"
   },
   {
-   "n": 585,
+   "n": 613,
    "chapter": "Grow your local League",
    "person": "League player",
    "title": "Check invitation progress",
@@ -14050,7 +14726,7 @@
    "sha256": "3761a5765df07a222450d3c4d8222f2bcbd012537c11478c3a80d5814d65292f"
   },
   {
-   "n": 586,
+   "n": 614,
    "chapter": "Grow your local League",
    "person": "Email recipient",
    "title": "When your city is getting started",
@@ -14074,7 +14750,7 @@
    "sha256": "a1461e5d3f22e7c9a88c778cd30615a696f3c23561e820d9d4403acbcb3e59fa"
   },
   {
-   "n": 587,
+   "n": 615,
    "chapter": "Grow your local League",
    "person": "Email recipient",
    "title": "Give friends a way in",
@@ -14098,7 +14774,7 @@
    "sha256": "8484d39b29528d24077d86410812a6ef5c28ff5e73d44f070c31909369b6ecdf"
   },
   {
-   "n": 588,
+   "n": 616,
    "chapter": "Grow your local League",
    "person": "Visitor",
    "title": "See what friends receive",
@@ -14122,7 +14798,7 @@
    "sha256": "1d511b0debb429b209b26e03d45ad3ac51ec4a03f10bd88776666b9d2cf768b4"
   },
   {
-   "n": 589,
+   "n": 617,
    "chapter": "Grow your local League",
    "person": "Email recipient",
    "title": "When more players are ready",
@@ -14146,7 +14822,7 @@
    "sha256": "16dd7bcf52a72e28fb290eb4a6119563184795e3b137e5a7896ea66cec05ca29"
   },
   {
-   "n": 590,
+   "n": 618,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Allow notifications when you open Circuit",
@@ -14170,7 +14846,7 @@
    "sha256": "90f006c745bdd35a1e14f4faac9eac681e52810f5109757f55357fee032a0dd3"
   },
   {
-   "n": 591,
+   "n": 619,
    "chapter": "Notifications",
    "person": "League player",
    "title": "If you declined on this phone",
@@ -14194,7 +14870,7 @@
    "sha256": "9121a9242ac5337bb3c7570626045e8b95f4b6f2a1263a6e6d7867bbcbdc7b40"
   },
   {
-   "n": 592,
+   "n": 620,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Find a new booking",
@@ -14218,7 +14894,7 @@
    "sha256": "73e7f60d29183bce5dc19ee743fc80a626c1141758cc563bcc9624594a2c37bd"
   },
   {
-   "n": 593,
+   "n": 621,
    "chapter": "Notifications",
    "person": "Reviewing opponent",
    "title": "Open a score request",
@@ -14242,7 +14918,7 @@
    "sha256": "b2e5c2c69fb1885af7110bc64339128e27294e65fd62292eb02d56162a227026"
   },
   {
-   "n": 594,
+   "n": 622,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Check phone permissions",
@@ -14266,7 +14942,7 @@
    "sha256": "d5e445f79df63da986f5db76c2160d472cb2441b15ba473ebef144486e0c31f8"
   },
   {
-   "n": 595,
+   "n": 623,
    "chapter": "Notifications",
    "person": "League player",
    "title": "Choose your League alerts",
@@ -14290,7 +14966,7 @@
    "sha256": "4faca69cd76de9dc4d91352848ff2515b3c39208829269b7555643d616f2b89c"
   },
   {
-   "n": 596,
+   "n": 624,
    "chapter": "League settings",
    "person": "League player",
    "title": "Manage your League preferences",
@@ -14314,7 +14990,7 @@
    "sha256": "ed37f288a2268b34f04d0b0113508c778bd3aab52227dab503a2fafb0fad699d"
   },
   {
-   "n": 597,
+   "n": 625,
    "chapter": "League settings",
    "person": "League player",
    "title": "Change a saved schedule",
@@ -14338,7 +15014,7 @@
    "sha256": "d072a6df65fa9a3dae2761fa0aed2ce71a69d7c3dfb421572f5df5dcbc7d9017"
   },
   {
-   "n": 598,
+   "n": 626,
    "chapter": "League settings",
    "person": "League player",
    "title": "Hide your record on leaderboards",
@@ -14362,7 +15038,7 @@
    "sha256": "9786a0b8a0022d0e50a49f322d818d27db94d6f3a2b1d68d25e5bab5077aba7c"
   },
   {
-   "n": 599,
+   "n": 627,
    "chapter": "League settings",
    "person": "League player",
    "title": "Change it from Your season",
@@ -14386,7 +15062,7 @@
    "sha256": "7e7d36bf1f9aa18ad09c7f80d934704a475ed78831e8b46454e212279fc199ad"
   },
   {
-   "n": 600,
+   "n": 628,
    "chapter": "League settings",
    "person": "League player",
    "title": "Replace a personal QR",
@@ -14410,7 +15086,7 @@
    "sha256": "660010f79754ad9e8cd2e31569c3eb00be3c3f56488da58390c069f7d7287bc4"
   },
   {
-   "n": 601,
+   "n": 629,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Find Pause matchmaking",
@@ -14434,7 +15110,7 @@
    "sha256": "54d1e49c409fe689ef19e4a8ecba8eb89c3cdfe32fb68787c4aac51a160a6c56"
   },
   {
-   "n": 602,
+   "n": 630,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Decide what to pause",
@@ -14458,7 +15134,7 @@
    "sha256": "7dec1c995b522e4cd0c0d287f45b1b597b14fdbcb51163f09cbee1856108f502"
   },
   {
-   "n": 603,
+   "n": 631,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Keep up with booked games",
@@ -14482,7 +15158,7 @@
    "sha256": "a0a1ea0a3b1bbcf8649d5cd337ddf6f0c64f78be7c854b51b37b0e23fc93d6c2"
   },
   {
-   "n": 604,
+   "n": 632,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Check the return date",
@@ -14506,7 +15182,7 @@
    "sha256": "de3ee4852d8e49196cd495001599f81a98d119c76346a6eb1e8e852b9766d4b5"
   },
   {
-   "n": 605,
+   "n": 633,
    "chapter": "Pause and return",
    "person": "League player",
    "title": "Restart after a longer break",
@@ -14530,7 +15206,7 @@
    "sha256": "146e2e68c9aa3b5223257ee1654c0c0f9505fe22e0b39235fc7a899a64594233"
   },
   {
-   "n": 606,
+   "n": 634,
    "chapter": "Change how you play",
    "person": "League player",
    "title": "Choose formats in settings",
@@ -14554,7 +15230,7 @@
    "sha256": "606968cc178067c67bac0f33e8187d78e31dd443354e7a7edde95c1024398531"
   },
   {
-   "n": 607,
+   "n": 635,
    "chapter": "Change how you play",
    "person": "League player",
    "title": "Update your level",
@@ -14578,7 +15254,7 @@
    "sha256": "89921411457515a6fc9ff08fbfd12be022ce16be5fd6639a48d39b3038f74c93"
   },
   {
-   "n": 608,
+   "n": 636,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Find a player’s block option",
@@ -14602,7 +15278,7 @@
    "sha256": "a63a09625d37c6cca3192cb703a9486ac9262e82093e6b5270db8b22f5df9bdc"
   },
   {
-   "n": 609,
+   "n": 637,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Read what blocking changes",
@@ -14626,7 +15302,7 @@
    "sha256": "302d8efdf2336295cdae3c56834bfc412620d568b89fd2cdf68a4671c3d57292"
   },
   {
-   "n": 610,
+   "n": 638,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Check affected matches",
@@ -14650,7 +15326,7 @@
    "sha256": "01bdf4a7a040f999644cee1edf939a53b08bb30a76d1c22b9b7219a575ee749e"
   },
   {
-   "n": 611,
+   "n": 639,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "When your block list is full",
@@ -14674,7 +15350,7 @@
    "sha256": "5be41ad9035c295b4abdf9a3855f04241e479cac59103938f676d4e09721f086"
   },
   {
-   "n": 612,
+   "n": 640,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Review blocked players",
@@ -14698,7 +15374,7 @@
    "sha256": "14cc723655d19d0b81875825f3e83757c37441a0c536559c60f625be329a4859"
   },
   {
-   "n": 613,
+   "n": 641,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "If the saved list may be old",
@@ -14722,7 +15398,7 @@
    "sha256": "9c9d356d0c9e8d94e2bb5eb8da3c2ecf5abde8bc6639094ae51e9b57e783719a"
   },
   {
-   "n": 614,
+   "n": 642,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Confirm an unblock",
@@ -14746,7 +15422,7 @@
    "sha256": "8a72ab1c39605c04baed866a02169badf003e09402afc117329a6949ae3084ce"
   },
   {
-   "n": 615,
+   "n": 643,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "If no one is blocked",
@@ -14770,7 +15446,7 @@
    "sha256": "579bbd43c48ec8af932ebb37c58c41a80e0ccdf6fe829f5a21c8cbc70c422a1e"
   },
   {
-   "n": 616,
+   "n": 644,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Read your conduct record",
@@ -14794,7 +15470,7 @@
    "sha256": "ce39f4dc4a36176a88c72e9f6b486bb32fd8fc31fbc4a0302adb34ee7fdc2c4a"
   },
   {
-   "n": 617,
+   "n": 645,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Check a late cancellation",
@@ -14818,7 +15494,7 @@
    "sha256": "baaa24dcd03ca0170f8419cb434f4c23fbde2a5358efb86bd2f8e666f86e4ce5"
   },
   {
-   "n": 618,
+   "n": 646,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Explain what happened",
@@ -14842,7 +15518,7 @@
    "sha256": "527e6345763d79ecfdeb91f77bea1dba9fc006c63b010c97e64a90f0ea3a3cf0"
   },
   {
-   "n": 619,
+   "n": 647,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Check a dispute in review",
@@ -14866,7 +15542,7 @@
    "sha256": "5c55cb34ab2f497a6091cc9d0f4bd1477e635e3f5a89e557c75ecad3c142159d"
   },
   {
-   "n": 620,
+   "n": 648,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Review a disputed absence",
@@ -14890,7 +15566,7 @@
    "sha256": "17f2a98ffb00bbe98dea1739b9e6407d7cdfb2f2644a873337108216e659c581"
   },
   {
-   "n": 621,
+   "n": 649,
    "chapter": "Safety and conduct",
    "person": "League player",
    "title": "Understand a matchmaking pause",
@@ -14914,7 +15590,7 @@
    "sha256": "2d15c54b45cad0cf380dd7e52c31057ed6b27d13cd83e0db6199cd512d239d8b"
   },
   {
-   "n": 622,
+   "n": 650,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If settings don’t load",
@@ -14938,7 +15614,7 @@
    "sha256": "e5a3cb352b9959db08f17a96eece596034f0adfd3d52629b775de1f1be87a8e4"
   },
   {
-   "n": 623,
+   "n": 651,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If saved venues don’t load",
@@ -14962,7 +15638,7 @@
    "sha256": "757dcb8dcadec4808cc48edb69a316315204fbc96090283c438c0957d9e16e83"
   },
   {
-   "n": 624,
+   "n": 652,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a recap link won’t open",
@@ -14986,7 +15662,7 @@
    "sha256": "b9ae47040c183a7f06cca8157a66f877ace3d68a253fe2c799776ab6dc322a32"
   },
   {
-   "n": 625,
+   "n": 653,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a conduct report is unavailable",
@@ -15010,7 +15686,7 @@
    "sha256": "9a2257d049e301cd3f5322ad8838abd801e197705059eca9edd50bb422cfc993"
   },
   {
-   "n": 626,
+   "n": 654,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a chat is unavailable",
@@ -15034,7 +15710,7 @@
    "sha256": "6b2d58922272fefbf99378a0bf8e6ddaf475b3875d8c211277f7bb09a064b3e6"
   },
   {
-   "n": 627,
+   "n": 655,
    "chapter": "Errors and unavailable links",
    "person": "League player",
    "title": "If a match link is unavailable",
@@ -15058,18 +15734,18 @@
    "sha256": "dcf74df08d8a0abf2e5ec58f19c7356ddd7e2b24e4c6e047dec75d5007346ce3"
   }
  ],
- "count": 627,
- "capturedOn": "2026-12-28",
+ "count": 655,
+ "capturedOn": "2026-12-29",
  "appBase": "The screens come from separate local player journeys. Each entry identifies its source and review status.",
- "freshReplacements": 627,
- "reviewedNativeCaptures": 592,
+ "freshReplacements": 655,
+ "reviewedNativeCaptures": 618,
  "reviewedEmailCaptures": 4,
- "reviewedWebCaptures": 31,
- "chapterCount": 65,
+ "reviewedWebCaptures": 33,
+ "chapterCount": 68,
  "refreshSummary": {
-  "targetSourceHead": "1d585574ddf638f20e1fd6cd5e1cddb04ab04f39",
-  "acceptedOnTarget": 19,
-  "total": 627,
-  "localWorkingChanges": false
+  "targetSourceHead": "490006d9213f5f5b36185eb6a5d2feb59e40274e",
+  "acceptedOnTarget": 3,
+  "total": 655,
+  "localWorkingChanges": true
  }
 }
