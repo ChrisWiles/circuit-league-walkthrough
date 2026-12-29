@@ -174,7 +174,9 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
       <a href="#open-play-scores">Review scores</a>
       <a href="#open-play-highlights">Open Play highlights</a>
       <a href="#open-play-results">Session standings</a>
-      <a href="#shot-dec28-crew-highlights">Crew highlights</a>
+      <a href="#crews">Start a crew</a>
+      <a href="#crew-night">Crew Open Play</a>
+      <a href="#crew-highlights">Crew highlights</a>
       <a href="#notifications">Score alerts</a>
       <a href="#leaderboards">Leaderboards</a>
       <a href="badges/">Explore all badges</a>
@@ -303,10 +305,15 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261228-1d585574d-1"></script>
+<script src="capture-assets.js?v=20261228-490006d92-crews"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  '490006d9213f5f5b36185eb6a5d2feb59e40274e',
+  '6ab95ef925e0e5606e84c3a4a6aa9e3b80bac362',
+  'e83cc3b5e838f6546c0911ecf8024a6180accfce',
+  'a287fb2338131a973851d42f90e9cbf17b8cbdd0',
+  '5d25c643efd19cf1d359c95b5163589c43fa6268',
   '1d585574ddf638f20e1fd6cd5e1cddb04ab04f39',
   'fb479f903a1a2e8683c992f2b54d34c24a3d7665',
   '99f6696983d058e820f74c0632c88e780b9a3069',
@@ -317,18 +324,14 @@ const REFRESH_SOURCES = [
   'd6e9cda01ebaa971e2e7fff11ce3498495864a6e',
   'f07f57e985194ce831d5442f6d6b53002b39e03b',
   '18c6e1d7dcb4c102741651e527e9c57503ae36e9',
-  'd1f10c8d2ca481b4addd1f0200d4dc8040323ae7',
   'bbc8dd302a087105b845b38edbbc6b109999e4f8',
   '742de9bdc46ab385e8195af362c32464201b5c2c',
-  '9645e0b84abe36cf42bf5d9f883adb26b0dee22a',
-  'b46814bff70b47e2ce8a4fb98e99f8ff2674b748',
-  '8d05cd69757e4c52afaa493e54d15da441bdc238',
   '8391ec1011d38cb438b612f57b81fcb867fb0ee8',
   '7777c14c18c558cb2f7d3cbebb63d55f5588224c',
   'dacc5ded3cd5a34985c26e8197fd8b2062974682',
   'e4eb0b5f07cb62ba4478ad3f13afcd551b6fbb22',
   '1a0ce3f2bf98583ac94a8878e791d081684332c7',
-  '8ebf52fa68581448060e354ce90afb935c9478e9'
+  '8ebf52fa68581448060e354ce90afb935c9478e9',
 ];
 // Existing links to replaced screenshots still open their original images.
 const BEFORE_CALENDAR = new Set([
@@ -434,20 +437,20 @@ const CHAPTERS = [
     ["dec20-nightdupr","When DUPR is required","East Practice Courts sends eligible results to Circuit and DUPR. Link your DUPR account before joining this session."]
   ] },
   { id: "host-open-play", title: "Host League Open Play", shots: [
-    ["dec20-nighthost","Pick a listed venue","Choose Host League Open Play under Hosting, then find the venue by name or city. Lakeside has four courts. Arrange access with the venue first."],
-    ["dec20-night-host-top","Set the date and time","Pick One date or Weekly. Times follow the venue’s clock. With one court, Skill groups gives everyone a single round robin."],
-    ["dec20-host-week","Plan Sundays at Lakeside","The host has three courts for the 6–8 PM session, so the court count is three. The first date sets the day of the week."],
+    ["dec20-nighthost","Pick a listed venue","From Hosting, choose Host Open Play. Find the venue by name or city and arrange access with the venue first."],
+    ["dec20-night-host-top","Who can find this session?","Choose Public, Link or venue sign, or a crew. A crew session stays off public lists and the venue sign. Anyone with the date link can still join the session."],
+    ["dec20-host-week","Plan Sundays at Lakeside","Choose Weekly and select the first Sunday. The venue’s local time applies to every date. Set the number of courts you have booked."],
     ["dec20-host-start-choices","Choose who starts rotations","Any checked-in player can start by default. Choose Organizer only to review the turnout first, or Automatic to start as soon as the session is ready at or after the scheduled time."],
-    ["dec27-format-skills","Use skill groups for a larger turnout","New schedules default to Skill groups above eight players. Each group needs a court and at least four eligible players. If Circuit can’t form two groups, everyone plays one round robin."],
+    ["dec27-format-skills","Use skill groups for a larger turnout","With multiple courts and more than eight players, the host can use Skill groups. Each group needs a court and at least four eligible players. If Circuit can’t form two groups, everyone plays one round robin."],
     ["dec27-format-round-robin","Rotate across the whole session","Choose Round robin to give players new partners across the full roster. With eight or fewer, everyone plays this way regardless of your selection."],
     ["dec27-format-line","Let waiting time decide","Choose Next in line for a larger session if you want the players who have waited longest to go on next."],
-    ["dec20-night-host-mid","Choose where scores go","The host switches back to Skill groups. Choose Not DUPR or DUPR before publishing. Players need a linked account for a DUPR session."],
+    ["dec20-night-host-mid","Choose where scores go","Serena has three courts. She switches back to Skill groups and chooses Not DUPR. Score reporting locks when she publishes."],
     ["dec20-host-requirement","Explain the venue’s requirements","Choose whether a separate signup is optional or required. Lakeside has no separate list for this session."],
-    ["dec20-host-finished","Publish the schedule","Check the format, score reporting and venue signup before publishing. The format is fixed once the schedule is published."],
-    ["dec20-host-received","Check that it published","Open the first session or share its date directly from the confirmation. The weekly schedule starts Sunday at 6 PM."],
-    ["dec27-visit-invite","Check the invitation","Players can see the three courts, the time and the format before they RSVP. The split depends on who checks in at the courts."],
+    ["dec20-host-finished","Check the plan before publishing","Serena confirms her format for larger groups, score reporting and venue signup. She’ll start rotations herself."],
+    ["dec20-host-received","Check that the schedule published","Serena can open or share the first session. The schedule is listed in League Open Play and begins Sunday, January 3."],
+    ["dec27-visit-invite","Check the invitation","The first date shows three courts, the check-in time and the format. The number of players at the courts decides whether the group splits."],
     ["dec20-night-hosting","Find your published schedule","Hosting shows that the organizer starts rotations and that larger turnouts use skill groups. Open Edit schedule to change the time or court count."],
-    ["dec20-night-sign","Print one sign for the venue","Print or share the venue PDF. The same sign opens every upcoming session here. The code shown is an example."],
+    ["dec20-night-sign","Print one sign for the venue","Print or share the venue PDF. The sign lists public and link sessions here. Crew sessions stay private. The code shown is an example."],
     ["dec20-nighthostdate","Manage an individual date","Open the date you’re hosting to check its time, rules and signup link."],
     ["dec20-night-host-edit","Replace a signup link for one date","Choose Change link for this date if a club uses a different signup page for one session. Use its public signup link."],
     ["dec20-night-link-pending","Finish a saved link change","This link was saved but isn’t live yet, so players still see the current one. Choose Edit saved link to finish or Discard draft to keep the old link."]
@@ -456,8 +459,8 @@ const CHAPTERS = [
     ["dec20-web-check-mobile","Follow the venue sign","Scanning the venue code brings up the current date. Check the session and open Circuit on your phone to check in."],
     ["dec20-nightguest","Sign in at the courts","The date page shows the venue’s instructions even when you’re signed out. Sign in to check in."],
     ["dec20-nightjoin","Finish joining League","Choose Join Circuit League if you still need to set up your player account. Return to the date when you’re ready."],
-    ["dec20-nightcheck","Choose session alerts","Alerts can tell you about court calls and open spots. Tap Check in at the courts when you arrive. You can play with alerts off."],
-    ["dec20-nightearly","Arrive before the start","Five players are checked in. The group can start rotations at the scheduled time. Open Session settings for alerts and automatic check-in."],
+    ["dec20-nightcheck","Allow check-in on this phone","With precise location and permission to share arrival, open Circuit at the courts from 15 minutes before play. A yes or a previous visit to this weekly session qualifies. A decline skips that date. You can also check in yourself."],
+    ["dec20-nightearly","Arrive before the start","Five players are checked in. The group can start rotations at the scheduled time. Open Session settings for court alerts."],
     ["dec20-nightshort","Wait for a fourth","Three players have checked in. One more player is needed to form the first doubles group."],
     ["dec20-nightready","Start when the group is ready","This date lets any checked-in player start rotations. There are five players and one available court."],
     ["dec20-night-begin","Confirm the first groups","Circuit suggests groups from the players already checked in. Players who arrive later can still join."],
@@ -754,7 +757,7 @@ const CHAPTERS = [
     ["dec05-next-week-search-on","Keep different weeks straight","Next Wednesday’s match is the bright card under Next match. The search count at the top shows other searches still running."],
     ["nov10-checkin-prompt","Check the cancellation cutoff","Cancel match shows the last time you can cancel without a late mark. Below it, you can choose match reminders and automatic check-in separately."],
     ["dec18-pause-new-offers-for-the-week","Want another match this week?","Your other searches are still looking. Choose No, one is enough to stop new offers for these dates, including for both partners on a team search. This match stays set."],
-    ["nov10-checkin-off","Choose what this phone does","In League settings, you can leave Automatic check-in off and still play and report scores."],
+    ["nov10-checkin-off","Choose what this phone does","The device setting applies across dates. If it’s off, you can check in at the courts yourself and still report scores."],
     ["dec20-share-time","Share your check-in time","Turn on Automatic check-in and allow precise location while using Circuit. Keep the app open at the venue near match time. Your position stays on your phone."],
     ["dec20-roster","See who has checked in","Open the match and look under Players. From one hour before the start until one hour after it, each shared check-in time appears beside a name. A missing time doesn’t mean the player is absent."],
     ["dec20-roster-complete","When the fourth player checks in","Cal’s 12:43 PM check-in now appears on the roster. Check-ins update the list without a push, inbox message or pop-up. Opponents still get score review requests."],
@@ -950,46 +953,80 @@ const CHAPTERS = [
     ["dec24-slide-next","What’s next","Spring has started and three friends are playing. Find a match, watch again, or tap Done."],
     ["dec24-season-summary","Read the written recap","Close the story to read the same season as a page. Tap Your Winter to play it again."]
   ] },
-  { id: "crews", title: "Your crew", shots: [
-    ["dec24-crews-friends","Find your crews","Your crews sit at the top of Friends and following, with your place and the next crew night."],
-    ["dec24-crews-list","Two crews","Each crew shows its size and your place. Start a crew is at the bottom."],
-    ["dec24-crew-start","Start a crew","Give the group a name and send the invite link. Up to 128 people can join."],
-    ["dec24-crew-first-steps","Get the first game in","Share the link, set a weekly crew night or play with the people who are here. A member can bring a new League badge into the crew before the first game."],
-    ["dec24-crew-link-signed-out","Invite for a new player","Someone new to the League joins it first and comes back here after setup."],
-    ["dec24-crew-link-outside","Join from the link","The page says what the crew can see before you join."],
-    ["dec24-crew-link-member","Already in the crew","Opening the link again takes you to the crew."],
-    ["dec24-crew-web-inv-m","Invite on a phone","Without the app, the link opens this page with the App Store button."],
-    ["dec24-crew-web-inv-d","Invite on a computer","On a computer, scan the code with your phone."],
-    ["dec24-crew-home-card","Your crew on League home","You’re sixth in Tuesday Night Crew. Tap Highlights to catch up on six new moments, including your first Giant Slayer badge."],
-    ["dec24-crew-chat","Chat with your crew","The next crew night stays at the top. Press and hold a message to reply, react or report it."],
-    ["dec24-crew-board-tip","Read the crew board","All four players in a doubles game must belong to the crew. In singles, both players must belong. Green bars are wins and red bars are losses. Hold a bar to see the score."],
+  { id: "crews", title: "Start a doubles crew", shots: [
+    ["dec24-crew-start","Victor starts Lakeside Four","From Friends on League home, Victor chooses Start a crew and names the group. Create and share link gives him an invitation to send to his partners."],
+    ["dec24-crew-first-steps","One member, three invitations to go","The Board is ready. Victor can host Open Play for later or use Play now when everyone is together."],
+    ["dec28-crew-three","Why the first three see zero games","Victor, Ava and Dominic have already played three doubles games with Serena. All four need to belong to the crew for those games to count."],
+    ["dec24-crew-link-signed-out","Serena opens the invitation","The link names the crew and its owner. Serena already plays in Circuit League, so she can sign in with her existing account."],
+    ["dec24-crew-link-outside","Review who sees what","Serena is back at the same invitation. Joining lets the crew see her crew results, League badges and yes replies. A decline stays private."],
+    ["dec28-crew-fourth","The fourth player joins","Circuit confirms that three earlier games count. This season’s confirmed League doubles carry over once all four join. For tournament doubles, everyone must already have belonged to the crew at game time."],
+    ["dec28-crew-tied","Two players share first","Victor and Ava have identical results, so both get first place. Dominic and Serena share third. Their separate singles games stay on personal League records."],
+    ["dec28-crew-points","Where −22.2% comes from","Serena taps Season standings to see her three scores. She won 21 points and conceded 33. The 12-point gap divided by 54 points played gives her point differential."],
+    ["dec24-crew-board-tip","How the crew decides a tie","Serena scrolls down to check the rules. The season compares exact point differential, win rate and games played. A week compares point differential and games played. Players still tied share the place."]
+  ] },
+  { id: "crew-night", title: "Open Play with your crew", shots: [
+    ["dec24-crew-night-set","Serena hosts Open Play","Host Open Play on the Board selects Lakeside Four. The same crew is available from Open Play under Hosting. Serena has arranged a court with Lakeside Courts."],
+    ["dec24-crew-night-set-2","One date, one court","The crew wants to rotate partners, so Serena keeps Round robin. Choose Weekly to repeat at the same local time."],
+    ["dec28-crew-reporting","Decide where scores go","Serena chooses Not DUPR. This date has no separate venue signup. The reporting choice locks when she schedules the session."],
+    ["dec24-crew-night-done","The session is on the Board","Hosting didn’t put Serena on the list. She can open the date, return to the crew or choose I’m in here."],
+    ["dec28-crew-permission","Allow check-in once","Serena says yes and sees how arrival works. She chooses Turn on check-in and allows precise location. She can still play if she prefers to check in herself."],
+    ["dec24-crew-joined","Serena is on the list","Her reply is saved. The check-in question disappears for future sessions. She can change her choice in League settings."],
+    ["dec28-crew-plans","See who plans to play","Open the date to see the roster. Change reply lets Serena update her own plans before the scheduled start."],
+    ["dec24-crew-night","Three players have checked in","Serena opens the session and scrolls to the list. Victor, Ava and Dominic are at Lakeside. She’s still on her way, so her name shows a yes until she checks in."],
+    ["dec28-crew-arrive","Open Circuit at the courts","With arrival sharing enabled and precise location allowed, Circuit checks Serena in when she opens the app at Lakeside. This example uses a simulated location."],
+    ["dec28-crew-here","Four on the roster","Open session takes Serena to the court assignments. If she leaves the session, reopening Circuit won’t check her back in."],
+    ["dec28-crew-ready","Time to start","All four players are ready at the scheduled start. Serena taps Start rotations and confirms the group can begin. Late arrivals can still join."],
+    ["dec28-crew-court","Find your partner","Serena and Dominic face Victor and Ava. When the game ends, any one of the four players can log the score."],
+    ["dec28-crew-review","Check the score","Serena checks the pairs and the 11–9 score. If either is wrong, Edit takes her back before she sends it."],
+    ["dec28-crew-wait","Wait for the other side","The 11–9 score is pending. Victor or Ava can confirm it. The app shows when the score will count if neither replies. The next group can already play."],
+    ["dec28-crew-stats-one","The first result counts","An opponent confirms the 11–9 result. Live stats shows a close finish. It takes two confirmed games to earn a place in this session."],
+    ["dec28-crew-next-pair","The next partners are ready","Serena’s next partner is Ava. Their opponents are Victor and Dominic. The same four players can keep going without setting up another session."],
+    ["dec28-crew-stats-two","A second game with new partners","After Serena and Ava win 11–5, an opponent confirms the score. Serena has two wins and leads this session. Live stats covers the games played here."],
+    ["dec28-crew-updated","Why Ava leads the crew","The Board counts all five doubles games. Ava leads the season at 4–1. Serena is third at 2–3, even though she won both games at Open Play."],
+    ["dec28-crew-latest","Open the close finish","Highlights features the crew’s close 11–9 win. Teammates can react to the result without starting a conversation."],
+    ["dec28-crew-end","End today’s session","Serena returns to Open Play and chooses End session early at the bottom of Session. Only the host can end it for everyone. Leave session takes just one player out."],
+    ["dec28-crew-finished","Check the final results","The date is finished. The same two games still count, and Serena leads this session with two wins."],
+    ["dec28-crew-again","Play together again","After the session ends, the Board still has Host Open Play and Play now. The crew keeps its results."]
+  ] },
+  { id: "crew-invites", title: "Crew links, replies and chat", shots: [
+    ["dec24-crews-friends","Find the crew again","From League home, Serena opens Friends and following. The crew is above the people she follows."],
+    ["dec24-crews-list","Your crews","Open a crew to see its Board. A player can belong to five crews at a time."],
+    ["dec24-crew-web-inv-m","An invitation on iPhone","The browser shows the crew name, owner and size. Open in Circuit goes to this crew. After installing, open the same invitation again."],
+    ["dec28-crew-web-android","On an Android phone","The same invitation offers Google Play on Android. Store availability depends on the build."],
+    ["dec28-crew-copy","When a message opens its own browser","Copy link, paste it in Safari or Chrome and open it in Circuit. If the browser blocks copying, select the address instead."],
+    ["dec24-crew-web-inv-d","An invitation on a computer","Scan the QR code in your own invitation with a phone. The code here belongs to a fictional local example."],
+    ["dec28-crew-intro","New to Circuit League","Kieran has a Circuit account and needs to join League before deciding about the crew."],
+    ["dec28-crew-setup","Join League first","Kieran reviews the League terms for his account. He can join League without choosing a weekly schedule."],
+    ["dec28-crew-confirm","Decide about the crew separately","Kieran is a League player. Membership in Lakeside Four still needs his confirmation."],
+    ["dec24-crew-link-member","Already in the crew","When Serena opens the same invitation again, Open crew takes her straight to the group."],
+    ["dec24-crew-home-question","Review the invitation on League home","In Weekday Picklers, Tara sees that Lakeside requires separate signup. She can decline here or review the session before saying yes."],
+    ["dec28-crew-required","The venue controls its own list","Sign up at venue opens the venue’s site. A yes on Circuit tells the crew you plan to play. It doesn’t reserve a court or a spot."],
+    ["dec28-crew-no","Decline privately","Only Tara sees her reply. Circuit skips automatic check-in for this date, even if she played here last week. She can change her mind before play starts."],
+    ["dec24-crew-home-card","Check a saved reply on League home","Taylor has said yes to the same Tuesday session. The card keeps the venue signup and Change reply actions together. Taylor sees no mention of Tara’s decline."],
+    ["dec24-crew-chat","Talk with the crew","Chat is private to the group. When Open Play is scheduled, the date stays pinned above the conversation."]
+  ] },
+  { id: "crew-highlights", title: "Crew highlights and badges", shots: [
     ["dec28-crew-one","One badge this week","Avery’s shield is the Underdog badge. A single badge appears beside the player’s name on its own. Tap it to see what Avery earned this week."],
     ["dec28-crew-two","Two badges from one win","The 2 next to Casey’s name counts both badges earned this week. Tap the badge to see Giant Slayer and Underdog together."],
     ["dec28-giant-slayer","See the next level","Casey earned Bronze by beating a heavy favorite. The fifth qualifying win earns Silver, the fifteenth earns Gold and the fiftieth earns Diamond."],
-    ["dec28-crew-highlights","Catch up in Highlights","Riley moved from fourth to third. Avery earned Underdog. Crew members can react to a climb or a new badge here without posting to Chat."],
+    ["dec28-crew-highlights","Find a game among the badges","The close game stays above eight League awards. Open either badge group to see each player’s award and react to it."],
     ["dec28-crew-activity","React to an upset","Open a highlight to see the week, the badges earned together and what it takes to level up. Tap a reaction to cheer someone on."],
-    ["dec24-crew-stats","Compare weeks in Stats","Taylor leads this week. Casey won the previous week, marked with a gold outline. The numbers show where each player stood that week."],
-    ["dec24-crew-joined","Join the next crew night","Tomorrow’s game starts at 6 PM at Cedar Park Courts. Tap I’m in to let the crew know you’re coming."],
-    ["dec24-crew-badges","See the full collection","New this week shows who earned each badge. Under Everyone’s badges, tap a player’s badge to see their collection across weeks."],
+    ["dec24-crew-stats","Compare weeks in Stats","Follow the crew’s places by week. Players who finish exactly tied share their place."],
+    ["dec24-crew-badges","See League badges","These are the players’ League badges. Earning a badge outside the crew doesn’t add a game to the crew standings."],
     ["dec24-recap-crew-line","Your crew in the weekly recap","The recap adds your crew place, who won the week and who had the biggest jump."],
-    ["dec24-season-crew-slide","Your crew in the season story","See who leads the season and where you stand."],
-    ["dec24-boards-picker","Open a crew from Leaderboards","Your crews are listed above your boards."]
+    ["dec24-season-crew-slide","See a shared lead in Your season","The season story shows the crew standings. When two players share first, both names appear in the headline."],
+    ["dec24-boards-picker","Open a crew from Leaderboards","Tap the place name above the standings. Taylor is first in Weekday Picklers. Courtside Friends needs one more member to play doubles."]
   ] },
-  { id: "crew-night", title: "Crew night and settings", shots: [
-    ["dec24-crew-night-set","Choose the venue","Set a crew night from the crew page. Arrange courts with the venue yourself."],
-    ["dec24-crew-night-set-2","Pick the time","Choose one date or every week, with the start, end and courts."],
-    ["dec24-crew-night-done","Crew night is set","Everyone in the crew can now say if they’re in."],
-    ["dec24-crew-home-question","Are you in tomorrow?","The question waits under Needs you with who’s already coming."],
-    ["dec24-crew-night","Who’s coming","The night lists everyone who is in. You can still change your answer."],
-    ["dec24-crew-settings","Run your crew","Choose which chat messages alert you, invite people, rename the crew or reset its link."],
-    ["dec24-crew-settings-member","Settings for members","Members choose their own chat alerts. They can also invite, report the crew’s name or leave."],
-    ["dec24-crew-members","Members","Whoever runs the crew can remove people."],
-    ["dec24-crew-remove","Remove someone","They aren’t told, and the link changes so the old one won’t let them back in."],
-    ["dec24-crew-rename","Rename the crew","Only the person who runs the crew can change its name."],
-    ["dec24-crew-leave","Leave a crew","Games you played still count for the others."],
-    ["dec24-crew-report-name","Report a crew name","Only Circuit sees the report."],
-    ["dec24-crew-web-help-m","Crews help on a phone","The Help page starts with how to start a crew."],
-    ["dec24-crew-web-help-d","Crews help on a computer","The same Help page on a computer."]
+  { id: "crew-settings", title: "Running a crew", shots: [
+    ["dec24-crew-settings","Manage a weekly schedule","In Weekday Picklers, the owner can invite people, manage members and open the scheduled date."],
+    ["dec24-crew-members","See who hosts","The members list identifies the host so the owner can see whose schedule would be affected."],
+    ["dec24-crew-remove","Check what removal would cancel","Removing the host also cancels future dates and changes the invite link. Players who said yes get a cancellation notice. Keep them leaves everything in place."],
+    ["dec24-crew-rename","Rename the crew","Only the owner can change the name. Taylor checks the name and chooses Cancel."],
+    ["dec24-crew-settings-member","Settings for members","Members can change chat alerts, invite someone, report the name or leave."],
+    ["dec24-crew-leave","Before leaving","Serena checks what would happen if she left. She would lose access to the Board and chat. The others would keep their results and today’s session would stay open. She chooses Stay."],
+    ["dec24-crew-report-name","Report a crew name","Only Circuit sees this report."],
+    ["dec24-crew-web-help-m","Find help on your phone","The Crews guide covers invites, scoring, Open Play and membership."],
+    ["dec24-crew-web-help-d","Read the same guide on desktop","Use the page links to jump to a specific question."]
   ] },
   { id: "teams", title: "Team doubles", shots: [
     ["nov09-team-invite-compose","Invite a regular partner","Create one invite link and send it to as many players as you like. Each player you confirm forms a separate team with you, and you have seven days to answer each request."],
@@ -1304,8 +1341,15 @@ if (/^#s\d+$/.test(location.hash)) {
 }
 
 const relatedLinks = new Map([
+  ['dec24-crew-first-steps', ['#crew-invites', 'See what the invitation opens']],
+  ['dec24-crew-board-tip', ['#crew-night', 'Host Open Play with these four players']],
+  ['dec28-crew-stats-two', ['#shot-dec28-crew-updated', 'See how the Board changed']],
+  ['dec28-crew-again', ['#crew-settings', 'Manage a weekly schedule']],
+  ['dec24-crew-link-member', ['#shot-dec28-crew-fourth', 'See what happens on the first visit']],
+  ['dec20-nightcheck', ['#shot-dec28-crew-arrive', 'See automatic check-in at the venue']],
+  ['dec20-nighthost', ['#crew-night', 'Invite a crew to Open Play']],
   ['dec28-crew-two', ['#shot-dec28-open-play-badges', 'See the same win in Open Play']],
-  ['dec28-open-play-badges', ['#shot-dec28-crew-highlights', 'See the crew reaction options']],
+  ['dec28-open-play-badges', ['#shot-dec28-crew-activity', 'See the crew reaction options']],
   ['dec28-open-play-public-recap', ['#open-play-results', 'Follow another session game by game']],
   ['dec20-host-start-choices', ['#check-in', 'See the three ways to start']],
   ['dec27-format-skills', ['#open-play-skill-groups', 'See 15 players on three courts']],
@@ -1936,6 +1980,6 @@ if (location.hash !== '#finding-a-game' && !openHashScreen() && location.hash.le
 }
 
 </script>
-<script src="tour.js?v=20261228-1d585574d"></script>
+<script src="tour.js?v=20261228-490006d92-crews"></script>
 </body>
 </html>
