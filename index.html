@@ -285,7 +285,7 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
 <footer id="about" class="wrap notes">
   <h2>About this tour</h2>
   <p>These examples use fictional players in the iPhone simulator and a mobile browser. The chapters combine separate examples, so names and scores can change. Some screens show a single part of a flow. The iPhone examples use Dark appearance and Default text.</p>
-  <p>The screens marked Updated are from December 23–28, 2026. The matchmaking video is from December 24. Some changes may reach your app later. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
+  <p>The screens marked Updated are from December 23–30, 2026. The matchmaking video is from December 24. Some changes may reach your app later. The screenshot count excludes the recording, interactive examples and separate <a href="year-in-review/screens/">2027 Year in Review gallery</a>. The accounts, matches and emails are simulated. QR codes and links in the examples are for illustration. <a href="current-evidence.md">How these screens were captured</a> · <a href="current-captures.json">Image details</a></p>
   <p>Earlier versions · <a href="archive-20261217.html">December 17 gallery</a> · <a href="archive-before-player-journeys.html">December 14 gallery</a> · <a href="archive-20261110-progress.html">November progress gallery</a> · <a href="archive-20261110-draft.html">Earlier draft</a> · <a href="archive-20261110.html">Original gallery</a></p>
 </footer>
 
@@ -305,10 +305,11 @@ dialog#lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
   </div>
 </dialog>
 
-<script src="capture-assets.js?v=20261229-afa7efba0-invite"></script>
+<script src="capture-assets.js?v=20261230-07b77086e-matchmaking"></script>
 <script>
 // Newest app revision first. Keep the earlier captures from the same refresh searchable.
 const REFRESH_SOURCES = [
+  '07b77086efb7d46a247dc85db35724161953e48d',
   'afa7efba0d53f3ee0f4b8a6e598bcdcd76a6caf1',
   '4c81549868904cd49889a6cbe95de786e2e7880a',
   '490006d9213f5f5b36185eb6a5d2feb59e40274e',
@@ -378,16 +379,18 @@ const CHAPTERS = [
   { id: "home", title: "League home", shots: [
     ["dec15-home-league","Finding a game","The moving radar means Circuit is looking for a game. Here, singles and rotating doubles are both on at Lakeside Courts."],
     ["dec15-searches","Check both searches","Tap Matchmaking on at the top to see which formats are on. The line under the heading shows the one-time start times are for December 19 only."],
-    ["dec20-add-search","Add another format","Open Matchmaking to see every format. Singles and rotating doubles are both on here, so tap the plus next to Team doubles to invite a partner."],
+    ["dec20-add-search","Add another format","At Apex, Jordan is looking for singles and rotating doubles. Tap the plus next to Team doubles to invite a partner."],
     ["dec15-one-search","Keep just one search on","Turn off singles to keep looking for rotating doubles. Matches you already booked stay on your calendar."],
-    ["dec15-finding","When few players are nearby","Circuit keeps looking after you close the app. Under Play sooner, host Open Play at your courts or start a match with friends."],
+    ["dec15-finding","When few players are looking","Jordan’s singles search at Apex keeps running after the app closes. Jordan can tap Invite friends to matchmaking before the first offer."],
+    ["dec30-wait-level","Too few players at your level","After a day, Circuit can tell Jordan why the search is taking longer. Jordan can invite friends to look for singles at Apex, or add rotating doubles without turning off singles."],
+    ["dec30-matchmaking","Keep looking while you invite friends","Choose Manage searches, then Manage matchmaking. Tap Invite friends to matchmaking to suggest singles at Apex. Each friend picks their own start times."],
     ["dec15-home-active","An offer and a booked match","Answer today’s offer before the deadline in Needs you. Tomorrow’s match is the bright card under Next match. Alex has confirmed and Jordan hasn’t yet."],
     ["dec23-match-day","On match day","Today’s match moves to the top of League home with its time and court. Tap it for the plan, chat and check-in."],
     ["dec23-match-day-offer","An offer on match day","A new offer sits above today’s match because it has a deadline. Answer by Friday at 2 PM for Sunday’s game."],
     ["dec15-off-league","Choose how to play","With matchmaking off, League home opens with your last result and your place at the court. Tap Play to start another game."],
     ["dec16-rotation-home","When you’ve matched this week","After a match this week, Find a game asks for next week’s start times. Tap Add times, or Matchmaking to check your searches."],
     ["dec18-zero-active","When no venue is saved","Choose a court where you can play before turning on matchmaking. You can still play with friends at the court."],
-    ["dec11-first-waiting","Find your QR and settings","Open the three dots next to the bell for My QR code, League settings or Rules and help."],
+    ["dec11-first-waiting","Find Crews and Friends","Tap the three dots next to the bell. Open Crews for your private doubles groups or Friends to see who you follow. My QR code, League settings and Rules and help are here too."],
     ["dec20-main-home","Find both searches on Home","The Home tab shows the active formats, court and start times. Tap Manage searches here or on the League tab."],
     ["dec20-main-searches","Change a search from Home","Switch off just the format you no longer want. Choose Manage matchmaking if you also need to change your times or venues."]
   ] },
@@ -669,7 +672,9 @@ const CHAPTERS = [
   { id: "join", title: "Join Circuit League", shots: [
     ["dec20-first-visit","Choose how to start","Look at Leaderboards before you sign up. Play now with friends if you have a group, choose Find a game for weekly matchmaking, or join a League Open Play session and rotate partners."],
     ["dec20-group-entry","Sign up to play with friends","Answer the short checklist and accept the League agreements to host or join a match at the court. You can set up weekly matchmaking later."],
-    ["dec18-open-a-league-invitation","Open a League invitation","Alex’s invitation names the court and format. Choose quick sign-up if you’re playing with Alex today."],
+    ["dec18-open-a-league-invitation","Open a matchmaking invite","Jordan suggested singles at Apex. Choose Set up matchmaking to find compatible players, or Join to play with friends for a game together at the court."],
+    ["dec30-invite-setup","Choose your game and court","After signing in, Lena sees Jordan’s invitation and the suggestion to play singles at Apex. She can change the format and choose her own venues and start times. Circuit can book games automatically."],
+    ["dec30-invite-times","Pick your own start times","Lena chooses January 5 from 1 to 2 PM at Apex. Circuit can book any start in that range once matchmaking is on. A game that starts at 2 PM could run until 4 PM. Repeat weekly is off."],
     ["dec18-replace-an-expired-invitation","Replace an expired invitation","Ask your friend for a new link to join through their invitation, or continue without it."],
     ["dec18-already-in-the-league","Already in the League?","A League invitation is for membership. To join a particular match, ask its host for the match QR or link."],
     ["dec18-check-membership-again","Check membership again","If the membership check fails, reconnect and try the same invitation again."],
@@ -956,7 +961,8 @@ const CHAPTERS = [
     ["dec24-season-summary","Read the written recap","Close the story to read the same season as a page. Tap Your Winter to play it again."]
   ] },
   { id: "crews", title: "Start a doubles crew", shots: [
-    ["dec24-crew-start","Victor starts Lakeside Four","From Friends on League home, Victor chooses Start a crew and names the group. Create and share link gives him an invitation to send to his partners."],
+    ["dec30-crew-list","Find your crews","Tap the three dots on League home, then Crews. Jordan can start a crew here or join one by opening a friend’s link."],
+    ["dec24-crew-start","Victor starts Lakeside Four","Victor opens Crews from the three dots on League home, taps Start a crew and names the group. Create and share link gives him an invitation to send to his partners."],
     ["dec24-crew-first-steps","One member, three invitations to go","The Board is ready. Victor can host Open Play for later or use Play now when everyone is together."],
     ["dec28-crew-three","Why the first three see zero games","Victor, Ava and Dominic have already played three doubles games with Serena. All four need to belong to the crew for those games to count."],
     ["dec24-crew-link-signed-out","Serena opens her crew invite","Before signing in, Serena can see who runs Lakeside Four and how its private leaderboard works. The five games are an example. Only members see the actual rankings."],
@@ -1096,6 +1102,7 @@ const CHAPTERS = [
     ["dec23-confirm-added","Confirm the games you add","Games two and three are listed together. The first game was already submitted, so it isn’t sent again."]
   ] },
   { id: "league-follow", title: "Follow a League player", shots: [
+    ["dec30-friends-list","Open Friends from League home","Choose Friends from the three dots on League home. Switch between Following and Invited or tap Your followers to see who follows you."],
     ["dec16-bell-before","Start from the match page","Find the player under Players and open the three dots beside their name. Follow is the first option."],
     ["dec16-bell-intro","Review what following does","Follow a player to get alerts and compare shared games. The other player sees a follower count without your name."],
     ["dec16-bell-after","Check that you’re following","The same menu now offers Unfollow Alex Park, so you’re already following them."],
@@ -1115,7 +1122,7 @@ const CHAPTERS = [
     ["dec18-friends-invite","Check invitation progress","When someone joins through your link and plays a match, you earn the Brought a friend badge."],
     ["dec13-area-early-email","When your city is getting started","This example email welcomes one of the first League players in Honolulu and explains why a match may take time."],
     ["dec13-area-early-invite-link","Give friends a way in","The email includes a personal invitation link. Friends can choose their own courts and start times when they join."],
-    ["dec13-invite-page","See what friends receive","The invitation page names the person who invited you and explains how nearby players find a match."],
+    ["dec13-invite-page","See what friends receive","The link opens Jordan’s invitation in a phone browser. Open in Circuit continues with the suggested court and format. After installing, tap the link again or paste it in the app."],
     ["dec13-area-ready-email","When more players are ready","This example email reports six players in Open singles at the saved venues. Start matchmaking when you’re ready to play."]
   ] },
   { id: "notifications", title: "Notifications", shots: [
@@ -1345,6 +1352,16 @@ if (/^#s\d+$/.test(location.hash)) {
 }
 
 const relatedLinks = new Map([
+  ['dec15-finding', ['#shot-dec30-wait-level', 'See the search after a day']],
+  ['dec30-wait-level', ['#shot-dec18-open-a-league-invitation', 'See what a friend receives']],
+  ['dec30-matchmaking', ['#shot-dec13-invite-page', 'Open the invitation in a phone browser']],
+  ['dec11-first-waiting', ['#shot-dec30-crew-list', 'See where Crews opens']],
+  ['dec30-crew-list', ['#shot-dec30-friends-list', 'See where Friends opens']],
+  ['dec30-friends-list', ['#shot-dec11-first-waiting', 'Return to the League menu']],
+  ['dec18-open-a-league-invitation', ['#shot-dec30-invite-setup', 'See the suggested format after sign-in']],
+  ['dec30-invite-setup', ['#shot-dec30-invite-times', 'Choose start times for Apex']],
+  ['dec30-invite-times', ['#shot-dec30-wait-level', 'See the search that started the invitation']],
+  ['dec13-invite-page', ['#shot-dec18-open-a-league-invitation', 'Open the same invitation in the app']],
   ['dec24-crew-first-steps', ['#crew-invites', 'See what the invitation opens']],
   ['dec24-crew-link-signed-out', ['#shot-dec24-crew-web-inv-m', 'Open the same invitation in a browser']],
   ['dec29-crew-invite-six', ['#shot-dec24-crew-badges', 'See badges from the crew']],
@@ -1486,7 +1503,7 @@ CHAPTERS.forEach((c, ci) => {
   }
 });
 document.getElementById('facts').innerHTML =
-  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 28, 2026</span>`;
+  `<span><b>${all.length}</b> screens</span><span><b>${CHAPTERS.length}</b> chapters</span><span>1 video</span><span>${MOTION.size} animations</span><span>Updated Dec 30, 2026</span>`;
 const updatesButton = document.createElement('button');
 updatesButton.type = 'button';
 updatesButton.id = 'updates';

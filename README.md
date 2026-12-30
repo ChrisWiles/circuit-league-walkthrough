@@ -2,10 +2,12 @@
 
 [Open the walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) or [watch matchmaking on iPhone](https://chriswiles.github.io/circuit-league-walkthrough/#finding-a-game).
 
-The walkthrough has 657 screens in 68 chapters. Choose **Browse 657 updated screens** for the December 28 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
+The walkthrough has 663 screens in 68 chapters. Choose **Browse 663 updated screens** for the December 30 refresh. Use **Find** to search for a chapter, screen or phrase. Tap a screenshot to see it at full size. On a phone, swipe between screens and tap **Details** for the caption. On a keyboard, use the arrow keys and Escape.
 
 ## New this week
 
+- **Invite a friend while you wait.** See [why Jordan is still searching](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec30-wait-level), [open the link on a phone](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec13-invite-page) and [choose when to play](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec30-invite-times).
+- **Find your people.** Open [the three-dot menu](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec11-first-waiting) on League home to go straight to [Crews](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec30-crew-list) or [Friends](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec30-friends-list).
 - **Open a crew invite.** [Preview a private leaderboard](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-crew-link-signed-out), [find out how to earn Six for Six](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec29-crew-invite-six) and [see which games count](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec29-crew-invite-guide) before deciding whether to join.
 - **Follow Lakeside Four.** [Start a doubles crew](https://chriswiles.github.io/circuit-league-walkthrough/#crews), [host Open Play](https://chriswiles.github.io/circuit-league-walkthrough/#crew-night) and [see the updated Board after two games](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec28-crew-updated).
 - **Get on the court.** See the difference between [saying yes](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec24-crew-joined) and [checking in at the venue](https://chriswiles.github.io/circuit-league-walkthrough/#shot-dec28-crew-arrive).
