@@ -46,10 +46,10 @@
     video.addEventListener('playing', () => video.classList.add('on'));
     frame.append(video);
   };
-  const playerGuide = role === 'player';
+  const platformFirst = role === 'organizer' || role === 'player';
   const PLATFORM = {
-    desk: playerGuide ? 'Desktop web' : 'Website, computer',
-    phone: playerGuide ? 'Mobile web' : 'Website, phone',
+    desk: platformFirst ? 'Desktop web' : 'Website, computer',
+    phone: platformFirst ? 'Mobile web' : 'Website, phone',
     iphone: 'iPhone app',
     email: 'Results email',
   };
@@ -87,8 +87,8 @@
         if (MOTION[key]) inView.observe(button);
         const badge = make('span', { className: 'num ' + capture.view, textContent: n + ' · ' + platform + (MOTION[key] ? ' · Plays' : '') });
         strip.el.append(make('article', { className: 'shot', id: 'shot-' + key },
-          ...(playerGuide ? [badge, button] : [button, badge]),
-          make(playerGuide ? 'h4' : 'h3', { textContent: title }), make('p', { textContent: caption })));
+          ...(platformFirst ? [badge, button] : [button, badge]),
+          make(platformFirst ? 'h4' : 'h3', { textContent: title }), make('p', { textContent: caption })));
       }
       host.append(section);
       toc.append(make('li', {}, make('a', { href: '#' + chapter.id }, make('span', { className: 'n', textContent: label }), chapter.title)));
@@ -131,6 +131,23 @@
   });
   const loaded = new Set();
   let current = 0, pending = null;
+  // On a phone, let the organizer read a desktop screen at its original size.
+  const zoom = $('zoom');
+  function setZoom(enabled) {
+    if (!zoom) return;
+    const frame = images[current].parentElement;
+    lb.classList.toggle('zoomed', enabled);
+    zoom.textContent = enabled ? 'Fit' : 'Zoom';
+    frame.scrollTo(0, 0);
+    if (enabled) {
+      frame.tabIndex = 0;
+      frame.focus({ preventScroll: true });
+    } else frame.removeAttribute('tabindex');
+  }
+  if (zoom) {
+    zoom.onclick = () => setZoom(!lb.classList.contains('zoomed'));
+    matchMedia('(max-width: 720px) and (orientation: portrait)').addEventListener('change', () => setZoom(false));
+  }
   // Play the open screen's motion, then offer it again once it rests.
   const replay = $('replay');
   let motion = null;
@@ -147,12 +164,14 @@
   }
   replay.addEventListener('click', () => { play(motion); track.focus({ preventScroll: true }); });
   function show(index) {
+    if (lb.classList.contains('zoomed')) setZoom(false);
     track.children[current].setAttribute('aria-hidden', 'true');
     current = index;
     track.children[current].removeAttribute('aria-hidden');
     const screen = all[current];
+    lb.dataset.view = screen.view;
     setMotion(images[current].parentElement.querySelector('video'));
-    $('lbcount').textContent = playerGuide
+    $('lbcount').textContent = platformFirst
       ? `${screen.n}/${all.length} · ${screen.platform}`
       : `${screen.n} / ${all.length}`;
     $('lbchap').textContent = ` · ${screen.chapter}`;
@@ -174,6 +193,7 @@
   function open(index) { if (!lb.open) lb.showModal(); go(index, false); }
   lb.addEventListener('close', () => {
     if (lb.open) return;
+    if (lb.classList.contains('zoomed')) setZoom(false);
     setMotion(null);
     toggle.setAttribute('aria-expanded', 'false');
     for (const j of loaded) images[j].removeAttribute('src');
@@ -202,7 +222,7 @@
   $('close').onclick = () => lb.close();
   lb.addEventListener('click', event => { if (event.target === lb || event.target.matches('.lb-slide, .lb-frame')) lb.close(); });
   document.addEventListener('keydown', event => {
-    if (!lb.open || !['ArrowRight', 'ArrowLeft'].includes(event.key)) return;
+    if (!lb.open || lb.classList.contains('zoomed') || !['ArrowRight', 'ArrowLeft'].includes(event.key)) return;
     event.preventDefault();
     go(current + (event.key === 'ArrowRight' ? 1 : -1), true);
   });

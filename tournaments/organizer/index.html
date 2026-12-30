@@ -4,22 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Run a tournament · Circuit tournaments walkthrough</title>
-<meta name="description" content="Create a tournament, take entries, run the courts and post results. See every organizer screen in Circuit.">
+<meta name="description" content="Follow real screens from the Circuit website and iPhone app to take entries, call matches, settle scores and post tournament results.">
 <link rel="canonical" href="https://chriswiles.github.io/circuit-league-walkthrough/tournaments/organizer/">
 <link rel="icon" sizes="32x32" type="image/png" href="../../favicon-32x32.png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="../tour.css?v=20261230-player">
+<link rel="stylesheet" href="../tour.css?v=20261230-organizer">
 </head>
 <body data-guide="organizer">
 <header class="wrap top">
   <nav class="guides" aria-label="Tournament guides"><a class="back" href="../">‹ All</a><a href="../organizer/" aria-current="page">Organizer</a><a href="../player/">Player</a><a href="../spectator/">Spectator</a></nav>
-  <span class="eyebrow">Circuit tournaments · Organizer</span>
   <h1>Run a tournament</h1>
   <p class="lede" id="lede"></p>
-  <div class="facts" id="facts"></div>
+  <nav class="jump" aria-label="Organizer shortcuts">
+    <a href="#org-courts-live">Courts</a>
+    <a href="#org-staff-phones">Staff</a>
+    <a href="#orgq-setup">Quick</a>
+    <a href="#orgt-setup-teams" aria-label="Team Match">Team<span>&nbsp;Match</span></a>
+    <a href="#ios-org-setup" aria-label="iPhone app">iPhone<span>&nbsp;app</span></a>
+  </nav>
 </header>
 <nav class="toc" aria-label="Chapters">
   <div class="wrap">
@@ -29,7 +34,7 @@
 </nav>
 <dialog id="tour-finder" aria-labelledby="find-title">
   <div class="tool-heading"><h2 id="find-title">Find a screen</h2><button class="lb-btn" type="button" aria-label="Close search">Close</button></div>
-  <input id="query" type="search" aria-label="Search chapters and screens" placeholder="Search for a topic, like bracket or check-in" autocomplete="off">
+  <input id="query" type="search" aria-label="Search chapters and screens" placeholder="Try “iPhone score” or “desktop check-in”" autocomplete="off">
   <span id="search-status" role="status"></span>
   <div id="destinations"></div>
 </dialog>
@@ -37,11 +42,13 @@
 <noscript><p class="wrap">Enable JavaScript to browse the tour.</p></noscript>
 <footer id="about" class="wrap notes">
   <h2>About this tour</h2>
-  <p>Every player, club, score and payment here is made up. The screens come from a private copy of the Circuit website and iPhone app filled with sample tournaments, in Dark appearance. On the website, the sample days are Saturday, December 19, 2026 and Saturday, January 9, 2027, from 11:20 AM. The QR codes and join codes don’t lead anywhere.</p>
+  <div class="facts" id="facts"></div>
+  <p>These examples follow several tournaments at different points in the day. The names, scores, payments and invitations are fictional. We captured the website and the native iPhone app in a private test environment. The mobile web screens show staff using a browser on their phones. The codes and invitations are for illustration only.</p>
 </footer>
 <dialog id="lb" aria-label="Screen viewer" autofocus>
   <div class="lb-top">
     <button class="lb-btn" id="notes-toggle" type="button" aria-controls="lbnotes" aria-expanded="false">Details</button>
+    <button class="lb-btn" id="zoom" type="button" aria-controls="lbtrack">Zoom</button>
     <span class="count"><span id="lbcount"></span><span class="ch" id="lbchap"></span></span><button class="lb-btn" id="close" type="button" aria-label="Close viewer">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <div class="lb-stage">
@@ -54,8 +61,8 @@
     <h3 id="lbtitle"></h3><p id="lbcap"></p>
   </div>
 </dialog>
-<script src="../captures.js?v=20261230-player"></script>
-<script src="../tour-data.js?v=20261230-player"></script>
-<script src="../tour.js?v=20261230-player"></script>
+<script src="../captures.js?v=20261230-organizer"></script>
+<script src="../tour-data.js?v=20261230-organizer"></script>
+<script src="../tour.js?v=20261230-organizer"></script>
 </body>
 </html>
