@@ -59,11 +59,11 @@ section.chapter { padding-block: 56px 8px; display: grid; gap: 10px; scroll-marg
 .shot button.img:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px var(--volt), 0 16px 36px -18px rgba(0,0,0,0.5); }
 .shot button.img img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .shot .num { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); padding-top: 6px; }
-[data-guide="player"] .shot .num { padding: 0 0 2px; font-weight: 600; }
-[data-guide="player"] .shot .num.iphone { color: var(--volt); }
-[data-guide="player"] .shot .img + h4 { margin-top: 5px; }
-[data-guide="player"] .jump a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
-[data-guide="player"] .jump a:hover { color: var(--volt); }
+:is([data-guide="organizer"], [data-guide="player"]) .shot .num { padding: 0 0 2px; font-weight: 600; }
+:is([data-guide="organizer"], [data-guide="player"]) .shot .num.iphone { color: var(--volt); }
+:is([data-guide="organizer"], [data-guide="player"]) .shot .img + h4 { margin-top: 5px; }
+:is([data-guide="organizer"], [data-guide="player"]) .jump a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+:is([data-guide="organizer"], [data-guide="player"]) .jump a:hover { color: var(--volt); }
 .shot p { font-size: 0.94rem; color: var(--muted); }
 footer.notes { padding-block: 64px 96px; display: grid; gap: 14px; border-top: 1px solid var(--line); margin-top: 48px; }
 footer.notes p { color: var(--muted); }
@@ -100,7 +100,7 @@ video.motion.on { opacity: 1; }
   font-family: var(--body); font-size: 0.95rem; cursor: pointer; display: inline-grid; place-items: center; }
 .lb-btn:hover { border-color: #c7e14a; }
 .lb-btn svg { width: 20px; height: 20px; }
-#notes-toggle { display: none; }
+#notes-toggle, #zoom { display: none; }
 /* On a phone, keep the screenshot full height until the reader asks for the caption. */
 @media (max-width: 720px) {
   dialog#lb, dialog#lb::backdrop { background: #000; }
@@ -108,8 +108,8 @@ video.motion.on { opacity: 1; }
   .lb-top { padding: max(4px, env(safe-area-inset-top)) 12px 4px; display: grid; grid-template-columns: 1fr auto 1fr; }
   .lb-top .count { grid-column: 2; color: #e8edf2; }
   .lb-top .count .ch { display: none; }
-  [data-guide="player"] .lb-top .count { font-size: 0.68rem; letter-spacing: 0; text-transform: none; }
-  [data-guide="player"] .lb-top { gap: 4px; }
+  :is([data-guide="organizer"], [data-guide="player"]) .lb-top .count { font-size: 0.68rem; letter-spacing: 0; text-transform: none; }
+  :is([data-guide="organizer"], [data-guide="player"]) .lb-top { gap: 4px; }
   .lb-top .lb-btn { grid-column: 3; justify-self: end; background: rgba(27, 38, 51, 0.85); }
   .lb-top #notes-toggle { display: inline-grid; grid-column: 1; justify-self: start; padding-inline: 12px; }
   .lb-side, .lb-bottom { display: none; }
@@ -216,29 +216,47 @@ html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 /* A landscape screen on a tall phone needs its caption under it, not hidden behind Details. */
 @media (max-width: 720px) and (orientation: portrait) {
   .lb-frame.desk { inset: 0; overflow: auto; pointer-events: auto; }
+  [data-guide="organizer"] #lb[data-view="desk"][open] { grid-template-rows: auto minmax(0, 1fr) auto; }
+  [data-guide="organizer"] #lb[data-view="desk"]:not(.zoomed)[open] {
+    grid-template-rows: auto minmax(0, 1fr) min(84vw, 52dvh) auto minmax(0, 1fr);
+  }
+  [data-guide="organizer"] #lb[data-view="desk"]:not(.zoomed) .lb-stage { grid-row: 3; }
+  [data-guide="organizer"] #lb[data-view="desk"]:not(.zoomed) .lb-bottom { grid-row: 4; }
+  [data-guide="organizer"] #lb[data-view="desk"] .lb-bottom { display: grid; max-height: 34dvh; overflow-y: auto; }
+  [data-guide="organizer"] #lb[data-view="desk"] #notes-toggle { display: none; }
+  #lb[data-view="desk"] #zoom { display: inline-grid; grid-column: 1; justify-self: start; padding-inline: 12px; }
+  #lb.zoomed #zoom { color: var(--volt-fill); border-color: currentColor; }
+  #lb.zoomed .lb-track { overflow: hidden; }
+  #lb.zoomed .lb-slide:not([aria-hidden]) .lb-frame { overscroll-behavior: contain; outline-offset: -2px; }
+  #lb.zoomed .lb-slide:not([aria-hidden]) img { display: block; position: static; width: 1280px; height: auto; max-width: none; border-radius: 0; }
 }
 
-/* Keep the first app screens close to the guide navigation. */
-[data-guide="player"] header.top { gap: 10px; padding-block: 16px 8px; }
-[data-guide="player"] header.top .jump { display: flex; flex-wrap: wrap; gap: 0 24px; line-height: 1.3; }
-[data-guide="player"] .jump a { display: inline-flex; min-height: 44px; align-items: center; }
-[data-guide="player"] #chapters > .part-title:first-child { margin-top: 20px; }
-[data-guide="player"] #play-check-in { padding-top: 14px; }
+/* Keep the first screens close to the guide navigation. */
+:is([data-guide="organizer"], [data-guide="player"]) header.top { gap: 10px; padding-block: 16px 8px; }
+:is([data-guide="organizer"], [data-guide="player"]) header.top .jump { display: flex; flex-wrap: wrap; gap: 0 24px; line-height: 1.3; }
+:is([data-guide="organizer"], [data-guide="player"]) .jump a { display: inline-flex; min-height: 44px; align-items: center; }
+:is([data-guide="organizer"], [data-guide="player"]) #chapters > .part-title:first-child { margin-top: 20px; }
+[data-guide="organizer"] .strip.wide button.img { aspect-ratio: 1280 / 900; }
+[data-guide="organizer"] #org-host, [data-guide="player"] #play-check-in { padding-top: 14px; }
 @media (max-width: 720px) {
-  [data-guide="player"] header.top { gap: 8px; padding-block: 8px; }
-  [data-guide="player"] h1 { font-size: clamp(1.85rem, 8vw, 2.6rem); }
-  [data-guide="player"] .guides { gap: 4px; font-size: .9rem; }
-  [data-guide="player"] .guides a { padding-inline: 10px; }
-  [data-guide="player"] .guides .back { padding-inline: 2px 6px; }
-  [data-guide="player"] .guides a, [data-guide="player"] .jump a { min-width: 44px; justify-content: center; }
-  [data-guide="player"] header.top .jump { gap: 0 12px; justify-content: space-between; font-size: .94rem; }
-  [data-guide="player"] #chapters > .part-title:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  [data-guide="player"] nav.toc li.part:first-child { display: none; }
-  [data-guide="player"] #play-check-in .tag { display: none; }
-  [data-guide="player"] .chapter .who { font-size: 1rem; }
-  [data-guide="player"] #play-check-in .strip { padding-top: 0; }
+  :is([data-guide="organizer"], [data-guide="player"]) header.top { gap: 8px; padding-block: 8px; }
+  :is([data-guide="organizer"], [data-guide="player"]) h1 { font-size: clamp(1.85rem, 8vw, 2.6rem); }
+  :is([data-guide="organizer"], [data-guide="player"]) .guides { gap: 4px; font-size: .9rem; }
+  :is([data-guide="organizer"], [data-guide="player"]) .guides a { padding-inline: 10px; }
+  :is([data-guide="organizer"], [data-guide="player"]) .guides .back { padding-inline: 2px 6px; }
+  :is([data-guide="organizer"], [data-guide="player"]) .guides a, :is([data-guide="organizer"], [data-guide="player"]) .jump a { min-width: 44px; justify-content: center; }
+  :is([data-guide="organizer"], [data-guide="player"]) header.top .jump { gap: 0 12px; justify-content: space-between; font-size: .94rem; }
+  :is([data-guide="organizer"], [data-guide="player"]) #chapters > .part-title:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  :is([data-guide="organizer"], [data-guide="player"]) nav.toc li.part:first-child { display: none; }
+  [data-guide="organizer"] #org-host .tag, [data-guide="player"] #play-check-in .tag { display: none; }
+  :is([data-guide="organizer"], [data-guide="player"]) .chapter .who { font-size: 1rem; }
+  [data-guide="organizer"] #org-host .strip, [data-guide="player"] #play-check-in .strip { padding-top: 0; }
 }
 @media (max-width: 370px) {
-  [data-guide="player"] .guides a { padding-inline: 5px; }
-  [data-guide="player"] header.top .jump { gap: 0 6px; font-size: .9rem; }
+  :is([data-guide="organizer"], [data-guide="player"]) .guides a { padding-inline: 5px; }
+  :is([data-guide="organizer"], [data-guide="player"]) header.top .jump { gap: 0 6px; font-size: .9rem; }
+}
+@media (max-width: 415px) {
+  [data-guide="organizer"] .jump a span { display: none; }
+  [data-guide="organizer"] header.top .jump { gap: 0 6px; }
 }
