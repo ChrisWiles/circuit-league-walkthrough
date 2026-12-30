@@ -1,6 +1,14 @@
-# How the December 28 walkthrough was captured
+# How the December 30 walkthrough was captured
 
-The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 657 screens in 68 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. Links to the retired Earlier challenges and Earlier scheduled invitations chapters open the December 17 archive.
+The [walkthrough](https://chriswiles.github.io/circuit-league-walkthrough/) has 663 screens in 68 chapters. Of the 474 screen links from December 20, 473 still work. Five links to the earlier season story open the matching new slides. The skill gap explanation is gone because the app no longer has it. Links to the retired Earlier challenges and Earlier scheduled invitations chapters open the December 17 archive.
+
+## Invite a friend while matchmaking, December 30
+
+Five screenshots replace earlier views and six are new. [Jordan’s search](index.html#shot-dec15-finding) starts with few players looking for singles. We set the start of this fictional search to 25 hours earlier so the server could explain [the wait at Jordan’s level](index.html#shot-dec30-wait-level). We also opened [Crews and Friends](index.html#shot-dec11-first-waiting) from the League menu and checked both destinations.
+
+Ten screenshots use the iPhone 17 Pro simulator on iOS 26.4 with dark appearance, default text and an isolated local database. The [phone browser](index.html#shot-dec13-invite-page) uses Chromium at 390 × 844 with test store destinations. All eleven use Circuit app revision `07b77086efb7d46a247dc85db35724161953e48d`. We checked the signed-out link preview, copied URL and desktop QR code with the same fictional invitation. No message was sent. For the second format and Lena’s setup, we turned off the local realtime service and checked the saved search states directly.
+
+[Lena opened the invitation](index.html#shot-dec18-open-a-league-invitation) while signed out. After sign-in, [the setup screen](index.html#shot-dec30-invite-setup) suggested singles and Apex. Opening it did not join Lena to the League or reserve a game with Jordan. Choosing Apex took her to [her own start times](index.html#shot-dec30-invite-times). We checked that her search was still off.
 
 ## Preview a crew invite
 
@@ -60,25 +68,29 @@ Another 286 screens are from the night of December 24, 2026. Some have since bee
 
 Other League screens were replayed on the same revision and kept their earlier pictures when nothing visible had changed. Website pages and emails, and a few screens that need a real account, were not retaken. The revision history includes some screenshots since replaced. The table below counts only images in the current chapters.
 
-The 657 screens marked **Updated** are the whole tour. Of the 502 iPhone screens before crews were added, 433 were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
+The 663 screens marked **Updated** are the whole tour. Of the 502 iPhone screens before crews were added, 433 were captured on the evening of December 23, 2026 (December 24 UTC) from Circuit app revision `8ebf52fa68581448060e354ce90afb935c9478e9`. They show full player names, the redrawn badges and the season story.
 The two friends-only screens, one team invite, and 24 website pages and emails were captured later that night from revision `1a0ce3f2bf98583ac94a8878e791d081684332c7`. The 13 screens for joining the League, with their new “Join the League” title, are from December 24 and revision `e4eb0b5f07cb62ba4478ad3f13afcd551b6fbb22`. The two other screens with the new court crown are from later that day and revision `dacc5ded3cd5a34985c26e8197fd8b2062974682`. The #1 moment and the two Austin Original screens followed from revision `7777c14c18c558cb2f7d3cbebb63d55f5588224c`, and the season story’s month by month slide from `8391ec1011d38cb438b612f57b81fcb867fb0ee8`. Some examples use first names and last initials. The 46 screens that name the season as Winter or Winter 2027, instead of by number, are from the afternoon of December 24 and revision `742de9bdc46ab385e8195af362c32464201b5c2c`. They include leaderboards, player records, badges, recaps and three website pages. The club board with the crown and four season slides (the opening, the season card, its share sheet and the last slide) followed from revision `bbc8dd302a087105b845b38edbbc6b109999e4f8`, which names the season in the slideshow. The matchmaking video was recorded on December 24 from revision `eb92fcefb2f002bc028e3d2fd22da782a052cdb6`. The source revision describes each example. It doesn’t tell you which version is installed on your phone.
 
 The sample games now use varied scores, so the bars on leaderboards and player pages have different lengths. Those scores changed some of the fictional point differentials.
 
 | Source | Screens | What the example shows |
 | --- | ---: | --- |
+| League menu, matchmaking and personal invitations in the iPhone app | 10 | Fictional players on a local database |
+| Personal invitation on the website | 1 | Signed-out mobile browser |
 | Crew and Open Play screens in the iPhone app from the December 28 updates | 69 | Fictional players and a local database |
 | Website screens from the invite update | 6 | Crew invitations and help in a browser |
-| Other iPhone screens | 551 | Previous captures with local fixtures or simulated examples |
-| Other website screens | 27 | Earlier mobile and desktop examples |
+| Other iPhone screens | 547 | Previous captures with local fixtures or simulated examples |
+| Other website screens | 26 | Earlier mobile and desktop examples |
 | Email | 4 | Locally rendered templates with fictional details |
 
 The iPhone examples combine separate journeys. A change in player, date or venue can indicate a different example. The earlier previews include simulated data. A confirmation screen alone does not establish that a change was saved on a server.
 
-## League workflows reviewed through December 28
+## League workflows reviewed through December 30
 
 | What changed | Where to see it |
 | --- | --- |
+| Matchmaking invites | Go from [the active search](index.html#shot-dec30-matchmaking) to [the friend’s invitation](index.html#shot-dec18-open-a-league-invitation). |
+| League menu | Open [Crews](index.html#shot-dec30-crew-list) or [Friends](index.html#shot-dec30-friends-list) directly. |
 | Crew and Open Play | [Invite the fourth player](index.html#crews), [host a session](index.html#crew-night), [see who checked in](index.html#shot-dec28-crew-here) and [return to the crew](index.html#shot-dec28-crew-updated). |
 | Crew activity | [Open a weekly badge](index.html#shot-dec28-crew-one) or [see the latest win](index.html#shot-dec28-crew-highlights) in the private crew. |
 | Open Play activity | [Follow an upset](index.html#open-play-highlights) from the live standings to the shared recap. |
