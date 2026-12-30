@@ -11,6 +11,7 @@ const used = new Set();
 for (const [id, guide] of Object.entries(tour)) {
   assert.ok(existsSync(path(`${id}/index.html`)), id);
   assert.ok(guide.title && guide.lede && captures[guide.cover], `${id} cover`);
+  const guideScreens = new Set();
   const pageIds = new Set([...text(`${id}/index.html`).matchAll(/ id="([^"]+)"/g)].map(match => match[1]));
   for (const chapter of guide.parts.flatMap(part => part.chapters)) {
     assert.ok(!pageIds.has(chapter.id), `id used twice: ${id}#${chapter.id}`);
@@ -19,7 +20,14 @@ for (const [id, guide] of Object.entries(tour)) {
     for (const [key, title, caption] of chapter.shots) {
       assert.ok(title && caption && !used.has(key) && captures[key], key);
       used.add(key);
+      guideScreens.add(key);
     }
+  }
+  for (const [key, target] of Object.entries(guide.aliases ?? {})) {
+    assert.ok(!captures[key] && guideScreens.has(target), `invalid screen alias: ${key} → ${target}`);
+  }
+  for (const [, anchor] of text(`${id}/index.html`).matchAll(/href="#([^"]+)"/g)) {
+    assert.ok(pageIds.has(anchor), `missing chapter: ${id}#${anchor}`);
   }
 }
 assert.deepEqual(new Set(Object.keys(captures)), used);

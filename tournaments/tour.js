@@ -46,7 +46,13 @@
     video.addEventListener('playing', () => video.classList.add('on'));
     frame.append(video);
   };
-  const PLATFORM = { desk: 'Website, computer', phone: 'Website, phone', iphone: 'iPhone app', email: 'Results email' };
+  const playerGuide = role === 'player';
+  const PLATFORM = {
+    desk: playerGuide ? 'Desktop web' : 'Website, computer',
+    phone: playerGuide ? 'Mobile web' : 'Website, phone',
+    iphone: 'iPhone app',
+    email: 'Results email',
+  };
   let number = 0;
   for (const part of guide.parts) {
     if (guide.parts.length > 1) {
@@ -75,13 +81,14 @@
         all.push({ key, n, title, caption, platform, chapter: chapter.title, part: part.title, view: capture.view, file: base + capture.file, thumbnail: base + capture.thumbnail, width: capture.width, height: capture.height });
         const button = make('button', { className: 'img', type: 'button' },
           make('img', { loading: index < 2 ? 'eager' : 'lazy', decoding: 'async', alt: '', width: capture.width, height: capture.height, src: base + capture.thumbnail }));
-        button.setAttribute('aria-label', `Open screen ${n}, ${title}`);
+        button.setAttribute('aria-label', `Open screen ${n}, ${title}, ${platform}`);
         button.addEventListener('click', () => open(index));
         addMotion(all[index], button);
         if (MOTION[key]) inView.observe(button);
-        strip.el.append(make('article', { className: 'shot', id: 'shot-' + key }, button,
-          make('span', { className: 'num', textContent: n + ' · ' + platform + (MOTION[key] ? ' · Plays' : '') }),
-          make('h3', { textContent: title }), make('p', { textContent: caption })));
+        const badge = make('span', { className: 'num ' + capture.view, textContent: n + ' · ' + platform + (MOTION[key] ? ' · Plays' : '') });
+        strip.el.append(make('article', { className: 'shot', id: 'shot-' + key },
+          ...(playerGuide ? [badge, button] : [button, badge]),
+          make(playerGuide ? 'h4' : 'h3', { textContent: title }), make('p', { textContent: caption })));
       }
       host.append(section);
       toc.append(make('li', {}, make('a', { href: '#' + chapter.id }, make('span', { className: 'n', textContent: label }), chapter.title)));
@@ -145,7 +152,9 @@
     track.children[current].removeAttribute('aria-hidden');
     const screen = all[current];
     setMotion(images[current].parentElement.querySelector('video'));
-    $('lbcount').textContent = `${screen.n} / ${all.length}`;
+    $('lbcount').textContent = playerGuide
+      ? `${screen.n}/${all.length} · ${screen.platform}`
+      : `${screen.n} / ${all.length}`;
     $('lbchap').textContent = ` · ${screen.chapter}`;
     $('lbtitle').textContent = screen.title;
     $('lbcap').textContent = screen.caption;
@@ -202,7 +211,7 @@
   const finder = $('tour-finder'), query = $('query'), results = $('destinations');
   const plain = value => value.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
   const chapterItems = chaptersOf(guide).map(chapter => ({ id: chapter.id, title: chapter.title, detail: plural(chapter.shots.length, 'screen'), words: plain(chapter.title + ' ' + chapter.lede + ' ' + chapter.part) }));
-  const screenItems = all.map(screen => ({ id: 'shot-' + screen.key, title: screen.title, detail: screen.n + ' · ' + screen.chapter, words: plain([screen.title, screen.caption, screen.chapter, screen.platform, screen.part].join(' ')) }));
+  const screenItems = all.map(screen => ({ id: 'shot-' + screen.key, title: screen.title, detail: [screen.n, screen.platform, screen.chapter].join(' · '), words: plain([screen.title, screen.caption, screen.chapter, screen.platform, screen.part].join(' ')) }));
   function search() {
     const term = plain(query.value);
     const items = term ? [...chapterItems, ...screenItems].filter(item => term.split(' ').every(word => item.words.includes(word))) : chapterItems;
@@ -218,7 +227,10 @@
   finder.addEventListener('click', event => { if (event.target === finder) finder.close(); });
 
   function openHash() {
-    const index = location.hash.startsWith('#shot-') ? all.findIndex(screen => screen.key === location.hash.slice(6)) : -1;
+    if (!location.hash.startsWith('#shot-')) return false;
+    const key = location.hash.slice(6);
+    const target = guide.aliases?.[key] ?? key;
+    const index = all.findIndex(screen => screen.key === target);
     if (index >= 0) open(index);
     return index >= 0;
   }
