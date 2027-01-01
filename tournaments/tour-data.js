@@ -421,7 +421,7 @@ const TOUR = {
         ] },
         { id: 'play-partner', title: 'Invite a partner by link', lede: 'Claire enters the free Mixed Doubles division at Founders Day Doubles. Ford will join her through a link.', shots: [
         ['play-questions', 'Answer for yourself', 'Claire chooses a shirt size. Ford will answer his own questions when he accepts.'],
-        ['play-waiver', 'Read the event waiver', 'Review the waiver, answer the age question and confirm registration. This event has no charge.'],
+        ['play-waiver', 'Read the event waiver', 'Read the waiver, accept it and confirm registration. This event has no charge.'],
         ['play-reg-link-sent', 'Finish the pair', 'Claire has a spot and still needs a partner. Copy the link and text it to Ford.'],
         ['play-link-send', 'Share the invitation later', 'Return to the division to send the link again or let your partner scan the code.'],
         ['play-link-open', 'Check who invited you', 'Ford sees Claire’s name, the division and the deadline. He has nothing to pay for this entry.'],
