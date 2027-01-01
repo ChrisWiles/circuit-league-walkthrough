@@ -2,7 +2,6 @@
 // Screens that play their animation.
 const MOTION = {
   'spec-story-cover': 'media/spec-story-cover-42f9ba06df99.mp4',
-  'ios-play-medal': 'media/ios-play-medal-e53a3c934595.mp4',
 };
 
 const TOUR = {
@@ -337,7 +336,6 @@ const TOUR = {
       'play-story-silver': 'play-story-opening',
       'ios-play-quarter-score': 'ios-play-quarter-detail',
       'ios-play-next-check': 'ios-play-checkin',
-      'ios-play-mixer-medal': 'ios-play-quick-standings',
       'ios-play-partner-reveal': 'ios-play-need-partner',
       'playt-lineup-need': 'ios-playt-arrive',
     },
@@ -516,12 +514,13 @@ const TOUR = {
         { id: 'playq-play', title: 'Results with rotating partners', lede: 'At Friday Night Mixer, Marcus won all three games with different partners and finished second.', shots: [
         ['ios-quick-mixer-record', 'Check the record', 'In the app, the You tab shows Marcus won all three games. Each round lists his partner.'],
         ['ios-play-quick-standings', 'Open the silver medal', 'Results shows Marcus in second. Tap Share for a picture or Your story for personal highlights.'],
-        ['ios-play-mixer-games', 'Compare all three games', 'In Your story, Marcus’s biggest win was 11–3. Tap All matches for the scores.'],
+        ['ios-play-mixer-medal', 'Open your story', 'Marcus taps Your story. It opens with his silver medal.'],
+        ['ios-play-mixer-games', 'Compare all three games', 'Marcus’s biggest win was 11–3. Tap All matches for the scores.'],
         ['ios-play-mixer-partners', 'See which pairs won', 'Marcus won with Priya Shah, Claire Donovan and Ethan Cole.'],
         ['ios-play-gold', 'Find the winner', 'Now follow Maya. She and Marcus both went 3–0, and she took first.'],
-        ['ios-play-medal', 'Look at the biggest win', 'This slide shows Maya’s 11–2 game with Diego Ramos.'],
-        ['ios-play-mixer-story', 'Follow Maya’s rounds', 'Maya won with Owen Fitzgerald, Diego Ramos and Jess Park.'],
-        ['ios-play-mixer-share', 'Share your result', 'The last slide is a card with Maya’s record and biggest win.'],
+        ['ios-play-medal', 'Open the winner’s story', 'Maya finished first of eight players. Her story starts with the gold medal.'],
+        ['ios-play-mixer-story', 'Follow Maya’s rounds', 'In Event story, this slide shows Maya won with Owen Fitzgerald, Diego Ramos and Jess Park.'],
+        ['ios-play-mixer-share', 'Share your result', 'Your story ends with a card. Maya’s has her medal, record and biggest win.'],
         ['play-quick-done', 'Look up a match online', 'On the website, the You tab lists each partner, opponent and score.'],
         ['play-quick-standings', 'Find your finish online', 'Results opens with your place. Maya took gold out of eight players.'],
         ['play-story-opening', 'Open your story on the website', 'Tap Your story in Results. It starts with your medal. Use Chapters to jump to another highlight.'],
