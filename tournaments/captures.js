@@ -334,7 +334,7 @@ const CAPTURES = {
  "ios-play-invite": {"file": "img/ios-play-invite-09ba17fe46b2.webp", "thumbnail": "img/ios-play-invite-09ba17fe46b2-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "ios-play-looking": {"file": "img/ios-play-looking-3de983fd02da.webp", "thumbnail": "img/ios-play-looking-3de983fd02da-516.webp", "view": "iphone", "width": 1206, "height": 2622},
  "play-wait-join": {"file": "img/play-wait-join-3bf5d14e7d44.webp", "thumbnail": "img/play-wait-join-3bf5d14e7d44-516.webp", "view": "phone", "width": 1206, "height": 2622},
- "play-wait-in": {"file": "img/play-wait-in-7af4ed970806.webp", "thumbnail": "img/play-wait-in-7af4ed970806-516.webp", "view": "phone", "width": 1206, "height": 2622},
+ "play-wait-in": {"file": "img/play-wait-in-9744392b2f87.webp", "thumbnail": "img/play-wait-in-9744392b2f87-516.webp", "view": "phone", "width": 1206, "height": 2622},
  "play-wait-mine": {"file": "img/play-wait-mine-3cdbfc1ccd03.webp", "thumbnail": "img/play-wait-mine-3cdbfc1ccd03-516.webp", "view": "phone", "width": 1206, "height": 2622},
  "play-wait-leave": {"file": "img/play-wait-leave-5d63ba4c5eb1.webp", "thumbnail": "img/play-wait-leave-5d63ba4c5eb1-516.webp", "view": "phone", "width": 1206, "height": 2622},
  "play-wait-home": {"file": "img/play-wait-home-11ba4c9aaf4e.webp", "thumbnail": "img/play-wait-home-11ba4c9aaf4e-516.webp", "view": "phone", "width": 1206, "height": 2622},
