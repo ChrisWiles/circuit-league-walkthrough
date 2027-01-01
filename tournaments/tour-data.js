@@ -552,16 +552,16 @@ const TOUR = {
         ['playt-submit', 'Review the full roster', 'Submitting locks the roster. Check the deadline and price per player. Changes after submission go through the organizer.'],
         ['playt-pay', 'Pay for a seat', 'Use Pay my seat for yourself. To cover someone else’s seat, check the name beside Pay.'],
         ['playt-confirmed', 'Your team is in', 'Kitchen Commanders have their place. Matchups appear here once the organizer publishes the draw.'],
-        ['ios-playt-pay', 'Check who still owes', 'Nora can see the payment deadline and unpaid seats in Team Room. If time runs out, the team can lose its place.'],
+        ['ios-playt-pay', 'Check who still owes', 'My team shows Cyrus the payment deadline and the unpaid seats. If time runs out, the team loses its place.'],
         ] },
-        { id: 'playt-play', title: 'Set a lineup', lede: 'At Lakeside Team Cup, Gwen captains Spin Doctors against Around the Post. The lineup is sealed until both teams lock.', shots: [
+        { id: 'playt-play', title: 'Set a lineup', lede: 'At Lakeside Team Cup, Gwen captains Around the Post against Spin Doctors. The lineup is sealed until both teams lock.', shots: [
         ['playt-direct', 'If you’re signed out', 'The website asks you to sign in before it shows your matches. Use the account on the team.'],
-        ['ios-playt-signed-out', 'Open your matches', 'Sign in to view the team and your role in this matchup.'],
-        ['ios-playt-login', 'Return to the matchup', 'After sign-in, the app takes you back to this division and matchup.'],
-        ['ios-playt-arrive', 'Check the teams', 'Gwen sees the three games and the lineup button for Spin Doctors. The captain makes this choice.'],
+        ['ios-playt-signed-out', 'Open your team', 'Sign in from My team to see your role and the next matchup.'],
+        ['ios-playt-login', 'Return to the matchup', 'Use the account on the team. Back to division returns without signing in.'],
+        ['ios-playt-arrive', 'Check the opponent', 'Gwen sees Spin Doctors up next. Set lineup appears for the captain.'],
         ['ios-playt-options', 'Compare the options', 'Look at who plays each mixed game before you select a lineup.'],
         ['playt-lineup', 'Choose the pairings', 'Gwen chooses Option 2. Check both mixed pairs and tap Lock lineup.'],
-        ['playt-lineup-locked', 'Check what’s sealed', 'The other team can’t see Gwen’s choice yet. While Change lineup is available, she can still revise it.'],
+        ['playt-lineup-locked', 'Check what’s sealed', 'Spin Doctors can’t see Gwen’s choice yet. While Change lineup is available, she can still revise it.'],
         ] },
         { id: 'playt-breaker', title: 'Set the DreamBreaker order', lede: 'Kitchen Commanders and Erne Express are tied 2–2. Each captain chooses the order for their team.', shots: [
         ['playt-today', 'Start from Today', 'Celia can set the order while waiting for a court. Your day lists every game she has played.'],
